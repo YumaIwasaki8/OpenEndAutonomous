@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "5BFC3B748E291C31BD3911315E976FEDD2ADD8F6FCB695F5F5CF1A48A8031C7B",
+    "output_sha256":  "1F5FED1021E40D4AA24AE988E5077C38D3579BE861989C581F3EA32347420AEF",
+    "potential_file":  "dat/FENICO_L10G.info",
+    "potential_sha256_after":  "DBD886745779E464A2EE2AF828C5722E8914AF422224BC7CE43D442CA3E7A1EC",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-03T12:24:03Z",
+    "end_utc":  "2026-10-03T12:24:48Z",
+    "elapsed_sec":  45.4,
+    "exit_code":  0
+}

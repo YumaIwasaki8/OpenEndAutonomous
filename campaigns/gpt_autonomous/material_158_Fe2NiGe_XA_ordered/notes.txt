@@ -1,0 +1,5 @@
+Material158 final
+Ordered Fe2NiGe is an excellent low-rho spin-polarized metal (P_sigma0.8224,rho4.65) but misses the frozen joint magnetic window: M4.8417 and Tc615.8K. Its strongly negative P_DOS-0.5350 confirms that current polarization is velocity-weighted rather than half-metallic.
+Versus supported Fe2CoGe M157,M 5.3202->4.8417,Tc 967.3->615.8K,rho 6.42->4.65,P_sigma 0.8585->0.8224,P_DOS -0.2454->-0.5350. Ni lowers M/Tc and slightly lowers current polarization while preserving exceptional conductivity.
+S0300 gives bulk M4.29-4.46/Tc~750K and S0301 gives film M~4.2/Torder~627K. The ideal-order result M4.8417/Tc615.8K overestimates moment but closely tracks film Tc; no occupancy fitting is justified.
+Retain Fe2NiGe as a transport-positive but joint-target-negative comparator. Do not exploit an unquantified disorder branch;after full reload select a distinct exact composition with stronger exchange while preserving the Fe-rich all-3d conductivity advantage.

@@ -1,0 +1,6 @@
+MATERIAL 111 - Mn2VGa L21 (ordered reference + 10% V/Mn swap internal run)
+Spec reload 2026-10-03T06:15:51Z; trend_review_030.
+1. Why: quantify the V_Mn defect that Mn excess suppresses (S0144) after 110 showed Mn_V costs P_sigma. Rejected: Mn0.50V0.25Ga0.1875Ge0.0625 L21 (E_F already at pseudogap minimum), Mn0.50V0.25Al0.25 L21 (near-duplicate of 101), Mn0.475Co0.025V0.25Ga0.25 L21 (predictable TM-site penalty).
+2. Ordered: a0 11.02, M 1.98, P_DOS -0.91, Tc 609 K. 10% swap (seed-release): V(X) +1.09, Mn(Y) -3.15; N_up 2.43 -> 6.58, P_DOS -0.75, P_sigma -0.70, rho 82.2, Tc 586 K; +1.14 eV/pair.
+3. Partially supported: V_Mn degrades DOS and rho, but transport polarization less than Mn_V (110: -0.57).
+

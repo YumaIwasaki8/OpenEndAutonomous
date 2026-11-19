@@ -1,0 +1,5 @@
+Material126 final
+The x0.1 endpoint gives M5.2655,P_DOS-0.3461,P_sigma0.9301,rho23.19,Tc_j1077.9K and Tc_tc1083.4K. Exchange and conductivity improve again while polarization declines;opposite signs of P_DOS and P_sigma reinforce that DOS polarization alone is not a transport proxy.
+Versus M125,M rises 5.0698->5.2655,Tc 1012.4->1083.4K and rho falls 51.47->23.19,while P_sigma falls 0.9489->0.9301. The x0.5-x0.3-x0.1 trend is monotonic:lower Cr strengthens exchange and conductivity but erodes polarization.
+S0267 reports the exact x0.1 alloy but a half-metal transport signature only to about100K,less robust than x0.3/x0.5;the ideal 0K CPA calculation gives P_sigma0.9301,rho23.19,M5.2655,Tc1083.4K. S0351's parent bound is approached in Tc but not moment;S0269 prevents transferring this sign to disordered states.
+Close the distinct-composition Co2Fe1-xCrxSi branch:the endpoint establishes a monotonic polarization-versus-Tc/rho tradeoff and only touches the0.93 continuation boundary. Diversify chemistry next. Retain the M124 antisite configuration as an internal validation obligation before any device claim,not as a new material.

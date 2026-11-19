@@ -1,0 +1,4 @@
+list(material_id = "material_123", run_id = "run_003", frozen_at_utc = "2026-09-28T13:37:50Z", 
+    uncertainty = "run002 high-spin5.99 conflicts with series Slater-Pauling expectation near2.4 and adjacent M122 lower ferrimagnetic basin", 
+    comparator = "run002 zero-field", acceptance = "converged seed then mandatory run004 zero-field release", 
+    stopping = "select lower-energy valid zero-field state after run004;no further magnetic seeds")

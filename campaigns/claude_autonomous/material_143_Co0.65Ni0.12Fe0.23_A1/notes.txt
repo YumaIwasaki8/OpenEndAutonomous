@@ -1,0 +1,6 @@
+MATERIAL 143 - Co0.65Ni0.12Fe0.23 A1 (fcc counterpart of 142)
+Spec reload 2026-10-04T17:26:51Z; trend_review_047 (T40).
+1. Why: isolate the phase effect for mixed bcc/fcc CoNiFe films. Rejected: Co0.55Ni0.10Fe0.35 A2 (bracketed trade-off), Co0.60Ni0.20Fe0.20 A2 (bcc unstable), Co0.45Ni0.05Fe0.50 B2 (confounded).
+2. Fit 6.724; E_fcc - E_bcc = -1.56 mRy/atom; M 1.743; P_sigma 0.782 (sigma_dn 1.24 vs 0.53 bcc); rho 3.81; Tc_tc 1385 K.
+3. Partially supported: fcc keeps low rho but loses spin asymmetry and M.
+

@@ -1,0 +1,10 @@
+Material280 frozen
+M279 established stable spin-balanced bcc Mo with a fixed-broadening refractory transport baseline. M280 changes lattice, valence character and application regime to fcc Al,providing a nearly-free-electron s-p metal calibration with unusually strong experimental Fermi-surface and clean-crystal transport evidence.
+At a4.0495A,fcc Al releases below0.05muB/atom,so j/tc are skipped;it is a spin-balanced high-conductivity metal with sub-trigger P_sigma.
+Support if released abs(M)<.05,j/tc skipped,finite low rho and sub-trigger P_sigma.Partial if rho is model-high.Refute if spontaneous FM.
+Fixed ideal fcc bulk,PBE/SRA,no phonons,impurities,temperature,orientation scattering,surfaces or superconductivity;fixed broadening controls Kubo rho.
+Material280 final
+Ideal fcc Al released exactly to M=0,so mandatory j/tc skipping applies.P_DOS and P_sigma are zero,and bz35 fixed-broadening resistivity is 2.23 micro-ohm-cm.The trigger was false,so exactly zero bz45 runs were made.
+Al is spin-balanced like M264 fcc Cu;its ideal rho 2.23 versus Cu 1.42 micro-ohm-cm places both in the campaign's high-conductivity null set,with different s-p versus noble-metal band character.
+S0530 and S0531 establish Al's nearly-free-electron Fermi surface and measured metallic band structure,consistent with M=0 and finite conduction.S0532 shows strong purity/orientation dependence of residual rho,so calculated 2.23 is only a fixed-broadening isotropic baseline.
+Retain Al with Cu as spin-balanced fcc conductor controls.After full reload select a distinct exact material rather than another immediate elemental fcc metal.

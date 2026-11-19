@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q016_01","2026-09-26T10:33:26Z","selected_exact","web_search","CoFeMnSn 2024 spin gapless Curie lattice","all","S0033 exact full-text primary source verified","S0033","DFT includes U/SOC variants unlike campaign SRA-PBE"
+"Q016_02","2026-09-26T10:33:26Z","selected_structure","web_search","CoFeMnSn Type I occupancy lattice parameter","all","S0033 and S0034 establish Type-1 as stable and experimental a=5.999 A","S0033;S0034","S0034 accessible sections, not complete tables"
+"Q016_03","2026-09-26T10:33:26Z","selected_disorder","web_search","CoFeMnSn antisite disorder transport","2024-2026","S0035 reports partial antisites and Tc about 660 K","S0035","Preprint not yet linked to verified journal DOI"
+"Q016_04","2026-09-26T10:33:26Z","ge_alternative","web_search","CoFeMnGe quaternary Heusler spin gapless Curie","all","Family prior art found but less exact transport evidence","S0024","Not selected; bounded alternative search"
+"Q016_05","2026-09-26T10:33:26Z","cral_alternative","web_search","CoFeCrAl spin polarization Curie experiment","all","Experimental B2, PCAR 0.67 and Tc around 540 K found","S0036_PENDING","Will receive stable ID if selected later"
+"Q016_06","2026-09-26T10:33:26Z","crsi_alternative","web_search","CoFeCrSi large half metallic gap","all","Predicted robust half-metallic gap found","S0038_PENDING","Will receive stable ID if selected later"
+"Q016_07","2026-09-26T10:33:26Z","recent_device","web_search","CoFeMnSn spintronics anomalous Hall 2024","2023-2026","S0033 verifies AHC, carrier concentration and pressure response","S0033","Device suitability remains inferred from bulk properties"

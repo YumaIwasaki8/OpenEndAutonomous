@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "A111A17FC2042F9C26027E5B90BDD40EE05E796BDD620E699DF1AA22450C2E8B",
+    "output_sha256":  "3F16D6634F17063FD52043AEDA9CF57B534CAF411D498AA292078EF98E91B955",
+    "potential_file":  "dat/NiCoFe_A1.info",
+    "potential_sha256_after":  "08FDEF913BAB29A681734170D6E9C1F148CA3FDE46044E48013A837EFAAEED53",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-04T16:48:57Z",
+    "end_utc":  "2026-10-04T16:49:13Z",
+    "elapsed_sec":  15.5,
+    "exit_code":  0
+}

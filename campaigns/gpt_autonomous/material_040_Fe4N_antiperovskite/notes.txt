@@ -1,0 +1,4 @@
+Material 040 final interpretation
+M=9.9287 P_DOS=-0.472251 Tc_j=1307.288 Tc_tc=1361.515 P_sigma_bz45=0.043235166 rho_bz45=15.25111
+Mesh passed dP=-0.017796 drho=-0.16%
+Transport hypothesis refuted; moment/DOS hierarchy reproduced; MF Tc strongly overestimated.

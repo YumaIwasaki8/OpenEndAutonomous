@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "j",
+    "tag":  "",
+    "input":  "input_j.in",
+    "output":  "output_j.out",
+    "input_sha256":  "4E2AFFE65C2DABBD0CF156AE4342109AC3D041ED33D7FE2041D71C87D8B358ED",
+    "output_sha256":  "F4A9C2BD9757FD918EA199839B1C890B08617BABA380A98126A5FEB3C39D598F",
+    "potential_file":  "dat/Ni105MnSb9Si1_C1b.info",
+    "potential_sha256_after":  "50A8524B250EFD1DCF7815A30A3EC6E1D8EC8D7A053915C8548A1B6B26A8C75B",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-09T10:44:37Z",
+    "end_utc":  "2026-10-09T10:46:13Z",
+    "elapsed_sec":  96.1,
+    "exit_code":  0
+}

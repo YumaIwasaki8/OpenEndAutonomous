@@ -1,0 +1,5 @@
+Material200 final
+Measured-lattice ordered Co2CrAl is a high-Tc,low-resistivity,strong-current-polarization ferromagnet in this workflow:M3.0064muB,Tc248.1K,P_DOS0.9719,P_sigma0.999264,rho27.13.The transport polarization is robust to bz45,while the DOS polarization is moderate and opposite-signed.
+Versus ordered Co2FeAl M111,M 4.8916->3.0064,Tc 1288.7->248.1K,P_DOS 0.4003->0.9719,P_sigma 0.974230->0.999264,rho 5.51->27.13.Ge raises moment but lowers Tc and DOS polarization while retaining robust current polarization.
+S0352 reports experimental M6.1muB and Tc1073K at a5.72A;AkaiKKR gives M3.0064 and Tc248.1K.The Tc agreement is close while moment is lower by3.0936muB;the paper's correlation-sensitive electronic result is consistent with the split P_DOS/P_sigma metrics.
+Co2CrAl validates the high-moment/high-Tc Co2Fe pivot but not a DOS half-metal claim.After full reload,test one experimentally anchored structural/disorder contrast or move to a distinct high-Tc family;do not reopen Co2ZrSn/HfSn.

@@ -1,0 +1,7 @@
+MATERIAL 252 - B2 Co1.9FeAl1.1 (Al-rich off-stoichiometric Co2FeAl; Al antisites on the Co sublattice)
+Spec reload 2026-10-08T17:03:19Z; trend_review_096 (with T117/T118 addenda).
+1. Why: last untested A2 defect class (Al on Co sublattice) after Co_B (250) and Fe_X (251); rigid-band baseline from 149 DOS (minority 10.5). Rejected: 10% Al_X at 28.0 e (outside single-phase range, S0280), Co2.4Fe0.6Al (T117 linearity), leaving the family (deferred to 253).
+2. Scan min 5.41 (vertex 5.412). M 4.81 (SP 4.5); minority DOS 4.3 (E_F pinned); P_sigma 0.9939 (cnd 60 identical); rho 35.5; Tc 1065 K; sigma_up 1.22; sigma_dn 0.0037.
+3. Partially supported (2/3; rho misses by 1.4%); both mechanisms refuted for the minority channel; T119: Al_X pins E_F, harms majority only; A2 collapse is collective.
+4. Next: leave the Co2FeAl family (stopping rule).
+

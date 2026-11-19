@@ -1,0 +1,5 @@
+Material154 final
+Ordered CoFeRuSn gives a striking metric split:P_DOS-0.0114 is essentially unpolarized while P_sigma0.9326,rho10.74 and Tc954.5K are strong. PBE/SRA supports a high-current-polarization metal,not the frozen half-metal hypothesis.
+Versus random-swap CoRuMnGe M153,P_DOS 0.7428->-0.0114,P_sigma -0.0700->0.9326,rho 59.92->10.74,Tc 451.9->954.5K,M 4.1168->4.7053. Type1 CoFeRuSn restores transport polarization and exchange but not DOS polarization.
+S0298 reports M4.15 with small DO3;AkaiKKR ideal order gives M4.7053. S0299 predicts mBJ half-metal/Tc779K but explicitly finds GGA metallic;PBE P_DOS-0.0114 and Tc954.5K follow that functional sensitivity while P_sigma remains0.9326.
+Close ideal Type1 CoFeRuSn as a balanced half-metal under the frozen DOS criterion. Preserve it as a high-P_sigma/high-Tc method-sensitive comparator;do not add DO3 before a distinct-material search because baseline already gives decisive functional sensitivity.

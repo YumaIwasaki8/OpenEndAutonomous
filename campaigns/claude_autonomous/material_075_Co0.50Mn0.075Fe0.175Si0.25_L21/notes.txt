@@ -1,0 +1,8 @@
+MATERIAL 075 - Co2Mn0.3Fe0.7Si L21
+Spec reload 2026-09-30T05:29:09Z; trend_review_020.
+1. Why: test whether Fe-rich Y makes Co-site antisites benign (010: x3.8; 074: x2.1). Rejected: Co0.50Mn0.125Fe0.125Si0.25 antisite internal (001), Co0.50Fe0.25Si0.125Al0.125 antisite internal (064), Co0.50Mn0.20Fe0.05Si0.25 (Mn side).
+2. M 5.32/f.u. (SP 5.7 -> E_F at CB edge); P_sigma 0.9877; rho 8.13; Tc 1120 K. Antisite: Fe(X) +1.59, rho 8.34 (x1.03), P 0.9939.
+3. Supported; new Pareto point; exploitation interrupt (E_F tuning by Al; Mn0.4Fe0.6 point).
+
+
+ADDENDUM 2026-09-30T07:10:44Z - internal validation run_005_antisite_CoMn5 (after exploitation trigger): with 5% Co/Mn antisites the Fe-rich host turns Mn(X) PARALLEL (+1.12 muB vs -0.53 in 010 and -0.87 in 074); rho 17.7 uOhm cm (x2.2), P_sigma 0.985, Tc 1107 K. Antisite tolerance summary for 075: Co/Fe x1.03, Co/Mn x2.2 (010: Co/Mn x3.8). The Fe-rich host is robust to Co/Fe antisites and more tolerant of Co/Mn antisites than Mn-based hosts.

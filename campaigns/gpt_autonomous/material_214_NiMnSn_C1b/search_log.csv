@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q214_01","2026-09-30T19:36:17Z","exact","primary_literature","NiMnSn experiment","all","two exact primary sources","S0369;S0370","historic samples"
+"Q214_02","2026-09-30T19:36:17Z","structure","primary_literature","NiMnSn C1b","all","C1b with vacancy","S0369","order quality not fully quantified"
+"Q214_03","2026-09-30T19:36:17Z","lattice","primary_literature","NiMnSn lattice","all","6.196-6.228A","S0369","sample spread"
+"Q214_04","2026-09-30T19:36:17Z","moment","primary_literature","NiMnSn saturation moment","all","3.73-4.14muB","S0369","sample spread"
+"Q214_05","2026-09-30T19:36:17Z","Curie","primary_literature","NiMnSn Curie temperature","all","522-595K","S0369","sample spread"
+"Q214_06","2026-09-30T19:36:17Z","relativity","primary_literature","NiMnSn spin orbit","all","SOC decisive;semirelativistic normal metal","S0370","calculation not transport"
+"Q214_07","2026-09-30T19:36:17Z","alternatives","primary_literature","PdMnSb RhMnSb IrMnSb AuMnSb","all","bounded family alternatives","S0369","not fully opened"

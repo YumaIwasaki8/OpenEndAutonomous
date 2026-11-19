@@ -1,0 +1,20 @@
+{
+ "material_id": "material_210",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "B2 moment per atom is within 0.2 muB/atom of the XA Fe2CoSi partner while P_DOS is lower.",
+ "planned_comparators": "material_122;material_209; literature: No verified quantitative comparator was identified in the inspected sources",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 8,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T14:44:06Z"
+}

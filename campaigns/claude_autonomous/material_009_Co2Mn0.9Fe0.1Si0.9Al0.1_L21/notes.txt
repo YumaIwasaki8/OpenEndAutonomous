@@ -1,0 +1,9 @@
+MATERIAL 009 - Co2Mn0.9Fe0.1Si0.9Al0.1 L21 (dilute co-doping, Si lattice, 29.0 e)
+Spec reload 2026-09-28T13:30:40Z.
+1. Why: test disorder dilution and lattice lever after 008. Rejected: Co2MnSi0.75Ge0.25 (lattice only), Fe0.6Co0.3Cr0.1 A2 (defer to trend refresh), Co2Mn0.8Fe0.2Si0.8Al0.2 (confounded).
+2. Results: M 4.993; Mn 3.12, Fe 2.99, Co 1.01, Si -0.09, Al -0.10. DOS up 16.53 / dn 1.17 -> P_DOS 0.868 (0.868 at bzqlty16). sigma up 4.201 / dn 0.00025 -> P_sigma 0.99988; rho 10.35 (10.48 at bzqlty45). Tc_tc 930 K; Co-Mn 14.5, Co-Fe 20.5 meV.
+3. Partially supported (rho > 8).
+4. Valence-contrast impurities scatter far more per atom than isoelectronic ones; Si lattice raises Co-Mn J.
+5. Application: MTJ/CPP-GMR balanced electrode, supported_bulk_screen.
+6. Next: avoid valence-contrast dopants; consider Co2Mn0.9Fe0.1Si-type or trend-refresh family change.
+

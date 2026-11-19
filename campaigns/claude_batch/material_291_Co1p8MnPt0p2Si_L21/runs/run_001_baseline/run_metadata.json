@@ -1,0 +1,20 @@
+{
+ "material_id": "material_291",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "Moment follows Zt-24=5.20 muB; P_DOS drops below the unsubstituted parent because Co-site substitution introduces minority gap states.",
+ "planned_comparators": "material_292; literature: S021 (Co-site impurity effect)",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 6,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T16:00:23Z"
+}

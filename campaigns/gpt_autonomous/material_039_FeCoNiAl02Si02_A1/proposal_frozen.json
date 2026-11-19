@@ -1,0 +1,4 @@
+list(material_id = "material_039", iteration_id = "iteration_039", 
+    frozen_at_utc = "2026-09-27T01:17:32Z", formula = "FeCoNiAl0.2Si0.2", 
+    prototype = "A1", a_bohr = 6.79167569190502, hypothesis = "Dilute Al/Si co-addition to random FCC FeCoNi increases intrinsic chemical-disorder resistivity while retaining useful moment,high Tc and majority-current selectivity.", 
+    criteria = "Supported if M=1.0-1.4,Tc_tc>700,P_sigma>.5 and rho=10-150 with rho>M038; partially supported if M/Tc pass and rho<200 with either rho increase or P_sigma>.3; refuted if Tc<400,M<0.5 or rho>300. Validate if P_sigma>=.95 or a new ranked Pareto point.")

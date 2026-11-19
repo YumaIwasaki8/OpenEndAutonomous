@@ -1,0 +1,5 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_positive_seed","failed_laguer_preserved",0,"2026-09-28T06:22:04Z","2026-09-28T06:57:06Z","material_105_Co1.75Ru0.25MnSi_L21_CPA/runs/run_001_seed","Laguerre no convergence at itr48;no physical result"
+"run_002","production_zero_field","complete_seed_retry_excluded",0,"2026-09-28T06:27:11Z","2026-09-28T06:57:06Z","material_105_Co1.75Ru0.25MnSi_L21_CPA/runs/run_002_zero_field","exact retry1 potential copied;ewidth1.6 retained"
+"run_001_retry_01","diagnostic_positive_seed_retry1","complete_valid_supported",1,"2026-09-28T06:23:41Z","2026-09-28T06:57:06Z","material_105_Co1.75Ru0.25MnSi_L21_CPA/runs/run_001_retry_01","ewidth1.6 bounded retry"
+"run_003","cnd_mesh_validation_bz45","complete_valid_bz45",0,"2026-09-28T06:43:41Z","2026-09-28T06:57:06Z","material_105_Co1.75Ru0.25MnSi_L21_CPA/runs/run_003_cnd_bz45","extreme P trigger;explicit SCF dependency"

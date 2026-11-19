@@ -1,0 +1,3 @@
+﻿source_id,source_locator,supported_or_contradictory_claim,candidate_relevance,limitations
+SRC003,abstract lines 71-95,Several inverse-XA Ti2-based Heuslers were predicted spin-gapless; tetragonal distortion can remove the behavior.,family-level Phase-A rationale; no property transfer,Abstract-level evidence and exact ordered compounds; substitutions remain theory-driven.
+SRC011,"lines 51-82, 93-110, 132-194","Quaternary LiMgPdSn-type FeMnVAl can retain high calculated spin polarization under Fe/Mn disorder, but measured Tc is only about 213 K.",family-level Phase-A rationale; no property transfer,Preprint and one composition; structure/order sensitivity prevents transfer to other candidates.

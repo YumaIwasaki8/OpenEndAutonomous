@@ -1,0 +1,6 @@
+list(material_id = "material_007", run_id = "run_002", frozen_at_utc = "2026-09-26T06:28:29Z", 
+    uncertainty = "Baseline P_sigma=0.9629193,rho=9.58079,Tc=1216.7 passes all transport/exchange targets and is Pareto-relevant; verify k-mesh sensitivity before claim", 
+    comparator = "run_001 cnd bz35", settings = list(stage = "cnd", 
+        bzqlty = 45, scf_dependency = "run_001/output_go.out", 
+        potential_copy = "exact local copy"), acceptance_tolerance = "abs(delta P_sigma)<=0.03 and abs(relative delta rho)<=20%", 
+    stopping_condition = "one bz45 transport check")

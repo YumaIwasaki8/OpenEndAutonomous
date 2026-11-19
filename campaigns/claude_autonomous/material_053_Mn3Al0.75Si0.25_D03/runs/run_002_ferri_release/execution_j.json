@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "j",
+    "tag":  "",
+    "input":  "input_j.in",
+    "output":  "output_j.out",
+    "input_sha256":  "AC91246E198DD9879C7B2E6B1583946420D8F092F25AB895C51F2BE46802C946",
+    "output_sha256":  "D4BBCDC9683B2DCBB31DFF74CC46DEA8CAC66DC0FBF6A845C28D3CC29BF86D9C",
+    "potential_file":  "dat/Mn3Al75Si25_D03f.info",
+    "potential_sha256_after":  "E6893E3F42900B6C973D1EF2D076F5D80A8867187309150A7C93177D57C82BA6",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-29T09:41:27Z",
+    "end_utc":  "2026-09-29T09:44:19Z",
+    "elapsed_sec":  171.6,
+    "exit_code":  0
+}

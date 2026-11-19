@@ -1,0 +1,113 @@
+{
+ "baseline_settings": {
+  "a_bohr": 6.7038,
+  "brvtyp": "fcc",
+  "c_over_a": 1.0,
+  "field_Ry": 0.0,
+  "go": {
+   "bzqlty": 10,
+   "edelt": 0.001,
+   "ewidth": 1.0,
+   "magtyp": "mag",
+   "maxitr": 500,
+   "outtyp": "update",
+   "pmix": "0.005ch",
+   "record": "init",
+   "reltyp": "sra",
+   "sdftyp": "pbe"
+  },
+  "mxl": 3,
+  "post": {
+   "bzqlty": {
+    "cnd": 40,
+    "dos": 15,
+    "j": 10,
+    "tc": 10
+   },
+   "ewidth": "same_as_selected_go",
+   "j_range": "default (1.5a)",
+   "maxitr": 1,
+   "mode": "fixed_potential",
+   "outtyp": "quit",
+   "record": "2nd"
+  },
+  "rmt": "auto(0)",
+  "template": "template_A1.in",
+  "vacancy_site": "none"
+ },
+ "campaign_id": "AKKR_WEB300_20261008",
+ "candidate_dir": "material_245_Ni78Fe18V4_A1",
+ "candidate_role": "discovery",
+ "candidate_set_id": "CANDSET_WEB300_v1",
+ "comparison_group_id": "G22_fcc_permalloy",
+ "composition_per_cell": {
+  "Fe": 0.18,
+  "Ni": 0.78,
+  "V": 0.04
+ },
+ "evidence_cutoff_utc": "2026-10-08T09:08:13Z",
+ "evidence_status": "limited",
+ "evidence_to_proposal": "S015 support the family mechanism (see literature.csv for claim-level mapping); candidate-specific numbers are not taken from any source",
+ "expected_benefit": "maps the moment-resistivity trade-off across fcc solid-solution chemistry",
+ "formula": "Ni78Fe18V4",
+ "geometry": {
+  "brvtyp": "fcc",
+  "coordinate_convention": "Cartesian in units of a (AkaiKKR atmicx)",
+  "positions_fraction_of_a": [
+   {
+    "type": "XX",
+    "xyz": [
+     0,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ "hypothesis_test_criteria": "supported if the converged moment per atom / Tc(tc) / resistivity satisfy the stated direction relative to the comparator; partially_supported if one of two criteria holds; not_supported if none; inconclusive if missing",
+ "initial_magnetic_model": "ferromagnetic_start; magtyp=mag, record=init atomic-like starting potential, field=0.0 Ry on all sites (no seed field)",
+ "intended_application": "GMR/AMR sensor free layer or high-frequency soft magnetic film (design intent)",
+ "internal_validation_policy": "SCF retries (max 5, record=init each): r1 ewidth=1.1 pmix=0.010ch; r2 ewidth=0.9 pmix=0.003ch; r3 ewidth=1.2 pmix=0.002ch; r4 ewidth=0.8 pmix=0.010ch; r5 ewidth=1.0 pmix=0.001ch maxitr=800. Property stages run once each in fixed-potential mode against the selected converged go. Conditional internal check (cap 1 extra run per material): if a property stage ends with a fatal error/incomplete output, re-run only that stage once with maxitr=0; no other sensitivity runs are planned. Close material after these caps.",
+ "internet_research_performed": "true",
+ "internet_research_policy": "allowed_required",
+ "iteration_id": "iteration_245",
+ "key_references": "S015: An ab-initio theoretical investigation of the soft-magnetic properties of permalloys (S. Ostanin, J. B. Staunton, S. S. A. Razee, B. Ginatempo, E. Bruno, 2005) doi:10.1016/j.jmmm.2005.01.005 [abstract_only]",
+ "lattice_a_bohr": "6.7038",
+ "lattice_estimation_basis": "Vegard-like atomic-volume sum: a^3 relation for A1 with effective volumes Fe=11.65A3(S012), Ni=10.90A3(assumption), V=14.05A3(S012); a=3.5475 A = 6.7038 bohr; uncertainty +-2% (theory estimate, unrelaxed); calibration checks Mn2CoAl 5.798 A (S024) and Fe3Si 5.653 A (S006) within ~1%",
+ "local_evidence_reviewed_at_utc": "2026-10-08T09:08:13Z",
+ "local_evidence_scope": "local: specification, 8 AkaiKKR templates, parse_akaikkr.R (method/geometry conventions only); no local literature or historical calculations present",
+ "main_risks": "MAE/magnetostriction not computed (S015 computes them, we do not); mean-field Tc overestimates (S011)",
+ "material_id": "material_245",
+ "material_key": "Fe0.18000000Ni0.78000000V0.04000000|A1",
+ "nearest_prior_art": "S015 (permalloy KKR-CPA)",
+ "novelty_assessment": "Composition Ni78Fe18V4 / prototype A1 (aliases: fcc random); date-bounded scope: family-level web searches up to 2026-10-08T09:08:13Z; no exact-composition search performed - novelty not assessed; absence of evidence is not novelty",
+ "novelty_status": "not_assessed",
+ "physical_hypothesis": "Moment per atom tracks the average VEC (Slater-Pauling), non-magnetic/antiparallel solutes reduce it super-linearly, and CPA residual resistivity rises with solute contrast; permalloy members keep mu_atom ~0.8-1.1 muB with rho 5-25 muOhm cm.",
+ "planned_comparator_ids": "material_244;material_009; literature: S015 (permalloy KKR-CPA)",
+ "planned_property_stages": "go -> dos -> [j -> tc if |mu_atom|>=0.05 muB/real atom] -> cnd",
+ "proposal_rationale": "fcc A1 Ni78Fe18V4: Ni78Fe18V4. Average VEC=9.440 e/atom places it on the Ni-rich (strong ferromagnet, low moment) side of the fcc Slater-Pauling curve.",
+ "queue_position": 245,
+ "real_atoms_per_cell": 1.0,
+ "research_limitations": "Most sources inspected at abstract level only (see source_registry.csv evidence_access); several leads inaccessible (HTTP 403/429, unreadable PDF); English-language arXiv-centred coverage; no paywalled full texts; no exhaustive composition-level search",
+ "research_mode": "web_and_local",
+ "research_review_id": "research_reviews/web_review_001.md",
+ "selection_evidence_summary": "Evidence available at freeze (limited): S015 (permalloy KKR-CPA). VEC=9.4400 e/atom; Zt(cell)=9.440; heavy (Pt/Pd/Ir) fraction=0.00 at.%.",
+ "selection_timestamp_utc": "2026-10-08T09:19:56Z",
+ "site_occupancy": [
+  {
+   "multiplicity": 1,
+   "occupancy": {
+    "Fe": 0.18,
+    "Ni": 0.78,
+    "V": 0.04
+   },
+   "type": "XX"
+  }
+ ],
+ "structure": "A1",
+ "summary_schema_version": "4.1",
+ "target_properties": "screening targets: mu_atom, Tc(tc), rho, P_sigma (soft-magnet/sensor relevance)",
+ "theoretical_assumptions": "Collinear zero-field scalar-relativistic GGA(PBE) KKR-CPA at an estimated unrelaxed lattice; single-site CPA neglects short-range order and local relaxation; mean-field Tc overestimates experiment; no SOC (orbital moments not calculated); random single-site disorder assumed",
+ "web_research_reviewed_at_utc": "2026-10-08T09:08:13Z",
+ "web_research_scope": "Phase A web review 2026-10-08T09:00-09:08Z (WebSearch + WebFetch on arXiv/ar5iv, academeia.github.io, Wikipedia); family-level queries listed in research_reviews/research_log_at_freeze.csv; no exact-composition novelty search was performed for this entry"
+}

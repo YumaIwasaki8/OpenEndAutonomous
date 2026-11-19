@@ -1,0 +1,10 @@
+Material279 frozen
+M278 established spin-balanced metallic B2 NiTi but its static cell cannot address martensitic dynamics. M279 shifts to stable elemental bcc Mo as a compact refractory-metal control,testing mandatory release and clean metallic transport without structural or magnetic-order ambiguity.
+At a3.147A,bcc Mo releases below0.05muB/atom,so j/tc are skipped;it remains a spin-balanced metal with sub-trigger P_sigma.
+Support if released abs(M)<.05,j/tc skipped,finite rho and sub-trigger P_sigma.Partial if transport invalid.Refute if robust spontaneous FM.
+Fixed ideal bcc bulk,PBE/SRA,no phonons,impurities,temperature,surfaces or superconductivity;fixed broadening controls Kubo rho.
+Material279 final
+Ideal bcc Mo released exactly to M=0,so mandatory j/tc skipping applies.P_DOS and P_sigma are zero,and bz35 fixed-broadening resistivity is 3.04 micro-ohm-cm.The trigger was false,so exactly zero bz45 runs were made.
+Mo is spin-balanced like M263 bcc V,but its ideal rho 3.04 is below V 1.79 micro-ohm-cm;both are compact nonmagnetic refractory-metal endpoints under the same fixed-broadening model.
+S0527 supports stable bcc Mo electronic/cohesive behavior.S0528 demonstrates an ultra-clean single-crystal limit with enormous residual-resistivity ratio,and S0529 shows strong high-temperature rho variation,so calculated 3.04 micro-ohm-cm is only a fixed-broadening baseline.
+Retain Mo with V as spin-balanced bcc refractory controls.After full reload select a distinct exact material rather than immediate Nb/W repetition.

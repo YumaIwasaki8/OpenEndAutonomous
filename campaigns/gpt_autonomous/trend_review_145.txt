@@ -1,0 +1,5 @@
+2026-10-01T13:39:12Z
+trend_review_145
+M236 weak-itinerant regime captured with quantitative offsets;no exploitation.
+Decision:EuO localized-4f correlated-semiconductor failure-control.
+Sources:S0409;S0410;S0411

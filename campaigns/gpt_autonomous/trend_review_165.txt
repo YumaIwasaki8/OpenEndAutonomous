@@ -1,0 +1,5 @@
+2026-10-02T07:47:42Z
+trend_review_165
+M256 validates ordered CoAl nonmagnetic bulk null.
+Decision:quenchable cubic L12 Fe3Ge intrinsic ferromagnet.
+Sources:S0461;S0462;S0463

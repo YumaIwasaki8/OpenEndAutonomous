@@ -1,0 +1,4 @@
+list(material_id = "material_136", frozen_at_utc = "2026-09-28T19:21:55Z", 
+    formula = "Co2MnSn0.25Sb0.75", a_bohr = 11.2589882505203, 
+    hypothesis = "Increasing Sb from0.5 to0.75 raises electron count and moment and may keep EF in the predicted minority gap,so P_DOS/P_sigma should remain high;the competing risk is reduced exchange and experimentally observed MnSb-like secondary phase. A lower Tc than M134 would refute monotonic exchange recovery and close the local composition branch.", 
+    criteria = "Supported:P_DOS>=.45,P_sigma>=.95,rho<=12,Tc>=850,M5.2-6.0. Partial:any four including P_sigma>=.90 and Tc>=750. Refute:P_sigma<.70,rho>60 or Tc<600. P_sigma>=.95 triggers exactly one bz45 cnd.")

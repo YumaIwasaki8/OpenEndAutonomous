@@ -1,0 +1,5 @@
+list(material_id = "material_217", frozen_at_utc = "2026-09-30T20:24:02Z", 
+    formula = "MnAs", material_key = "As0.50000000Mn0.50000000|HCP", 
+    a_bohr = 7.03227562209237, c_over_a = 1.53318714864618, source_ids = c("S0373", 
+    "S0374"), hypothesis = "Exact 298K NiAs MnAs releases to a large-moment ferromagnetic metal with exchange near the318K transition;ideal-cell transport is interpreted without the first-order/local-distortion physics.", 
+    criteria = "Supported:M6.0-7.6,Tc200-450,rho<=300.Partial:M/Tc pass but transport misses.Refute:M<3,Tc<100 or release failure.")

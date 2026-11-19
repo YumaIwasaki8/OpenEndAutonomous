@@ -1,0 +1,2 @@
+source_id,source_locator,claim,relation,candidate_relevance,limitations,url,doi,evidence_access,accessed_at_utc,recorded_phase
+S006,page text,"Fe3-xMnxSi KKR-CPA: Mn on B site, P(EF) -0.3 (x=0) -> 0 (x=0.28) -> +1 (x>0.75); moment and Tc decrease with x; a=5.653 A",supports family mechanism / context,family-level for Fe80Co10Al5Si5 A2,"not candidate-specific; KKR-CPA, Mn on B site; a=5.653 A for all x; calc. Tc 730/320/160 K vs exp. 803/450/200 K for x=0/0.5/1.",https://ar5iv.arxiv.org/html/1012.3463,10.1103/PhysRevB.83.094434,full_text,2026-10-08T09:07:30Z,A

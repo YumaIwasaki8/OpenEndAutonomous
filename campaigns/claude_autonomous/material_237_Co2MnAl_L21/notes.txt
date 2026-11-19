@@ -1,0 +1,7 @@
+MATERIAL 237 - L21 Co2MnAl (Mn-host Tc calibration benchmark)
+Spec reload 2026-10-08T05:36:52Z; trend_review_089.
+1. Why: B2 153 Tc ratio 0.48 vs Co2MnSi 0.92; S0245 gives L21 726 K / B2 677 K; S0339 warns of weak zero-T exchange in Co2MnAl. Rejected: Co2MnAl0.75Si0.25 (no comparator), Co2MnGa (SOC physics), B2 CoFeGa (saturated).
+2. Scan min 10.82. M 4.11; Tc_tc 439 K (0.605); P_sigma 0.633; rho 25.5.
+3. H-Mn-host-deficit supported; T104: Mn-host L21 Tc calibration Z-dependent (Si 0.92, Al 0.60, B2 0.48).
+4. Next: apply in final ranking; return to discovery.
+

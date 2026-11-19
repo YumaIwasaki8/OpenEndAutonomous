@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "CDFD88DB6530EC0D04D62C70E079C41D99B29B43D68FB7822623B277998EC690",
+    "output_sha256":  "C64FBB4C36E5FC30BAD766E15AB25BE9D48FFF0DF615F210EA7B02C912DE9020",
+    "potential_file":  "dat/CoFeNi_A2.info",
+    "potential_sha256_after":  "45A0996879C463DB3D317FA501A9F47D089699AD9AE2FFCE49E7DB3CB80953FB",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-04T17:49:57Z",
+    "end_utc":  "2026-10-04T17:51:28Z",
+    "elapsed_sec":  91.5,
+    "exit_code":  0
+}

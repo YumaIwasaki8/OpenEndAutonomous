@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q067_01","2026-09-27T11:02:59Z","exact_si","web_search","Mn2VAl0.9Si0.1","all","no exact verified record","S0177;S0181","exact x=.1 not located"
+"Q067_02","2026-09-27T11:02:59Z","series_si","web_search","Mn2VAl1-xSix composition series","2023-2026","S0181 experimental series","S0181","reported optimum x=.04 and antisite coupling"
+"Q067_03","2026-09-27T11:02:59Z","mechanism","web_search","Mn2VAl Si substitution half metal","all","S0177 endpoint mechanism","S0177","ideal endpoints"
+"Q067_04","2026-09-27T11:02:59Z","current_mva","web_search","Mn2VAl negative polarization 2024","2024-2026","S0178","S0178","off-stoichiometric films"
+"Q067_05","2026-09-27T11:02:59Z","ga_alternative","web_search","Mn2VAl0.9Ga0.1","all","no exact verified record","S0176;S0177","mixed phase unverified"
+"Q067_06","2026-09-27T11:02:59Z","offstoich_alternative","web_search","Mn2.2V0.6Al1.2","2024-2026","S0178 verified","S0178","occupancy mapping unresolved"
+"Q067_07","2026-09-27T11:02:59Z","distinct_family","web_search","Mn2TiAl Si Heusler","all","qualified","S0177","different chemistry"

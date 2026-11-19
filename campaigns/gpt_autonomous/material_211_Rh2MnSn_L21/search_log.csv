@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q211_01","2026-09-30T18:41:38Z","exact","primary_publishers","Rh2MnSn experiment","all","two exact studies","S0363;S0364","abstract/section access"
+"Q211_02","2026-09-30T18:41:38Z","structure","primary_publishers","Rh2MnSn L21","all","single-phase L21","S0363;S0364","order sensitive"
+"Q211_03","2026-09-30T18:41:38Z","lattice","primary_publishers","Rh2MnSn lattice 6.2512","all","a=6.2512A","S0364","room-temperature lattice"
+"Q211_04","2026-09-30T18:41:38Z","moment","primary_publishers","Rh2MnSn moment","all","3.1muB/f.u. benchmark","S0363","earlier value cited"
+"Q211_05","2026-09-30T18:41:38Z","Tc/pressure","primary_publishers","Rh2MnSn Tc pressure","all","Tc431K positive pressure coefficient","S0363","method dependent"
+"Q211_06","2026-09-30T18:41:38Z","alternatives","primary_publishers","Rh2MnGe Pd2MnSn alternatives","all","bounded alternatives","S0363","not fully opened"

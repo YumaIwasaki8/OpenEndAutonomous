@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "cnd",
+    "tag":  "",
+    "input":  "input_cnd.in",
+    "output":  "output_cnd.out",
+    "input_sha256":  "58DD71EEA5DE6258CAB4BDEA14EE19CC00B575D25988C2BB1931DD10FC7BA505",
+    "output_sha256":  "8D22B2862BB1ADEBE088A320CEA44E5273305B35AE9FDC5EB2024BD83D019397",
+    "potential_file":  "dat/FeSiAl80_B2.info",
+    "potential_sha256_after":  "B04B58A5C9D2F653EACC391DD160C2D81653F1A1751B1E06BE92652229F5498D",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-30T02:09:22Z",
+    "end_utc":  "2026-09-30T02:17:09Z",
+    "elapsed_sec":  467,
+    "exit_code":  0
+}

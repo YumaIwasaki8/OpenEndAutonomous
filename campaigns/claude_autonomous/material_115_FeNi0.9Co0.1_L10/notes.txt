@@ -1,0 +1,6 @@
+MATERIAL 115 - Fe(Ni0.9Co0.1) L1_0 (st, a = 4.78, c/a 1.4193)
+Spec reload 2026-10-03T10:34:17Z; trend_review_032 (T28 closed as method-limited, T29 opened).
+1. Why: keep the rare-earth-free magnet application in an unfrustrated FM host where the method's Tc is calibrated; Ni-layer Co keeps Ku experimentally (S0153). Rejected: Fe0.45Co0.05Ni0.50 L10 (Co on Fe layer lowers S and Ku), Mn0.575Ga0.375Al0.05 L10 c/a 1.20 (method-limited Tc), Fe0.50Ni0.40Pd0.10 L10 (MAE not calculable).
+2. Minimum at 4.78 (bracketed). Ordered: Fe 2.71, Ni 0.65, Co 1.46 muB; M 1.682 muB/atom; Tc_tc 1090 K (Tc_j 1077); J Fe-Fe 13.8, Fe-Co 14.7, Fe-Ni 7.9 meV. S = 0.6: 56 meV/atom higher energy; M 1.675; Tc_tc 1018 K (-6.6%). Transport weak-scattering, unvalidated.
+3. Partially supported: (a) met; (b) Tc sensitivity to order only 6.6% (< 10%).
+

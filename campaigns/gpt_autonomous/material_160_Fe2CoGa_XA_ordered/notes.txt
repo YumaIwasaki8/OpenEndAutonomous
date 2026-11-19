@@ -1,0 +1,5 @@
+Material160 final
+Ideal X-type Fe2CoGa is a strong high-exchange conductor(Tc1082.9K,P_sigma0.7422,rho5.52),but M5.6537 exceeds the frozen window and the measured X-type4.61muB by1.04. P_DOS-0.5173 is metallic/unfavorable,so the exact-XA quantitative hypothesis is not supported.
+Versus supported Fe2CoAl M159,M 5.1744->5.6537,Tc 1071.8->1082.9K,rho 8.21->5.52,P_sigma 0.6157->0.7422,P_DOS -0.4987->-0.5173. Ga improves Tc,current polarization and rho,but worsens moment agreement and remains non-half-metallic in PBE.
+S0303 exact-XA a and structure are reproduced,but M5.6537 overestimates4.61. S0304 bulk Tc1011K is close to calculated1082.9K,but its L21 indexing prevents exact-phase attribution. The conflict points to order/morphology sensitivity,not a basis for relabeling this run.
+Keep XA Fe2CoGa as a high-performance but quantitatively mismatched comparator. The explicit literature phase conflict now justifies a distinct L21 Fe2CoGa calculation after the mandatory full reload to test whether regular order improves moment agreement without losing transport.

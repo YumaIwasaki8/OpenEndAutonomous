@@ -1,0 +1,1 @@
+{"run_id":"run_001_baseline","purpose":"L21 alnico8 alpha2 a=10.98","hypothesis":"D223 H-Fe_Y-residual vs H-Co-network","depends_on":"none","settings":"fcc 4-site L21, go 8, dos 12, j/tc 8, cnd 35","acceptance_and_stopping":"scan 10.90/10.98/11.06; single extension if minimum at end point","retry_count":0,"notes":"ferromagnetic start","scf_file":"output_go.out"}

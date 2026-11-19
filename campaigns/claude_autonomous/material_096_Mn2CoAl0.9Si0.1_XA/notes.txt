@@ -1,0 +1,6 @@
+MATERIAL 096 - Mn2Co(Al0.9Si0.1) XA (4a Mn / 4c Mn / 4b Al0.9Si0.1 / 4d Co)
+Spec reload 2026-09-30T21:36:43Z (second half deduplicated by host; NOTE logged); trend_review_026.
+1. Why: 051 lost P_sigma through 4d V/Co mixing; keep TM sites ordered, electron-dope the SGS Mn2CoAl (S0066) at the experimentally made x = 0.1 (S0121). Rejected: Mn0.50Co0.25Al0.25 XA, Mn0.50Co0.25Al0.125Si0.125 XA, Co0.50Mn0.25Al0.125Si0.125 B2.
+2. Minimum 10.88 bohr. M 2.08 muB/f.u. (Mn4a +2.83, Mn4c -1.56, Co 0.89); P_sigma 0.958; rho 361; Tc_tc 864 K. run_004 10% Co/Z antisites: P_sigma 0.774, Tc 788 K.
+3. Supported: low-moment ferrimagnetic half-metal-like state; fragile to Co/Z antisites.
+

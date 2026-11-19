@@ -1,0 +1,7 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_seed","not_converged",0,"2026-10-01T13:53:26Z","2026-10-01T13:53:26Z","material_237_EuO_B1/runs/run_001_seed","ewidth1.4 pmix.005 unstable"
+"run_001_retry_1","seed_retry_1","not_converged",1,"2026-10-01T13:53:26Z","2026-10-01T13:53:26Z","material_237_EuO_B1/runs/run_001_retry_1","ewidth1.1 pmix.010 unstable"
+"run_001_retry_2","seed_retry_2","not_converged",2,"2026-10-01T13:53:26Z","2026-10-01T13:53:26Z","material_237_EuO_B1/runs/run_001_retry_2","ewidth.9 pmix.005 unstable"
+"run_001_retry_3","seed_retry_3","not_converged",3,"2026-10-01T13:53:26Z","2026-10-01T13:53:26Z","material_237_EuO_B1/runs/run_001_retry_3","ewidth1.2 pmix.020 unstable"
+"run_001_retry_4","seed_retry_4","complete_seed_excluded",4,"2026-10-01T13:53:26Z","2026-10-01T13:53:26Z","material_237_EuO_B1/runs/run_001_retry_4","ewidth.8 pmix.010 converged seed;M0.0032"
+"run_002","production_zero_field","complete_valid_SCF_small_moment_properties_limited_no_bz45",4,"2026-10-01T13:53:26Z","2026-10-01T13:57:02Z","material_237_EuO_B1/runs/run_002_zero_field","mandatory zero-field release from retry4"

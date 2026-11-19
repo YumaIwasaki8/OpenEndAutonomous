@@ -1,0 +1,2 @@
+"comparison_id","source_id","source_locator","reference_material","reference_structure_or_disorder","property","candidate_value","reference_value","unit","normalization","reference_conditions","candidate_conditions","comparability","difference","interpretation_or_limitation"
+"C024-1","S0037","IOP abstract","dilute Ni-Fe","fcc dilute, measured","Fe as a weak scatterer in Ni","rho +2.5 uOhm cm for +6% Fe (34.3 -> 36.8)","residual resistivity of Ni-Fe very small","uOhm cm","bulk","low T, dilute","0 K CPA with 4% Mo","qualitative_only","consistent","concentrated host"

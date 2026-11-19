@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "534A6E29EB622ED67808999BBFBB6B186D4BF81C6A02243592818A1EF31A917E",
+    "output_sha256":  "68AE02E0AFFC5963A8BAE0AE40E823BBE61A2805DF7C6CC2D29D9B3BFA442887",
+    "potential_file":  "dat/Co2Mn0.5Fe0.5Si_L21.info",
+    "potential_sha256_after":  "5074C043AE7CBF542D081977163C1BA8C76CB1C0489DDD42FB4C693B6ABB44C1",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-28T08:23:26Z",
+    "end_utc":  "2026-09-28T08:24:36Z",
+    "elapsed_sec":  70.3,
+    "exit_code":  0
+}

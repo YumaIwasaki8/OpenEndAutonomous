@@ -1,0 +1,1 @@
+{"run_id":"run_003_lattice_scan_a1108","purpose":"L21 alnico9 alpha2 a=11.08","hypothesis":"D224 H-T90-scaling vs H-Co_X-network","depends_on":"none","settings":"fcc 4-site L21, go 8, dos 12, j/tc 8, cnd 35","acceptance_and_stopping":"scan 10.92/11.00/11.08; single extension if minimum at end point","retry_count":0,"notes":"ferromagnetic start","scf_file":"output_go.out"}

@@ -1,0 +1,8 @@
+MATERIAL 031 - Fe0.45Co0.45Si0.10 L21 (Y: Fe | X: Co0.90Fe0.10 x2 | Z: Fe0.60Si0.40)
+Spec reload 2026-09-28T20:47:17Z; trend_review_009 (ten-material refresh) used.
+1. Why: robustness of 030 to Si ordering expected in films. Rejected: Ge B2, Fe0.40Co0.45Si0.15 B2, Mn-containing B2.
+2. Results run_001: M 1.920 (Fe_Y 2.82, Fe_Z 2.91, Si -0.09, Co 1.58, Fe_X 2.16). sigma up 1.899 / dn 0.0172 -> P_sigma 0.982; rho 22.69. Tc_tc 1566 K, Tc_j 1590 K. DOS unparsed (negative CPA value at -0.589 Ry); diagnostic near-EF DOS up ~10.65 / dn ~13.98 per cell.
+   run_002/003: DOS reruns on misdiagnosed window (same outcome). run_004 cnd 45: identical to 1e-5.
+3. Supported: Si order lowers rho by 28%, P_sigma unchanged.
+4. Next: weigh a new rho lever vs exploration.
+

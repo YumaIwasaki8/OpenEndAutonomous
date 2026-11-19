@@ -1,0 +1,5 @@
+2026-10-03T04:04:29Z
+trend_review_195
+M287 closes the GaAs zincblende direct-gap control.
+Decision:3C-SiC wide-gap covalent audit.
+Sources:S0551;S0552;S0553

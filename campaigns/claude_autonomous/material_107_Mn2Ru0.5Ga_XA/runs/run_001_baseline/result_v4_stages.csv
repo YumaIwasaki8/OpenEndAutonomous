@@ -1,0 +1,6 @@
+"stage","status","reason","source_file","source_line"
+"go","not_converged","SCF_not_converged_or_invalid_geometry/inventory","LOCAL_HOME/.claude/claudeWork/20260928OpenEndAutonomousCloude5.5middle/material_107_Mn2Ru0.5Ga_XA/runs/run_001_baseline/output_go.out",9
+"dos","not_calculated","output_missing",NA,NA
+"j","not_calculated","output_missing",NA,NA
+"tc","not_calculated","output_missing",NA,NA
+"cnd","not_calculated","output_missing",NA,NA

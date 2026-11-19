@@ -1,0 +1,5 @@
+Material 027 final interpretation
+M=5.5504 P_DOS=0.426774 Tc_j=821.434 Tc_tc=915.347 P_sigma_bz45=0.998079 rho_bz45=11.60213
+Mesh validation passed: delta P_sigma=-0.000037; relative delta rho=+0.0195
+Frozen hypothesis supported; new polarization-axis Pareto point, not universal dominance.
+Next gate owes at least two local alternatives and normally one neighbor.

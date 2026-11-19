@@ -1,0 +1,5 @@
+2026-10-01T13:22:21Z
+trend_review_144
+M235 supported strong-moment ordered parent;no family exploitation.
+Decision:Rh2NiGe weak-itinerant failure-control.
+Sources:S0407;S0408

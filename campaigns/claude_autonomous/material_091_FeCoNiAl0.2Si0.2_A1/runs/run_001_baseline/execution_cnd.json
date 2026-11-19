@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "cnd",
+    "tag":  "",
+    "input":  "input_cnd.in",
+    "output":  "output_cnd.out",
+    "input_sha256":  "4BA6E50092CB03071A334F572E0D8303EF2516169E72D2C49801DD7B90DD1752",
+    "output_sha256":  "9F15DB88C84B32CB27DFB8F15BB1B7B08E66BF7C49E4FC87815A9DD051D33CF3",
+    "potential_file":  "dat/FeCoNiAlSi_A1.info",
+    "potential_sha256_after":  "65CB036F9707FA1E9EF62DA10FB73B41D668A83A34CBBC612D3781D1BC9D87FB",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-30T18:58:38Z",
+    "end_utc":  "2026-09-30T19:00:41Z",
+    "elapsed_sec":  123.7,
+    "exit_code":  0
+}

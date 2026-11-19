@@ -1,0 +1,5 @@
+2026-10-02T20:18:30Z
+trend_review_175
+M266 closes ideal ordered Ni4N weak-FM endpoint.
+Decision:B1 EuS localized4f model-boundary test.
+Sources:S0491;S0492;S0493

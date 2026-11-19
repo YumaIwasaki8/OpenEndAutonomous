@@ -1,0 +1,6 @@
+MATERIAL 123 - Co1.5Fe0.5MnSi L21 (X sites Co0.75Fe0.25)
+Spec reload 2026-10-03T19:04:55Z; trend_review_037 (T32 closed; T33 opened).
+1. Why: test whether disorder on the gap-forming X sublattice kills half-metallicity (refined rule from 120/121 vs 003/010). Rejected: high-entropy Y site (redundant), Co-deficient Mn-on-X (follow-up), Mn3.8Cu0.2N (collinear limit).
+2. Fit 10.681. M 4.51; Fe(X) 0.47, Co 0.90, Mn 3.01 muB; minority DOS 1.02 at E_F; P_sigma 0.999; rho 57.4; Tc_tc 718 K (Mn-Fe J 2.3 vs Mn-Co 13.3 meV).
+3. Partially supported: gap tolerant to X-site Fe/Co; Tc and rho penalties.
+

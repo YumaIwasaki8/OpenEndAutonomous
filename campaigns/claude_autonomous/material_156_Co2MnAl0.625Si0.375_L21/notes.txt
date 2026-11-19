@@ -1,0 +1,6 @@
+MATERIAL 156 - Co2MnAl0.625Si0.375 L21 (order counterpart of B2 154)
+Spec reload 2026-10-05T00:10:55Z; trend_review_050.
+1. Why: test the order route to low rho at the verified gap composition (S0021 L21 films). Rejected: Co0.50Mn0.25Al0.25 L21 (ordered, diagnostic transport), Co0.50Fe0.20Mn0.05Al0.25 B2 (B2 rho floor), Co0.50Fe0.125Mn0.125Al0.15625Si0.09375 L21 (Fe narrows gap), partial order of 154 (internal).
+2. Fit 10.775; M 4.42; minority pseudogap (min 1.15 at +0.01 Ry), sigma_dn 0.117; P_sigma 0.897; rho 19.2; Tc_tc 649 K; L21 1.9 mRy/2 atoms below B2.
+3. Not supported (a, c fail). Order trade-off quantified at fixed composition; partial order or Y-site disorder (134-type) suggested.
+

@@ -1,0 +1,8 @@
+MATERIAL 043 - Co2FeGa0.75Ge0.25 L21 (Fe 4a | Co 8c | Ga0.75Ge0.25 4b)
+Spec reload 2026-09-29T03:06:30Z; trend_review_011.
+1. Why: exploit 042 (P 0.968, Tc 1211 K) and test the E_F-above-gap diagnosis by -0.25 e. Rejected: Mn on Y (confounded), Al on Z (confounded scattering), ternary Co2FeGa.
+2. Results: M 5.13/f.u. (SP 5.25; Fe 2.86, Co 1.22). DOS up 12.30 / dn 8.18 per cell -> P_DOS +0.20. sigma up 4.924 / dn 0.157 -> P_sigma 0.938; rho 8.56. Tc_tc 1218 K.
+3. Not supported: no rigid-band gap entry; P_sigma maximum near x = 0.5, consistent in direction with PCAR (S0058).
+4. Next: return to Co2Mn-based gap hosts for the damping proxy.
+Note: S0056 is a duplicate of S0020 (source_registry_dedup.csv).
+

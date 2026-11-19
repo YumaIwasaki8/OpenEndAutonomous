@@ -1,0 +1,4 @@
+list(material_id = "material_129", frozen_at_utc = "2026-09-28T16:09:05Z", 
+    formula = "Co2MnGe0.75Si0.25", site_occupancy = "{\"4a\":{\"Mn\":1},\"4b\":{\"Ge\":0.75,\"Si\":0.25},\"4c\":{\"Co\":1},\"4d\":{\"Co\":1}}", 
+    a_bohr = 10.7733286364915, hypothesis = "Isovalent Ge enrichment preserves the near5muB count and high current polarization in the cubic random-alloy model,while the larger lattice lowers exchange;failure would align with recent Co2MnGe endpoint evidence.", 
+    criteria = "Support:P_sigma>=.995,Tc_tc>=830K,rho<=10,M4.9-5.1. Partial:any three including P_sigma>=.98. Refute:P_sigma<.95 or rho>25 or Tc<750. P_sigma>=.95 triggers exactly one bz45 cnd validation.")

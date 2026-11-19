@@ -1,0 +1,6 @@
+MATERIAL 121 - Fe2(Fe0.25Mn0.75)Si (L21/D03 family)
+Spec reload 2026-10-03T15:46:22Z; trend_review_035 (T30 closed; T31 opened).
+1. Why: test whether chemically similar Fe/Mn B-site disorder keeps the half-metallic gap, at the experimental onset of half-metallic Fe3-xMnxSi spin injectors (S0171). Rejected: Fe2Mn(Si0.5Ge0.5) (follow-up), Fe1.7Mn1.3Si (frustrated), Co2Fe(Si0.5Al0.5) (duplicate of 064).
+2. Minimum 10.614. M 3.22; Fe(B) 2.84, Mn(B) 2.68, Fe(A,C) 0.26 muB; minority DOS 4.23 at E_F; P_sigma 0.81; rho 86; Tc_tc 186 K (Fe(A)-Mn(B) J 0.23 meV).
+3. Not supported: graded TM-disorder rule (Fe/Mn intermediate); strong P vs Tc trade-off.
+

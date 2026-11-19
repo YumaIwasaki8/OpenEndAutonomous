@@ -1,0 +1,5 @@
+list(material_id = "material_009", run_id = "run_001", frozen_at_utc = "2026-09-26T07:16:12Z", 
+    hypothesis = "A modest Ga enrichment will reverse the material_008 electron-filling shift, increase P_DOS above material_007, and preserve P_sigma>=0.95, low rho and strong exchange.", 
+    criteria = "Supported if P_DOS>0.0958, P_sigma>=0.95, rho<=12 and Tc_tc>=1100; partially supported if transport/exchange remain useful but P_DOS does not rise; refuted if P_sigma<0.93 or rho>16; inconclusive if required stages fail.", 
+    settings = list(a_bohr = 10.85, occupancy = list(X = c(Co = 1), 
+        Y = c(Fe = 1), Z = c(Ga = 0.6, Ge = 0.4))))

@@ -1,0 +1,5 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_seed","complete_seed_excluded",0,"2026-10-01T10:47:48Z","2026-10-01T10:50:31Z","material_230_MnGa_L10/runs/run_001_seed","seed excluded"
+"run_002","production_zero_field","not_converged_zero_field_attempt0",0,"2026-10-01T10:50:31Z","2026-10-01T10:55:40Z","material_230_MnGa_L10/runs/run_002_zero_field","mandatory zero-field attempt0 not converged after800 iterations at ewidth1.4 pmix0.005ch"
+"run_002_retry_01","production_zero_field_retry_01","not_converged_zero_field_retry1",1,"2026-10-01T10:55:40Z","2026-10-01T11:01:23Z","material_230_MnGa_L10/runs/run_002_retry_01","retry1 not converged:ewidth1.8 pmix0.003ch from attempt0 potential"
+"run_002_retry_02","production_zero_field_retry_02","complete_valid_no_validation_trigger",2,"2026-10-01T11:01:23Z","2026-10-01T11:17:03Z","material_230_MnGa_L10/runs/run_002_retry_02","allowed rational fresh-seed retry:ewidth1.1 pmix0.005ch;mandatory zero-field"

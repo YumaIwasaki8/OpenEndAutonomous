@@ -1,0 +1,6 @@
+list(material_id = "material_001", run_id = "run_001", label = "baseline", 
+    frozen_at_utc = "2026-09-26 03:17:13 UTC", hypothesis = "Al/Si electron-count tuning on the Z site will place EF closer to a minority pseudogap than Co2FeAl while preserving strong Co-Fe exchange, producing high polarization and a high tc-mode transition scale; disorder scattering may increase resistivity.", 
+    comparator = "literature endpoints S0001/S0003", settings = list(
+        a_bohr = 10.77, bravais = "fcc", reltyp = "sra", sdftyp = "pbe", 
+        magtyp = "mag", go_bzqlty = 6, go_maxitr = 500, pmix = "0.005ch", 
+        ewidth = 1), stopping_condition = "Accept converged, geometry-valid zero-field SCF; run eligible properties; at most five rational SCF retries.")

@@ -1,0 +1,7 @@
+MATERIAL 215 - L21 Co2Mn1.24Fe0.16Si0.84 (record-TMR electrode)
+Spec reload 2026-10-07T03:41:46Z; trend_review_076 (return to spintronics).
+1. Why: exact off-stoichiometric record electrode in the campaign's best family. Rejected: Co-full variant (follow-up), NiMnSb-Sn (covered), FeCoCu internal.
+2. Fit 10.728; M 5.509/cell (SP 5.55); Mn_Co -0.97, Mn_Si +3.07; P_sigma 0.987; Tc_tc 899.9 K; rho 76.2; minority E_F states from Fe_Y.
+3. Not supported by frozen predicates (Tc short by 0.05 K; (c) mis-derived window - correction recorded). T82.
+4. Next: Co-full variant ALT2 or new low-rho route.
+

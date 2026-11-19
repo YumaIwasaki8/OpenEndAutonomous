@@ -1,0 +1,7 @@
+MATERIAL 194 - L21 Co2(Mn0.8Fe0.1Cu0.1)Si
+Spec reload 2026-10-06T16:34:52Z; trend_review_065 + T62.
+1. Why: donor (Fe on Mn, S0005/010) to clear the Cu in-gap resonance found in 193. Rejected: Co0.50Mn0.175Fe0.05Cu0.025Si0.25 (overshoot, higher M), Co0.50Mn0.225Cu0.025Si0.225Sb0.025 (Z scattering), Co0.50Mn0.2375Cu0.0125Si0.25 (does not solve gap state).
+2. Fit 10.687; P_sigma 0.9883; rho 10.35; M 1.139; Tc 828 K; Cu minority DOS 5.9 (193: 7.0).
+3. Not supported: H-intrinsic-gap-state; Cu-in-Co2MnSi line closed.
+4. Re-broaden at 195 with trend refresh.
+

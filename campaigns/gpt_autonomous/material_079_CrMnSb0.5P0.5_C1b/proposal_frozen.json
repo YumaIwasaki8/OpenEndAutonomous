@@ -1,0 +1,5 @@
+list(material_id = "material_079", iteration_id = "iteration_079", 
+    frozen_at_utc = "2026-09-27T15:51:33Z", formula = "CrMnSb0.5P0.5", 
+    prototype = "C1b", site_occupancy = "{\"4a\":{\"Sb\":0.5,\"P\":0.5},\"4c\":{\"Mn\":1},\"4b\":{\"Cr\":1},\"4d\":{\"vacancy\":1}}", 
+    a_bohr = 10.7279752095005, hypothesis = "At the S0204 optimized lattice,P-for-Sb chemical pressure moves EF into the minority gap while localized Cr and Mn moments remain antiparallel and compensate;compared with M078,the C1b channel should retain |P_sigma|>.95 while reducing rho below100 micro-ohm cm.", 
+    criteria = "Support:M<.10 muB/cell,opposed Cr/Mn,|P_DOS|>.9,|P_sigma|>.95,rho<100. Partial:compensation plus either polarization criterion with rho<200. Refute:parallel Cr/Mn,M>.30,|P_DOS|<.7 or |P_sigma|<.8. Seed fields are excluded;small-net policy skips j/tc.")

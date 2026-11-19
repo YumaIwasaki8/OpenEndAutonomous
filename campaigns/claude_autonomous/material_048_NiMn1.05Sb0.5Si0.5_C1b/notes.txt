@@ -1,0 +1,7 @@
+MATERIAL 048 - NiMn1.05Sb0.5Si0.5 C1b (Mn 4a | Ni 4c | Sb0.5Si0.5 4b | Mn0.05Vac0.95 4d)
+Spec reload 2026-09-29T06:21:45Z; trend_review_012.
+1. Why: defect tolerance of the 047 Pareto point to excess Mn (S0064, S0063). Rejected: Ge analog (orthorhombic NiMnGe, lower Tc), Si 0.75 (saturating), Ni on 4d (predicted destructive).
+2. Results: M 3.569/cell (1.170/atom; host Mn 3.48, Mn_E -0.04). DOS up 10.76 / dn 2.65 per cell -> P_DOS 0.605. sigma up 1.246 / dn 0.0034 -> P_sigma 0.9945; rho 34.80. Tc_tc 1133 K.
+3. Partially supported: mild defect (vs Mn/Ni antisites); rho x2.5.
+4. Next: trend refresh at 050; one more C1b Tc lever or new exploration.
+

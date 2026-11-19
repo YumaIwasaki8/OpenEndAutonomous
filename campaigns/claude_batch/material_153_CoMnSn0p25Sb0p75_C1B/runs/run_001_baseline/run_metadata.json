@@ -1,0 +1,20 @@
+{
+ "material_id": "material_153",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "Moment follows Zt-18=2.75 muB; P_DOS>=0.9 is lost (rigid shift) for sizeable sp substitution (S009).",
+ "planned_comparators": "material_152;material_154;material_007; literature: S009 (C1b gap origin and substitution rules)",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 7,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T14:09:36Z"
+}

@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "j",
+    "tag":  "",
+    "input":  "input_j.in",
+    "output":  "output_j.out",
+    "input_sha256":  "6D30308BFD98801369C7B16AC228D42B2A74A9564AD92E0185DAFB33EADD7224",
+    "output_sha256":  "CD07F6D543306BABB2F2D2B7511FC52420B7EF29D0E055C4E57BCE3CD58D54DE",
+    "potential_file":  "dat/Mn2VAlGa_L21.info",
+    "potential_sha256_after":  "30A17869C99F9C64203B99225194BE55DDBBA9A8F3B78D2406FFAD5D3CFD41DE",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-01T04:37:52Z",
+    "end_utc":  "2026-10-01T04:40:42Z",
+    "elapsed_sec":  169.4,
+    "exit_code":  0
+}

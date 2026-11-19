@@ -1,0 +1,7 @@
+MATERIAL 239 - L21 Co2MnGe (Ge-host benchmark / parent)
+Spec reload 2026-10-08T07:04:51Z; trend_review_091.
+1. Why: ordered Ge end member missing for ranking 004/098/103/099 and as parent of the Mn-rich CPP-GMR route (S0202, U0191). Rejected: Co2Mn1.2Ge0.8 (no parent), Co1.9Fe0.1MnSi (T105), Co2FeGe (173).
+2. Scan min 10.92 (vertex 10.911). M 5.03; P_sigma 0.968; rho 5.79; Tc 771 K; minority DOS 2.27 (no sub-1 window).
+3. Not supported (2/4); T106: Ge host narrows the minority gap and weakens Mn-Co exchange.
+4. Next: leave condition - drop the Mn-rich Ge route; refresh due at 241.
+

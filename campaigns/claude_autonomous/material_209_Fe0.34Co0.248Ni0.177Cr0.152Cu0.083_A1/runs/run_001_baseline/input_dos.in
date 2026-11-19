@@ -1,0 +1,21 @@
+c---------------------- dos ----------------------
+     dos   dat/FeCoNiCrCu_rich_A1
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     fcc     6.7400 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.200      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      16        300    0.005ch
+c    ntyp
+      1
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    HEA     5       0      0.000     3   26    0.340000
+                                            27    0.248000
+                                            28    0.177000
+                                            24    0.152000
+                                            29    0.083000
+c   natm
+     1
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     HEA
+c------------------------------------------------------------

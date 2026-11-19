@@ -1,0 +1,5 @@
+2026-10-01T17:43:04Z
+trend_review_152
+M243 documented the expected Ni3Ga static false positive;leave near-QCP family.
+Decision:robust ambient bcc alpha-Fe strong-FM calibration.
+Sources:S0428;S0429;S0430

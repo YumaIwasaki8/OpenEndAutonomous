@@ -1,0 +1,550 @@
+2026-09-26 03:17:13 UTC campaign initialized
+2026-09-26 03:17:13 UTC iteration_001 research=qualified trend_review_001 candidate=Co2FeAl0.5Si0.5_L21 next=generate_input
+2026-09-26T04:28:06Z journal maintenance iteration_001 closure=complete_with_limitations research=qualified trend_review_001 candidate=Co2FeAl0.5Si0.5_L21 convergence=go/dos/j/tc/cnd_valid_with_bz45_check findings=P_DOS_0.1798,P_sigma_0.9578,rho_10.943,Tc_1283.2 literature=qualified master=validated next=iteration_002_spec_reload
+2026-09-26T04:28:06Z journal maintenance iteration_002 closure=complete_with_limitations research=qualified trend_review_001 candidate=Co2FeAl0.25Si0.75_L21 convergence=go/dos/j/tc/cnd_valid_with_bz45_check findings=P_DOS_-0.1479,P_sigma_0.9643,rho_8.993,Tc_1207.3 literature=qualified_hypothesis_refuted master=validated next=iteration_003_spec_reload
+2026-09-26T04:28:06Ziteration_003 spec_reload=complete lines=947 sha256=CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10 phase=research next=diagnose_material_002_and_compare_alternatives
+2026-09-26T04:58:37Z iteration_003 closure=complete_with_limitations research=qualified trend_review_001 candidate=Co2Fe0.75Mn0.25Al0.5Si0.5_L21 convergence=go/dos/j/tc/cnd_valid_with_bz45_check findings=P_DOS_0.3220,P_sigma_0.9721,rho_15.827,Tc_1196.1 literature=qualified_hypothesis_partially_supported master=validated next=iteration_004_spec_reload
+2026-09-26T04:59:47Z material_004 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T05:26:59Z iteration_004 closure=complete_with_limitations research=qualified trend_review_001 candidate=Co2Fe0.875Mn0.125Al0.5Si0.5_L21 findings=P_DOS_0.2095,P_sigma_0.9666,rho_13.795,Tc_1238.8 master=validated next=iteration_005_spec_reload
+2026-09-26T05:27:38Z material_005 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T05:54:36Z iteration_005 closure=complete_with_limitations research=complete trend_review_001 candidate=Co2FeAl0.75Si0.25 findings=P_DOS_0.1610,P_sigma_0.9583,rho_9.945,Tc_1294.4 master=validated next=iteration_006_spec_reload
+2026-09-26T05:55:49Z material_006 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T06:12:21Z iteration_006 closure=complete_with_limitations research=qualified trend_review_001 candidate=Co2Fe0.75Ti0.25Al0.5Si0.5 findings=P_DOS_0.1433,P_sigma_0.8254,rho_71.833,Tc_1006.6 hypothesis=not_supported master=validated next=iteration_007_spec_reload
+2026-09-26T06:13:14Z material_007 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T06:41:59Z iteration_007 closure=complete_with_limitations research=complete trend_review_002 candidate=Co2FeGa0.5Ge0.5 findings=P_DOS_0.0958,P_sigma_0.9639,rho_9.435,Tc_1216.7 hypothesis=supported master=validated next=iteration_008_spec_reload
+2026-09-26T06:42:44Z material_008 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T07:12:35Z iteration_008 closure=complete_with_limitations research=complete trend_review_002 candidate=Co2FeGa0.4Ge0.6 findings=P_DOS_0.0771,P_sigma_0.9721,rho_9.252,Tc_1206.4 hypothesis=partially_supported master=validated next=iteration_009_spec_reload
+2026-09-26T07:13:13Z material_009 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T07:41:53Z iteration_009 closure=complete_with_limitations research=complete trend_review_002 candidate=Co2FeGa0.6Ge0.4 findings=P_DOS_0.1553,P_sigma_0.9508,rho_9.374,Tc_1212.6 hypothesis=supported master=validated next=iteration_010_spec_reload_and_trend_review
+2026-09-26T07:42:26Z material_010 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T08:01:05Z iteration_010 closure=complete_with_limitations research=qualified trend_review_003 candidate=Co1.772Fe1.228Ga0.556Ge0.444_L21 findings=P_DOS_0.03360,P_sigma_0.93128,rho_11.320,Tc_1163.436 hypothesis=not_supported master=validated next=iteration_011_spec_reload
+2026-09-26T08:01:40Z material_011 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T08:31:11Z iteration_011 closure=complete_with_limitations research=qualified trend_review_004 candidate=Co2Fe0.5Mn0.5Al0.5Si0.5 findings=P_DOS_0.5718,P_sigma_0.9866,rho_18.664,Tc_1067.9 hypothesis=supported master=validated next=iteration_012_spec_reload
+2026-09-26T08:32:05Z material_012 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T09:00:14Z iteration_012 closure=complete_with_limitations research=complete trend_review_004 candidate=Co2Fe0.5Mn0.5Si findings=P_DOS_0.2732,P_sigma_0.9931,rho_8.851,Tc_1090.5 hypothesis=partially_supported master=validated next=iteration_013_spec_reload
+2026-09-26T09:00:39Z material_013 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T09:29:04Z iteration_013 closure=complete_with_limitations research=qualified trend_review_004 candidate=Co2Fe0.5Mn0.5Al0.25Si0.75 findings=P_DOS_0.4120,P_sigma_0.9885,rho_14.999,Tc_1097.6 hypothesis=partially_supported_bracketed master=validated next=iteration_014_spec_reload
+2026-09-26T09:30:02Z material_014 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T10:01:29Z iteration_014 closure=complete_with_limitations research=qualified trend_review_004 candidate=Co2MnAl0.5Si0.5 findings=P_DOS_0.8388,P_sigma_0.9273,rho_17.268,Tc_673.5 hypothesis=partially_supported_DOS_only master=validated next=iteration_015_spec_reload
+2026-09-26T10:02:12Z material_015 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T10:29:10Z iteration_015 closure=complete_with_limitations research=complete trend_review_004 candidate=CoFeMnSi_Y findings=P_DOS_0.9097,P_sigma_0.9128,rho_59.170,Tc_443.3,M_4.0208 hypothesis=partially_supported master=validated next=iteration_016_spec_reload
+2026-09-26T10:30:37Z material_016 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T10:44:16Z iteration_016 closure=complete_with_limitations research=complete trend_review_004 candidate=CoFeMnSn_Y findings=P_DOS_-0.3992,P_sigma_0.7141,rho_6.117,Tc_603.5,M_5.7315 hypothesis=not_supported master=validated next=iteration_017_spec_reload
+2026-09-26T10:45:00Z material_017 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T11:11:55Z iteration_017 closure=complete_with_limitations research=complete trend_review_004 candidate=CoFeCrSi_Y findings=P_DOS_0.9123,P_sigma_0.9717,rho_47.998,Tc_478.0,M_2.9747 hypothesis=supported master=validated next=iteration_018_spec_reload
+2026-09-26T11:12:43Z material_018 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T11:21:45Z iteration_018 closure=complete_with_limitations research=complete trend_review_004 candidate=CoFeCrAl0.5Si0.5_Y findings=P_DOS_0.9561,Tc_470.7,M_2.4899,cnd_ineligible hypothesis=partially_supported master=validated next=iteration_019_spec_reload
+2026-09-26T11:22:29Z material_019 spec_reload=complete lines= 947  sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T11:30:16Z iteration_019 closure=complete_with_limitations research=complete trend_review_004 candidate=CoFeCrAl_Y findings=P_DOS_0.6627,Tc_389.9,M_1.9708,cnd_ineligible hypothesis=not_supported master=validated next=iteration_020_spec_reload
+2026-09-26T11:31:17Z material_020 spec_reload=complete lines= 947  sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T11:39:38Z iteration_020 closure=complete_with_limitations research=complete trend_review_005 candidate=CoFeCrGe_Y findings=P_DOS_0.9298,Tc_439.5,M_2.9934,cnd_ineligible hypothesis=not_supported master=validated next=iteration_021_spec_reload
+2026-09-26T11:40:25Z material_021 spec_reload=complete lines= 947  sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T11:59:37Z iteration_021 closure=complete_with_limitations research=complete candidate=Co2Fe0.5Mn0.5Ga0.5Ge0.5 findings=P_DOS_0.4673,P_sigma_0.9135,rho_15.679,Tc_994.0,M_4.9918 hypothesis=partially_supported master=validated next=iteration_022_spec_reload
+2026-09-26T12:00:20Z material_022 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T12:28:43Z iteration_022 closure=complete_with_limitations candidate=Co2Fe0.5Mn0.5Ge findings=P_DOS_0.2164,P_sigma_bz45_0.99383,rho_8.738,Tc_1040.5,M_5.3576 hypothesis=not_supported_overall_transport_supported master=validated next=iteration_023_spec_reload
+2026-09-26T12:29:38Z material_023 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T13:00:26Z iteration_023 closure=complete_with_limitations candidate=Co2Fe0.7Mn0.3Ge findings=P_DOS_-0.02566,P_sigma_bz45_0.99062,rho_8.023,Tc_1080.4,M_5.4028 hypothesis=refuted local_sequence=stop master=validated next=iteration_024_spec_reload
+2026-09-26T13:01:10Z material_024 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T13:22:29Z iteration_024 closure=complete_with_limitations candidate=Fe1.5Cr0.5CoSi findings=P_DOS_0.7868,P_sigma_0.8163,rho_118.6,Tc_651.8,M_3.8712 hypothesis=not_supported_transport mechanism=partial branch=stop master=validated next=iteration_025_spec_reload
+2026-09-26T13:23:15Z material_025 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T13:39:40Z iteration_025 closure=complete_with_limitations candidate=Co2FeAl0.4Sn0.6 findings=P_DOS_0.08918,P_sigma_0.96240,rho_10.499,Tc_1212.9,M_5.3241 hypothesis=supported metric_split=validated exploitation=local_AlSn_next master=validated next=iteration_026_spec_reload
+2026-09-26T13:40:14Z material_026 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T13:54:58Z iteration_026 closure=complete_with_limitations candidate=Co2FeAl0.6Sn0.4 findings=P_DOS_0.15301,P_sigma_0.95895,rho_10.905,Tc_1254.7,M_5.2154 hypothesis=partially_supported exploitation=fulfilled local_sequence=stop master=validated next=iteration_027_spec_reload
+2026-09-26T13:55:36Z material_027 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T14:24:40Z iteration_027 closure=complete_with_limitations candidate=Co2Mn0.8Fe0.2Sn0.6Sb0.4 findings=P_DOS_0.42677,P_sigma_bz45_0.998079,rho_11.602,Tc_915.3,M_5.5504 hypothesis=supported Pareto=polarization_axis exploitation=local_next master=validated next=iteration_028_spec_reload
+2026-09-26T14:26:33Z material_028 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T14:54:57Z iteration_028 closure=complete_with_limitations candidate=Co2Mn0.8Fe0.2Sn0.5Sb0.5 findings=P_DOS_0.19463,P_sigma_bz45_0.995759,rho_11.926,Tc_909.3,M_5.6178 hypothesis=partial Pareto=no branch=stop master=validated next=iteration_029_spec_reload
+2026-09-26T14:55:33Z material_029 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T15:08:45Z iteration_029 closure=complete_with_limitations candidate=Fe1.5Co0.5MnAl findings=P_DOS_0.92576,P_sigma_0.80693,rho_185.2,Tc_134.7,M_2.5123 hypothesis=not_supported order_mismatch=key branch=stop master=validated next=iteration_030_spec_reload
+2026-09-26T15:09:10Z material_030 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-26T23:57:33Ziteration_030 closure=complete_with_limitations candidate=Co1.8Fe1.2Al_B2 findings=M4_4.6962,P_DOS_0.36328,P_sigma_bz45_0.993272,rho_45.709,Tc_990.6 hypothesis=supported tradeoff=new master=validated next=iteration_031_spec_reload
+2026-09-26T23:57:50Z material_031 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T00:06:28Ziteration_031 closure=complete_with_limitations candidate=Co1.6Fe1.4Al_B2 findings=M4_4.6492,P_DOS_-0.05797,P_sigma_0.908018,rho_61.171,Tc_935.6 hypothesis=supported dominated=yes branch=stop master=validated next=iteration_032_spec_reload
+2026-09-27T00:06:42Z material_032 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T00:16:06Ziteration_032 closure=complete_with_limitations candidate=Mn2CoAl_XA findings=P_DOS_0.58392,P_sigma_0.813075,rho_2221.1,Tc_936.8,M_1.9851 hypothesis=partial branch=stop master=validated next=iteration_033_spec_reload
+2026-09-27T00:16:22Z material_033 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T00:34:14Ziteration_033 closure=complete_with_limitations candidate=NiMnSb_C1b findings=P_DOS_0.88053,P_sigma_bz45_0.9999681,rho_6.303,Tc_981.2,M_4 Pareto=yes vacancy_valid=yes master=validated next=iteration_034_spec_reload
+2026-09-27T00:34:30Z material_034 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T00:43:27Ziteration_034 closure=complete_with_limitations candidate=CoMnSb_C1b findings=P_DOS_0.39021,P_sigma_0.92376,rho_13.61,Tc_472.5,M_3.1477 hypothesis=partial dominated=yes branch=stop next=iteration_035_spec_reload
+2026-09-27T00:43:41Z material_035 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T00:53:43Ziteration_035 closure=complete_with_limitations candidate=Fe3Si_D03 findings=P_DOS_-0.47528,P_sigma_0.56417,rho_10.02,Tc_1052,M_5.3142 hypothesis=partial trigger=no next=iteration_036_spec_reload
+2026-09-27T00:53:59Z material_036 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T01:03:47Ziteration_036 closure=complete_with_limitations candidate=FeCo_B2 findings=P_DOS_-0.3607,P_sigma_bz45_0.895497,rho_3.629,Tc_1874.1,M_4.5353 hypothesis=partial Pareto=yes next=iteration_037_spec_reload
+2026-09-27T01:04:00Z material_037 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T01:09:25Ziteration_037 closure=complete_with_limitations candidate=FeCo_A2 findings=M2_4.3866,P_DOS_-0.7914,P_sigma_0.882056,rho_4.733,Tc_1763.5 hypothesis=supported Pareto=no branch=stop next=iteration_038_spec_reload
+2026-09-27T01:09:39Z material_038 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T01:14:57Ziteration_038 closure=complete_with_limitations candidate=FeCoNi_A1 findings=M_1.6207,P_DOS_-0.73293,P_sigma_0.899628,rho_3.665,Tc_1191.5 hypothesis=supported Pareto=no next=iteration_039_spec_reload
+2026-09-27T01:15:26Z material_039 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T01:21:07Ziteration_039 closure=complete_with_limitations candidate=FeCoNiAl02Si02_A1 findings=M_1.3174,P_DOS_-0.58825,P_sigma_0.612425,rho_23.218,Tc_957.4 hypothesis=supported Pareto=no next=iteration_040_spec_reload
+2026-09-27T01:21:25Z material_040 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T01:55:59Ziteration_040 closure=complete_with_limitations candidate=Fe4N_antiperovskite findings=M_9.9287,P_DOS_-0.47225,P_sigma_bz45_0.043235,rho_15.251,Tc_1361.5 hypothesis=refuted surprise=validated next=iteration_041_spec_reload_nitride_gate
+2026-09-27T01:56:13Z material_041 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T02:29:59Ziteration_041 closure=complete_with_limitations candidate=Co4N_antiperovskite findings=M_6.3816,P_DOS_-0.86045,P_sigma_bz45_-0.577683,rho_6.947,Tc_1136.4 hypothesis=refuted_sign magnitude=strong branch=stop next=iteration_042_spec_reload
+2026-09-27T02:30:19Z material_042 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T02:37:12Ziteration_042 closure=complete_with_limitations candidate=Ni80Fe20_A1 findings=M_1.026,P_DOS_-0.75123,P_sigma_0.897344,rho_3.547,Tc_748.8 hypothesis=partial_positive_sign no_trigger next=iteration_043_spec_reload
+2026-09-27T02:37:35Z material_043 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T02:46:38Ziteration_043 closure=complete_with_limitations candidate=CoFeNiAlMn_A1 findings=M_1.6122,P_DOS_-0.68673,P_sigma_0.79856,rho_8.002,Tc_1152.8 hypothesis=supported no_trigger next=iteration_044_spec_reload
+2026-09-27T02:46:55Z material_044 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T02:53:46Z material_045 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T03:06:09Ziteration_045 closure=complete_with_limitations candidate=Fe3Si07Al03_D03 findings=M_5.5907,P_DOS_-0.52197,P_sigma_0.500206,rho_10.797,Tc_1091.8 hypothesis=partial no_trigger branch=stop next=iteration_046_spec_reload
+2026-09-27T03:06:17Z material_046 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T03:19:18Ziteration_046 closure=complete_with_limitations candidate=Fe49Co49V2_B2 findings=M_4.4144,P_DOS_-0.48963,P_sigma_bz45_0.334629,rho_24.071,Tc_1799.1 hypothesis=not_supported_not_refuted mesh_sensitive branch=stop next=iteration_047_spec_reload
+2026-09-27T03:19:23Z material_047 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T03:40:26Ziteration_047 closure=complete_with_validation candidate=FeMnVGa_disordered findings=M_0.9605,P_DOS_-0.85381,P_sigma_0.09584,rho_132.794,Tc_334.7 ordered_Psigma_-0.684396 hypothesis=refuted branch=stop next=iteration_048_spec_reload
+2026-09-27T03:40:40Z material_048 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T03:52:44Ziteration_048 closure=complete_with_limitations candidate=Fe30Co40Mn15Al15_B2 findings=M_3.7046,P_0.839427,rho_30.057,Tc_1433.8 A2_P_0.781101 hypothesis=partial branch=stop next=iteration_049_spec_reload
+2026-09-27T03:52:53Z material_049 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T04:07:35Ziteration_049 closure=complete_with_limitations candidate=Ni2Mn1.4In0.6_L21 findings=M_6.128,P_0.687426,rho_8.956,Tc_381.6 hypothesis=partial branch=stop next=iteration_050_spec_reload
+2026-09-27T04:07:44Z material_050 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T04:35:57Ziteration_050 closure=complete_with_limitations candidate=Co2MnGa_antisite findings=M_4.2555,P_0.493389,rho_55.011,Tc_337.1 ordered_Tc_346.7 hypothesis=not_supported_not_refuted branch=stop next=trend_review_012_then_iteration_051
+2026-09-27T04:37:25Z trend_review_012 complete boundary=50 next=material_051_spec_reload
+2026-09-27T04:37:25Z material_051 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T04:45:20Z iteration_051 closure=complete_with_limitations candidate=FeNi_L10 hypothesis=supported trigger=no branch=stop next=iteration_052_spec_reload
+2026-09-27T04:45:28Z material_052 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T05:06:50Z iteration_052 closure=complete_with_validation candidate=MnBi_NiAs hypothesis=supported sign_reversal=validated branch=stop next=iteration_053_spec_reload
+2026-09-27T05:06:58Z material_053 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T05:12:33Z iteration_053 closure=complete_with_limitations candidate=Co_hcp hypothesis=supported trigger=no branch=stop next=iteration_054_spec_reload
+2026-09-27T05:12:44Z material_054 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T05:24:28Z iteration_054 closure=complete_with_limitations candidate=Fe3Al_D03 hypothesis=supported trigger=no branch=stop next=iteration_055_spec_reload
+2026-09-27T05:24:38Z material_055 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T06:06:01Z iteration_055 closure=complete_with_limitations candidate=Fe2P_C22 hypothesis=partially_supported trigger=consumed_tc_validation branch=stop next=iteration_056_spec_reload
+2026-09-27T06:06:10Z material_056 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T06:34:54Z iteration_056 closure=complete_with_limitations candidate=CrO2_rutile hypothesis=partially_supported trigger=consumed_dense_validation branch=stop next=iteration_057_spec_reload
+2026-09-27T06:35:09Z material_057 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T06:54:32Z iteration_057 closure=complete_with_limitations candidate=LSMO_pc hypothesis=supported trigger=consumed_cnd_validation branch=stop next=iteration_058_spec_reload
+2026-09-27T06:54:42Z material_058 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T07:14:42Z iteration_058 closure=complete_with_limitations candidate=Mn4N_antiperovskite hypothesis=supported zero_field=yes seed=excluded trigger=no branch=stop next=iteration_059_spec_reload
+2026-09-27T07:14:52Z material_059 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T07:25:43Z iteration_059 closure=rejected_portfolio_constraint candidate=FePt_L10 counted=no resolved_count=58 next=iteration_060_spec_reload
+2026-09-27T07:26:15Z material_060 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T07:53:44Z iteration_060 closure=complete_with_limitations candidate=Co2TiSi0.5Al0.5_L21 hypothesis=not_supported trigger=consumed_tc_validation dos=unavailable resolved_count=59 next=iteration_061_spec_reload
+2026-09-27T07:54:11Z material_061 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T08:30:39Z iteration_061 closure=complete_with_limitations candidate=Mn2VAl0.8Si0.2_L21 hypothesis=supported trigger=consumed_negative_Pareto dos=unavailable resolved_count=60 next=iteration_062_spec_reload
+2026-09-27T08:31:09Z material_062 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T09:06:05Z iteration_062 closure=complete_with_limitations candidate=Mn2VAl0.5Si0.5_L21 hypothesis=supported trigger=consumed_high_P_Pareto dos=unavailable resolved_count=61 next=iteration_063_spec_reload
+2026-09-27T09:06:34Z material_063 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T09:39:00Z iteration_063 partial nonlinear_P_validated resolved_count=62 next=material_064_spec_reload
+2026-09-27T09:39:34Z material_064 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T09:39:50Z material_064 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T10:11:58Z iteration_064 partial nonlinear_P_validated resolved_count=63 next=material_065_spec_reload
+2026-09-27T10:13:31Z material_065 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T10:44:07Z iteration_065 not_supported_strong_P validated_DOS_current_divergence resolved_count=64 next=material_066_spec_reload
+2026-09-27T10:44:50Z material_066 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T11:01:05Z iteration_066 supported_Al_endpoint resolved_count=65 next=material_067_spec_reload
+2026-09-27T11:01:40Z material_067 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T11:19:22Z iteration_067 supported_Al_endpoint resolved_count=66 next=material_068_spec_reload
+2026-09-27T11:20:03Z material_068 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T11:40:12Z iteration_068 supported_chemistry_test_dominated resolved_count=67 next=material_069_spec_reload
+2026-09-27T11:40:47Z material_069 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T11:41:54Z identity_text_repair M066-M068 numerical_results_unchanged
+2026-09-27T12:16:11Z iteration_069 partial_DOS_preserved_current_collapsed resolved_count=68 next=material_070_spec_reload
+2026-09-27T12:16:50Z material_070 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T12:37:05Z iteration_070 partial_AlV_restores_current resolved_count=69 next=material_071_spec_reload
+2026-09-27T12:38:32Z material_071 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T13:12:06Z iteration_071 refuted_MnV_depolarization extreme_validated resolved_count=70 next=trend_review_015_then_material_072_spec_reload
+2026-09-27T13:13:35Z material_072 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T13:32:52Z iteration_072 partial_frontloaded_MnV_gain resolved_count=71 next=material_073_spec_reload
+2026-09-27T13:33:31Z material_073 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T13:33:56Z material_073 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T13:51:21Z iteration_073 partial_no_lowdose_sweetspot resolved_count=72 next=material_074_spec_reload
+2026-09-27T13:51:43Z material_074 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T14:14:18Z iteration_074 refuted_ideal_compensation resolved_count=73 next=material_075_spec_reload
+2026-09-27T14:14:45Z material_075 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T14:18:28Z iteration_075 committed candidate=Mn1.5FeV0.5Al_L21 evidence=S0190-S0193 next=seed_go
+2026-09-27T14:34:47Z iteration_075 partial_compensation_supported_transport_missed resolved_count=74 next=material_076_spec_reload
+2026-09-27T14:35:21Z material_076 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T14:39:18Z iteration_076 committed candidate=CrVTiAl_L21 evidence=S0190-S0193 next=seed_go
+2026-09-27T14:54:01Z iteration_076 partial_compensation_no_spin_filter resolved_count=75 next=material_077_spec_reload
+2026-09-27T14:55:02Z material_077 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T15:12:41Z iteration_077 partial_conductive_ferrimagnet resolved_count=76 next=material_078_spec_reload
+2026-09-27T15:13:10Z material_078 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T15:46:58Z iteration_078 partial_compensated_current_polarized_resistive resolved_count=77 next=material_079_spec_reload
+2026-09-27T15:47:25Z material_079 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T16:10:16Z iteration_079 partial_supported_exploitation_trigger resolved_count=78 next=material_080_spec_reload
+2026-09-27T16:10:45Z material_080 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T16:25:48Z iteration_080 partial_rho_gain_polarization_loss resolved_count=79 next=material_081_spec_reload
+2026-09-27T16:27:07Z material_081 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T16:49:29Z iteration_081 supported_pareto_knee resolved_count=80 next=material_082_spec_reload
+2026-09-27T16:50:09Z material_082 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T17:11:08Z iteration_082 supported_pareto_refinement resolved_count=81 next=material_083_spec_reload
+2026-09-27T17:11:37Z material_083 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T17:11:57Z material_083 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T17:50:06Z iteration_083 partial_proxy_model_mismatch resolved_count=82 next=material_084_spec_reload
+2026-09-27T17:51:15Z material_084 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T20:02:03Z iteration_084 compensated_but_transport_not_supported resolved_count=83 next=material_085_spec_reload
+2026-09-27T20:02:31Z material_085 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T20:23:44Z iteration_085 partial_mesh_stable_pareto resolved_count=84 next=material_086_spec_reload
+2026-09-27T20:24:06Z material_086 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T20:45:54Z iteration_086 supported_local_robustness resolved_count=85 next=material_087_spec_reload
+2026-09-27T20:46:21Z material_087 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T20:57:33Z iteration_087 supported_tradeoff_close_local_series resolved_count=86 next=material_088_spec_reload
+2026-09-27T20:58:01Z material_088 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T21:31:53Z iteration_088 negative_tetragonal_benchmark resolved_count=87 next=material_089_spec_reload
+2026-09-27T21:33:05Z material_089 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T21:57:50Z iteration_089 nonmagnetic_model_failure resolved_count=88 next=material_090_spec_reload
+2026-09-27T21:58:13Z material_090 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T22:13:15Z iteration_090 supported_ordered_compensation resolved_count=89 next=material_091_spec_reload
+2026-09-27T22:13:45Z material_091 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T22:36:45Z iteration_091 supported_disordered_compensation resolved_count=90 next=material_092_spec_reload
+2026-09-27T22:37:09Z material_092 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T22:57:27Z iteration_092 partial_support resolved_count=91 next=material_093_spec_reload
+2026-09-27T22:58:02Z material_093 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-27T23:43:15Z iteration_093 partial_support_random_endpoint_failed_compensation resolved_count=92 next=material_094_spec_reload
+2026-09-27T23:44:58Z material_094 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T00:07:56Z iteration_094 partial_support_order_recovery_current_failed resolved_count=93 next=material_095_spec_reload
+2026-09-28T00:08:23Z material_095 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T00:44:41Z iteration_095 refuted_nominal_MRG_collinear_proxy resolved_count=94 next=material_096_spec_reload
+2026-09-28T00:45:07Z material_096 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T01:19:46Z iteration_096 refuted_nonmagnetic_collapse energy_order_supported resolved_count=95 next=material_097_spec_reload
+2026-09-28T01:20:11Z material_097 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T01:48:37Z iteration_097 refuted_compensation_Tc_matched resolved_count=96 next=material_098_spec_reload
+2026-09-28T01:49:03Z material_098 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T03:11:33Z iteration_098 refuted_order_magnetism_decoupled resolved_count=97 next=material_099_spec_reload
+2026-09-28T03:12:06Z material_099 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T03:35:00Z iteration_099 partial_support_disorder_topology_DOS_not_full_current resolved_count=98 next=material_100_spec_reload
+2026-09-28T03:35:35Z material_100 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T03:39:49Z material_100 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T04:12:49Z iteration_100 partial_support_high_Psigma_Tc_dense_validated resolved_count=99 next=material_101_spec_reload
+2026-09-28T04:13:23Z material_101 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T04:46:13Z iteration_101 supported_new_Pareto resolved_count=100 next=material_102_spec_reload
+2026-09-28T04:46:51Z material_102 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T05:21:27Z material_103 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T05:56:44Z iteration_103 supported matched_MnCo_sign_control resolved_count=102 next=material_104_spec_reload
+2026-09-28T05:57:12Z material_104 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T06:20:02Z iteration_104 not_supported CoRuMnSi50swap resolved_count=103 next=material_105_spec_reload
+2026-09-28T06:20:32Z material_105 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T06:58:15Z material_106 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T07:31:18Z iteration_106 supported lower_Ru_Pareto resolved_count=105 next=material_107_spec_reload
+2026-09-28T07:31:56Z material_107 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T08:04:34Z iteration_107 partial_support diminishing_Ru_return resolved_count=106 next=material_108_spec_reload
+2026-09-28T08:05:08Z material_108 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T08:26:47Z iteration_108 supported Ru_midpoint_crossover resolved_count=107 next=material_109_spec_reload_trend_refresh
+2026-09-28T08:27:24Z material_109 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T08:40:05Z iteration_109 supported A2_magnetism_polarization_separation resolved_count=108 next=material_110_spec_reload
+2026-09-28T08:40:32Z material_110 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T08:54:20Z iteration_110 partially_supported B2_order_current_restoration resolved_count=109 next=material_111_spec_reload
+2026-09-28T08:54:43Z material_111 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T09:23:51Z iteration_111 partially_supported L21_lowrho_highTc_tradeoff resolved_count=110 next=material_112_spec_reload
+2026-09-28T09:24:25Z material_112 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T09:44:10Z iteration_112 supported Co-rich_B2_composition_family_exit resolved_count=111 next=material_113_spec_reload
+2026-09-28T09:44:54Z material_113 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T10:00:43Z iteration_113 partially_supported Fe2CoSi_lowrho_highTc_Pareto resolved_count=112 next=material_114_spec_reload
+2026-09-28T10:01:14Z material_114 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T10:16:46Z iteration_114 supported Fe2CoSi_B01_phasepure_endpoint resolved_count=113 next=material_115_spec_reload
+2026-09-28T10:17:12Z material_115 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T10:38:50Z iteration_115 not_supported CoVac_CPA_magnetic_collapse resolved_count=114 next=material_116_spec_reload
+2026-09-28T10:40:00Z material_116 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T11:24:11Z iteration_116 not_supported high_Psigma_high_rho_low_Tc resolved_count=115 next=material_117_spec_reload
+2026-09-28T11:24:46Z material_117 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T11:45:50Z iteration_117 not_supported disorder_configuration_mismatch resolved_count=116 next=material_118_spec_reload
+2026-09-28T11:46:22Z material_118 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T12:04:04Z iteration_118 partially_supported ordered_CoFeVSb resolved_count=117 next=material_119_spec_reload
+2026-09-28T12:04:30Z material_119 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T12:22:34Z iteration_119 partially_supported high_Tc_transport_depolarization resolved_count=118 next=material_120_spec_reload
+2026-09-28T12:23:12Z material_120 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T12:43:15Z iteration_120 not_supported corrected_geometry resolved_count=119 next=material_121_spec_reload
+2026-09-28T12:44:49Z material_121 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T13:06:05Z iteration_121 not_supported exact50:50_FeRh_CPA resolved_count=120 next=material_122_spec_reload
+2026-09-28T13:06:30Z material_122 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T13:29:19Z iteration_122 partially_supported Co-rich_x0.3 resolved_count=121 next=material_123_spec_reload
+2026-09-28T13:30:23Z material_123 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T13:51:26Z iteration_123 refuted Co-rich_x0.4 resolved_count=122 next=material_124_spec_reload
+2026-09-28T13:51:49Z material_124 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T14:18:47Z iteration_124 partially_supported validated_exploitation resolved_count=123 next=material_125_spec_reload
+2026-09-28T14:19:14Z material_125 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T14:36:04Z iteration_125 partially_supported local_improvement resolved_count=124 next=material_126_spec_reload
+2026-09-28T14:37:25Z material_126 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T14:53:08Z iteration_126 partially_supported endpoint resolved_count=125 next=material_127_spec_reload
+2026-09-28T14:53:51Z material_127 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T15:30:49Z iteration_127 supported validated resolved_count=126 next=material_128_spec_reload
+2026-09-28T15:31:56Z material_128 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T16:05:42Z iteration_128 supported validated resolved_count=127 next=material_129_spec_reload
+2026-09-28T16:06:16Z material_129 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T16:40:32Z iteration_129 partial_supported validated resolved_count=128 next=material_130_spec_reload
+2026-09-28T16:40:56Z material_130 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T17:03:42Z iteration_130 supported validated resolved_count=129 next=material_131_spec_reload
+2026-09-28T17:04:09Z material_131 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T17:24:54Z iteration_131 partial_supported validated resolved_count=130 next=material_132_spec_reload
+2026-09-28T17:25:20Z material_132 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T17:25:44Z material_132 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T17:48:54Z iteration_132 supported validated resolved_count=131 next=material_133_spec_reload
+2026-09-28T17:49:28Z material_133 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T18:08:05Z iteration_133 not_supported validated resolved_count=132 next=material_134_spec_reload
+2026-09-28T18:08:43Z material_134 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T18:44:45Z iteration_134 supported validated resolved_count=133 next=material_135_spec_reload
+2026-09-28T18:45:18Z material_135 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T19:19:23Z iteration_135 partial_supported validated resolved_count=134 next=material_136_spec_reload
+2026-09-28T19:19:51Z material_136 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T19:55:15Z iteration_136 partial_supported validated resolved_count=135 next=material_137_spec_reload
+2026-09-28T19:55:41Z material_137 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T20:29:47Z iteration_137 not_supported validated resolved_count=136 next=material_138_spec_reload
+2026-09-28T20:30:22Z material_138 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T21:04:42Z iteration_138 partial_supported validated resolved_count=137 next=material_139_spec_reload
+2026-09-28T21:05:08Z material_139 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T21:31:11Z iteration_139 not_supported resolved_count=138 next=material_140_spec_reload
+2026-09-28T21:31:42Z material_140 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-28T21:32:20Z material_140 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T01:48:40Z iteration_140 supported validated resolved_count=139 next=material_141_spec_reload
+2026-09-29T01:48:52Z material_141 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T02:23:12Z iteration_141 partial_supported validated resolved_count=140 next=material_142_spec_reload
+2026-09-29T02:23:28Z material_142 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T03:01:35Z iteration_142 partial_supported validated resolved_count=141 next=material_143_spec_reload
+2026-09-29T03:01:48Z material_143 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T03:34:42Z iteration_143 supported validated resolved_count=142 next=material_144_spec_reload
+2026-09-29T03:34:50Z material_144 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T04:07:41Z iteration_144 partial_supported validated resolved_count=143 next=material_145_spec_reload
+2026-09-29T04:07:58Z material_145 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T04:16:22Z iteration_145 not_supported resolved_count=144 next=material_146_spec_reload
+2026-09-29T04:16:38Z material_146 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T04:49:55Z iteration_146 partial_supported validated resolved_count=145 next=material_147_spec_reload
+2026-09-29T04:50:09Z material_147 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T05:20:36Z iteration_147 partial_supported validated resolved_count=146 next=material_148_spec_reload
+2026-09-29T05:20:53Z material_148 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T05:56:31Z iteration_148 not_supported validated resolved_count=147 next=material_149_spec_reload
+2026-09-29T05:56:39Z material_149 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T06:29:27Z iteration_149 supported validated resolved_count=148 next=material_150_spec_reload
+2026-09-29T06:29:40Z material_150 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T07:02:32Z iteration_150 not_supported validated resolved_count=149 next=material_151_spec_reload
+2026-09-29T07:02:50Z material_151 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T07:25:46Z iteration_151 not_supported resolved_count=150 next=material_152_spec_reload
+2026-09-29T07:25:55Z material_152 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T07:55:37Z iteration_152 supported validated resolved_count=151 next=material_153_spec_reload
+2026-09-29T07:55:50Z material_153 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T08:19:44Z iteration_153 not_supported resolved_count=152 next=material_154_spec_reload
+2026-09-29T08:19:53Z material_154 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T08:38:57Z iteration_154 not_supported resolved_count=153 next=material_155_spec_reload
+2026-09-29T08:39:09Z material_155 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T09:00:09Z iteration_155 supported resolved_count=154 next=material_156_spec_reload
+2026-09-29T09:00:27Z material_156 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T09:21:32Z iteration_156 not_supported resolved_count=155 next=material_157_spec_reload
+2026-09-29T09:21:41Z material_157 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T09:39:16Z iteration_157 supported resolved_count=156 next=material_158_spec_reload
+2026-09-29T09:39:30Z material_158 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T09:55:43Z iteration_158 not_supported resolved_count=157 next=material_159_spec_reload
+2026-09-29T09:55:44Z material_159 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T10:12:04Z iteration_159 supported resolved_count=158 next=material_160_spec_reload
+2026-09-29T10:12:14Z material_160 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T10:28:52Z iteration_160 not_supported resolved_count=159 next=material_161_spec_reload
+2026-09-29T10:29:00Z material_161 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T10:44:26Z iteration_161 not_supported resolved_count=160 next=material_162_spec_reload
+2026-09-29T10:44:39Z material_162 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T11:02:43Z iteration_162 not_supported resolved_count=161 next=material_163_spec_reload
+2026-09-29T11:02:53Z material_163 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T14:25:11Z iteration_163 not_supported resolved_count=162 next=material_164_spec_reload
+2026-09-29T14:25:19Z material_164 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T14:43:55Z iteration_164 not_supported resolved_count=163 next=material_165_spec_reload
+2026-09-29T14:44:10Z material_165 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T15:05:52Z iteration_165 not_supported resolved_count=164 next=material_166_spec_reload
+2026-09-29T15:06:05Z material_166 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T15:40:40Z iteration_166 not_supported resolved_count=165 next=material_167_spec_reload
+2026-09-29T15:40:56Z material_167 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T16:17:20Z iteration_167 not_supported resolved_count=166 next=material_168_spec_reload
+2026-09-29T16:17:34Z material_168 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T16:34:39Z iteration_168 not_supported resolved_count=167 next=material_169_spec_reload
+2026-09-29T16:34:56Z material_169 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T17:06:56Z iteration_169 supported resolved_count=168 next=material_170_spec_reload
+2026-09-29T17:07:10Z material_170 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T17:29:12Z iteration_170 not_supported resolved_count=167 next=material_169_spec_reload
+2026-09-29T17:29:12Z iteration_170 supported resolved_count=169 next=material_171_spec_reload
+2026-09-29T17:29:23Z material_171 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T18:00:31Z iteration_171 supported resolved_count=168 next=material_170_spec_reload
+2026-09-29T18:00:31Z iteration_171 supported resolved_count=170 next=material_172_spec_reload
+2026-09-29T18:00:43Z material_172 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T18:29:39Z iteration_172 supported resolved_count=168 next=material_170_spec_reload
+2026-09-29T18:29:39Z iteration_172 not_supported resolved_count=171 next=material_173_spec_reload
+2026-09-29T18:29:52Z material_173 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T18:47:14Z iteration_173 not_supported resolved_count=167 next=material_169_spec_reload
+2026-09-29T18:47:14Z iteration_173 supported resolved_count=172 next=material_174_spec_reload
+2026-09-29T18:48:25Z repaired summary numeric result fields for M170-M173 from valid per-material result.csv files
+2026-09-29T18:48:36Z material_174 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T19:20:06Z iteration_174 supported resolved_count=168 next=material_170_spec_reload
+2026-09-29T19:20:06Z iteration_174 supported resolved_count=173 next=material_175_spec_reload
+2026-09-29T19:20:20Z material_175 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-29T19:50:19Z iteration_175 supported resolved_count=168 next=material_170_spec_reload
+2026-09-29T19:50:19Z iteration_175 partial resolved_count=174 next=material_176_spec_reload
+2026-09-29T19:50:35Z material_176 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T00:28:41Z iteration_176 not_supported resolved_count=167 next=material_169_spec_reload
+2026-09-30T00:28:41Z iteration_176 partial resolved_count=175 next=material_177_spec_reload
+2026-09-30T00:28:59Z material_177 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T00:43:51Z iteration_177 not_supported CoVac_CPA_magnetic_collapse resolved_count=114 next=material_116_spec_reload
+2026-09-30T00:43:51Z iteration_177 partial_small_moment resolved_count=176 next=material_178_spec_reload
+2026-09-30T00:44:04Z material_178 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T01:01:20Z iteration_178 not_supported CoVac_CPA_magnetic_collapse resolved_count=114 next=material_116_spec_reload
+2026-09-30T01:01:20Z iteration_178 partial_small_moment resolved_count=176 next=material_178_spec_reload
+2026-09-30T01:01:25Z iteration_178 partial resolved_count=177 next=material_179_spec_reload
+2026-09-30T01:01:39Z material_179 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T04:09:32Z iteration_179 supported resolved_count=178 next=material_180_spec_reload
+2026-09-30T04:09:45Z material_180 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T04:27:39Z iteration_180 partial resolved_count=179 next=material_181_spec_reload
+2026-09-30T04:27:56Z material_181 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T04:44:51Z iteration_181 partial resolved_count=179 next=material_181_spec_reload
+2026-09-30T04:45:29Z material_182 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T05:02:21Z iteration_182 partial resolved_count=179 next=material_181_spec_reload
+2026-09-30T05:02:41Z material_183 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T05:20:13Z iteration_183 partial resolved_count=179 next=material_181_spec_reload
+2026-09-30T05:20:33Z material_184 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T07:40:16Z iteration_184 partial resolved_count=179 next=material_181_spec_reload
+2026-09-30T07:42:35Z material_185 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T08:06:29Z iteration_185 partial resolved_count=179 next=material_181_spec_reload
+2026-09-30T08:07:10Z material_186 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T08:29:25Z iteration_186 partial resolved_count=179 next=material_181_spec_reload
+2026-09-30T08:29:55Z material_187 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T08:50:43Z iteration_187 partial resolved_count=179 next=material_181_spec_reload
+2026-09-30T08:51:11Z material_188 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T09:11:53Z iteration_188 partial resolved_count=179 next=material_181_spec_reload
+2026-09-30T09:12:19Z material_189 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T09:35:15Z iteration_189 partial resolved_count=179 next=material_181_spec_reload
+2026-09-30T09:36:35Z material_190 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T10:14:15Z iteration_190 partial resolved_count=179 next=material_191_spec_reload
+2026-09-30T10:15:34Z material_191 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T10:39:40Z iteration_191 partial resolved_count=179 next=material_192_spec_reload
+2026-09-30T10:41:57Z material_192 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T11:04:10Z iteration_192 partial resolved_count=179 next=material_193_spec_reload
+2026-09-30T11:04:54Z material_193 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T11:28:07Z iteration_193 partial resolved_count=179 next=material_194_spec_reload
+2026-09-30T11:29:53Z material_194 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T12:01:18Z iteration_194 not_supported resolved_count=155 next=material_195_spec_reload
+2026-09-30T12:01:35Z material_195 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T12:27:03Z iteration_195 supported resolved_count=156 next=material_196_spec_reload
+2026-09-30T12:27:20Z material_196 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T12:52:03Z iteration_196 supported resolved_count=156 next=material_197_spec_reload
+2026-09-30T12:53:21Z material_197 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T13:14:46Z iteration_197 not_supported resolved_count=157 next=material_198_spec_reload
+2026-09-30T13:15:01Z material_198 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T13:38:11Z iteration_198 not_supported resolved_count=157 next=material_199_spec_reload
+2026-09-30T13:38:29Z material_199 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T14:00:55Z iteration_199 not_supported resolved_count=157 next=material_200_spec_reload
+2026-09-30T14:01:43Z material_200 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T14:39:25Z iteration_200 partial_supported validated resolved_count=199 next=material_201_spec_reload
+2026-09-30T14:39:35Z material_201 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T15:02:33Z material_201 excluded_nonconverged count_unchanged=199 next=material_202_spec_reload
+2026-09-30T15:02:35Z material_202 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T15:24:12Z material_203 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T15:25:01Z iteration_202 partial_supported resolved_count=200 next=material_203_spec_reload
+2026-09-30T15:25:05Z material_203 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T15:44:28Z iteration_203 partial_supported resolved_count=201 next=material_204_spec_reload
+2026-09-30T15:44:56Z material_204 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T16:16:51Z iteration_204 partial_supported validated resolved_count=202 next=material_205_spec_reload
+2026-09-30T16:17:17Z material_205 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T16:35:09Z iteration_205 partial_supported resolved_count=203 next=material_206_spec_reload
+2026-09-30T16:35:30Z material_206 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T16:55:39Z iteration_206 partial_supported resolved_count=204 next=material_207_spec_reload
+2026-09-30T16:56:40Z material_207 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T17:36:05Z iteration_207 partial_supported resolved_count=205 next=material_208_spec_reload
+2026-09-30T17:36:30Z material_208 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T17:58:54Z iteration_208 not_supported CoVac_CPA_magnetic_collapse resolved_count=206 next=material_209_spec_reload
+2026-09-30T17:59:11Z material_209 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T18:19:17Z iteration_209 partial_supported resolved_count=207 next=material_210_spec_reload
+2026-09-30T18:19:37Z material_210 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T18:38:27Z iteration_210 partial_supported resolved_count=208 next=material_211_spec_reload
+2026-09-30T18:38:47Z material_211 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T18:55:43Z iteration_211 partial_supported resolved_count=209 next=material_212_spec_reload
+2026-09-30T18:55:59Z material_212 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T19:10:13Z iteration_212 not_supported CoVac_CPA_magnetic_collapse resolved_count=210 next=material_213_spec_reload
+2026-09-30T19:10:23Z material_213 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T19:33:00Z material_213 excluded policy Pt>10at% resolved_count=210 next=material_214_spec_reload
+2026-09-30T19:33:00Z material_214 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T19:45:47Z iteration_214 partial_supported resolved_count=211 next=material_215_spec_reload
+2026-09-30T19:46:05Z material_215 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T20:03:38Z iteration_215 partial_supported resolved_count=212 next=material_216_spec_reload
+2026-09-30T20:04:38Z material_216 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T20:21:08Z iteration_216 partial_supported resolved_count=213 next=material_217_spec_reload
+2026-09-30T20:21:21Z material_217 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T20:38:06Z iteration_217 partial_magnetostructural resolved_count=214 next=material_218_spec_reload
+2026-09-30T20:38:16Z material_218 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T20:53:13Z iteration_218 partial_chalcogenide resolved_count=214 next=material_219_spec_reload
+2026-09-30T20:53:23Z material_219 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-09-30T21:08:45Z iteration_219 supported_pnictide resolved_count=214 next=material_220_spec_reload
+2026-09-30T21:08:54Z material_220 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T00:30:41Z iteration_220 partial_interstitial_CPA resolved_count=214 next=material_221_spec_reload
+2026-10-01T00:30:57Z material_221 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T01:46:04Z material_222 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T02:46:35Z material_223 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T03:45:56Z iteration_223 supported validated resolved_count=220 next=material_224_spec_reload
+2026-10-01T03:46:00Z material_224 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T04:46:40Z material_224 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T05:31:09Z material_225 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T06:15:55Z material_226 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T07:16:00Z material_227 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T08:01:10Z material_228 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T08:51:52Z iteration_228 supported resolved_count=225 next=material_229_spec_reload
+2026-10-01T08:51:52Z material_229 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T10:46:13Z material_230 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T11:17:11Z material_231 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T12:04:49Z material_232 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T12:20:56Z material_233 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T12:47:41Z material_234 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T12:55:04Z material_235 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T13:19:12Z material_236 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T13:36:27Z material_237 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T13:57:09Z material_238 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T14:50:32Z material_239 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T15:00:56Z material_240 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T15:36:03Z material_241 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T16:12:55Z material_242 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T16:52:13Z material_243 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T17:22:57Z material_244 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T17:46:09Z material_245 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T18:49:51Z material_246 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T19:32:09Z material_247 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T19:48:40Z material_248 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T19:54:02Z material_249 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T20:20:33Z material_250 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T20:31:13Z material_251 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T21:11:34Z material_252 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T21:33:38Z material_253 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-01T22:02:54Z material_254 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-02T06:17:51Z material_255 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-02T06:46:57Z material_256 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-02T07:32:13Z material_257 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-02T09:17:09Z material_258 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-02T11:02:42Z material_259 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-02T13:48:20Z material_260 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-02T16:17:44Z material_261 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-02T16:42:07Z material_262 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-02T18:35:49Z material_263 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-02T19:03:26Z material_264 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-02T19:34:33Z material_265 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-02T19:42:59Z material_266 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-02T20:15:57Z material_267 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-02T20:24:21Z material_268 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-02T22:08:48Z material_269 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-02T22:17:47Z material_270 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-02T22:29:13Z material_271 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-02T22:44:09Z material_272 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-02T23:01:22Z material_273 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-02T23:23:55Z material_274 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-02T23:37:02Z material_275 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T00:39:46Z material_276 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T01:00:12Z iteration_276 partial_forced_collinear_audit resolved_count=273 next=material_277_spec_reload
+2026-10-03T01:00:21Z material_277 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T01:09:26Z iteration_277 partial_forced_FM_CrN resolved_count=274 next=material_278_spec_reload
+2026-10-03T01:09:34Z material_278 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T01:24:32Z material_279 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T01:37:25Z material_280 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T01:52:04Z material_281 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T02:16:08Z material_282 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T02:28:05Z material_283 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T02:51:46Z material_284 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T03:08:41Z material_285 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T03:23:39Z material_286 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T03:38:29Z material_287 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T03:54:16Z material_288 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T04:09:52Z material_289 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T04:24:02Z material_290 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T04:38:53Z material_291 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T04:57:37Z material_292 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T04:58:39Z material_292 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T05:08:36Z material_293 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T05:23:39Z material_294 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T05:40:32Z material_295 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T05:54:35Z material_296 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T06:09:11Z material_297 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T06:24:10Z material_298 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T06:38:37Z material_299 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T06:53:13Z material_300 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T07:08:28Z material_301 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T07:29:00Z material_302 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T07:50:12Z material_303 spec_reload=complete lines=947 sha256= CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10  phase=research
+2026-10-03T08:58:32Z FINAL_AUDIT_COMPLETE 300/300; checks=13 PASS; report=final_summary.txt
+2026-10-03T09:01:06Z FINAL_AUDIT_COMPLETE 300/300; checks=13 PASS; report=final_summary.txt

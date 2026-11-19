@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q194_01","2026-09-30T11:36:52Z","exact","primary_publishers","Fe2RhGe PRB 104 094402","all","exact experimental comparative study","S0299","single principal experiment"
+"Q194_02","2026-09-30T11:36:52Z","structure","primary_publishers","Fe2RhGe tetrahedral Fe Rh disorder","all","inverse XA with Fe/Rh disorder","S0299","CPA averages correlations"
+"Q194_03","2026-09-30T11:36:52Z","magnetism","primary_publishers","Fe2RhGe saturation moment Curie","all","M5.19 and high ordering temperature","S0299","mean-field Tc differs"
+"Q194_04","2026-09-30T11:36:52Z","transport","primary_publishers","Fe2RhGe metallic resistivity","all","metallic","S0299","zero-T Kubo differs"
+"Q194_05","2026-09-30T11:36:52Z","electronic","primary_publishers","Fe2RhGe not half metal exchange splitting","all","explicitly non-half-metallic","S0299","GGA+U/SOC sensitivity"
+"Q194_06","2026-09-30T11:36:52Z","stability","primary_publishers","Fe2RhGe a5.88 stability","all","independent a and stability","S0341","theory-led follow-up"

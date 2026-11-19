@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "C7DEF6717CCD1BA9C16AFEF8ADACB471C0DA19D1937BA3F362FFEAE87DF0FD0F",
+    "output_sha256":  "E126D15DD8399AACE140D957F90702BD8CE2741DFFD0AA0FA386C46C6604E747",
+    "potential_file":  "dat/NiMnSb75Si25_C1b.info",
+    "potential_sha256_after":  "F37EAD417E99F3A8E34593B4DF827A055F744A4D80890488C339DEE0B5FDADB8",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-29T04:50:22Z",
+    "end_utc":  "2026-09-29T04:55:38Z",
+    "elapsed_sec":  316.5,
+    "exit_code":  0
+}

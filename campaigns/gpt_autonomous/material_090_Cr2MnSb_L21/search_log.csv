@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q090_01","2026-09-27T21:59:55Z","exact","web_search","Cr2MnSb L21","all","S0201-S0202 exact theory","S0201;S0202","prior art"
+"Q090_02","2026-09-27T21:59:55Z","structure","web_search","Cr2MnSb lattice 6.1381","all","S0202 exact lattice","S0202","calculated lattice"
+"Q090_03","2026-09-27T21:59:55Z","magnetism","web_search","Cr2MnSb compensated Curie","all","S0201 above-room-temperature prediction","S0201","mean-field theory"
+"Q090_04","2026-09-27T21:59:55Z","synthesis","web_search","Cr2MnSb thin film synthesis","all","secondary B2/partial-L21 evidence only","S0202","no primary exact film source verified"
+"Q090_05","2026-09-27T21:59:55Z","mechanism","web_search","Cr2MnSb antisite disorder","all","ordering risk","S0201;S0202","no quantitative disorder fraction"
+"Q090_06","2026-09-27T21:59:55Z","finalist","web_search","Cr3Al DO3","all","S0212 ordered endpoint comparison","S0212","different prototype"
+"Q090_07","2026-09-27T21:59:55Z","device","web_search","compensated Heusler spin injector","all","bulk screen only","S0201","no interface data"

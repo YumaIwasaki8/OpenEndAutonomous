@@ -1,0 +1,7 @@
+MATERIAL 276 - C1b Ni1.05MnSb0.9Si0.1 (228 front with 5% Ni on the vacant 4d site)
+Spec reload 2026-10-09T10:25:26Z; trend_review_100.
+1. Why: defect-robustness benchmark of the widest-gap front (228) with its common composition defect. Rejected: NiMn1.05Sb0.9Si0.1 (transfers 048), Mn/Sb swap in 228 and Co/Fe swap in 118 (internal runs).
+2. Single run at the anchored lattice 11.08 (C1b rule). P_sigma 0.998, sigma_dn 0.00203, rho 21.8, Tc_tc 981 K, M 1.282.
+3. Partially supported ((b) fails by 1.8); discriminator inconclusive at its margin (0.00203 vs 0.002). Gap survives as a 0.14 eV window above E_F; E_F on the valence edge; interstitial Ni minority DOS 2.60 states/Ry/atom at E_F.
+4. T143: C1b tolerates 5% Ni interstitials in P_sigma but rho doubles; Ni interstitials milder than Mn (048). Robustness ranking in P_sigma: C1b > B2 filters > expanded Co2MnZ.
+

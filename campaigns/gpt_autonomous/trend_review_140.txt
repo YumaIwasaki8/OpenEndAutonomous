@@ -1,0 +1,5 @@
+2026-10-01T12:07:56Z
+trend_review_140
+M231 ideal half-metal targets supported but experimental phase absent;leave branch.
+Decision:exact Fe2TiSi semiconductor/defect-control benchmark.
+Sources:S0400

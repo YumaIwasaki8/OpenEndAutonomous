@@ -1,0 +1,5 @@
+list(material_id = "material_037", iteration_id = "iteration_037", 
+    frozen_at_utc = "2026-09-27T01:06:48Z", formula = "FeCo", 
+    prototype = "A2", a_bohr = 5.38194000293419, hypothesis = "Equiatomic A2 chemical disorder preserves the high local moment and exchange of FeCo but introduces CPA residual scattering and changes velocity-weighted current polarization relative to ordered B2.", 
+    criteria = "Supported if M2=4.2-4.8,Tc_tc>1200,P_sigma>.5 and rho<50; partially supported if M2/Tc pass with rho<150; refuted if Tc<700 or rho>300. Validate if P_sigma>=.95 or a new Pareto point. Stop FeCo branch afterward.", 
+    moment_comparison = "M2=2*M_cell")

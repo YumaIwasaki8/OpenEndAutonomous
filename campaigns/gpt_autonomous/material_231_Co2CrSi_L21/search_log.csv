@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q231_01","2026-10-01T11:32:33Z","exact","primary_full_text","Co2CrSi exact","all","high-quality single crystal","S0399","SOC transverse claims outside SRA"
+"Q231_02","2026-10-01T11:32:33Z","structure","primary_full_text","Co2CrSi L21","all","L21 verified","S0399","SOC transverse claims outside SRA"
+"Q231_03","2026-10-01T11:32:33Z","lattice","primary_full_text","Co2CrSi lattice","all","a5.6300A","S0399","SOC transverse claims outside SRA"
+"Q231_04","2026-10-01T11:32:33Z","moment","primary_full_text","Co2CrSi moment","all","6.27muB/f.u.","S0399","SOC transverse claims outside SRA"
+"Q231_05","2026-10-01T11:32:33Z","transition","primary_full_text","Co2CrSi Tc","all",">800K","S0399","SOC transverse claims outside SRA"
+"Q231_06","2026-10-01T11:32:33Z","transport","primary_full_text","Co2CrSi magnetoresistivity","all","RRR5 plus topological transverse response","S0399","SOC transverse claims outside SRA"
+"Q231_07","2026-10-01T11:32:33Z","disorder","primary_full_text","Co2CrSi disorder stability","all","perfect-order instability","S0400","different model"

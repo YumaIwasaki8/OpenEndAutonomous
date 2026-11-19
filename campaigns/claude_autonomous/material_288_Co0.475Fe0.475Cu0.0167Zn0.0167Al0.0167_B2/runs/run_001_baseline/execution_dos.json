@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "1BB0E58AB1F563A8A48246DF93C069F2B9919332196A47964B3A099DF8FB4707",
+    "output_sha256":  "2107370096B81EF4A72264C7E52760F390F7E1873829E3984DF25112C0F6E86C",
+    "potential_file":  "dat/CoFeCuZnAl_Copoor.info",
+    "potential_sha256_after":  "D938D30ACF20B7065C16FF1FF0DE54A33E4EB588C1581BC05D2945C84F0D36C9",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-09T21:37:49Z",
+    "end_utc":  "2026-10-09T21:38:22Z",
+    "elapsed_sec":  32.8,
+    "exit_code":  0
+}

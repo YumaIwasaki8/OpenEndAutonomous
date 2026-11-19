@@ -1,0 +1,4 @@
+list(material_id = "material_045", iteration_id = "iteration_045", 
+    frozen_at_utc = "2026-09-27T02:56:24Z", formula = "Fe3Si0.7Al0.3", 
+    prototype = "D03", a_bohr = 10.7563211013699, hypothesis = "Replacing 30% of the D03 Fe3Si main-group sublattice by Al introduces useful chemical-disorder scattering without antiferromagnetic local moments,so rho should rise while high Tc and positive P_sigma are retained.", 
+    criteria = "Supported if M=5-6,Tc_tc>850,P_sigma>.4 and rho=15-80; partially supported if M>4,Tc>650,P_sigma>0 and rho<150; refuted if M<2,Tc<400,P_sigma<=0 or rho>300. Validate if P_sigma>=.95,new Pareto point,or mechanistic surprise.")

@@ -1,0 +1,5 @@
+list(material_id = "material_101", run_id = "run_003", frozen_at_utc = "2026-09-28T04:32:43Z", 
+    uncertainty = "bz35 P_sigma=.999232 and rho6.497 extreme", 
+    comparator = "run_002", acceptance = "same sign;P_sigma>=.95;rho change<=50 percent", 
+    stopping_condition = "one bz45 cnd", scf_md5 = "38011c0ff839edee91c37c1550fa9d26", 
+    potential_md5 = "a2f770873ed2f452217a4ca6de7d189b")

@@ -1,0 +1,5 @@
+2026-10-01T20:23:18Z
+trend_review_158
+M249 supported ordered parent with moderate P and called for B2 comparison.
+Decision:one bounded Co2MnAl B2 CPA mechanism test.
+Sources:S0443;S0444;S0445

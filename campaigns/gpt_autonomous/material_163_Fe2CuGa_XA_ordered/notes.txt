@@ -1,0 +1,5 @@
+Material163 final
+Fe2CuGa reproduces the moderate moment(M4.4307) and is an excellent low-rho current-polarized metal(P_sigma0.7108,rho3.79),but Tc437.9K explicitly refutes the exchange objective. P_DOS-0.4586 confirms a non-half-metallic velocity-weighted transport state.
+Versus M162,M 5.8148->4.4307 and rho 5.09->3.79 improve toward the frozen objectives,while P_sigma 0.8371->0.7108 remains strong;Tc 1156.9->437.9K collapses and closes the Cu branch.
+S0300 reports inverse-cubic mixed-domain Fe2CuGa with M~4.2 and Tc~798K. M4.4307 agrees reasonably,but Tc437.9K is360K lower;the estimated lattice and omitted domain disorder prevent assigning the discrepancy to chemistry alone.
+Close Fe2CuGa as transport-positive but exchange-refuted. Do not invent domain fractions;after full reload select a distinct exact composition with experimentally anchored lattice and stronger exchange.

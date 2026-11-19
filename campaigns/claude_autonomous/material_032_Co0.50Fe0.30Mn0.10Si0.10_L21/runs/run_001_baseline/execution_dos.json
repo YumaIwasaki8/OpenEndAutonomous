@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "36941A3C3F04FCEF9311F1AE9690E28A81D9BA71DD677AE2C98158EE52EC28F9",
+    "output_sha256":  "34DED21729BDE52629C10EBF2692E6BAC282724C5E53BEE880124C088A8FB6A2",
+    "potential_file":  "dat/Co50Fe30Mn10Si10_L21.info",
+    "potential_sha256_after":  "70FD5126DB8A467E9723C7CAA5E2FBCDAFFB12EF7B11756C0A89FE3009BEC895",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-28T22:01:42Z",
+    "end_utc":  "2026-09-28T22:03:11Z",
+    "elapsed_sec":  89.5,
+    "exit_code":  0
+}

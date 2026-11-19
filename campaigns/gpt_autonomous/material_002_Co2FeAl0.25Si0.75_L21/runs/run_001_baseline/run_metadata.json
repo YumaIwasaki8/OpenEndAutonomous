@@ -1,0 +1,5 @@
+list(material_id = "material_002", run_id = "run_001", frozen_at_utc = "2026-09-26T04:00:54Z", 
+    hypothesis = "Adding 0.25 Si per formula unit will raise electron count and shift EF toward a minority-spin pseudogap, increasing P_DOS while preserving the high P_sigma and exchange scale; experimental disorder may limit the improvement (S0009,S0010).", 
+    comparator = "iteration_001", settings = list(a_bohr = 10.69, 
+        bravais = "fcc", occupancy = list(X = c(Co = 1), Y = c(Fe = 1), 
+            Z = c(Al = 0.25, Si = 0.75))), stopping_condition = "Converged valid SCF; eligible properties; <=5 retries; bounded validation only if triggered.")

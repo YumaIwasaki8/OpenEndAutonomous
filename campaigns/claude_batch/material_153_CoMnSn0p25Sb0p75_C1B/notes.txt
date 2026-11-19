@@ -1,0 +1,34 @@
+MATERIAL material_153 - CoMnSn0.25Sb0.75 (C1B) - queue 153 - key Co0.33333333Mn0.33333333Sb0.25000000Sn0.08333333|C1B
+Updated 2026-10-08T17:08:49Z (final cross-material pass)
+
+14.1 Why proposed (frozen Phase A rationale, unchanged)
+Half-Heusler CoMn(Sb0.75Sn0.25) (C1b with an empty 4d site), Zt=20.75. S009 states TM substitution preserves the C1b gap whereas sp-site substitution shifts bands nearly rigidly and destroys half-metallicity; this member (sp-site substitution) tests that statement under CPA.
+Hypothesis: Moment follows Zt-18=2.75 muB; P_DOS>=0.9 is lost (rigid shift) for sizeable sp substitution (S009).
+Test criteria: supported if converged SCF gives |M_cell-(Zt-18)|<=0.15 muB and P_DOS>=0.90; partially_supported if one condition holds; not_supported if neither; inconclusive if SCF/DOS missing
+Planned comparators: material_152;material_154;material_007; literature: S009 (C1b gap origin and substitution rules)
+Evidence status at freeze: limited (S009: Origin and properties of the gap in the half-ferromagnetic Heusler alloys (I. Galanakis, P. H. Dederichs, N. Papanikolaou, 2002) doi:10.1103/PhysRevB.66.134428 [abstract_only])
+
+14.2 What the results mean
+Calculation: converged; attempts: baseline: status=converged valid=valid err=-6.026
+Stages: go=converged(valid); dos=calculated(fixed_potential:explicit_SCF_dependency); j=calculated(fixed_potential:explicit_SCF_dependency); tc=calculated(fixed_potential:explicit_SCF_dependency); cnd=calculated(fixed_potential:explicit_SCF_dependency)
+Converged SCF (runs/run_001_baseline, 0 retries). M_cell=3.175 muB (1.058 muB/real atom; Zt=20.75, VEC=6.917). DOS(EF) up/down=26.36/16.91 states/Ry/cell -> P_DOS=0.218; Kubo-Greenwood P_sigma=0.905, rho=19.39 muOhm cm; mean-field Tc(tc)=140 K (Tc(j,1.5a)=95 K); J1 status multiple_inequivalent_nearest_bonds:see_nearest_exchange_pairs. Site moments: X:Co x=1.000 m=-0.283; Y:Mn x=1.000 m=+3.687; Z:Sb x=0.750 m=-0.126; Z:Sn x=0.250 m=-0.148. Hypothesis test: M_cell=3.175 muB vs SP target 2.75 muB (|dev|=0.425, tol 0.15); P_DOS=0.218 (threshold 0.9). Small induced antiparallel sp moments (Sb-0.13, Sn-0.15) are ordinary hybridization-induced polarization. Mean-field Tc is an upper-bound-type estimate (S002, S006, S011). Parser validation: valid; issues: none.
+Hypothesis outcome: not_supported
+
+14.3 Comparison with frozen candidates and literature
+Cross-material (complete): planned comparator material_152 (CoFe0.25Mn0.75Sb C1B): M_cell=3.291 muB, mu_atom=1.097, P_DOS=0.641, P_sigma=0.997, rho=15.98 muOhm cm, Tc(tc)=753 K | planned comparator material_154 (NiFe0.1Mn0.9Sb C1B): M_cell=4.076 muB, mu_atom=1.359, P_DOS=0.759, P_sigma=1.000, rho=7.23 muOhm cm, Tc(tc)=790 K | planned comparator material_007 (NiMnSb C1B): M_cell=3.999 muB, mu_atom=1.333, P_DOS=0.885, P_sigma=1.000, rho=6.20 muOhm cm, Tc(tc)=985 K
+Literature: No verified quantitative comparator was identified in the inspected sources. Nearest qualitative reference: S009: C1b Mt=Zt-18 and substitution rules (qualitative)
+(Spin-polarization convention: (up-down)/(up+down) with AkaiKKR spin 1 = up; P_DOS and P_sigma are not PCAR or TMR values.)
+
+14.4 Possible use
+Weak electrode candidate only as design intent: P_DOS=0.218, P_sigma=0.905, Tc(tc)=140 K [application_confidence=hypothesis_only]
+Rationale: Screening targets (P_DOS>=0.9 and Tc(tc)>=800 K) not both met; any electrode role is a hypothesis
+Missing evidence: tunneling spin polarization/TMR at interfaces, Gilbert damping, magnetocrystalline anisotropy (no SOC), finite-temperature polarization, thin-film ordering
+
+14.5 Synthesis plausibility
+Half-Heusler C1b phases with empty sites; vacancy-site occupancy and Sb volatility are synthesis risks; stability not computed. Raw total energies of different compositions were not used for stability claims.
+Recommended next validation: Total-energy/lattice relaxation and a k-mesh/broadening check of P_DOS/P_sigma; DLM or finite-temperature treatment for Tc; for electrodes, interface/tunneling calculations
+
+14.6 Future work (recommendation only; not executed in this campaign)
+Future (not authorized here): lattice relaxation and antisite-disorder internal study; interface TMR modelling
+
+Limitations: Estimated (unrelaxed) lattice; collinear scalar-relativistic PBE single-site CPA; no SRO/SOC; fixed-potential property stages; mesh/broadening sensitivity not tested (no internal sensitivity runs planned). 

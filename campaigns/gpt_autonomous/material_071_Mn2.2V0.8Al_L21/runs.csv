@@ -1,0 +1,4 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_opposite_seed","complete_diagnostic_excluded",0,"2026-09-27T12:41:02Z","2026-09-27T13:12:06Z","material_071_Mn2.2V0.8Al_L21/runs/run_001_seed","Diagnostic only: Mn-X +0.02,V-site type -0.02"
+"run_002","production_zero_field","complete_valid",0,"2026-09-27T12:45:34Z","2026-09-27T13:12:06Z","material_071_Mn2.2V0.8Al_L21/runs/run_002_zero_field","Eligible production run: all fields zero after potential transfer"
+"run_003","transport_validation_bz45","complete_valid",0,"2026-09-27T12:57:44Z","2026-09-27T13:12:06Z","material_071_Mn2.2V0.8Al_L21/runs/run_003_bz45_cnd","Registered bounded validation of extreme run_002 P_sigma;zero field;explicit transferred potential"

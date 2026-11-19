@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "6B0B01CC15AA7D4DB3735685B5FA740AB5C363EB980218D100E7C9AAF96A220C",
+    "output_sha256":  "30E75B1150525B81098DF093531E70C9FD529CFF97B9DC67CF37F48F5B7543C9",
+    "potential_file":  "dat/NiFeMo_L12.info",
+    "potential_sha256_after":  "6320F8AFDBD5999A0FAFBA2363A705B702A89CE255550E69A463992743A3972A",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-30T13:56:03Z",
+    "end_utc":  "2026-09-30T13:57:35Z",
+    "elapsed_sec":  91.6,
+    "exit_code":  0
+}

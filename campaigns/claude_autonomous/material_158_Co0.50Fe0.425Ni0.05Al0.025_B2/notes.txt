@@ -1,0 +1,6 @@
+MATERIAL 158 - B2 Co0.50Fe0.425Ni0.05Al0.025 (A Co / B Fe0.85Ni0.10Al0.05)
+Spec reload 2026-10-05T01:39:10Z; trend_review_051.
+1. Why: test additivity of Al localisation (028) and Ni majority short circuit (145). Rejected: Co0.50Fe0.40Ni0.05Al0.05 B2 (rho), Co0.50Fe0.475Al0.025 B2 (no combination), Co0.50Fe0.425Ni0.05Ge0.025 B2 (E_F shift), Heusler continuation (T42 closed).
+2. Fit 5.381; P_DOS -0.61 (E_F in minority band); P_sigma 0.964; rho 6.49 (cnd 44) / 6.67 (cnd 60); M 2.044; Tc_tc 1684 K.
+3. Not supported: Al scatters the majority network; dominated by 145.
+

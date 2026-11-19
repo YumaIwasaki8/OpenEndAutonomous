@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q193_01","2026-09-30T11:10:05Z","exact","web_primary_publishers","V2FeSi inverse Heusler","all","three exact theory sources","S0320;S0339;S0340","theory only"
+"Q193_02","2026-09-30T11:10:05Z","lattice","web_primary_publishers","V2FeSi lattice5.80","all","S0339 a5.80A","S0339","calculated"
+"Q193_03","2026-09-30T11:10:05Z","moment","web_primary_publishers","V2FeSi moment1.99","all","S0339 M-1.99","S0339","theory only"
+"Q193_04","2026-09-30T11:10:05Z","independent","web_primary_publishers","V2FeSi XA half metal SCAN","all","S0340 XA half-metal","S0340","method-sensitive"
+"Q193_05","2026-09-30T11:10:05Z","conflict","web_primary_publishers","V2FeSi V2FeGe gaps","all","S0320 only Ge near-half-metal","S0320","classification conflict"
+"Q193_06","2026-09-30T11:10:05Z","experiment","web_primary_publishers","V2FeSi synthesis Curie","all","no exact experiment verified","S0339;S0340","negative search cannot prove absence"

@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "cnd",
+    "tag":  "",
+    "input":  "input_cnd.in",
+    "output":  "output_cnd.out",
+    "input_sha256":  "AE02FFDF9C5574F3645DEF2106271D9A3131721E7892C5BD7B824C06ACDF9044",
+    "output_sha256":  "B32A2AAA1465F06B317B763473E139D65DD7B5DA4395791C64939B56D6F4F350",
+    "potential_file":  "dat/Mn3Ga_D022f.info",
+    "potential_sha256_after":  "0FFBEC90AC17414B49017059DBA1C97F841314309A397D654D5DE9056254D573",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-29T22:25:55Z",
+    "end_utc":  "2026-09-29T22:39:14Z",
+    "elapsed_sec":  799.2,
+    "exit_code":  0
+}

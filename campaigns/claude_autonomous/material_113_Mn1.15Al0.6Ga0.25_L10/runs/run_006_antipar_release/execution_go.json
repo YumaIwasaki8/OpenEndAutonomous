@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "0BA1A724A9287B22A5757443912DCD7DC4CC39F44826FF618B25956907F79E72",
+    "output_sha256":  "DE736E6166D00D2FF39DD244760058407621A0E6D01F4C017DF891A651298EF9",
+    "potential_file":  "dat/MAG_L10s2.info",
+    "potential_sha256_after":  "43D417B8EA1575445381B1972E7AD147FDB9C8F214671DD7653779E2872DB1E5",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-03T08:59:16Z",
+    "end_utc":  "2026-10-03T09:06:06Z",
+    "elapsed_sec":  410.1,
+    "exit_code":  0
+}

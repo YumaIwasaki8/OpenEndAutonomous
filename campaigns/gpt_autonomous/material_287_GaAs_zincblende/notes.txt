@@ -1,0 +1,9 @@
+Material287 frozen
+M286 completed the Si/Ge diamond pair and required prototype diversification. M287 shifts to binary zincblende GaAs,testing a direct-gap III-V while retaining the rule that fixed-broadening scalar cnd is not carrier-,temperature- or doping-resolved transport.
+Ideal zincblende GaAs releases below0.05muB/atom and is a spin-balanced direct-gap semiconductor;fixed-broadening rho is model-limited.
+Fixed-cell PBE/SRA,no quantitative direct gap,full SOC,phonons,carrier populations,doping,temperature or defects;fixed broadening controls cnd.
+Material287 final
+Ideal zincblende GaAs released to M=0;mandatory j/tc skipping applies.P_sigma=0 and P_DOS is numerical zero.The bz35 fixed-broadening scalar rho 1488.13 micro-ohm-cm is not intrinsic or doped GaAs transport because carrier populations,temperature and scattering are absent.The trigger was false,so exactly zero bz45 runs were made.
+GaAs fixed-broadening rho 1488.13 is far above Si 85.59 and Ge 36.77 under the same scalar model,but literature carrier physics prevents interpreting this ordering as a device-mobility ranking.
+S0548 supports direct-gap zincblende GaAs and lattice/electron-phonon sensitivity.S0549 establishes band-edge masses and polar/impurity scattering.S0550 demonstrates multiband temperature-dependent carrier transport.The calculated 1488.13 value omits those mechanisms.
+Retain GaAs as the zincblende fixed-broadening control.After full reload select a distinct exact material;do not infer mobility or device resistivity from cnd.

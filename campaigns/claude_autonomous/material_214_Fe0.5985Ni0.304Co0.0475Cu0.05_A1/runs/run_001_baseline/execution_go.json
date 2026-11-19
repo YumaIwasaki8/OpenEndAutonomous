@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "252DABD65B040C655116A75D5EC423D88FC921DE7FBF5058EF49C8095F951D0A",
+    "output_sha256":  "15834095BC3163BEC935229695A1309F5E9CE1C47F983D0A124E9FA819FD4A88",
+    "potential_file":  "dat/FeNiCoCu_Invar_mag.info",
+    "potential_sha256_after":  "46DD72AEA664C85F34289F896007972CD5B13DC808AD5A2B046056F671006E1E",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-07T03:22:33Z",
+    "end_utc":  "2026-10-07T03:25:04Z",
+    "elapsed_sec":  151.5,
+    "exit_code":  0
+}

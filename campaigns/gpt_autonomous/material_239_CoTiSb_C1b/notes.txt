@@ -1,0 +1,5 @@
+Material239 final
+Ideal C1b CoTiSb releases to exactly M0,so j/tc are correctly skipped.DOS(EF)=0.83173 states/Ry-cell,P_DOS=0,and bz35 gives sigma=0.00008 with rho552753 micro-ohm-cm and P_sigma0.The very high resistivity supports a depleted-EF semiconductor proxy,but finite DOS(EF) and absence of a resolved band-gap calculation prevent validation of the experimental1.2eV gap.
+M214 magnetic C1b NiMnSn had M3.6985,Tc322.7K and rho5.70;CoTiSb instead is exactly nonmagnetic with rho552753.This is the intended 18-electron electronic-control contrast,not a performance ranking.
+S0415 reports ideal F-43m occupancy and optical gap about1.20eV;calculation agrees on nonmagnetic high-resistivity character but does not compute the gap.S0416 shows tiny defects can switch nominally similar crystals between metallic and semiconducting behavior,so rho552753 applies only to the ideal zero-temperature model.
+Retain CoTiSb as a partial intrinsic nonmagnetic/high-rho control.Do not infer thermoelectric quality or experimental carrier density,and do not launch an immediate 18-electron family sweep;select a distinct metallic magnetic mechanism next.

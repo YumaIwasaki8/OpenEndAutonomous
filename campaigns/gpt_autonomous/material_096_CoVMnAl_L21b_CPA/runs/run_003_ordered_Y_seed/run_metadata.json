@@ -1,0 +1,5 @@
+list(material_id = "material_096", run_id = "run_003", created_at_utc = "2026-09-28T01:06:15Z", 
+    purpose = "bounded internal ordered-LiMgPdSn Y control prompted by L21b nonmagnetic collapse", 
+    independence = "fresh atomic seed; no L21b potential reused", 
+    settings = list(a_bohr = 10.9604115228295, fields = "Co+.02;Mn+.02;V-.02", 
+        ordering = "Al4a,Co4c,V4b,Mn4d"))

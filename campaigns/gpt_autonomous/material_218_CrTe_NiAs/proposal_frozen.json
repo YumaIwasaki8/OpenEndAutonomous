@@ -1,0 +1,5 @@
+list(material_id = "material_218", frozen_at_utc = "2026-09-30T20:39:52Z", 
+    formula = "CrTe", material_key = "Cr0.50000000Te0.50000000|HCP", 
+    a_bohr = 7.50221271476431, c_over_a = 1.55919395465995, source_ids = c("S0375", 
+    "S0376"), hypothesis = "Measured NiAs CrTe should release to a roughly 2.6-3.0muB/f.u. metallic ferromagnet with a magnetic scale near 340K; fixed-cell mean-field and zero-temperature transport are interpreted cautiously.", 
+    criteria = "Supported:M5.0-6.4,Tc200-500,rho<=300.Partial:M/Tc pass but transport misses.Refute:M<2,Tc<100 or release failure.")

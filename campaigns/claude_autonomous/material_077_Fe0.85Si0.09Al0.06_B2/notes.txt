@@ -1,0 +1,6 @@
+MATERIAL 077 - Fe0.85Si0.09Al0.06 B2
+Spec reload 2026-09-30T08:26:39Z; trend_review_020.
+1. Why: third point of the B2 soft-magnet composition axis toward the Fe-6.5Si class. Rejected: Fe0.87Si0.13 B2 (binary), Fe0.775Si0.135Al0.09 B2 (bracketed), Co0.50Mn0.10Fe0.15Si0.25 L21 (mapped family).
+2. Fe(A) 2.13, Fe(B) 2.56; M 1.903 (~206 emu/g 0 K); rho 40.6; P_sigma 0.70; Tc 1409 K.
+3. Supported. Axis complete: 25/20/15% sp -> (1.357,64.0)/(1.641,55.7)/(1.903,40.6).
+

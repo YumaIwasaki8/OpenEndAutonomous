@@ -1,0 +1,1 @@
+{"run_id":"run_009_config_I_a1170","purpose":"configuration I lattice scan point a = 11.7 bohr","hypothesis":"as run_001","acceptance_and_stopping":"3-point scan 11.50/11.60/11.70 of configuration I; one 0.10 extension if unbracketed; properties at lowest point","settings":"as run_001","scf_file":"output_go.out","retry_count":0,"depends_on":"none","notes":""}

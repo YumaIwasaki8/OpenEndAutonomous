@@ -1,0 +1,5 @@
+Material202 final
+Ordered measured-lattice Co2FeGa gives M5.0028muB,Tc1204.4K,P_DOS0.1819,P_sigma0.920120 and rho5.49.It reproduces the experimental moment and is a strong-current-polarization metal rather than a DOS half-metal.
+Versus M200 Co2FeGe,M 5.4029->5.0028,Tc 1058.9->1204.4K,P_DOS -0.5025->0.1819,P_sigma 0.978740->0.920120,rho 4.54->5.49.Ga lowers moment/current polarization but raises Tc and reverses the DOS-polarization sign.
+S0349 reports a5.727A,M5.15muB and59% PCAR polarization;S0350 reports M5.05muB and disorder.The calculated M5.0028 agrees closely;P_sigma0.9201 is an ideal-order Kubo ceiling and should not be equated directly with PCAR.
+Close the Co2FeGa ordered benchmark after this exact calculation.Do not add a disorder interpolation after M201 nonconvergence;after full reload pivot to a distinct experimentally anchored family.

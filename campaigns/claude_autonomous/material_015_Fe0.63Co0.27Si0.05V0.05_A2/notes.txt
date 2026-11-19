@@ -1,0 +1,8 @@
+MATERIAL 015 - Fe0.63Co0.27Si0.05V0.05 A2 (opposite spin-anisotropy scatterers)
+Spec reload 2026-09-28T16:04:51Z (an earlier 16:04:30Z reload record was invalid and was journaled as a correction).
+1. Why: V blocks majority (P_sigma -0.33), Si limits minority (P_sigma +0.76); two-current model predicts positive Matthiessen deviation. Rejected: Cr10 (no complementarity test), V5 (reference only), Al+Si (control later).
+2. Results: M 1.966 (Fe 2.52, Co 1.77, Si -0.10, V -1.13). DOS up 3.40 / dn 6.68 -> P_DOS -0.33. sigma up 0.544 / dn 0.235 -> P_sigma 0.40; rho 55.82 (55.81 at bzqlty 55). Tc_tc 1605 K.
+3. Supported: +62% over linear, above both parents.
+4. Design rule: combine majority-blocking d additive with minority-limiting sp additive.
+5. Next: Si/V ratio optimization; Al+Si control; Cr analogue.
+

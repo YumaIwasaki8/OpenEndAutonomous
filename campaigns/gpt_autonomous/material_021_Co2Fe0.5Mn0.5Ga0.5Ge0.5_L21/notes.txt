@@ -1,0 +1,4 @@
+Material 021 final interpretation
+M=4.9918 P_DOS=0.467325 Tc_j=788.442 Tc_tc=994.037 P_sigma=0.913497 rho=15.67925
+All baseline stages valid. No bz45 repeat: neither polarization is extreme and the material is not a Pareto improvement.
+Hypothesis partially supported: DOS/exchange/rho pass, moment narrowly and P_sigma materially miss full-support targets.

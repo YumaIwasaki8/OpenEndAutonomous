@@ -1,0 +1,4 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_seed","complete_seed_excluded",0,"2026-09-30T21:11:29Z","2026-09-30T22:04:41Z","material_220_Mn1.1Sb_NiAs_interstitial_CPA/runs/run_001_seed","seed excluded"
+"run_002","production_zero_field","complete_not_converged_zero_field",0,"2026-09-30T22:04:41Z","2026-09-30T23:04:25Z","material_220_Mn1.1Sb_NiAs_interstitial_CPA/runs/run_002_zero_field","mandatory release"
+"run_002b","mandatory_zero_field_continuation","complete_valid_retry_selected",1,"2026-09-30T23:04:25Z","2026-10-01T00:30:41Z","material_220_Mn1.1Sb_NiAs_interstitial_CPA/runs/run_002b_zero_field_retry","single deterministic continuation;smaller mixing and extended maxitr;all fields zero"

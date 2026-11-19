@@ -1,0 +1,9 @@
+MATERIAL 054 - NiMnSb0.5Ge0.5 C1b (Mn 4a | Ni 4c | Sb0.5Ge0.5 4b | Vc 4d)
+Spec reload 2026-09-29T10:01:17Z; trend_review_014. Before the decision: 052 run_004 diagnostic (assumed-order Tc 134 K) closed the D03 class.
+1. Why: decompose the Si Tc lever (T13) into size vs chemistry via Ge plus a lattice control. Rejected: NiMnSb0.25Si0.75 (confounded), Mn3Al0.5Ga0.5 (class closed), Ni0.9Cu0.1MnSb0.5Si0.5 (Ni-site disorder).
+2. run_001 a=10.83: M 3.54/f.u.; dn 4.67 (gap +0.005..+0.035 Ry above E_F); P_sigma 0.9855; rho 15.4; Tc_tc 1097 K.
+   run_002 a=10.68: dn 0.62 (E_F in gap); P_sigma 0.99994; rho 13.9; Tc_tc 1246 K (047: 1249).
+   E(10.83) - E(10.68) = -0.0137 Ry/cell.
+3. Partially supported: mechanism = lattice size (strong); P criterion failed at the Vegard lattice.
+4. Caveat for 047's Pareto claim: lattice estimate; E(a) check recommended.
+

@@ -1,0 +1,7 @@
+MATERIAL 233 - A1 Co85Fe10Mn5 (minority-scattering solute test in fcc CoFe)
+Spec reload 2026-10-08T03:28:41Z; trend_review_085 (addendum before 233).
+1. Why: 232 Co90Fe10 P 0.449 with conducting minority channel; parallel Mn expected to scatter minority. Rejected: Cu (inert), Co80Fe20 (interpolation), bcc CoFeMn (198 covered).
+2. Scan min 6.70 (vertex 6.719). Mn +2.63 parallel; P_sigma 0.204; rho 7.11; sigma_up 9.36 -> 3.68.
+3. Not supported; T100: Mn majority d resonance at E_F scatters the majority channel; fcc solute route closed.
+4. Next: leave fcc electrode class.
+

@@ -1,0 +1,5 @@
+Material207 final
+Measured-lattice ideal Co2TiSn gives M1.4687muB,Tc149.5K,P_DOS-0.1520,P_sigma0.069958 and rho22.48.The zero-field release is substantially less magnetic and far less current-polarized than the experimental benchmark.
+Co2TiSn is a distinct family pivot from M206 Co2VGa.Moment 1.8428->1.4687,Tc 178.6->149.5K,P_sigma 0.469397->0.069958 and rho 24.52->22.48.
+S0358 reports L21 Co2TiSn M2.0muB/f.u.,Tc371K and point-contact P0.64.Calculated M1.4687,Tc149.5K and P_sigma0.0700 are all lower;the ideal PBE/SRA Kubo result does not support robust half-metallicity.
+Close the exact Co2TiSn benchmark after this failed discriminator.After full reload,do not interpolate Co2TiGe immediately;select a distinct experimentally anchored topology or chemistry.

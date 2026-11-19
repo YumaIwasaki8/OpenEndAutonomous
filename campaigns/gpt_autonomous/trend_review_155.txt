@@ -1,0 +1,5 @@
+2026-10-01T19:34:37Z
+trend_review_155
+M246 blocked Hf-family exploitation.
+Decision:experiment-anchored lighter-element Co2TiSi L21 comparator.
+Sources:S0437;S0438;S0439

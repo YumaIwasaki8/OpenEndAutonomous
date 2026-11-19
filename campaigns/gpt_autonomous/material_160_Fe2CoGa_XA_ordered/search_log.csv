@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q160_01","2026-09-29T10:14:03Z","exact","web_primary_publishers","Fe2CoGa exact","all","recent exact studies","S0303;S0304","nanowire geometry"
+"Q160_02","2026-09-29T10:14:03Z","structure","web_primary_publishers","Fe2CoGa X versus L21","all","documented conflict","S0303;S0304","phase assignment differs"
+"Q160_03","2026-09-29T10:14:03Z","magnetism","web_primary_publishers","Fe2CoGa moment Tc","all","quantitative M/Tc","S0303;S0304","Tc from bulk L21-indexed sample"
+"Q160_04","2026-09-29T10:14:03Z","transport","web_primary_publishers","Fe2CoGa resistivity","all","quantitative bulk rho","S0303;S0304","finite-T experimental rho"
+"Q160_05","2026-09-29T10:14:03Z","alternatives","web_primary_publishers","Fe1.75Co1.25Ga Fe2NiAl","all","bounded alternatives","S0303;S0304","alternatives screened"

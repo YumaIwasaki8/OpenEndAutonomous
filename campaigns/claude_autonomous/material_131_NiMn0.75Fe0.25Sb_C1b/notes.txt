@@ -1,0 +1,6 @@
+MATERIAL 131 - NiMn0.75Fe0.25Sb C1b
+Spec reload 2026-10-04T07:47:57Z; trend_review_041 (T36 closed; T37 opened).
+1. Why: refined substitution rule (130) applied to the C1b front's unvaried Mn sublattice; tests S0206's enhanced-ferromagnetism / 7 muB claim. Rejected: Ni0.3333Mn0.30Cr0.0333Sb0.3333 (hole, E_F already at the lower edge), Co0.50Fe0.25Al0.125Si0.125 (known PBE Co2Fe bias), Co0.50Ti0.1875Mn0.0625Sn0.25 (T36 exit).
+2. Mn 3.91, Fe 3.21, Ni 0.30; M 4.06 (SP 4.25); minority DOS 16.7 at E_F (gap 0.19 eV below E_F); P_DOS -0.27; P_sigma 0.994; rho 7.4; Tc_tc 559 K (Tc_j 614).
+3. Not supported (moment and P_sigma criteria missed); Tc direction refutes S0206 claim; T37 exit rule met.
+

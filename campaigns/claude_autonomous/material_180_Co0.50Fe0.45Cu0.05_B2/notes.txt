@@ -1,0 +1,7 @@
+MATERIAL 180 - B2 Co50Fe45Cu5 (A Co / B Fe0.9Cu0.1)
+Spec reload 2026-10-06T04:24:45Z; trend_review_060 (+178/179 addendum, T55).
+1. Why: d10 Cu as a minority-selective impurity replacing Ni in the low-rho 145 arrangement (S0274 motivation). Rejected: Co0.45Fe0.50Cu0.025Al0.025 (two variables), Co0.50Fe0.45Zn0.05 (heterovalent), Co0.50Fe0.45Ag0.05 (insoluble).
+2. Config II preferred by 2.08 mRy/cell; fit 5.385; P_sigma 0.9905 (cnd 60 0.9899); rho 3.86 (4.07); Tc 1760 K; M 2.077; sigma_up 11.2; sigma_dn 0.054. Config I: 0.960 / 4.13.
+3. Supported: new Pareto point; exploitation interrupt.
+4. Next: Cu dose, Fe/Co ratio with Cu, solubility literature; refresh due by 184.
+

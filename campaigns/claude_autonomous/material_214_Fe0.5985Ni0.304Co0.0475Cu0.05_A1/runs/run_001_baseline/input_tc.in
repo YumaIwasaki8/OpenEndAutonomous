@@ -1,0 +1,20 @@
+c---------------------- tc ----------------------
+     tc   dat/FeNiCoCu_Invar_mag
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     fcc     6.8000 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      12        300    0.005ch
+c    ntyp
+      1
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    INV     4       0      0.000     3   26    0.598500
+                                            28    0.304000
+                                            27    0.047500
+                                            29    0.050000
+c   natm
+     1
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     INV
+c------------------------------------------------------------

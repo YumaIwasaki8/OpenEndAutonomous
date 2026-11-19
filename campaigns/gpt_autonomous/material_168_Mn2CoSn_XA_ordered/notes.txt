@@ -1,0 +1,5 @@
+Material168 final
+Ordered XA Mn2CoSn converges to an all-positive high-moment branch(abs(M)=7.6445) with exceptional Tc1650.219K,current polarization abs(P_sigma)=0.8942 and rho5.06. The moment explicitly refutes the frozen ferrimagnetic target and disagrees with measured M2.76-3;P_DOS-0.6358 indicates strong spin asymmetry but does not rescue branch identity.
+Versus M167,abs(M) 4.5975->7.6445 worsens beyond the threshold,while Tc 202.180->1650.219K,abs(P_sigma) 0.2028->0.8942 and rho 46.47->5.06 improve dramatically. The cubic chemistry is a strong polarized metal only on the wrong magnetic branch.
+S0312 reports M2.76-3,Tc602-610K and rho300-420 for F-43m Mn2CoSn,whereas ideal ordered XA gives M7.6445,Tc1650.2K and rho5.06. S0313 expects antiparallel Mn moments,but all calculated magnetic sites align positive,identifying a branch/order mismatch.
+Retain M168 only as a high-performance wrong-branch comparator. Do not tune seed fields;after full reload select a literature-quantified disorder model or distinct composition whose ferrimagnetic state is representable without forcing.

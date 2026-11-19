@@ -1,0 +1,8 @@
+MATERIAL 280 - C1b Ni0.95Zn0.05MnSb (d-inert Ni-site donor)
+Spec reload 2026-10-09T13:54:05Z; trend_review_101 (written this decision).
+1. Why: trend_review_101 found E_F within 0.001-0.009 Ry of the minority valence edge in all C1b points; test whether a d-inert donor lifts E_F (Cu's analogue 045 apparently only lowered the conduction edge). Rejected: NiMnSb0.9Te0.1 (toxicity, confounded), Cu0.05 in 047 (premise refuted by 045/055), Co2MnSi0.75Al0.25 (Slater-Pauling pinning).
+2. run_001 at 11.155: P_sigma 0.99997, rho 8.73, Tc 879 K, M 1.363; window -0.013..+0.005. run_002 at 11.19: window -0.011..+0.007; 045 Cu0.1 at 11.19: -0.009..+0.009.
+3. Partially supported ((c) fails); discriminator H-lift, but overshoot and narrowing.
+4. T147: Ni-site donors lift E_F at about 0.06 Ry/e but narrow the window from above twice as fast; Tc -100 K per +0.1 e; donor type matters little.
+5. CORRECTION to trend_review_101 section 2: Cu (045) also lifts E_F; the same-lattice control shows both donors act alike (appended to the review file).
+

@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q158_01","2026-09-29T09:42:27Z","exact","web_primary_publishers","Fe2NiGe PRB 87 064411","all","exact full text","S0300;S0301","older bulk study"
+"Q158_02","2026-09-29T09:42:27Z","structure","web_primary_publishers","Fe2NiGe inverse XA lattice 5.76","all","inverse order qualified","S0300;S0301","small disorder possible"
+"Q158_03","2026-09-29T09:42:27Z","magnetism","web_primary_publishers","Fe2NiGe moment Curie 750 K","all","bulk quantitative","S0300;S0301","reported value spread"
+"Q158_04","2026-09-29T09:42:27Z","film","web_primary_publishers","Fe2NiGe thin film 169401","all","independent film quantitative","S0300;S0301","film differs from bulk"
+"Q158_05","2026-09-29T09:42:27Z","alternatives","web_primary_publishers","Fe2CuGa Fe2CuAl inverse Heusler","all","bounded family comparison","S0300;S0301","alternatives not fully opened"

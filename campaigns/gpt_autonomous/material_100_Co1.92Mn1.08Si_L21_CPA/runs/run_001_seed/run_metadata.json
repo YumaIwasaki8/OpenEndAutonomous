@@ -1,0 +1,3 @@
+list(material_id = "material_100", run_id = "run_001", frozen_at_utc = "2026-09-28T03:39:49Z", 
+    settings = list(a_bohr = 10.6845115086341, fields = "Mn+.02;XM+.02", 
+        ordering = "Si4a,Mn4b,Co.96Mn.04 on4c/4d"))

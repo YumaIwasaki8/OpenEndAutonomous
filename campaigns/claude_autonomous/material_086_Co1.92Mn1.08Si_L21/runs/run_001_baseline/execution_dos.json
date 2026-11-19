@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "61B6485C2AAA7834A12C307F077386C715465DC853F5C0861D7C42CCD237CF65",
+    "output_sha256":  "17832C377B4AEF522F2A8E5D54FFFDE361EC4763312C2626D936D2E3385BFF94",
+    "potential_file":  "dat/Co192Mn108Si_L21.info",
+    "potential_sha256_after":  "16DD8FA594C6CA3E106639CA088ED5CD1E266EABAC0374B4D02BDCD148A5EE13",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-30T15:30:13Z",
+    "end_utc":  "2026-09-30T15:31:16Z",
+    "elapsed_sec":  62.6,
+    "exit_code":  0
+}

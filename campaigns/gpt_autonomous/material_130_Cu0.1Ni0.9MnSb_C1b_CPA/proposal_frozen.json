@@ -1,0 +1,4 @@
+list(material_id = "material_130", frozen_at_utc = "2026-09-28T16:44:47Z", 
+    formula = "Cu0.1Ni0.9MnSb", site_occupancy = "{\"4a\":{\"Cu\":0.1,\"Ni\":0.9},\"4c\":{\"Mn\":1},\"4b\":{\"vacancy\":1},\"4d\":{\"Sb\":1}}", 
+    a_bohr = 11.2041861929062, hypothesis = "Ten-percent Cu on the Ni site adds weak X-site CPA scattering and electron filling but preserves the dominant Mn exchange/majority conduction,so P_sigma remains above0.98 and rho below15 while Tc decreases moderately from M33.", 
+    criteria = "Support:P_sigma>=.98,rho<=15,Tc_tc>=850K,M3.8-4.3. Partial:any three including P_sigma>=.90. Refute:P_sigma<.80 or rho>100 or Tc<700. P_sigma>=.95 triggers exactly one bz45 cnd validation.")

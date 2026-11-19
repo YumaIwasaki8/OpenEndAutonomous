@@ -1,0 +1,2 @@
+material_id,run_id,run_dir,purpose,settings,stages_run,solver_invocations,started_utc,completed_utc,exit_codes,selected
+material_115,run_001,runs/run_001_baseline,SCF go,"{""ewidth"": 1.0, ""pmix"": ""0.005ch"", ""maxitr"": 500, ""bzqlty"": 6, ""record"": ""init"", ""outtyp"": ""update""}",cnd;dos;go;j;tc,5,2026-10-08T13:07:52Z,2026-10-08T13:37:07Z,0;0;0;0;0,True

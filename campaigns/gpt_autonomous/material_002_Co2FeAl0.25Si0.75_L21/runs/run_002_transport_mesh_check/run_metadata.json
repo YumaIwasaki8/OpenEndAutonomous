@@ -1,0 +1,6 @@
+list(material_id = "material_002", run_id = "run_002", frozen_at_utc = "2026-09-26T04:11:33Z", 
+    uncertainty = "P_sigma=0.963245 and rho=8.92204 improve on iteration_001 but may be cnd mesh-sensitive", 
+    comparator = "run_001 bzqlty=35 and iteration_001 validated transport", 
+    settings = list(stage = "cnd", bzqlty = 45, scf_dependency = "run_001/output_go.out", 
+        potential_copy = "exact local copy"), acceptance_tolerance = "abs(delta P_sigma)<=0.03 and relative delta rho<=20%", 
+    stopping_condition = "one higher-mesh check; close with limitation on technical failure")

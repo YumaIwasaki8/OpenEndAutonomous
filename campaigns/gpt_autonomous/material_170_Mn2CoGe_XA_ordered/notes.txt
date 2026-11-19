@@ -1,0 +1,5 @@
+Material170 final
+Ordered XA Mn2CoGe stabilizes the expected ferrimagnetic branch(absM=2.9385;Mn moments -3.111/+1.013) with Tc546.549K,P_DOS0.7747,P_sigma0.8868 and rho59.66. All frozen targets pass without the bz45 trigger.
+Versus M169 Mn2CoSi,absM 2.9730->2.9385 remains near3muB,Tc 533.958->546.549K increases modestly,while absP 0.9926->0.8868 decreases and rho 61.23->59.66 remains low.
+S0316/S0317 predict a ferrimagnetic half-metal near3muB and MFA Tc579K at experimental a5.80A;AkaiKKR gives absM2.9385,Tc546.5K and strong but nonideal P_sigma0.8868,consistent in branch and exchange scale.
+Retain Mn2CoGe as a supported theory-level group-IV endpoint but do not overstate synthesis feasibility. After full reload select a distinct unique composition,with Mn2CoSb as the electron-count/branch test.

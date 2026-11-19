@@ -1,0 +1,2 @@
+list(material_id = "material_109", run_id = "run_002", frozen_at_utc = "2026-09-28T08:35:56Z", 
+    dependency = "exact corrected seed potential", normalization = "one A2 atom;Co2FeAl formula unit=x4")

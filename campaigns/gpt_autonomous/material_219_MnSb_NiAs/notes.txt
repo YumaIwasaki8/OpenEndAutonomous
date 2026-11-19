@@ -1,0 +1,5 @@
+Material219 final
+Exact-average-cell NiAs MnSb gives M6.8539muB per two formula units,Tc724.9K,P_DOS-0.2184,P_sigma0.7672 and rho9.05.The moment and metallic transport are credible,but Tc is an ideal hexagonal exchange scale rather than the experimental first-order transition temperature.
+Versus M052 MnBi NiAs,M7.2880->6.8539,Tc774.1->724.9K,P_sigma0.8171->0.7672 and rho10.80->9.05.MnSb has comparable clean metallic transport but a phase-transition-limited experimental Curie scale.
+S0377 reports about3.5muB/Mn(two-f.u.cell about7.0muB),Tc587K,a4.128A,c5.789A.Calculated M6.8539 agrees within-0.1461muB,whereas Tc724.9K exceeds experiment by137.9K.S0378 explains the strong volume/distortion sensitivity that invalidates a direct fixed-cell Tc comparison.
+Close MnSb as a partial magnetostructural benchmark.Do not treat Tc as a prediction of the first-order transition and do not launch small substitutions immediately;after full reload choose a distinct exact material.

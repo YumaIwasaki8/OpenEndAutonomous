@@ -1,0 +1,4 @@
+list(material_id = "material_220", run_id = "run_002b", frozen_at_utc = "2026-09-30T23:04:25Z", 
+    dependency = "continuation from valid zero-field geometry/inventory but unconverged run002 potential", 
+    retry_reason = "last_scf_log10_error=-4.224 after 800 iterations", 
+    retry_change = "pmix .005ch to .002ch;maxitr 800 to1600;fields remain exactly zero")

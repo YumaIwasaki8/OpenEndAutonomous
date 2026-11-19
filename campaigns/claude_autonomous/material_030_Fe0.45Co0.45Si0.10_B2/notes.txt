@@ -1,0 +1,7 @@
+MATERIAL 030 - Fe0.45Co0.45Si0.10 B2 (A: Fe0.80Si0.20 | B: Co0.90Fe0.10)
+Spec reload 2026-09-28T20:26:51Z; trend_review_008.
+1. Why: test upper limit of Si rho lever at fixed B-site order. Rejected: Ge 5% B2, Al+Si B2, Fe0.50Co0.40Si0.10 B2 (antisites).
+2. Results: M 1.924 (Fe_A 2.87, Si -0.08, Co 1.57, Fe_B 2.16). DOS up 5.31 / dn 6.93 -> P_DOS -0.13. sigma up 1.362 / dn 0.0164 -> P_sigma 0.976; rho 31.54. Tc_tc 1552 K, Tc_j 1469 K.
+3. Supported (rho margin small). sigma_dn decreased with more Si (electron-count effect, inferred).
+4. Next: trend refresh 009; weigh more Si (L21/D03 regime), Ge 20%.
+

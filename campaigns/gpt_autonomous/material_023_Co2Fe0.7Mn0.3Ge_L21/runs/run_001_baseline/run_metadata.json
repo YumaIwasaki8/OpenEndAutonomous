@@ -1,0 +1,5 @@
+list(material_id = "material_023", run_id = "run_001", frozen_at_utc = "2026-09-26T12:31:44Z", 
+    hypothesis = "Reducing Mn from 0.5 to 0.3 will raise electron count, moment and exchange toward Co2FeGe and shift EF so total P_DOS exceeds 0.30, while remaining inside S0052's high-Psp interval and retaining P_sigma>0.98.", 
+    criteria = "Supported if M=5.5-5.9,P_DOS>0.30,Tc_tc>1050,P_sigma>0.98,rho<8.5; partially if P_DOS improves above M022 but one target misses while P_sigma>0.95,Tc>950; refuted if P_DOS<=M022 or P_sigma<0.90; inconclusive on invalid stages.", 
+    settings = list(a_bohr = 10.853, Y = c(Fe = 0.7, Mn = 0.3
+    )))

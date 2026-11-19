@@ -1,0 +1,7 @@
+MATERIAL 190 - L21 Co2(Fe0.9Cu0.1)(Ga0.1Ge0.9), nominal 30.2 e
+Spec reload 2026-10-06T12:37:01Z; trend_review_064 + T60.
+1. Why: test T60 by reducing Ga compensation so E_F clears the Cu resonance. Rejected: Co0.50Fe0.225Cu0.025Ge0.25 (edge risk), Co0.50Fe0.2375Cu0.0125Ga0.0375Ge0.2125 (dose confound), Mn0.50Ru0.25Ga0.25 (deferred).
+2. Fit 10.876; P_sigma 0.9916; rho 6.74; M 1.235; Tc 1051 K; sigma_dn 0.027 (189: 0.052); Cu minority DOS 0.91 (189: 3.20).
+3. Supported (H-window); T61: ordered-state near-half-metallic transport via Cu on Y with count-corrected compensation.
+4. Exploitation: Si-host analogue, dose series, swap robustness.
+

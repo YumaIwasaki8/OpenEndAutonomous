@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q053_01","2026-09-27T05:08:36Z","exact","web_search","hcp cobalt","2023-2026","selected calibration","S0145-S0148","elemental"
+"Q053_02","2026-09-27T05:08:36Z","lattice","web_search","hcp Co lattice","all","a=2.507,c=4.069 A","S0145;established crystallography","standard reference lattice"
+"Q053_03","2026-09-27T05:08:36Z","exchange","web_search","hcp cobalt exchange 2023","2023-2026","S0145 high stiffness","S0145;S0147","DMFT differs"
+"Q053_04","2026-09-27T05:08:36Z","phase","web_search","hcp fcc Co transition","all","S0146 finite-T caveat","S0145;S0146","temperature dependent"
+"Q053_05","2026-09-27T05:08:36Z","spin","web_search","hcp Co nodal lines 2026","2026","S0148 current relevance","S0148","SOC topology not calculated"
+"Q053_06","2026-09-27T05:08:36Z","transport","web_search","hcp Co spin polarization","all","longitudinal proxy only","S0148","no direct matched Kubo comparator"
+"Q053_07","2026-09-27T05:08:36Z","alternatives","web_search","fcc Co Fe Ni CoFe","all","five alternatives compared","screened","not selected"

@@ -1,0 +1,7 @@
+MATERIAL 023 - Ni0.76Fe0.20Mo0.04 A1 (4d blocker vs Cr)
+Spec reload 2026-09-28T18:21:35Z.
+1. Why: Cr penalty in permalloy (M 0.84, Tc 661 K); Mo industrial, weakly magnetic 4d VBS. Rejected: Si control, half-Cr, Cr+Si.
+2. Results: M 0.925 (Ni 0.58, Fe 2.60, Mo -0.24). DOS up 4.01 / dn 13.78 -> P_DOS -0.55. sigma up 0.702 / dn 0.567 -> P_sigma 0.11; rho 34.26. Tc_tc 575 K; Mo couplings weak.
+3. Partially supported: rho and M exceed Cr, Tc lower.
+4. Next: Fe-richer Mo-permalloy to recover Tc.
+

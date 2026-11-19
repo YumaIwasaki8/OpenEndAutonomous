@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "25080BAC08C180485761F36FB7D80FEC0B1A9756A680BC08E6F3568CF4EF2974",
+    "output_sha256":  "E440598CD6C480CB192926002E8F097B46F85B81A36B2F2AF5A6E97A670522F4",
+    "potential_file":  "dat/Ni70Fe26Mo4_A1.info",
+    "potential_sha256_after":  "F57F60B8A0AE7F5EDB1A9532285A0E437234860426B0A274B08EE197BF48E2B8",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-28T18:33:42Z",
+    "end_utc":  "2026-09-28T18:36:45Z",
+    "elapsed_sec":  183.4,
+    "exit_code":  0
+}

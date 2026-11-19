@@ -1,0 +1,6 @@
+MATERIAL 074 - Co2(Mn0.9Fe0.1)(Si0.9Mn0.1) L21 (Mn-rich 010)
+Spec reload 2026-09-30T04:08:44Z; trend_review_020.
+1. Why: 010 antisite run showed rho x3.8; test the literature Mn-rich remedy. Rejected: Co0.475Mn0.25Fe0.025Si0.25 (harmful Co-poor), Co0.50Mn0.225Fe0.025Si0.225Al0.025 (already mapped), Fe0.80Si0.12Al0.08 A2 (consolidated family).
+2. M 5.39/f.u. (SP); Mn(Z) +3.15; P_sigma 0.99962; rho 20.9; Tc 912 K. Antisite run_004: P 0.9947, rho 43.1, Mn(X) -0.87.
+3. Partially supported: gap kept; rho/Tc worse; Mn-rich host not antisite-tolerant in transport -> experimental benefit is formation suppression.
+

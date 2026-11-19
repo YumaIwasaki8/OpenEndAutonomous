@@ -1,0 +1,6 @@
+MATERIAL 138 - Co2(Mn0.6Fe0.4)Si in B2 (sc 2-site)
+Spec reload 2026-10-04T14:49:48Z; trend_review_045 (T38 closed; T39 opened).
+1. Why: order sensitivity of the calibrated front's device composition (134); B2 is the most likely film disorder (S0219). Rejected: Co0.50Mn0.125Fe0.125Si0.25 B2 (confounded comparator), Co0.50Mn0.15Fe0.10Si0.25 A2 (Co mixing), Ni0.25Cr0.25Mn0.20Al0.25Fe0.05 Y (T38 closed).
+2. Fit 5.351 (10.70 fcc). M 5.22 /f.u.; minority DOS 3.64 /cell at E_F (edge); P_DOS 0.34; P_sigma 0.992; rho 57.9; Tc_tc 879 K (L21 1076); B2 +8.2 mRy/f.u.
+3. Partially supported: bulk spin asymmetry robust to B2; Tc and rho penalties. T39 closed.
+

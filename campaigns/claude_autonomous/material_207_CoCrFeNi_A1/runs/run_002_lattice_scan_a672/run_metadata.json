@@ -1,0 +1,1 @@
+{"depends_on":"none","hypothesis":"D207 H-MF-overestimate vs H-collapse","purpose":"A1 CoCrFeNi benchmark a=6.72","retry_count":0,"notes":"ferromagnetic start","scf_file":"output_go.out","acceptance_and_stopping":"scan 6.72/6.76/6.80; single extension if minimum at end point","run_id":"run_002_lattice_scan_a672","settings":"fcc 1-site A1, go 12"}

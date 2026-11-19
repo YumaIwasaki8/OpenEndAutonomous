@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "79BDC11D0604D0DA98294A23BD6E3031A7B98B15E83B6E4AFBCF4C5B70776053",
+    "output_sha256":  "DF1C45B53B6DCAAF918F3421F96EACF1C992107A1BBE6A55BD4DD430F27CBC21",
+    "potential_file":  "dat/CoMnFeSiGe_MnrichL21.info",
+    "potential_sha256_after":  "066B3BE29FCA0E75444BA330F4CDA7E105A7C327419A61722CD9B7D2FDD945B7",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-28T12:07:35Z",
+    "end_utc":  "2026-09-28T12:10:25Z",
+    "elapsed_sec":  170,
+    "exit_code":  0
+}

@@ -1,0 +1,6 @@
+MATERIAL 152 - Co2FeAl0.25Si0.75 B2 (boundary of the B2 Co2Fe(Al,Si) window)
+Spec reload 2026-10-04T22:03:45Z; trend_review_048.
+1. Why: rigid-band test - does B-site localisation protect P_sigma when E_F reaches the minority peak (29.75 e)? Literature conflict S0241 vs S0240. Rejected: Co0.50Fe0.25Al0.1875Si0.0625 B2 (interpolation), Co0.50Fe0.25Ga0.25 B2 (small change), Co0.50Fe0.25Al0.0625Si0.1875 L21 (no localisation test), Co0.45Fe0.45Ni0.05Al0.05 B2 (speculative).
+2. Fit 5.353; P_sigma 0.983 with P_DOS -0.12; E_F pinned just below the minority peak (7.41 at E_F, 33.8 at +0.01 Ry); SP deficit 0.48; rho 44.9; Tc_tc 1095 K (below 151).
+3. Partially supported (Tc fails; rho marginal). Series mapped; family exhausted.
+

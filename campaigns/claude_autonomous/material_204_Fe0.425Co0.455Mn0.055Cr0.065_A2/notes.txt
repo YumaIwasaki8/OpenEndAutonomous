@@ -1,0 +1,7 @@
+MATERIAL 204 - A2 Fe0.425Co0.455Mn0.055Cr0.065
+Spec reload 2026-10-06T23:07:42Z; trend_review_073 (application change: AC soft magnets).
+1. Why: first-principles check of the 2026 Fe-Co-Mn-Cr soft magnet (S0295) using campaign Mn/Cr rules. Rejected: Co0.50Fe0.45Cr0.05 B2 (no comparator), Fe0.40Co0.40Mn0.10Cr0.10 (two-phase; Mn-Mn AF), Fe0.49Co0.49V0.02 (known).
+2. Fit 5.386; M 1.983 (1.98 T); Mn +2.75; Cr -0.94; rho 42.0; Tc 1503 K; P_sigma -0.15.
+3. Not supported (Cr antiparallel; M 0.017 short); T71. Comparison: Bs consistent with 1.9 T; ~49% of 85 uOhm cm intrinsic.
+4. Optional B2 variant or change direction.
+

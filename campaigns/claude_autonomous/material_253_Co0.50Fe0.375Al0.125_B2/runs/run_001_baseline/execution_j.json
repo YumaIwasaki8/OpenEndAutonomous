@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "j",
+    "tag":  "",
+    "input":  "input_j.in",
+    "output":  "output_j.out",
+    "input_sha256":  "544C543BC4A50D506E84FE3240328F23443754AF79ABED6564866DB134AB4F90",
+    "output_sha256":  "8624C9567B46FB703124046AAD1F998DE222495230ECB60F85A84B1298C93E4F",
+    "potential_file":  "dat/CFA125_B2.info",
+    "potential_sha256_after":  "F37F423C948A4BAE80B4D832A1113596DF148989315A4635794A8405058A09A3",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-08T18:14:41Z",
+    "end_utc":  "2026-10-08T18:14:59Z",
+    "elapsed_sec":  18.4,
+    "exit_code":  0
+}

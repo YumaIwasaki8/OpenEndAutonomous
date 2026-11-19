@@ -1,0 +1,3 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_seed","complete_seed_excluded",0,"2026-10-01T11:32:33Z","2026-10-01T11:38:22Z","material_231_Co2CrSi_L21/runs/run_001_seed","seed excluded"
+"run_002","production_zero_field","complete_valid_exactly_one_bz45_validation",0,"2026-10-01T11:38:22Z","2026-10-01T12:04:43Z","material_231_Co2CrSi_L21/runs/run_002_zero_field","mandatory release"

@@ -1,0 +1,7 @@
+"property","run_id","stage","settings","source_file","status","unit","normalization"
+"SCF_energy_moment","run_002","go","bz8 mandatory zero-field","runs/run_002_zero_field/output_go.out","calculated_valid","mixed","four-atom L21 Fe2TiSi formula unit_or_intensive"
+"P_DOS","run_002","dos","bz12 fixed potential","runs/run_002_zero_field/output_dos.out","calculated_valid","fraction","four-atom L21 Fe2TiSi formula unit_or_intensive"
+"P_sigma","run_002","cnd","bz35 baseline no trigger","runs/run_002_zero_field/output_cnd.out","calculated_valid","fraction","four-atom L21 Fe2TiSi formula unit_or_intensive"
+"rho","run_002","cnd","bz35 baseline no trigger","runs/run_002_zero_field/output_cnd.out","calculated_valid","micro_ohm_cm","four-atom L21 Fe2TiSi formula unit_or_intensive"
+"J_exchange","run_002","j","not run:abs(M/atom)<0.05","runs/run_002_zero_field/NA","policy_skipped_small_moment","not_applicable","four-atom L21 Fe2TiSi formula unit_or_intensive"
+"Tc","run_002","tc","not run:abs(M/atom)<0.05","runs/run_002_zero_field/NA","policy_skipped_small_moment","not_applicable","four-atom L21 Fe2TiSi formula unit_or_intensive"

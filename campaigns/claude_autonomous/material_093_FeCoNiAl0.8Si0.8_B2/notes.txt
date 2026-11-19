@@ -1,0 +1,6 @@
+MATERIAL 093 - FeCoNi(AlSi)0.8 B2 (A Fe0.4348Co0.4348Ni0.1304 / B Ni0.3044Al0.3478Si0.3478)
+Spec reload 2026-09-30T19:24:25Z; trend_review_025.
+1. Why: 092 overestimated Ms by 77%; S0116 AlCoFeNi B2 partitioning suggests Fe,Co | Ni,Al,Si order. Rejected: Al0.25Co0.25Fe0.25Ni0.25 B2, Fe0.2632Co0.2632Ni0.2632Al0.1053Si0.1051 A2, Fe0.48Co0.48W0.04 B2.
+2. Scan monotonic -> extension 5.32 (vertex ~5.32). M 0.224 (Fe 0.59, Co 0.23, Ni(B) 0.38); rho 108.9; Tc_tc 79 K; ordering energy -15.2 mRy/atom vs same-cell random (M 0.764).
+3. Supported: order quenches the moment; experiment (0.461) lies between A2 and B2 limits -> partial order/decomposition. HEA family closed.
+

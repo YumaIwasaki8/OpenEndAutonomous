@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q172_01","2026-09-29T18:01:56Z","exact","web_primary_publishers","Mn2CoIn exact","all","primary theory opened","S0316;S0317","no phase-matched sample"
+"Q172_02","2026-09-29T18:01:56Z","lattice","web_primary_publishers","Mn2CoIn lattice6.14 reduced6.04","all","reduced lattice qualified","S0316;S0317","theory choice"
+"Q172_03","2026-09-29T18:01:56Z","magnetism","web_primary_publishers","Mn2CoIn M2 Tc845","all","targets verified","S0316;S0317","mean-field"
+"Q172_04","2026-09-29T18:01:56Z","stability","web_primary_publishers","Mn2CoIn instability","all","risk explicit","S0316;S0317","known instability"
+"Q172_05","2026-09-29T18:01:56Z","alternatives","web_primary_publishers","Mn2CoP As FeIn NiIn","all","four alternatives compared","S0316;S0317","mixed evidence"

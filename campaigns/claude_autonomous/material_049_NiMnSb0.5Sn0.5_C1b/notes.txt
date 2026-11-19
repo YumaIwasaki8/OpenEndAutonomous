@@ -1,0 +1,7 @@
+MATERIAL 049 - NiMnSb0.5Sn0.5 C1b (Mn 4a | Ni 4c | Sb0.5Sn0.5 4b | Vac 4d)
+Spec reload 2026-09-29T07:08:50Z; trend_review_012.
+1. Why: separate electron count from lattice compression in the Si Tc lever (045-047) using isoelectronic, larger Sn. Rejected: Si 0.75 (saturating), Co on Ni (Ni-site damage), L21 Sn (no question).
+2. Results: M 3.739/f.u. (SP 3.5; Mn 3.81). DOS up 11.18 / dn 9.11 per cell -> P_DOS 0.10. sigma up 2.469 / dn 0.095 -> P_sigma 0.926; rho 16.95. Tc_tc 765 K.
+3. Not supported: hypothesis B (lattice/Si-p hybridization) favoured.
+4. Next: trend refresh (due at 050); consolidate C1b, consider new exploration.
+

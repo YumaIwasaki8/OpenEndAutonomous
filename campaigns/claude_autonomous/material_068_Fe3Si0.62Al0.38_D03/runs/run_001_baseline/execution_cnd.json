@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "cnd",
+    "tag":  "",
+    "input":  "input_cnd.in",
+    "output":  "output_cnd.out",
+    "input_sha256":  "5E1042F35D8684DC0552D40399BF768FC5F22BC9929C10102BE6C183CCC10D89",
+    "output_sha256":  "F8D130FE3914E5E1B0BEF2F746EF21A029D70D5CFB98A79BAA69C3891089C5C5",
+    "potential_file":  "dat/Fe3SiAl_D03.info",
+    "potential_sha256_after":  "86C30DF8A405BE4BE96DB1A202BA89005DD5BF4CDC21C0133DEA5949EEACD453",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-29T23:13:17Z",
+    "end_utc":  "2026-09-29T23:25:53Z",
+    "elapsed_sec":  755.8,
+    "exit_code":  0
+}

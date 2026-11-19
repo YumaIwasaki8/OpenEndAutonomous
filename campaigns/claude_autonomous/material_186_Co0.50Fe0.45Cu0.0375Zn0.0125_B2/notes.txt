@@ -1,0 +1,7 @@
+MATERIAL 186 - B2 Co50Fe45Cu3.75Zn1.25 (A Co / B Fe0.9Cu0.075Zn0.025)
+Spec reload 2026-10-06T08:20:28Z; trend_review_063 + T57 addendum.
+1. Why: test whether a small Zn fraction suffices for the 185 minority synergy at lower rho. Rejected: Co0.50Fe0.475Cu0.0125Zn0.0125 (dose confound), Co0.50Fe0.45Cu0.025Zn0.025 A2 (anticipated), Co0.50Fe0.45Cu0.025Al0.025 (rho).
+2. Fit 5.386; cnd 60: P_sigma 0.9935, rho 4.43; M 2.073; Tc 1757 K; sigma_dn 0.0318; Cu minority DOS at E_F 5.13 (185: 2.22).
+3. Partially supported: H-linear; synergy scales with Zn (E_F position), no threshold. Front point between 180 and 185.
+4. Cu/Zn front mapped; consider donor control or re-broadening.
+

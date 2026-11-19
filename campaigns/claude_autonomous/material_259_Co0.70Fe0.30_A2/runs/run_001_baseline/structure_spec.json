@@ -1,0 +1,1 @@
+{"potential_name":"Co70Fe30_A2","brvtyp":"bcc","a":5.36,"c_over_a":1,"sdftyp":"pbe","magtyp":"mag","reltyp":"sra","types":[{"comps":[[27,0.7],[26,0.3]],"name":"CF"}],"atoms":[[0,0,0,"CF"]],"stage":{"go":{"bzqlty":12},"dos":{"bzqlty":16},"j":{"bzqlty":12},"tc":{"bzqlty":12},"cnd":{"bzqlty":40}}}

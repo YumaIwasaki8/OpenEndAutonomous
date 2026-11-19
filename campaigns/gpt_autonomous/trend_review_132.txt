@@ -1,0 +1,5 @@
+2026-10-01T04:48:25Z
+trend_review_132
+Fe3Pt proposal excluded without count under hard restricted-element ceiling.
+Decision:eligible exact L12 Ni3Fe replacement retaining order-sensitive learning.
+Sources:S0385;S0386

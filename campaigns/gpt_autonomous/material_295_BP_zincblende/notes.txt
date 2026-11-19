@@ -1,0 +1,9 @@
+Material295 frozen
+M294 cubic BAs was spin balanced and gave finite but explicitly model-limited scalar cnd despite direct high-mobility and thermal benchmarks. M295 selects lighter cubic BP to compare the boron-pnictide trend against measured high thermal conductivity and dopability/mobility evidence,without conflating scalar cnd with carrier or phonon transport.
+Ideal cubic BP releases below0.05muB/atom and is spin balanced;fixed-broadening cnd cannot quantitatively reproduce measured carrier mobility or lattice thermal conductivity.
+Fixed-cell PBE/SRA,no quantitative indirect gap,optical absorption,defects,doping,carrier populations,electron-phonon/impurity scattering,temperature,isotopes or lattice thermal transport;fixed broadening controls cnd.
+Material295 final
+Ideal cubic BP released to M=0,so mandatory j/tc skipping applies.P_sigma=0 and P_DOS=0.The bz35 fixed-broadening scalar rho 545.21 micro-ohm-cm is neither measured carrier mobility nor lattice thermal conductivity.The trigger was false,so exactly zero bz45 runs were made.
+BP fixed-broadening rho 545.21 is modestly above BAs 411.41,while c-BN lacked a valid scalar cnd result.This B-pnictide ordering is a solver-model response,not a mobility or thermal-conductivity ranking.
+S0569 measures room-temperature lattice thermal conductivity490W/mK in natural BP and540W/mK in enriched11BP.S0570 predicts zincblende BP as a dopable p-type transparent-conductor candidate.S0571 reports CVD BP wafers with n-type mobility145 and p-type36.5cm2/Vs at specified carrier densities.The present intrinsic fixed-broadening scalar cnd lacks phonons,isotopes,defects,carrier populations and scattering and cannot reproduce any of those observables.
+Retain BP as a spin-balanced boron-pnictide carrier/thermal model-limitation benchmark.After full reload select a distinct exact material;do not infer mobility,transparency or thermal conductivity from scalar cnd.

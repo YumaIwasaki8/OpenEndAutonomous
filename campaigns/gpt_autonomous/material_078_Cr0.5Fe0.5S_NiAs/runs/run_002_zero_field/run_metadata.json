@@ -1,0 +1,4 @@
+list(material_id = "material_078", run_id = "run_002", frozen_at_utc = "2026-09-27T15:31:52Z", 
+    dependency = "run_001b ordered antiparallel diagnostic component potentials copied;production restores exact M=Cr0.5Fe0.5 CPA type", 
+    settings = list(fields = "all zero", prototype = "NiAs/HCP", 
+        a_bohr = 6.5119962254604, c_over_a = 1.66656993615786))

@@ -1,0 +1,5 @@
+2026-10-01T09:02:04Z
+trend_review_137
+M228 supported DOS/current separation without high-P trigger.
+Decision:exact B20 FeGe collinear-parent benchmark.
+Sources:S0395;S0396

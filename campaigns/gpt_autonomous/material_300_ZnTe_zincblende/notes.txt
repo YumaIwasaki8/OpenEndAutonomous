@@ -1,0 +1,9 @@
+Material295 frozen
+M294 cubic BAs was spin balanced and gave finite but explicitly model-limited scalar cnd despite direct high-mobility and thermal benchmarks. M295 selects lighter cubic BP to compare the boron-pnictide trend against measured high thermal conductivity and dopability/mobility evidence,without conflating scalar cnd with carrier or phonon transport.
+Ideal zincblende ZnTe releases below0.05muB/atom and is spin balanced;fixed-broadening cnd cannot quantitatively reproduce phonon,thermal-expansion,optical or film transport response.
+Fixed ideal ZnTe,PBE/SRA,no quantitative gap,SOC,GW/BSE,optical response,phonons,anharmonic expansion,film morphology,carriers,defects or temperature;fixed broadening controls cnd.
+Material292 final
+Mandatory zero-field zincblende ZnTe converged at M=0 with DOS(EF)=0.23313 states/Ry-cell and P_DOS=0.J/Tc were correctly skipped;the bz35 conductivity was missing/invalid,so no rho or P_sigma claim is made and exactly zero bz45 runs were performed.The result is a spin-balanced wide-gap screen,not a quantitative gap or carrier-transport calculation.
+ZnTe joins ZnS,ZnSe and CdS in returning invalid scalar conductivity after spin-balanced release;this Zn-chalcogenide sequence cannot rank mobility,optics or phonon response.
+S0584 supplies ZnTe phonon,DOS,Gruneisen and thermal-expansion benchmarks.S0585 provides ab-initio II-VI phonons with nonlinear core corrections.S0586 reports grown zincblende films with XRD,Raman,optical spectroscopy and DFT.The present M0 and invalid cnd support only a qualitative spin-balanced bulk screen.
+Retain ZnTe as a spin-balanced heavy II-VI phonon/film control.Do not retry bz45 without valid baseline P_sigma;after full reload continue until resolved count reaches300.

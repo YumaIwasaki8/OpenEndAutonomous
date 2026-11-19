@@ -1,0 +1,7 @@
+"property","run_id","stage","settings","source_file","status","unit","normalization"
+"SCF_energy_moment","run_002_retry_02","go","bz8 zero-field retry2 ewidth1.1 pmix0.005ch","runs/run_002_retry_02/output_go.out","calculated_valid","mixed","two-atom L10 MnGa formula unit_or_intensive"
+"P_DOS","run_002_retry_02","dos","bz12","runs/run_002_retry_02/output_dos.out","calculated_valid","fraction","two-atom L10 MnGa formula unit_or_intensive"
+"Tc_j_K","run_002_retry_02","j","bz12 finite range","runs/run_002_retry_02/output_j.out","calculated_valid","K","two-atom L10 MnGa formula unit_or_intensive"
+"Tc_tc_K","run_002_retry_02","tc","bz12 tc mode","runs/run_002_retry_02/output_tc.out","calculated_valid","K","two-atom L10 MnGa formula unit_or_intensive"
+"P_sigma","run_002_retry_02","cnd","bz35 baseline no trigger","runs/run_002_retry_02/output_cnd.out","calculated_valid","fraction","two-atom L10 MnGa formula unit_or_intensive"
+"rho","run_002_retry_02","cnd","bz35 baseline no trigger","runs/run_002_retry_02/output_cnd.out","calculated_valid","micro_ohm_cm","two-atom L10 MnGa formula unit_or_intensive"

@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "cnd",
+    "tag":  "",
+    "input":  "input_cnd.in",
+    "output":  "output_cnd.out",
+    "input_sha256":  "D4C8AC07C3734140FF634B964125D4D40F3C653D29299C1C4028F39DB2FF98F1",
+    "output_sha256":  "B742DE5E6560734C104081B0299D681279ADD155AFA6CC035140C0B49200D5C6",
+    "potential_file":  "dat/Co2MnFeSiAl_dilute_L21.info",
+    "potential_sha256_after":  "BAAFD7C3F468A884AABA5C5D7995B2DC37A39230B59593A2776105246D8E24F5",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-28T13:46:29Z",
+    "end_utc":  "2026-09-28T13:58:52Z",
+    "elapsed_sec":  742.8,
+    "exit_code":  0
+}

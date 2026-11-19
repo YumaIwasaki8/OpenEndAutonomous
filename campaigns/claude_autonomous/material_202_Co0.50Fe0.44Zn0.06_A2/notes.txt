@@ -1,0 +1,8 @@
+MATERIAL 202 - A2 Co0.50Fe0.44Zn0.06
+Spec reload 2026-10-06T22:01:22Z; trend_review_071.
+IRREGULARITY: runs launched before successful commit (duplicate source ID S0294->S0274 rejected first commit); decision frozen beforehand; logged.
+1. Why: order-robust (A2) test of the Zn spin-selective scattering (T68) against the order fragility of the B2 front (T65). Rejected: Fe0.66Co0.28Zn0.06 (low A2 baseline), Co0.50Fe0.44Cu0.06 (Cu less soluble; 183 measured), Co2Fe(Al0.9Si0.1) L21 (pseudogap centre).
+2. Fit 5.389; P_sigma 0.902; rho 7.27; Tc 1681 K; M 2.006; sigma_up 5.69 (183: 9.04), sigma_dn 0.294.
+3. Not supported; T69: A2 ceiling ~0.90-0.92; B2 order required.
+4. Fe-Co family closed; change family with trend refresh.
+

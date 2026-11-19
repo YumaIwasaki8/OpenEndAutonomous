@@ -1,0 +1,7 @@
+MATERIAL 050 - Mn2V0.5Co0.5Al L21 (V0.5Co0.5 4a | Mn 8c | Al 4b)
+Spec reload 2026-09-29T07:38:22Z; trend_review_013 (ten-material refresh written this iteration).
+1. Why: new property class (compensated HM ferrimagnet), 24 e, S0065 (Tc > 640 K, M 0.04 muB). Rejected: Mn1.5FeV0.5Al (low Tc, complex), Ga analogue (Z-only), 047 antisite run (internal).
+2. Results: M 4.79/f.u. (Mn +2.34 x2, Co +1.74, V -1.41). DOS up 11.65 / dn 38.22 per cell -> P_DOS -0.53. sigma up 0.309 / dn 0.494 -> P_sigma -0.23; rho 54.1. Tc_tc 982 K (high-moment state).
+3. Not supported: equivalent Mn sites in L21 prevent compensation; site assignment matters.
+4. Next: XA-type Co/Mn arrangement (new prototype) or deprioritize class.
+

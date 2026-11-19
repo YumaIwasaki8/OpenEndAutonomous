@@ -1,0 +1,9 @@
+MATERIAL 053 - Mn3Al0.75Si0.25 D03 (MnY 4a | MnX 8c | Al0.75Si0.25 4b)
+Spec reload 2026-09-29T09:20:29Z; trend_review_014 (new family-change review).
+1. Why: exploit 052 with a small +0.25 e step; make Tc computable. Rejected: Mn3Al0.5Si0.5 (pseudogap edge, Mn3Si AFM risk), Mn3Al0.75Ge0.25 (cost, no stable end member), Mn3Al0.5Ga0.5 (isovalent, low info).
+2. Runs: run_001 seed (seed_only); run_002 release: M -0.255/f.u., MnY -2.81, MnX +1.27.
+3. DOS 67.52 / 1.52 -> P_DOS 0.956; sigma 0.607 / 0.023 -> P_sigma 0.927; rho 69.0; J(4a-8c) +5.11 meV x8; Tc_tc 150 K, Tc_j 135 K.
+4. Partially supported: SP and P yes, rho no, Tc low. Z-site valence mismatch controls rho.
+
+
+ADDENDUM 2026-09-29T22:41:34Z (from material_067 benchmark): same-method D022 Mn3Ga gives Tc_tc 365 K vs experiment > 730 K (S0075). Collinear mean-field Tc of frustrated Mn ferrimagnets is under-estimated by >= 50% in this method; this material's Tc/ordering scale is flagged METHOD-LIMITED for ranking. Original values and hypothesis outcome are unchanged.

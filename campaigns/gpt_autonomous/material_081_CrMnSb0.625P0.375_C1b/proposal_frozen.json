@@ -1,0 +1,5 @@
+list(material_id = "material_081", iteration_id = "iteration_081", 
+    frozen_at_utc = "2026-09-27T16:29:28Z", formula = "CrMnSb0.625P0.375", 
+    prototype = "C1b", site_occupancy = "{\"4a\":{\"Sb\":0.625,\"P\":0.375},\"4c\":{\"Mn\":1},\"4b\":{\"Cr\":1},\"4d\":{\"vacancy\":1}}", 
+    a_bohr = 10.8914365192806, hypothesis = "At x=.375 the stronger chemical pressure relative to M080 shifts EF deeper into the minority valley,raising P_DOS above.75 and P_sigma above.97,while reduced disorder relative to equiatomic x=.5 keeps rho below100 micro-ohm cm and Cr/Mn remain compensated.", 
+    criteria = "Support:M<.10,opposed Cr/Mn,P_DOS>.75,P_sigma>.97,rho<100. Partial:compensation plus P_sigma>.95 or rho<120 with P_DOS>.65. Refute:M>.30,parallel Cr/Mn,P_sigma<.90 or rho>=141.45. Small-net policy skips j/tc;P_sigma>=.95 triggers one bz45 cnd check.")

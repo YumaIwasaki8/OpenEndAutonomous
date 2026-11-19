@@ -1,0 +1,4 @@
+list(material_id = "material_134", frozen_at_utc = "2026-09-28T18:11:18Z", 
+    formula = "Co2MnSn0.5Sb0.5", prototype = "L21", a_bohr = 11.3194594865084, 
+    hypothesis = "Restoring a pure Mn Y site relative to M028 will raise DOS polarization above0.25 while retaining P_sigma>=.95,rho<=20 and Tc>=800K;Sb electron-count tuning should move EF toward the minority gap,but PBE functional sensitivity may prevent ideal half-metallicity.", 
+    criteria = "Supported:P_DOS>=.25,P_sigma>=.95,rho<=20,Tc>=800,M5.2-6.2. Partial:any four including P_sigma>=.90 and Tc>=700. Refute:P_sigma<.70,rho>80 or Tc<500. P_sigma>=.95 triggers exactly one bz45 cnd validation.")

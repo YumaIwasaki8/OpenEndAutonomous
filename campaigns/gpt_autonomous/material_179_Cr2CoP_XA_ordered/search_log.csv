@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q179_01","2026-09-30T03:33:41Z","exact","web_primary_publishers","Cr2CoP inverse Heusler half metal DOI","all","primary survey located","S0320","single exact primary survey"
+"Q179_02","2026-09-30T03:33:41Z","lattice","web_primary_publishers","Cr2CoP a=5.619","all","a=5.619A verified","S0320","calculated"
+"Q179_03","2026-09-30T03:33:41Z","magnetism","web_primary_publishers","Cr2CoP magnetic moment half-metallic gap","all","M=2 muB and 0.48 eV half-metallic-gap evidence","S0320","theory only"
+"Q179_04","2026-09-30T03:33:41Z","experiment","web_primary_publishers","Cr2CoP experimental synthesis Curie temperature","all","no phase-matched experiment found","S0320","negative search cannot prove absence"
+"Q179_05","2026-09-30T03:33:41Z","alternatives","web_primary_publishers","Cr2CoP Cr2CoAs Cr2CoSb Cr2NiSi Cr2NiGe","all","five inverse-Heusler alternatives compared","S0320","mixed evidence"

@@ -1,0 +1,7 @@
+MATERIAL 038 - Fe0.45Co0.45Al0.05Cr0.05 B2 (A: Fe0.80Al0.10Cr0.10 | B: Co0.90Fe0.10)
+Spec reload 2026-09-29T00:58:34Z; trend_review_010.
+1. Why: -VEC test after 037. Rejected: more Fe (antisites), half-step Al/Si, V.
+2. Results: M 2.020 (Fe_A 2.84, Cr 1.66, Al -0.12, Co 1.62, Fe_B 2.22). DOS up 8.57 / dn 5.22 -> P_DOS +0.24. sigma up 0.5127 / dn 0.0208 -> P_sigma 0.922; rho 81.50. Tc_tc 1596 K.
+3. Not supported: Si minority scattering matters; 036 is local optimum.
+4. Next: leave B2 sub-family or one bounded Mn test; trend refresh due after 040.
+

@@ -1,0 +1,5 @@
+list(material_id = "material_276", frozen_at_utc = "2026-10-03T00:44:46Z", 
+    formula = "CrSe", material_key = "Cr0.50000000Se0.50000000|HCP", 
+    a_bohr = 6.96175104312134, c_over_a = 1.63409337676439, source_ids = c("S0518", 
+    "S0519", "S0520"), hypothesis = "In a forced collinear FM reference at experimental NiAs geometry,CrSe should retain a sizable local moment and metallic/poor-metal transport,but any positive exchange/Tc result is a metastable branch and must not override the known tripled-cell noncollinear AFM ground state.", 
+    criteria = "Support only the existence of a metastable collinear local-moment metal if M4-7 and valid transport.Partial outside bounds.Refute collinear branch if moment collapses.Never infer experimental ground state or Neel temperature.")

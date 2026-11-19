@@ -1,0 +1,13 @@
+{
+  "campaign_id": "akaikkr_web300_20261008",
+  "candidate_set_id": "web300_fixed_v1",
+  "material_id": "material_082",
+  "run_id": "run_001_baseline",
+  "attempt": 0,
+  "frozen_proposal_sha256": "03660cd935d93db917b1ff6629884dec4c024232f7b5995eef44b6382014b342",
+  "hypothesis": "A predeclared Ga fraction of 0.10 probes band filling and disorder scattering in a A2 Fe-Co-Ni matrix; the ladder separates magnetic dilution from possible resistivity gain. The hypothesis is supported only if validated AkaiKKR observables improve against within_group:A2_FeCoNi_Ga without an offsetting collapse in magnetic order or transport.",
+  "comparator": "material_081;SRC007",
+  "settings": "edelt=0.001 Ry; ewidth=1.0 Ry; sra; pbe; mag; bzqlty from prototype template; maxitr=500; pmix=0.005ch",
+  "prepared_utc": "2026-10-08T08:00:09Z",
+  "status": "prepared"
+}

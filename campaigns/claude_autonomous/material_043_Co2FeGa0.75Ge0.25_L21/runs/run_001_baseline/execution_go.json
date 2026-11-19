@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "F9858D5A7551C209AEC91F043F9507C5FF9C991A3B375E8FE836A3373A341434",
+    "output_sha256":  "C7761D2410A1ED24D0CE8DFEE50059D12488B762DD96BD31D8BDF466CAA06BAD",
+    "potential_file":  "dat/Co2FeGa75Ge25_L21.info",
+    "potential_sha256_after":  "BBBB0487A751778C1560533BB1377CD16A74A6F46C006E2BBD63F9E2921803DF",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-29T03:09:15Z",
+    "end_utc":  "2026-09-29T03:17:06Z",
+    "elapsed_sec":  470.4,
+    "exit_code":  0
+}

@@ -1,0 +1,5 @@
+Material245 final
+Ideal ordered L21 Co2MnSb gives M5.8412muB/f.u. (Mn3.6560,Co1.1427 each),Tc788.0K,P_DOS-0.1282,bz35 P_sigma0.9531/rho5.09 and exactly-one bz45 P_sigma0.9505/rho5.39.The high-moment/high-current-polarization metallic parent is supported,but exchange scale is lower than the cited theory and real antisites/phase order remain unresolved.
+M244 bcc Fe had M2.4276,Tc_tc787.6K,P_sigma0.3022 and rho2.42;M245 Co2MnSb has M5.8412,Tc788.0K,P_sigma0.9505 and rho5.39.The ideal Heusler raises moment and current polarization while retaining a similar selected exchange scale.
+S0431 predicts a6.03A,near6muB and half-metallic DOS;calculated M5.8412 agrees but P_DOS-0.1282 is not half-metallic.S0433 gives M5.92-6.00 and Tc1094-1109K;moment agrees while Tc788.0K is lower by306-321K.S0432 independently predicts ideal half-metallicity.
+Retain Co2MnSb as a promising theory-scoped current-polarized ideal parent,not an experimentally proven half-metal.The DOS/current-polarization mismatch and antisite likelihood require separate validation before any exploitation.

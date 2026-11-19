@@ -1,0 +1,5 @@
+list(material_id = "material_095", iteration_id = "iteration_095", 
+    frozen_at_utc = "2026-09-28T00:11:19Z", formula = "Mn2.4Ru0.5Ga", 
+    prototype = "XA", site_occupancy = "{\"4a\":{\"Mn\":1},\"4b\":{\"Ga\":1},\"4c\":{\"Mn\":1},\"4d\":{\"Ru\":0.5,\"Mn\":0.4,\"vacancy\":0.1}}", 
+    a_bohr = 11.3129365952108, hypothesis = "Experimentally motivated Mn filling of the Ru-bearing 4d sublattice in Mn2.4Ru0.5Ga yields opposed 4a/4c-derived Mn moments,near compensation and stronger longitudinal current polarization than the M083 vacancy-heavy proxy and M094 MCVA model.", 
+    criteria = "Support:valid XA proxy,opposed Mn,|M|<.05/atom,|P_sigma|>.50 and rho<300. Partial:compensation plus |P_DOS|>.50 but weak P_sigma,or finite net<.20/atom with strong P_sigma. Refute:parallel/collapsed Mn,|M|>.20/atom,both |P|<.30 or invalid geometry. Release seed;small-net skips j/tc;|P_sigma|>=.95 triggers bz45.")

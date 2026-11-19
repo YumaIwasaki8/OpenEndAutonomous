@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "C273F8F67115B93ABF232D5721F4C9B937F5A3A8A5DED2A81D5D5B6DEDEC4865",
+    "output_sha256":  "FBC748CF920769A347014C557D4A8BB14C3A1C5DC301AD719D010D0987A2899B",
+    "potential_file":  "dat/CFMnS_swap.info",
+    "potential_sha256_after":  "F1422A5D2A9524E88CFE29AE247B4370350489F2F245EDBB661777BB8CB8F241",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-09T04:03:55Z",
+    "end_utc":  "2026-10-09T04:11:53Z",
+    "elapsed_sec":  477.9,
+    "exit_code":  0
+}

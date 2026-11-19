@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "cnd",
+    "tag":  "",
+    "input":  "input_cnd.in",
+    "output":  "output_cnd.out",
+    "input_sha256":  "4C2874A8E12583F63F9C1C7F4B929495A5EF2080CA9FC17C331052389AFAD5DF",
+    "output_sha256":  "E0AF918DA3FA41F61292A1D8F259590ECB824136E0A4B91AC8A61E3F46DD88A1",
+    "potential_file":  "dat/CoFeCuZnAl_Copoor.info",
+    "potential_sha256_after":  "15444054B72FC373A959BCF08101FE27EB0ADE039301D8DCC30AA61B80C8C4A1",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-09T21:41:44Z",
+    "end_utc":  "2026-10-09T21:49:40Z",
+    "elapsed_sec":  475.4,
+    "exit_code":  0
+}

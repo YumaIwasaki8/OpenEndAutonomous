@@ -1,0 +1,6 @@
+MATERIAL 085 - Co44.3Fe30.7Ga13.9Ge11.1 L21 (X Co0.886Fe0.114)
+Spec reload 2026-09-30T14:16:46Z; trend_review_023.
+1. Why: test reported Fermi-level tuning of Fe-rich CFGG (S0095) against PBE-CPA bias. Rejected: Co0.45Fe0.30Al0.125Si0.125 (no anchor), Co0.50Fe0.25Ga0.1875Ge0.0625 (weak Z lever), Ni0.75Fe0.25 L12 (closed family).
+2. a 10.85 (bracketed); M 1.291 (SP 5.22/f.u. reached); Fe(X) +1.74; dn(E_F) 11.08; P_sigma 0.932; rho 11.3; Tc 1167 K.
+3. Not supported: antisite gap states outweigh the E_F shift in CPA; opposite to S0095 trend.
+

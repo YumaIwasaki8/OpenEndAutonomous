@@ -1,0 +1,2 @@
+list(material_id = "material_132", run_id = "run_001", frozen_at_utc = "2026-09-28T17:27:11Z", 
+    seed_excluded = TRUE, normalization = "three-real-atom C1b formula unit plus explicit vacancy;Cu0.05Ni0.95 X-site CPA")

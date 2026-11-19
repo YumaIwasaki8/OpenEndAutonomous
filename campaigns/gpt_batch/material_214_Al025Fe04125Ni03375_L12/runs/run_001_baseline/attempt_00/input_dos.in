@@ -1,0 +1,23 @@
+c----------------------dos----------------------------------
+     dos   dat/potential
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     sc     6.864100 , 1.0000, , , , ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      10        300    0.005ch
+c    ntyp
+      2
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    A_faces     2       0      0.0     3   26    0.5500000000
+                                                   28    0.4500000000
+    B_corner    1       0      0.0     3   13    1.0000000000
+c   natm
+      4
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     B_corner
+      0.000000    0.500000    0.500000     A_faces
+      0.500000    0.000000    0.500000     A_faces
+      0.500000    0.500000    0.000000     A_faces
+c------------------------------------------------------------
+end

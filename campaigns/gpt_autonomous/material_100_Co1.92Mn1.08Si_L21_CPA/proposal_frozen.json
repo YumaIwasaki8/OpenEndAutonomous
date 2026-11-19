@@ -1,0 +1,5 @@
+list(material_id = "material_100", iteration_id = "iteration_100", 
+    frozen_at_utc = "2026-09-28T03:39:49Z", formula = "Co1.92Mn1.08Si", 
+    prototype = "L21", site_occupancy = "{\"4a\":{\"Si\":1},\"4b\":{\"Mn\":1},\"4c\":{\"Co\":0.96,\"Mn\":0.04},\"4d\":{\"Co\":0.96,\"Mn\":0.04}}", 
+    a_bohr = 10.6845115086341, hypothesis = "At the bulk Co2MnSi lattice,the exact x27 Mn-rich CPA state releases as a robust approximately4.8muB/f.u. ferromagnet;the small Mn-on-Co fraction suppresses minority conduction without destroying the majority channel,so both P_DOS and P_sigma remain at least.95,rho stays below30microohmcm and Tc exceeds800K.", 
+    criteria = "Support:valid fcc/L21 geometry,all magnetic components ferromagnetically aligned,M4.6-5.2muB/cell,P_DOS>=.95,P_sigma>=.95,rho<30 and Tc>800K. Partial:P_sigma>=.90 and Tc>700K with correct topology,or one polarization>=.95 while rho<60. Refute:magnetic collapse or ferrimagnetic reversal,P_sigma<.80,Tc<600K,or rho>=100. Seed excluded;P_sigma>=.95 triggers bz45 internal mesh validation.")

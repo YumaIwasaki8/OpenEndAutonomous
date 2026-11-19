@@ -1,0 +1,7 @@
+MATERIAL 238 - L21 Co2MnSi0.9Al0.1 (dilute Z-site hole doping of Co2MnSi)
+Spec reload 2026-10-08T06:18:16Z; trend_review_090.
+1. Why: the dilute hole side of Co2MnSi was the missing Fermi-level position; S0340 links P to Al content and damping. Rejected: Y-site Cr (T98 costly), Fe+Al interpolation, CoFeCrSi (closed family).
+2. Scan min 10.71 (vertex 10.714). M 4.90 (SP); P_sigma 0.999916; rho 8.29; Tc 859 K; minority DOS at E_F 0.98 (same as 133).
+3. Partially supported; T105: Co2MnSi already at the minority-DOS minimum; doping only adds scattering.
+4. Next: leave Fermi-level engineering of Co2MnSi; refresh due at 241.
+

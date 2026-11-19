@@ -1,0 +1,6 @@
+MATERIAL 076 - Co2(Mn0.3Fe0.7)(Si0.85Al0.15) L21
+Spec reload 2026-09-30T07:11:04Z; trend_review_020.
+1. Why: Fermi-level tuning of the antisite-tolerant 075. Rejected: Co0.50Mn0.10Fe0.15Si0.25 (Mn(X) risk), Co0.50Mn0.075Fe0.175Si0.2125Ga0.0375 (redundant), Co0.50Mn0.075Fe0.175Si0.175Al0.075 (larger step later).
+2. M 5.27 (SP 5.55); dn 10.0 (075: 15.1); P_sigma 0.9837; rho 11.8; Tc 1161 K; antisite x1.07.
+3. Not supported: majority scattering from Si/Al outweighs minority suppression in PBE. 075 remains optimum.
+

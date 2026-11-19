@@ -1,0 +1,10 @@
+Material 001 final interpretation
+SCF: converged/valid, E=-8652.26049798 Ry/cell, EF=0.7926483 Ry, M=5.2346 muB/cell.
+DOS: up=11.43213, down=7.94750, total=19.37964 states/Ry/cell, P_DOS=0.1798.
+Magnetism: Tc_j=1288.18 K, Tc_tc=1283.23 K; no scalar J1 because nearest shell has multiple inequivalent bonds.
+Transport selected from provenance-safe run_003: sigma_up=3.88948, sigma_down=0.08381, P_sigma=0.957813, rho=10.94299 micro-ohm cm.
+Sensitivity: baseline P_sigma=0.955627 and rho=10.68518; delta P_sigma=+0.002186, relative delta rho=+2.41%. Frozen tolerance passed.
+Hypothesis outcome: partially supported. High transport polarization and exchange survive, but low DOS polarization rules out claiming a half-metallic DOS at EF.
+Application: bulk screening supports an MTJ/spin-injector electrode investigation only. Interface TMR, MAE, damping, switching and finite-temperature robustness remain unknown.
+Run_002 is retained but excluded: its cross-folder potential locator failed strict provenance validation even though its numerical transport values matched run_003.
+Next decision: exploitation interrupt requires at least two near-neighbor alternatives focused on Z-site electron count and limited Y-site Mn mixing.

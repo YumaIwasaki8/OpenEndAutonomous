@@ -1,0 +1,4 @@
+list(material_id = "material_122", run_id = "run_003", frozen_at_utc = "2026-09-28T13:14:10Z", 
+    uncertainty = "run002 high-spin6.18 conflicts with literature/SP2.3", 
+    comparator = "run002 zero-field", acceptance = "converged valid ferrimagnetic seed then mandatory run004 zero-field release", 
+    stopping = "select lower-energy valid zero-field state after run004;no further magnetic seeds")

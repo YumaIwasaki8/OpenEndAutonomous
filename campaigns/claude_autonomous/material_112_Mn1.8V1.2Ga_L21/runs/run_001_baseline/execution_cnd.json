@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "cnd",
+    "tag":  "",
+    "input":  "input_cnd.in",
+    "output":  "output_cnd.out",
+    "input_sha256":  "1B1AF9C1BB0593BA88FD628269A627C8D5060F0DA7B13F0BEBFDD704E0D2228A",
+    "output_sha256":  "97D6DDA5E7F3A4A72FB0376E6D9186E70A7F1C84DF76E0C35554A9FC8AD30B10",
+    "potential_file":  "dat/MVGp_L21.info",
+    "potential_sha256_after":  "0EF28413B889FF2E51541463F42BD3A38CF3BEA96AE85314A3BB91DEC7AD591F",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-03T07:50:12Z",
+    "end_utc":  "2026-10-03T08:02:41Z",
+    "elapsed_sec":  748.6,
+    "exit_code":  0
+}

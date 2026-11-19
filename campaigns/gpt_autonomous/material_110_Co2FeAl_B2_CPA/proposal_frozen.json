@@ -1,0 +1,4 @@
+list(material_id = "material_110", frozen_at_utc = "2026-09-28T08:43:02Z", 
+    formula = "Co2FeAl", site_occupancy = "{\"1a\":{\"Co\":1},\"1b\":{\"Fe\":0.5,\"Al\":0.5}}", 
+    a_bohr = 5.38571945518345, hypothesis = "Restoring the Co sublattice while retaining Fe/Al randomness reverses the A2 minority-DOS dominance and raises current polarization,while strong Co-Fe exchange keeps Tc near the A2 value.", 
+    criteria = "Normalize the two-atom B2 cell moment x2 to Co2FeAl f.u. Support:P_DOS>=.5,P_sigma>=.8,Tc_tc>=1000K,M_f.u.4.5-6 and rho<50. Partial:polarization sign recovers and either P_DOS>=.3 or P_sigma improves over M109 while Tc>=800. Refute:no polarization recovery or Tc<600. P_sigma>=.95 triggers bz45.")

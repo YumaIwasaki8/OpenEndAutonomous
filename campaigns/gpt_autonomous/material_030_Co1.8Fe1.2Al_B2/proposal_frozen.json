@@ -1,0 +1,5 @@
+list(material_id = "material_030", iteration_id = "iteration_030", 
+    frozen_at_utc = "2026-09-26T23:47:21Z", formula = "Co1.8Fe1.2Al", 
+    prototype = "B2", a_bohr = 5.361153, normalization = "2 x cP2 cell = four-atom formula", 
+    hypothesis = "Co-rich B2 Co1.8Fe1.2Al preserves a robust ferromagnetic exchange network and a low-scattering spin-selective current channel despite controlled sublattice disorder; the four-atom-equivalent moment should approach 5.46 muB.", 
+    criteria = "Supported if equivalent M4=4.7-5.8,P_sigma>.85,rho<60 and Tc_tc>700 K; partially supported if P_sigma>.7,rho<100 and Tc_tc>500 K; refuted if Tc_tc<300,rho>150 or P_sigma<.5; inconclusive on invalid stages. Validate transport if P_sigma>=.95 or a new Pareto trade-off appears.")

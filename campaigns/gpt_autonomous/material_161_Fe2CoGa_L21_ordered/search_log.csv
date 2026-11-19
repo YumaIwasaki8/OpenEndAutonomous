@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q161_01","2026-09-29T10:30:21Z","exact","web_primary_publishers","Fe2CoGa L21 2025","all","full-text bulk","S0304;S0303","XRD phase attribution"
+"Q161_02","2026-09-29T10:30:21Z","phase","web_primary_publishers","Fe2CoGa L21 versus XA","all","documented conflict","S0304;S0303","XA counterevidence"
+"Q161_03","2026-09-29T10:30:21Z","magnetism","web_primary_publishers","Fe2CoGa L21 moment Tc","all","quantitative bulk","S0304;S0303","finite-T measurements"
+"Q161_04","2026-09-29T10:30:21Z","order_transition","web_primary_publishers","Fe2CoGa L21 B2 transition","all","L21-B2 transition1059K","S0304;S0303","no site occupancy fractions"
+"Q161_05","2026-09-29T10:30:21Z","alternatives","web_primary_publishers","Fe1.75Co1.25Ga","all","bounded alternatives","S0304;S0303","future compositions"

@@ -1,0 +1,6 @@
+list(material_id = "material_198", frozen_at_utc = "2026-09-30T13:19:24Z", 
+    formula = "Co2NbGa", material_key = "Co0.50000000Ga0.25000000Nb0.25000000|L21", 
+    a_bohr = 11.2587992779079, a_ang = 5.9579, site_occupancy = list(
+        `8c` = list(Co = 1), `4a` = list(Nb = 1), `4b` = list(
+            Ga = 1)), source_ids = c("S0344", "S0345"), hypothesis = "Ordered L21 Co2NbGa reproduces the approximately2muB/near-room-temperature exchange state and shows strong direct current polarization if the predicted half-metallicity is transport-relevant.", 
+    criteria = "Supported:M1.5-2.5,Tc300-550,rho<=300,absP>=.80.Partial:any three including M and Tc.Refute:M<.5,Tc<100,rho>600 or absP<.10.")

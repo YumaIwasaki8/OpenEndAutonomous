@@ -1,0 +1,4 @@
+list(material_id = "material_060", run_id = "run_003", frozen_at_utc = "2026-09-27T07:45:29Z", 
+    uncertainty = "Baseline Tc_tc=80.114 K is far below S0173 transitions 270/278 K and at the frozen refutation boundary.", 
+    settings = list(stages = c("j", "tc"), bzqlty = 12, potential_copy = "exact run_001 SCF potential"), 
+    acceptance_tolerance = "Record dense values;close regardless after one check,limiting absolute Tc claim if change exceeds 10%.")

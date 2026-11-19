@@ -1,0 +1,2 @@
+"comparison_id","source_id","source_locator","reference_material","reference_structure_or_disorder","property","candidate_value","reference_value","unit","normalization","reference_conditions","candidate_conditions","comparability","difference","interpretation_or_limitation"
+"C036-1","S0042","arXiv:0903.3842 abstract","Fe50Co50","bcc random CPA","P_sigma","0.943 (B2, 5% Si + 5% Cr, rho 83.5)","0.86","fraction","(sigma_up-sigma_dn)/(sigma_up+sigma_dn)","0 K CPA, disordered, no additives","0 K KKR-CPA, B2","approximate","+0.08","order preserves asymmetry at 4x rho"

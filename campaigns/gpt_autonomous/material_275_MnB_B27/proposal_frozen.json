@@ -1,0 +1,6 @@
+list(material_id = "material_275", frozen_at_utc = "2026-10-02T23:44:37Z", 
+    formula = "MnB", prototype = "B27", a_bohr = 10.6537089728027, 
+    c_over_a = 0.741348422228923, b_over_a = 0.531156322613832, 
+    coordinates = "S0517 PBE", source_ids = c("S0515", "S0516", 
+    "S0517"), hypothesis = "Reported-lattice Pnma beta-MnB releases as a roughly2muB/fu metallic ferromagnet with exchange-derived Tc in the several-hundred-K range,rho below100microohmcm and sub-trigger or trigger-qualified current polarization.", 
+    criteria = "Support if released M1.4-2.6muB/fu,Tc350-750K and rho<100.Partial if ferromagnetic metal outside one bound.Refute if moment collapses or incompatible structure.")

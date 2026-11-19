@@ -1,0 +1,7 @@
+list(material_id = "material_194", frozen_at_utc = "2026-09-30T11:36:52Z", 
+    formula = "Fe2RhGe", material_key = "Fe0.50000000Ge0.25000000Rh0.25000000|XA_FeRhSwap", 
+    a_bohr = 11.1115896127995, a_ang = 5.88, site_occupancy = list(
+        `4a` = list(Ge = 1), `4b` = list(Fe = 1), `4c` = list(
+            Fe = 0.5, Rh = 0.5), `4d` = list(Fe = 0.5, Rh = 0.5)), 
+    source_ids = c("S0299", "S0341"), hypothesis = "Measured-disorder Fe2RhGe retains the approximately5muB high-Tc state of Fe2RhSi but its smaller exchange splitting lowers direct current polarization below 0.70 while preserving metallic resistivity.", 
+    criteria = "Supported:M4.5-5.7,Tc>=700,rho<=300 and absP_sigma<.70.Partial:any three including M and Tc.Refute:M<4,Tc<500,rho>600 or absP_sigma>=.90.")

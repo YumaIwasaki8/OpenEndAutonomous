@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q093_01","2026-09-27T23:00:16Z","exact","web_and_local_full_text","Mn1.77Co0.44V0.83Al0.96","all","S0215 exact film","S0215","abstract/article sections"
+"Q093_02","2026-09-27T23:00:16Z","structure","web_and_local_full_text","MCVA film disorder order structure","all","S0215 disordered-to-ordered series;sites unavailable","S0215","no refined site fractions"
+"Q093_03","2026-09-27T23:00:16Z","lattice","web_and_local_full_text","Mn-Co-V-Al lattice parameter","all","S0189 nearest ribbon a5.857A","S0189","proxy not exact film lattice"
+"Q093_04","2026-09-27T23:00:16Z","transport","web_and_local_full_text","MCVA anomalous Hall spin Hall magnetoresistance","all","S0215 sign-changing AHE and critical SMR disorder","S0215","no longitudinal spin polarization"
+"Q093_05","2026-09-27T23:00:16Z","mechanism","web_and_local_full_text","Mn-Co-V-Al compensation disorder","all","S0186;S0215","S0186;S0215","SOC Hall response differs from longitudinal Kubo"
+"Q093_06","2026-09-27T23:00:16Z","alternative","web_and_local_full_text","Mn2V0.5Co0.5Al","all","S0188-S0189 parent","S0188;S0189","different composition"
+"Q093_07","2026-09-27T23:00:16Z","device","web_and_local_full_text","compensated Heusler film device","all","S0215 direct device transport","S0215","no interface switching data"

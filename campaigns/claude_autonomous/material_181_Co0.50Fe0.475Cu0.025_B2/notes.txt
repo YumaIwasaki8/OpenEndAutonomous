@@ -1,0 +1,7 @@
+MATERIAL 181 - B2 Co50Fe47.5Cu2.5 (A Co / B Fe0.95Cu0.05)
+Spec reload 2026-10-06T05:29:55Z; trend_review_062 (T55 exploitation).
+1. Why: Cu dose response (solubility constraint) after 180. Rejected: Co0.45Fe0.50Cu0.05 (two variables; next), Co0.50Fe0.425Cu0.075 (solubility), Co0.45Fe0.50Cu0.025Al0.025 (rho).
+2. Fit 5.387; P_sigma 0.987; rho 4.26; M 2.176; Tc 1812 K; sigma_up 10.15; sigma_dn 0.067.
+3. Partially supported: saturating asymmetry gain; rho not reduced (band filling).
+4. Next: Fe/Co ratio with Cu (Co45Fe50Cu5 with Fe_Co antisites); refresh due by 184.
+

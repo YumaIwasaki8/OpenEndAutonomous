@@ -1,0 +1,34 @@
+MATERIAL material_273 - Fe76Ga19Co5 (A2) - queue 273 - key Co0.05000000Fe0.76000000Ga0.19000000|A2
+Updated 2026-10-08T17:09:16Z (final cross-material pass)
+
+14.1 Why proposed (frozen Phase A rationale, unchanged)
+Disordered bcc Fe76Ga19Co5 (Galfenol-type chemistry, magnetostriction not computed): screens moment and resistivity of ternary Fe-Ga-X.
+Hypothesis: Moment per atom stays >= 1.9 muB and resistivity rises above 20 muOhm cm.
+Test criteria: supported if the converged moment per atom and mean-field Tc(tc) satisfy the stated direction/threshold relative to the planned comparator; partially_supported if only moment or Tc criterion holds; not_supported if both fail; inconclusive if SCF/tc missing
+Planned comparators: material_272;material_274; literature: No verified quantitative comparator was identified in the inspected sources
+Evidence status at freeze: theory_only (S012: Lattice constant (table of elemental lattice constants) (Wikipedia contributors, accessed 2026-10-08) https://en.wikipedia.org/wiki/Lattice_constant [database_record])
+
+14.2 What the results mean
+Calculation: converged; attempts: baseline: status=converged valid=valid err=-6.009
+Stages: go=converged(valid); dos=calculated(fixed_potential:explicit_SCF_dependency); j=calculated(fixed_potential:explicit_SCF_dependency); tc=calculated(fixed_potential:explicit_SCF_dependency); cnd=calculated(fixed_potential:explicit_SCF_dependency)
+Converged SCF (runs/run_001_baseline, 0 retries). M_cell=1.884 muB (1.884 muB/real atom; Zt=7.10, VEC=7.100). DOS(EF) up/down=3.25/6.42 states/Ry/cell -> P_DOS=-0.327; Kubo-Greenwood P_sigma=0.847, rho=30.34 muOhm cm; mean-field Tc(tc)=1453 K (Tc(j,1.5a)=1459 K); J1 status multiple_inequivalent_nearest_bonds:see_nearest_exchange_pairs. Site moments: XX:Fe x=0.760 m=+2.436; XX:Ga x=0.190 m=-0.091; XX:Co x=0.050 m=+1.670. Hypothesis test: mu_atom=1.884 (>=1.9); rho=30.34 (>20). Small induced antiparallel sp moments (Ga-0.09) are ordinary hybridization-induced polarization. Mean-field Tc is an upper-bound-type estimate (S002, S006, S011). Parser validation: valid; issues: none.
+Hypothesis outcome: partially_supported
+
+14.3 Comparison with frozen candidates and literature
+Cross-material (complete): planned comparator material_272 (Fe80Ga15Al5 A2): M_cell=1.869 muB, mu_atom=1.869, P_DOS=-0.294, P_sigma=0.838, rho=32.18 muOhm cm, Tc(tc)=1408 K | planned comparator material_274 (Fe78Ga17Si5 A2): M_cell=1.810 muB, mu_atom=1.810, P_DOS=-0.313, P_sigma=0.799, rho=40.97 muOhm cm, Tc(tc)=1379 K
+Literature: No verified quantitative comparator was identified in the inspected sources.
+(Spin-polarization convention: (up-down)/(up+down) with AkaiKKR spin 1 = up; P_DOS and P_sigma are not PCAR or TMR values.)
+
+14.4 Possible use
+No strong bulk-screen device case: mu_atom=1.884 muB, Tc(tc)=1453 K, rho=30.34 muOhm cm; design intent: magnetostrictive sensor/actuator layer (design intent; magnetostriction not computed) [application_confidence=hypothesis_only]
+Rationale: high-Bs screen not met or not applicable
+Missing evidence: magnetocrystalline anisotropy and magnetostriction (not computed), coercivity, permeability spectrum, finite-temperature magnetization, mechanical properties
+
+14.5 Synthesis plausibility
+Random bcc solid solution; real alloys may order (B2/D03) or decompose; phase stability not computed. Raw total energies of different compositions were not used for stability claims.
+Recommended next validation: Total-energy/lattice relaxation and a k-mesh/broadening check of P_DOS/P_sigma; DLM or finite-temperature treatment for Tc; for electrodes, interface/tunneling calculations
+
+14.6 Future work (recommendation only; not executed in this campaign)
+Future (not authorized here): MAE/magnetostriction with SOC; SRO/ordering energetics
+
+Limitations: Estimated (unrelaxed) lattice; collinear scalar-relativistic PBE single-site CPA; no SRO/SOC; fixed-potential property stages; mesh/broadening sensitivity not tested (no internal sensitivity runs planned). 

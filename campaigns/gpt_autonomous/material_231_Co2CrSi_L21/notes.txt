@@ -1,0 +1,5 @@
+Material231 final
+Ideal ordered L21 Co2CrSi gives M3.9782muB/f.u.,Tc501.2K,P_DOS0.8865,bz35 P_sigma0.9986/rho37.80 and validated bz45 P_sigma0.9988/rho31.28.The integer moment,exchange scale and near-unity longitudinal current polarization support the two theoretical predictions,only as a hypothesis-level ideal bulk screen because an experimental phase was not established.
+Versus M204 Co2CrAl,MNA->3.9782,TcNA->501.2K,P_sigmaNA->0.9988 and rhoNA->31.28.Co2CrSi sharply improves the ideal minority-channel transport while retaining the integer-moment L21 scale.
+S0399 predicts M4 and a minority gap near0.72eV;calculated M3.9782 and P_DOS0.8865/bz45 P_sigma0.9988 support that ideal electronic picture.S0211 predicts Tc567K and gap0.68eV;calculated Tc501.2K is -65.8K lower but within the frozen450-750K band.
+Retain Co2CrSi as a strong ideal-theory half-metal candidate but do not claim experimental/device readiness.Require synthesis/phase verification and disorder/SOC robustness before exploitation;next choose a distinct material after full reload.

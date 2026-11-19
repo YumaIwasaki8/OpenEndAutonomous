@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "D0353D5A49E129F01512A465973F604278AA16E87304709494CAC221850EC755",
+    "output_sha256":  "D2D2F027879E0F370114672EA39A2BD30D20D2555C022B9F56FB1DAF8D05BFE3",
+    "potential_file":  "dat/MNN_E21w.info",
+    "potential_sha256_after":  "0B91CA093CA49990FB111510FEE8989020ADE7892D581875009E26134E9B9DA3",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-03T18:35:37Z",
+    "end_utc":  "2026-10-03T18:38:08Z",
+    "elapsed_sec":  150.8,
+    "exit_code":  0
+}

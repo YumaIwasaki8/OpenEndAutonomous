@@ -1,0 +1,290 @@
+ 29-Sep-2026
+    10:26:42
+    meshr   mse    ng   mxl
+      400    35    27     4
+
+
+
+   data read in
+   go=tc   file=dat/Co2Fe05Mn05Al0625Si0375_L21_release                         
+   brvtyp=fcc     a= 10.77000  c/a= 1.00000  b/a= 0.00000
+   alpha=  0.0  beta=  0.0  gamma=  0.0
+   edelt= 1.0E-03  ewidth=  1.000  reltyp=sra    sdftyp=pbe      
+   magtyp=mag     record=2nd   outtyp=quit    bzqlty=12      
+   maxitr=  1  pmix= 0.00500  mixtyp=tchebyshev
+   ntyp=  3  natm=  4  ncmpx=  5
+
+
+   complex energy mesh
+   1( -1.000000, 0.000000)   2( -0.999815, 0.002717)   3( -0.999033, 0.006215) 
+   4( -0.997138, 0.010685)   5( -0.993284, 0.016335)   6( -0.986154, 0.023370) 
+   7( -0.973798, 0.031947)   8( -0.953532, 0.042099)   9( -0.922017, 0.053629) 
+  10( -0.875689, 0.065987)  11( -0.811687, 0.078192)  12( -0.729192, 0.088875) 
+  13( -0.630698, 0.096523)  14( -0.522384, 0.099900)  15( -0.412995, 0.098474) 
+  16( -0.311475, 0.092619)  17( -0.224533, 0.083455)  18( -0.155329, 0.072444) 
+  19( -0.103660, 0.060964)  20( -0.067115, 0.050044)  21( -0.042389, 0.040295) 
+  22( -0.026247, 0.031974)  23( -0.015999, 0.025094)  24( -0.009634, 0.019536) 
+  25( -0.005747, 0.015118)  26( -0.003403, 0.011648)  27( -0.002004, 0.008945) 
+  28( -0.001175, 0.006853)  29( -0.000687, 0.005240)  30( -0.000401, 0.004002) 
+  31( -0.000233, 0.003053)  32( -0.000135, 0.002328)  33( -0.000079, 0.001774) 
+  34( -0.000046, 0.001351)  35( -0.000026, 0.001028) 
+
+   file to be accessed=dat/Co2Fe05Mn05Al0625Si0375_L21_release                                                                                                                                                                                                                         
+
+   lattice constant
+   bravais=fcc   a= 10.77000   c/a= 1.0000   b/a= 1.0000
+   alpha=  90.00   beta=  90.00   gamma=  90.00
+   unit cell volume=   312.31088(a.u.)
+   volume filling=  69.6%
+
+   temperature =    0K
+
+   primitive translation vectors (in units of a)
+   a=(  0.00000  0.50000  0.50000)
+   b=(  0.50000  0.00000  0.50000)
+   c=(  0.50000  0.50000  0.00000)
+
+   reciprocal lattice vectors (in units of 2*pi/a)
+   ga=( -1.00000  1.00000  1.00000)
+   gb=(  1.00000 -1.00000  1.00000)
+   gc=(  1.00000  1.00000 -1.00000)
+
+   type of site
+   type=Co        rmt= 0.19728 field=  0.000   lmxtyp=  3
+                  cmpnt  1  dsp= 0.0000 0.0000 0.0000  anclr=  27.00  x= 1.0000
+   type=FM        rmt= 0.23573 field=  0.000   lmxtyp=  3
+                  cmpnt  1  dsp= 0.0000 0.0000 0.0000  anclr=  26.00  x= 0.5000
+                  cmpnt  2  dsp= 0.0000 0.0000 0.0000  anclr=  25.00  x= 0.5000
+   type=AS        rmt= 0.23573 field=  0.000   lmxtyp=  3
+                  cmpnt  1  dsp= 0.0000 0.0000 0.0000  anclr=  13.00  x= 0.6250
+                  cmpnt  2  dsp= 0.0000 0.0000 0.0000  anclr=  14.00  x= 0.3750
+
+   atoms in the unit cell
+   position=   0.25000000   0.25000000   0.25000000  type=Co
+   position=   0.75000000   0.75000000   0.75000000  type=Co
+   position=   0.00000000   0.00000000   0.00000000  type=FM
+   position=   0.50000000   0.50000000   0.50000000  type=AS
+
+   ew=   0.19997  ez=   1.25000
+
+   preta= 0.44780  eta= 0.44780
+
+   symop   E  C4*3   C2*3  C4^3*3   C3*4    C3^2*4      C2'*6
+     g     1  1 1 1  1 1 1  1 1 1  1 1 1 1  1 1 1 1  1 1 1 1 1 1
+     u     1  1 1 1  1 1 1  1 1 1  1 1 1 1  1 1 1 1  1 1 1 1 1 1
+
+   last=  964   np=  59   ngpt= 331   nrpt= 347   nk=    413   nd=    7
+
+   core configuration for Z= 27
+   state  1s 2s 2p 3s 3p 3d 4s 4p 4d 5s 5p 4f 5d 6s 6p 5f 6d 7s
+    up     1  1  3  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0
+   down    1  1  3  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0
+
+   core configuration for Z= 26
+   state  1s 2s 2p 3s 3p 3d 4s 4p 4d 5s 5p 4f 5d 6s 6p 5f 6d 7s
+    up     1  1  3  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0
+   down    1  1  3  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0
+
+   core configuration for Z= 25
+   state  1s 2s 2p 3s 3p 3d 4s 4p 4d 5s 5p 4f 5d 6s 6p 5f 6d 7s
+    up     1  1  3  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0
+   down    1  1  3  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0
+
+   core configuration for Z= 13
+   state  1s 2s 2p 3s 3p 3d 4s 4p 4d 5s 5p 4f 5d 6s 6p 5f 6d 7s
+    up     1  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+   down    1  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+
+   core configuration for Z= 14
+   state  1s 2s 2p 3s 3p 3d 4s 4p 4d 5s 5p 4f 5d 6s 6p 5f 6d 7s
+    up     1  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+   down    1  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+
+   ***** self-consistent iteration starts *****
+       Co_2 FM AS
+   itr=  1 neu=    0.0017  moment=  4.8494  te=  -8526.32076574  err= -2.992
+   *** no convergence
+   interval=  1     cpu time=      2.32 sec
+   sdftyp=pbe     reltyp=sra     dmpc= 0.00500
+       Co_2 FM AS
+   itr=  1  neu  0.0017  chr,spn  28.8750   4.8494  intc,ints  3.8549 -0.0867
+   rms err= -3.797 -2.992 -3.137 -3.762 -3.170 -3.745
+            -3.043 -3.124 -3.736 -3.114
+   eorgou   0.7801383
+   ef=   0.7801383   0.7873765  def=    16.0845202     3.8681492
+   band energy             16.593867818
+   kinetic energy        8642.698922456
+   potential energy    -13528.602995867
+   interaction energy  -17169.019688196
+   total energy         -8526.320765740
+   magnetization    1.2212 T
+
+
+
+
+
+
+
+                             *** type-Co     Co (z= 27.0) ***
+   core charge in the muffin-tin sphere =17.9755830
+   valence charge in the cell (spin up  ) =     0.14652(s)   0.14619(p)   4.05829(d)   0.00644(f)
+   valence charge in the cell (spin down) =     0.14796(s)   0.15689(p)   3.01360(d)   0.00464(f)
+   total charge=  25.65613   valence charge (up/down)=   4.35745   3.32310
+   spin moment=   1.03435  orbital moment=   0.00000
+   orbital current (up/down)=   0.00000   0.00000
+
+   core level  (spin up  )
+      -556.6222334 Ry(1s)       -64.7356893 Ry(2s)       -55.2408336 Ry(2p) 
+        -6.2331571 Ry(3s)        -3.5353657 Ry(3p) 
+   core level  (spin down)
+      -556.6152700 Ry(1s)       -64.6846172 Ry(2s)       -55.2005712 Ry(2p) 
+        -6.1340886 Ry(3s)        -3.4387913 Ry(3p) 
+
+   hyperfine field of Co
+     -133.340 kG (core=  -122.588 kG  valence=   -10.752 kG  orbital=     0.000 kG )
+   core contribution
+       -2.828 kG(1s)     -288.740 kG(2s)      168.980 kG(3s)
+
+   charge density at the nucleus
+       17224.3293 (core=    17217.4411  valence=        6.7223 )
+   core contribution
+       15526.5399(1s)        1476.3794(2s)         214.5218(3s)
+
+
+
+                             *** type-FM     Fe (z= 26.0) ***
+   core charge in the muffin-tin sphere =17.9923298
+   valence charge in the cell (spin up  ) =     0.27700(s)   0.31607(p)   4.58877(d)   0.03247(f)
+   valence charge in the cell (spin down) =     0.26287(s)   0.32556(p)   1.71166(d)   0.03320(f)
+   total charge=  25.53992   valence charge (up/down)=   5.21430   2.33329
+   spin moment=   2.88101  orbital moment=   0.00000
+   orbital current (up/down)=   0.00000   0.00000
+
+   core level  (spin up  )
+      -513.0392294 Ry(1s)       -59.0266374 Ry(2s)       -50.0960741 Ry(2p) 
+        -5.7698265 Ry(3s)        -3.2734151 Ry(3p) 
+   core level  (spin down)
+      -513.0325569 Ry(1s)       -58.9112542 Ry(2s)       -50.0069546 Ry(2p) 
+        -5.5187153 Ry(3s)        -3.0281082 Ry(3p) 
+
+   hyperfine field of Fe
+     -210.723 kG (core=  -341.301 kG  valence=   130.578 kG  orbital=     0.000 kG )
+   core contribution
+       -6.550 kG(1s)     -694.720 kG(2s)      359.969 kG(3s)
+
+   charge density at the nucleus
+       15090.7038 (core=    15083.8314  valence=        6.7332 )
+   core contribution
+       13621.2139(1s)        1278.1450(2s)         184.4725(3s)
+
+
+
+                             *** type-FM     Mn (z= 25.0) ***
+   core charge in the muffin-tin sphere =17.9865568
+   valence charge in the cell (spin up  ) =     0.25767(s)   0.29718(p)   4.18925(d)   0.03335(f)
+   valence charge in the cell (spin down) =     0.23872(s)   0.29750(p)   1.16702(d)   0.03351(f)
+   total charge=  24.50076   valence charge (up/down)=   4.77745   1.73674
+   spin moment=   3.04071  orbital moment=   0.00000
+   orbital current (up/down)=   0.00000   0.00000
+
+   core level  (spin up  )
+      -471.1643407 Ry(1s)       -53.4134025 Ry(2s)       -45.0368336 Ry(2p) 
+        -5.1368264 Ry(3s)        -2.8406227 Ry(3p) 
+   core level  (spin down)
+      -471.1578802 Ry(1s)       -53.3067972 Ry(2s)       -44.9540809 Ry(2p) 
+        -4.8870502 Ry(3s)        -2.5959272 Ry(3p) 
+
+   hyperfine field of Mn
+     -199.966 kG (core=  -354.333 kG  valence=   154.367 kG  orbital=     0.000 kG )
+   core contribution
+       -3.942 kG(1s)     -624.786 kG(2s)      274.396 kG(3s)
+
+   charge density at the nucleus
+       13162.8775 (core=    13156.5849  valence=        6.1788 )
+   core contribution
+       11898.6940(1s)        1100.8850(2s)         157.0060(3s)
+
+
+
+                             *** type-AS     Al (z= 13.0) ***
+   core charge in the muffin-tin sphere = 9.9985408
+   valence charge in the cell (spin up  ) =     0.40353(s)   0.52418(p)   0.14741(d)   0.03260(f)
+   valence charge in the cell (spin down) =     0.41696(s)   0.59061(p)   0.16869(d)   0.03141(f)
+   total charge=  12.31394   valence charge (up/down)=   1.10773   1.20767
+   spin moment=  -0.09994  orbital moment=   0.00000
+   orbital current (up/down)=   0.00000   0.00000
+
+   core level  (spin up  )
+      -109.8398106 Ry(1s)        -6.7464606 Ry(2s)        -3.9137729 Ry(2p) 
+   core level  (spin down)
+      -109.8334145 Ry(1s)        -6.7403695 Ry(2s)        -3.9079203 Ry(2p) 
+
+   hyperfine field of Al
+      -30.239 kG (core=     0.737 kG  valence=   -30.977 kG  orbital=     0.000 kG )
+   core contribution
+        2.326 kG(1s)       -1.588 kG(2s)
+
+   charge density at the nucleus
+        1500.4678 (core=     1496.5931  valence=        3.8719 )
+   core contribution
+        1401.8651(1s)          94.7280(2s)
+
+
+
+                             *** type-AS     Si (z= 14.0) ***
+   core charge in the muffin-tin sphere = 9.9997541
+   valence charge in the cell (spin up  ) =     0.57872(s)   0.82423(p)   0.17402(d)   0.03413(f)
+   valence charge in the cell (spin down) =     0.57832(s)   0.88791(p)   0.20005(d)   0.03285(f)
+   total charge=  13.30998   valence charge (up/down)=   1.61110   1.69913
+   spin moment=  -0.08803  orbital moment=   0.00000
+   orbital current (up/down)=   0.00000   0.00000
+
+   core level  (spin up  )
+      -130.1118933 Ry(1s)        -9.1100316 Ry(2s)        -5.8796142 Ry(2p) 
+   core level  (spin down)
+      -130.1052000 Ry(1s)        -9.1034809 Ry(2s)        -5.8732656 Ry(2p) 
+
+   hyperfine field of Si
+       20.445 kG (core=     1.597 kG  valence=    18.848 kG  orbital=     0.000 kG )
+   core contribution
+        2.912 kG(1s)       -1.314 kG(2s)
+
+   charge density at the nucleus
+        1907.0084 (core=     1899.9894  valence=        7.0148 )
+   core contribution
+        1774.3490(1s)         125.6404(2s)
+
+
+
+   BZ-mesh regenerated
+   last=  964   np=  59   ngpt= 331   nrpt= 347   nk=   6916   nd=    7
+
+
+
+
+   Tc calculation starts
+
+   Molecular field on each sublattice in
+   the assumed magnetic configuration
+
+   sublat cmpnt   Hmf(Ry)     Hmf(meV)
+   -------------------------------------
+      1     1     0.013948  189.769598
+      2     1     0.030953  421.141158
+      2     2     0.024116  328.114607
+      3     1     0.000386    5.248841
+      3     2     0.000169    2.297864
+
+   Tc (in mean field approximation) =  1038.497K
+
+
+
+
+
+ elapsed time       117.20 sec ( 24 threads)
+
+
+ OS: CYGWIN_NT-10.0-2
+ Host: DESKTOP-0ONHO2N
+ Machine: x86_64
+ numcor: 24

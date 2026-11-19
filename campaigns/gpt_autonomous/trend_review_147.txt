@@ -1,0 +1,5 @@
+2026-10-01T14:53:17Z
+trend_review_147
+M238 partial metallic moment but repeated perovskite Tc inflation;oxide series closed.
+Decision:CoTiSb C1b intrinsic semiconductor control.
+Sources:S0415;S0416

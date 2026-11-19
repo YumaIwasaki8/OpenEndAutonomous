@@ -1,0 +1,6 @@
+Material 002 final interpretation
+Validated P_DOS=-0.147874, P_sigma=0.964310, rho=8.99287 micro-ohm cm, Tc_tc=1207.29 K, M=5.2536 muB/cell.
+Mesh check: delta P_sigma=+0.001065, relative delta rho=+0.79%; tolerance passed.
+Hypothesis not supported: more Si reversed rather than increased DOS polarization.
+Alternative explanation strengthened: spin-dependent transport weighting dominates even though both spin DOS channels remain substantial.
+Application remains a bulk screen for low-resistance spin-polarized electrodes; interfaces, SOC/MAE and temperature are unresolved.

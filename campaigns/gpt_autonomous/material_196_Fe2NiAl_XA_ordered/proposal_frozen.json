@@ -1,0 +1,7 @@
+list(material_id = "material_196", frozen_at_utc = "2026-09-30T12:34:33Z", 
+    formula = "Fe2NiAl", material_key = "Al0.25000000Fe0.50000000Ni0.25000000|XA", 
+    a_bohr = 10.9188375480877, a_ang = 5.778, site_occupancy = list(
+        `4a` = list(Al = 1), `4b` = list(Fe = 1), `4c` = list(
+            Ni = 1), `4d` = list(Fe = 1)), source_ids = "S0343", 
+    hypothesis = "Ordered inverse Fe2NiAl retains the strong low-rho current-polarized state of Fe2NiGa and increases the exchange scale in line with its measured higher Curie temperature.", 
+    criteria = "Supported:M4.0-5.2,Tc>=700,rho<=100,absP>=.70.Partial:any three including M and Tc.Refute:M<3,Tc<450,rho>300 or absP<.10.")

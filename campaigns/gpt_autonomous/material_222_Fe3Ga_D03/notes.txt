@@ -1,0 +1,5 @@
+Material222 final
+Ideal D03 Fe3Ga gives M7.7577muB,Tc1190.1K,P_DOS-0.7534,P_sigma0.8410 and rho4.22.The exchange scale and exceptionally low intrinsic rho support the longitudinal parent screen,but the moment overshoot and ideal-order instability require caution.
+Versus M054 Fe3Al D03,M6.1997->7.7577,Tc1089.2->1190.1K,P_sigma0.7141->0.8410 and rho7.92->4.22.Fe3Ga is the cleaner/high-exchange longitudinal metal under the matched ideal-order model.
+S0379 reports D03 a6.13A,M6.27muB/f.u.,Tc above800K and high-quality metallic transport.The calculated M7.7577 is+1.4877muB higher and Tc1190.1K is consistent only as a mean-field high-exchange scale.S0380 warns that perfect D03 is mechanically unstable and real disorder alters magnetostriction.
+Retain Fe3Ga as a strong longitudinal bulk-screen comparator but do not claim its topological transverse response.After full reload choose a distinct exact material rather than immediate Fe/Ga disorder tuning unless a direct order-dependent transport question dominates.

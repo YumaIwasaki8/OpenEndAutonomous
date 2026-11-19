@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q101_01","2026-09-28T04:15:02Z","exact","web_primary_records","Co51Mn24Si25 HAXPES","2024-2026","S0226 exact x24 comparator","S0226","film composition has XRF averaging"
+"Q101_02","2026-09-28T04:15:02Z","composition","web_primary_records","Co75-xMnxSi25 x24 x27","2024-2026","S0226 x27 optimum","S0226","matched film not bulk"
+"Q101_03","2026-09-28T04:15:02Z","transport","web_primary_records","Co2MnSi x24 AMR","2024-2026","x24 AMR -.168 and-.038 percent versus x27 -.176 and-.045","S0226","AMR indirect polarization proxy"
+"Q101_04","2026-09-28T04:15:02Z","mechanism","web_primary_records","Co_Mn antisite Mn rich suppression","2024-2026","S0228 supports harmful Co_Mn mechanism","S0228","device/interface context"
+"Q101_05","2026-09-28T04:15:02Z","endpoint","web_primary_records","Co2MnSi L21 moment","all","S0229 ordered endpoint","S0229","historical abstract"
+"Q101_06","2026-09-28T04:15:02Z","alternative","web_primary_records","Co47Mn28Si25","2024-2026","local alternative in measured spread","S0226","no exact x28 scalar extracted"
+"Q101_07","2026-09-28T04:15:02Z","device","web_primary_records","Co2Mn1.29Si1.06 TMR","all","S0228 strong device alternative but occupancy ambiguous","S0228","not same normalized four-site composition"

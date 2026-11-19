@@ -1,0 +1,5 @@
+2026-09-30T19:47:09Z
+trend_review_123
+M211-M214 include 4d ferromagnet,nonmagnetic control,one policy-excluded heavy candidate,and compliant C1b benchmark.
+Decision:bounded exact Co2TiGe versus M207 Co2TiSn,then close pair.
+Sources:S0358;S0371

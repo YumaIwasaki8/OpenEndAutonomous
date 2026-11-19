@@ -1,0 +1,8 @@
+MATERIAL 018 - Fe0.63Co0.27Si0.05Cr0.05 A2 (Cr as majority blocker)
+Spec reload 2026-09-28T16:44:52Z.
+1. Why: generality of the complementary-scatterer rule (controlled by 017). Rejected: Si4V4 (optimization later), Al5V5 (low info), Si5Mn5 (moment sign ambiguous).
+2. Results: M 1.976 (Fe 2.54, Co 1.78, Si -0.10, Cr -1.32). DOS up 3.94 / dn 7.38 -> P_DOS -0.30. sigma up 0.458 / dn 0.244 -> P_sigma 0.31; rho 61.94 (61.94 at bzqlty 55). Tc_tc 1573 K; J Fe-Cr 9.4, Co-Cr -7.7, Cr-Cr -32.7 meV.
+3. Supported; Cr better than V (sub-prediction wrong).
+4. New Pareto leader.
+5. Next: Si4Cr4 lower additive; Cr+V; trend refresh after 020.
+

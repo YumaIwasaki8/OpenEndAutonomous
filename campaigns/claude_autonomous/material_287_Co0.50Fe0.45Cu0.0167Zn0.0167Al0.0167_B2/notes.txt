@@ -1,0 +1,7 @@
+MATERIAL 287 - B2 Co50Fe45(Cu,Zn,Al)1.67 each (diluted multi-solute filter)
+Spec reload 2026-10-09T20:27:45Z; trend_review_102.
+1. Why: the best B2 filters need metastable Cu/Zn at 2.5-5%; test whether a three-way split keeps the filter. Rejected: Cu1.67Zn3.33 (interpolation), Al+Ga (rho cost), Zn+Mg (Mg costly). First commit refused (wording), fixed before calculation.
+2. Scan bracketed (vertex 5.390). P_sigma 0.99488 (cnd 60 0.99493), rho 6.50 (cnd 60 6.46), Tc 1756 K, M 2.084.
+3. Supported ((b) marginal); H-average (sigma_dn 0.017).
+4. T154: multi-solute additivity; Cu tail cleared by Zn/Al count; synthesis-oriented front variant.
+

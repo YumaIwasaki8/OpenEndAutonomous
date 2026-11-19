@@ -1,0 +1,6 @@
+list(material_id = "material_028", run_id = "run_002", frozen_at_utc = "2026-09-26T14:41:03Z", 
+    uncertainty = "Baseline P_sigma=0.995692 is extreme with rho=12.115; verify transport k-mesh sensitivity before accepting preservation of M027-like current selectivity", 
+    comparator = "run_001 cnd bz35", settings = list(stage = "cnd", 
+        bzqlty = 45, scf_dependency = "run_001/output_go.out", 
+        potential_copy = "exact local copy"), acceptance_tolerance = "abs(delta P_sigma)<=0.03 and abs(relative delta rho)<=20%", 
+    stopping_condition = "one bz45 transport check")

@@ -1,0 +1,1 @@
+{"run_id":"run_001_baseline","purpose":"baseline SCF + properties for frozen proposal (benchmark control)","hypothesis":"see proposal_frozen.json","settings":"PBE SRA mxl3 bcc a=5.4220 bohr, 1 site; go/j/tc bzqlty 12, dos 16, cnd 40; pmix 0.005ch; ewidth 1.0","scf_file":"output_go.out","retry_count":0,"depends_on":"none","notes":"identical settings/lattice to materials 011-016"}

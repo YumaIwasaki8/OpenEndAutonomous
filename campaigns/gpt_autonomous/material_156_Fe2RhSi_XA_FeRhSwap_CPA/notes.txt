@@ -1,0 +1,5 @@
+Material156 final
+Fe2RhSi exactly reproduces the5muB state and combines Tc1086.8K,P_sigma0.9335,rho16.65,but P_DOS-0.1896 is metallic/unfavorable. PBE/SRA supports a high-current-polarization metal,not the frozen half-metal hypothesis.
+Versus supported Fe2RuGe M155,M 5.2937->5.0317,Tc 1016.9->1086.8K,rho 63.32->16.65,P_sigma 0.6962->0.9335,P_DOS -0.3323->-0.1896. Si/Rh greatly improves transport polarization and scattering while retaining exchange,but does not create positive DOS polarization.
+S0299 reports M5.00,Tc925K and a GGA+U half-metal but plain-GGA metal. AkaiKKR gives M5.0317,Tc1086.8K,P_DOS-0.1896 and P_sigma0.9335,quantitatively matching magnetism while following the metallic PBE branch.
+Close Fe2RhSi as a PBE half-metal route under the frozen DOS criterion,but retain it as a high-P_sigma/high-Tc low-rho metallic comparator. Do not tune U inside this fixed workflow;after full reload select a distinct exact chemistry.

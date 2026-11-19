@@ -1,0 +1,6 @@
+MATERIAL 155 - Co2(Mn0.75Fe0.25)(Al0.875Si0.125) B2 (Fe-for-Mn at fixed 28.375 e)
+Spec reload 2026-10-04T23:38:40Z; trend_review_049.
+1. Why: 154 rho 85 and Tc 473 K limited by AF Mn-Mn; Fe at fixed electron count. Rejected: Co0.50Mn0.125Fe0.125Al0.25 B2 (overshoot), Co0.50Mn0.25Al0.1875Si0.0625 B2 (no lever), Co0.50Mn0.25Ga0.15625Si0.09375 B2 (isoelectronic), partial order of 154 (internal).
+2. Fit 5.398; M 4.40; gap narrowed to 0.002 Ry; P_sigma 0.9805 (marginal); Tc_tc 568 K; rho 101.4; Mn-Fe -3.07 meV AF.
+3. Partially supported (rho fails). Mn-B2 rho intrinsically high; T42 best remains 154.
+

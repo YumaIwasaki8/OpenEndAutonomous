@@ -1,0 +1,1 @@
+{"potential_name":"Co90Fe10_A1","brvtyp":"fcc","a":6.69,"c_over_a":1,"sdftyp":"pbe","magtyp":"mag","reltyp":"sra","types":[{"comps":[[27,0.9],[26,0.1]],"name":"CF"}],"atoms":[[0,0,0,"CF"]],"stage":{"go":{"bzqlty":12},"dos":{"bzqlty":16},"j":{"bzqlty":12},"tc":{"bzqlty":12},"cnd":{"bzqlty":40}}}

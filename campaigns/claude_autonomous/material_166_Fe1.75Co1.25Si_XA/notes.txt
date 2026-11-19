@@ -1,0 +1,8 @@
+MATERIAL 166 - Fe1.75Co1.25Si (XA-derived: 4a Fe / 4c Fe0.75Co0.25 / 4b Si / 4d Co)
+Spec reload 2026-10-05T09:10:49Z; trend_review_053.
+1. Why: electron-count route to the minority pseudogap at the experimental TMR optimum (S0253). Rejected: Fe0.475Co0.25Si0.25Al0.025 XA (dose step), Fe0.475Co0.2625Si0.25Al0.0125 XA (combined levers), Fe0.50Co0.25Si0.25 Fe/Co swap, Co0.45Fe0.5125Al0.0375 B2 (front mapped).
+2. Fit 10.631; P_DOS +0.31; sigma_up 4.05, sigma_dn 0.072; P_sigma 0.965 (mesh 45: 0.9647); rho 10.55 (10.53); M 1.254; Tc_tc 1109 K.
+3. Partially supported: P_sigma and Tc pass, but N_dn(E_F) 9.38 > 7. The dip follows E_F (non-rigid); the gain comes from minority-selective Fe/Co disorder on 4c with a free majority channel.
+4. L21-like distribution +2.05 mRy/cell: P_sigma 0.957, rho 15.4.
+5. Strong exploitation signal; consistent with the experimental TMR optimum.
+

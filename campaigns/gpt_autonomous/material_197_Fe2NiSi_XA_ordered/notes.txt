@@ -1,0 +1,5 @@
+Material197 final
+Ordered inverse Fe2NiSi gives M 4.5787muB,Tc 670.890K,P_DOS -0.5446,P_sigma 0.746007 and rho 5.02.It remains a low-rho polarized metal,but stronger Si covalency sharply reduces current polarization versus the group-III Al/Ga endpoints.
+Versus M196 Fe2NiAl,M 4.8149->4.5787,Tc 817.527->670.890K,absP 0.932132->0.746007 and rho 5.99->5.02.Si lowers moment,Tc and polarization while retaining exceptional conductivity,closing the Fe2NiZ covalency mechanism consistently with S0343.
+S0343 reports ordered a5.671A,Mexp4.10,Mcalc4.46 and Tc484C.AkaiKKR gives M4.5787,Tc670.9K,P_sigma0.746007 and rho5.02:moment and exchange trends agree,while transport quantifies the covalency penalty.
+Close the Fe2NiZ family:Si confirms the stronger-covalency reduction in Tc and current polarization.Retain Al/Ga as better current-polarized endpoints but neither triggers validation.After full reload,pivot to a different chemistry.

@@ -1,0 +1,4 @@
+list(material_id = "material_111", frozen_at_utc = "2026-09-28T08:56:49Z", 
+    formula = "Co2FeAl", site_occupancy = "{\"4a\":{\"Al\":1},\"4b\":{\"Fe\":1},\"4c\":{\"Co\":1},\"4d\":{\"Co\":1}}", 
+    a_bohr = 10.7714389103669, hypothesis = "Removing Fe/Al disorder increases minority-gap/DOS polarization and reduces disorder scattering without materially weakening Co-Fe exchange;P_sigma may saturate because B2 is already near unity.", 
+    criteria = "Support:P_DOS>=.8,P_sigma>=.98,rho<=27.07,Tc>=950,M4.7-5.3. Partial:P_DOS improves by>=.2 or rho falls by>=10% while P_sigma>=.95 and Tc>=800. Refute:no meaningful P_DOS/rho improvement or Tc<800. P_sigma>=.95 triggers bz45. Stop fixed-composition order ladder after this material.")

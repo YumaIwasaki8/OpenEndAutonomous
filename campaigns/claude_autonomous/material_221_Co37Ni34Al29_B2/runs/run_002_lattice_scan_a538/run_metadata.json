@@ -1,0 +1,1 @@
+{"run_id":"run_002_lattice_scan_a538","purpose":"B2 Co37Ni34Al29 a=5.38","hypothesis":"D221 H-antisite-moment vs H-near-Stoner-boundary","depends_on":"none","settings":"sc 2-site B2, go 10, dos 13, j/tc 10, cnd 44","acceptance_and_stopping":"scan 5.38/5.42/5.46; single extension if minimum at end point","retry_count":0,"notes":"ferromagnetic start","scf_file":"output_go.out"}

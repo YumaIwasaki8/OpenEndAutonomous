@@ -1,0 +1,6 @@
+"property","stage","source_file","source_line","block","units","normalization","bzqlty","edelt_Ry"
+"SCF_energy_moment_and_sites","go","LOCAL_HOME/Documents/Codex/20261008OpenEndAutonomousGPTsolverSequenseOnline/material_180_Al0075Fe075Ga0175_D03/runs/run_001_baseline/attempt_00/output_go.out",9,1,"Ry;muB;per_real_atom","actual_cell_or_intensive",6,0.001
+"dos","dos","LOCAL_HOME/Documents/Codex/20261008OpenEndAutonomousGPTsolverSequenseOnline/material_180_Al0075Fe075Ga0175_D03/runs/run_001_baseline/attempt_00/output_dos.out",9,1,"states/Ry/cell;fraction","actual_cell_or_intensive",10,0.001
+"j","j","LOCAL_HOME/Documents/Codex/20261008OpenEndAutonomousGPTsolverSequenseOnline/material_180_Al0075Fe075Ga0175_D03/runs/run_001_baseline/attempt_00/output_j.out",9,1,"meV;bohr;K","actual_cell_or_intensive",6,0.001
+"tc","tc","LOCAL_HOME/Documents/Codex/20261008OpenEndAutonomousGPTsolverSequenseOnline/material_180_Al0075Fe075Ga0175_D03/runs/run_001_baseline/attempt_00/output_tc.out",9,1,"K","actual_cell_or_intensive",6,0.001
+"cnd","cnd","LOCAL_HOME/Documents/Codex/20261008OpenEndAutonomousGPTsolverSequenseOnline/material_180_Al0075Fe075Ga0175_D03/runs/run_001_baseline/attempt_00/output_cnd.out",9,1,"a.u.;micro-ohm cm;fraction","actual_cell_or_intensive",35,0.001

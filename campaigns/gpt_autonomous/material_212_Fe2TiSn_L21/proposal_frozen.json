@@ -1,0 +1,6 @@
+list(material_id = "material_212", frozen_at_utc = "2026-09-30T18:57:52Z", 
+    formula = "Fe2TiSn", material_key = "Fe0.50000000Sn0.25000000Ti0.25000000|L21", 
+    a_bohr = 11.4611889458553, a_ang = 6.065, site_occupancy = list(
+        `8c` = list(Fe = 1), `4a` = list(Sn = 1), `4b` = list(
+            Ti = 1)), source_ids = c("S0365", "S0366"), hypothesis = "Experimental-lattice ideal Fe2TiSn releases to a nonmagnetic state despite a magnetic seed; the small-moment rule then skips J/Tc while DOS and conductivity distinguish pseudogap transport from disorder-induced sample magnetism.", 
+    criteria = "Supported:abs(M/atom)<0.05 with valid DOS/cnd and J/Tc skipped.Partial:small moment but high DOS.Refute:abs(M/atom)>=0.20 or failed release.")

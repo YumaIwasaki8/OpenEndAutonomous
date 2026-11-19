@@ -1,0 +1,5 @@
+list(material_id = "material_088", iteration_id = "iteration_088", 
+    frozen_at_utc = "2026-09-27T21:01:15Z", formula = "Cr2CoAl", 
+    prototype = "TETRAGONAL_I4M2", a_bohr = 7.67228806598063, 
+    c_over_a = 1.40394088669951, hypothesis = "At the S0199 I-4m2 order,Cr2 converges antiparallel to Cr1 and Co,the released net moment is below.10 muB/atom,and the realized phase retains useful spin-selective conductivity;finite-moment branching may provide a method-specific Tc comparison.", 
+    criteria = "Support:correct bct geometry,Cr2 opposed Cr1/Co,|M|<.10/atom,|P_sigma|>.5,rho<300 and Tc within broad500-950K only if eligible. Partial:opposed sites and small M but weak/failed transport. Refute:invalid geometry,parallel Cr sites,|M|>.5/atom or rho>1000. Seed must be released.")

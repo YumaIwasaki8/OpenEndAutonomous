@@ -1,0 +1,7 @@
+MATERIAL 236 - C1b Ni0.9Pt0.1MnSb (isoelectronic heavy-element functionalisation)
+Spec reload 2026-10-08T04:44:00Z; trend_review_088.
+1. Why: cost of an SOC-active isoelectronic additive in the best half-metal (T101 baseline). Rejected: Pd (weak SOC), Pt in B2 CoFe (saturated host), Pt in Co2MnSi (electron doping).
+2. Anchored 11.211. Pt -1.40 muB antiparallel; seed (+0.02 field) / release confirmed unique zero-field state. Gap destroyed: P_sigma 0.770, rho 71.8, Tc 527 K.
+3. Not supported; T103: 5d substitution unreliable in this KKR-CPA/ASA setup.
+4. Next: avoid heavy-element additions; method-reliable 3d/sp questions or ranking benchmarks.
+

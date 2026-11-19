@@ -1,0 +1,5 @@
+Material146 final
+Si enrichment repairs every M014 electronic/transport/exchange deficit:P_DOS0.8940,validated P_sigma0.999596,rho11.72 and Tc805.2K. Only M4.7607 misses the conservative moment window by.0393muB.
+Versus M014,P_DOS 0.8388->0.8940,P_sigma 0.927298->0.999596,rho 17.27->11.72,Tc 673.5->805.2K,M 4.5348->4.7607. M146 improves all four decisive device-screen metrics and establishes the Si-rich direction despite its slightly lower moment.
+S0023's Si-rich half-metal/Tc trend agrees qualitatively with P_DOS0.8940 and Tc805.2K. S0002 supports the Co2MnSi endpoint but does not provide a matched Kubo comparator.
+M146 creates a bounded exploitation interrupt because it materially improves M014. After full reload compare the stoichiometric Co2MnSi endpoint against at least two distinct alternatives;use it once to bound the Si-rich direction,then stop unless it materially changes the frontier.

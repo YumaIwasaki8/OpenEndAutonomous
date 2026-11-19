@@ -1,0 +1,25 @@
+c----------------------tc----------------------------------
+     tc   dat/potential
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     fcc     11.004700 , 1.0000, , , , ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      6        300    0.005ch
+c    ntyp
+      4
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    X1_4a       1       0      0.0     3   22    1.0000000000
+    X2_4c       1       0      0.0     3   22    1.0000000000
+    Y_4b        1       0      0.0     3   27    1.0000000000
+    Z_4d        2       0      0.0     3   32    0.7000000000
+                                                   14    0.3000000000
+c   natm
+      4
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     X1_4a
+      0.250000    0.250000    0.250000     X2_4c
+      0.500000    0.500000    0.500000     Y_4b
+      0.750000    0.750000    0.750000     Z_4d
+c------------------------------------------------------------
+end

@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q199_01","2026-09-30T13:43:37Z","exact","primary_publishers","Co2ZrSn JPCS110635","all","exact experiment","S0243","small impurity"
+"Q199_02","2026-09-30T13:43:37Z","structure","primary_publishers","Co2ZrSn normal L21 impurity","all","normal L21 plus7.3% impurity","S0243","ideal calculation omits impurity"
+"Q199_03","2026-09-30T13:43:37Z","lattice","primary_publishers","Co2ZrSn a6.251","all","measured","S0243","room temperature"
+"Q199_04","2026-09-30T13:43:37Z","magnetism","primary_publishers","Co2ZrSn M2 Tc452.3","all","two studies agree","S0243;S0347","itinerant crossover"
+"Q199_05","2026-09-30T13:43:37Z","electronic","primary_publishers","Co2ZrSn half-metal PBE PBEsol","all","ideal half-metal prediction","S0347","functional/lattice sensitivity"
+"Q199_06","2026-09-30T13:43:37Z","alternatives","primary_publishers","Co2HfSn Co2TiSn","all","bounded comparators","S0347","not fully opened"

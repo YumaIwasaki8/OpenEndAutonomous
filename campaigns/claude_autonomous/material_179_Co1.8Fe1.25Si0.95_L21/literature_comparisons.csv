@@ -1,0 +1,2 @@
+"comparison_id","source_id","source_locator","reference_material","reference_structure_or_disorder","property","candidate_value","reference_value","unit","normalization","reference_conditions","candidate_conditions","comparability","difference","interpretation_or_limitation"
+"C179-1","S0007","APL 88, 032503 abstract","Co2FeSi (stoichiometric)","L21","Curie temperature","1208 (Tc_tc, Co1.8Fe1.25Si0.95)","1100","K","none","experiment","mean-field, paired antisites","approximate","+108 K","different composition; mean field"

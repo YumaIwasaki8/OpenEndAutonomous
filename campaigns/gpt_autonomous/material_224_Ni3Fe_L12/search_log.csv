@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q224_01","2026-10-01T04:48:24Z","exact","primary_full_text","Ni3Fe exact","all","high-quality single crystal","S0385","SOC transverse claims outside SRA"
+"Q224_02","2026-10-01T04:48:24Z","structure","primary_full_text","Ni3Fe L12","all","L12 verified","S0385","SOC transverse claims outside SRA"
+"Q224_03","2026-10-01T04:48:24Z","lattice","primary_full_text","Ni3Fe lattice","all","a3.545A","S0385","SOC transverse claims outside SRA"
+"Q224_04","2026-10-01T04:48:24Z","moment","primary_full_text","Ni3Fe moment","all","6.27muB/f.u.","S0385","SOC transverse claims outside SRA"
+"Q224_05","2026-10-01T04:48:24Z","transition","primary_full_text","Ni3Fe Tc","all",">800K","S0385","SOC transverse claims outside SRA"
+"Q224_06","2026-10-01T04:48:24Z","transport","primary_full_text","Ni3Fe magnetoresistivity","all","RRR5 plus topological transverse response","S0385","SOC transverse claims outside SRA"
+"Q224_07","2026-10-01T04:48:24Z","disorder","primary_full_text","Ni3Fe disorder stability","all","perfect-order instability","S0386","different model"

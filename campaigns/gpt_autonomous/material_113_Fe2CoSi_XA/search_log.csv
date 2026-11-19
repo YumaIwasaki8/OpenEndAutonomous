@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q113_01","2026-09-28T09:48:18Z","exact","web_primary_records","Fe2CoSi inverse Heusler magnetoresistance DOI","all","S0238 exact synthesis and magnetic benchmark","S0238","2013 baseline"
+"Q113_02","2026-09-28T09:48:18Z","mechanism","web_primary_records","Fe2CoSi two current transport","all","S0239 exact mechanism","S0239","different transport formalism"
+"Q113_03","2026-09-28T09:48:18Z","recent","web_primary_records","2025 2026 Fe2CoSi Heusler","2024-2026","S0240 recent tuning","S0240","abstract only"
+"Q113_04","2026-09-28T09:48:18Z","alternative","web_primary_records","Fe2CoSi B substitution","2024-2026","S0240 B alternative","S0240","no parent AkaiKKR baseline"
+"Q113_05","2026-09-28T09:48:18Z","alternative","web_primary_records","Fe2-xCrxCoSi 2024","2024","S0056 Cr alternative","S0056","substituted series"
+"Q113_06","2026-09-28T09:48:18Z","device","web_primary_records","Fe2CoSi thin film damping MTJ","2024-2026","recent FMR work supports active device interest;DOI not used without verified metadata","unverified_recent_lead","full bibliographic record not verified"

@@ -1,0 +1,5 @@
+2026-10-01T11:36:19Z
+trend_review_139
+M230 closed after retry and magnetic-target discrepancy.
+Decision:predicted exact L21 Co2CrSi half-metal test.
+Sources:S0399;S0211

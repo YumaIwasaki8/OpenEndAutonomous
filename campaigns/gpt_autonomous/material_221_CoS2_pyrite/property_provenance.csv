@@ -1,0 +1,7 @@
+"property","run_id","stage","settings","source_file","status","unit","normalization"
+"SCF_energy_moment","run_002","go","bz7 zero-field","runs/run_002_zero_field/output_go.out","calculated_valid","mixed","12-real-atom pyrite cell_or_intensive"
+"P_DOS","run_002","dos","bz10","runs/run_002_zero_field/output_dos.out","calculated_valid","fraction","12-real-atom pyrite cell_or_intensive"
+"Tc_j_K","run_002","j","not run",NA,"not_calculated_small_net_policy","K","12-real-atom pyrite cell_or_intensive"
+"Tc_tc_K","run_002","tc","not run",NA,"not_calculated_small_net_policy","K","12-real-atom pyrite cell_or_intensive"
+"P_sigma","run_002","cnd","bz25 baseline no trigger","runs/run_002_zero_field/output_cnd.out","calculated_valid","fraction","12-real-atom pyrite cell_or_intensive"
+"rho","run_002","cnd","bz25 baseline no trigger","runs/run_002_zero_field/output_cnd.out","calculated_valid","micro_ohm_cm","12-real-atom pyrite cell_or_intensive"

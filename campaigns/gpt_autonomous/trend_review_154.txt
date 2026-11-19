@@ -1,0 +1,5 @@
+2026-10-01T18:59:25Z
+trend_review_154
+M245 high current polarization was not exploited because DOS and disorder evidence conflict.
+Decision:experiment-anchored lower-moment heavy-element Co2HfSn L21 comparator.
+Sources:S0434;S0435;S0242

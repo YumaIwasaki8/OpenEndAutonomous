@@ -1,0 +1,4 @@
+Material 020 final interpretation
+M=2.9934 P_DOS=0.929794 Tc_j=429.164 Tc_tc=439.526
+Transport not run: frozen Tc_tc<500 K refutation gate met.
+Hypothesis not supported: moment/polarization pass, exchange enhancement fails.

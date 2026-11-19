@@ -1,0 +1,5 @@
+2026-10-01T08:04:40Z
+trend_review_136
+M227 closed as a static-PBE marginal-magnetism control.
+Decision:SrRuO3 cubic-parent DOS-versus-Kubo mechanism test.
+Sources:S0393;S0394

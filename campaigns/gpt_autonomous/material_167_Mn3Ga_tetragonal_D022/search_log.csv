@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q167_01","2026-09-29T15:43:18Z","exact","web_primary_publishers","Mn3Ga exact D022","all","three primary exact sources","S0308;S0310;S0311","thermal phase boundary"
+"Q167_02","2026-09-29T15:43:18Z","structure","web_primary_publishers","Mn3Ga lattice 2b 4d","all","a3.9123 c7.0971","S0308;S0310;S0311","canting possible"
+"Q167_03","2026-09-29T15:43:18Z","magnetism","web_primary_publishers","Mn3Ga Tc ferrimagnetic moments","all","Tc770-785;site compensation","S0308;S0310;S0311","sample dependent"
+"Q167_04","2026-09-29T15:43:18Z","polarization","web_primary_publishers","Mn3Ga spin polarization transport","all","predicted P88 percent","S0308;S0310;S0311","no direct bulk current P"
+"Q167_05","2026-09-29T15:43:18Z","alternatives","web_primary_publishers","Mn3Ge phase alternatives","all","four alternatives compared","S0308;S0310;S0311","different phases"

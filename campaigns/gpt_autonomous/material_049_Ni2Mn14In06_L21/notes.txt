@@ -1,0 +1,3 @@
+Material 049 final interpretation
+M=6.1280 P_DOS=-0.331828 Tc_j=405.998 Tc_tc=381.602 P_sigma=0.687426489 rho=8.95615
+Moment nearly exactly matches literature;Tc moderately overestimated;partial support only because rho is 8.96 versus frozen lower bound 10;no trigger.

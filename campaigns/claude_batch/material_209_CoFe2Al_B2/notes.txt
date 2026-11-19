@@ -1,0 +1,34 @@
+MATERIAL material_209 - CoFe2Al (B2) - queue 209 - key Al0.25000000Co0.25000000Fe0.50000000|B2
+Updated 2026-10-08T17:09:02Z (final cross-material pass)
+
+14.1 Why proposed (frozen Phase A rationale, unchanged)
+B2 Fe(Co0.5Al0.5) = Fe2CoAl composition in B2 form; Fe-rich Heusler-type sp alloy contrasting with the XA Fe2CoAl member.
+Hypothesis: B2 moment per atom is within 0.2 muB/atom of the XA Fe2CoAl partner while P_DOS is lower.
+Test criteria: supported if the converged moment per atom and mean-field Tc(tc) satisfy the stated direction/threshold relative to the planned comparator; partially_supported if only moment or Tc criterion holds; not_supported if both fail; inconclusive if SCF/tc missing
+Planned comparators: material_123;material_210; literature: No verified quantitative comparator was identified in the inspected sources
+Evidence status at freeze: theory_only (S003: Slater-Pauling behavior of the half-ferromagnetic full-Heusler alloys (I. Galanakis, P. H. Dederichs, N. Papanikolaou, 2002) doi:10.1103/PhysRevB.66.174429 [abstract_only])
+
+14.2 What the results mean
+Calculation: converged; attempts: baseline: status=converged valid=valid err=-6.011
+Stages: go=converged(valid); dos=calculated(fixed_potential:explicit_SCF_dependency); j=calculated(fixed_potential:explicit_SCF_dependency); tc=calculated(fixed_potential:explicit_SCF_dependency); cnd=calculated(fixed_potential:explicit_SCF_dependency)
+Converged SCF (runs/run_001_baseline, 0 retries). M_cell=2.991 muB (1.495 muB/real atom; Zt=14.00, VEC=7.000). DOS(EF) up/down=6.32/26.31 states/Ry/cell -> P_DOS=-0.612; Kubo-Greenwood P_sigma=0.693, rho=23.28 muOhm cm; mean-field Tc(tc)=1261 K (Tc(j,1.5a)=1158 K); J1 status multiple_inequivalent_nearest_bonds:see_nearest_exchange_pairs. Site moments: A:Fe x=1.000 m=+2.160; B:Al x=0.500 m=-0.107; B:Co x=0.500 m=+1.876. Hypothesis test: mu_atom B2 1.495 vs XA 1.305 (tol 0.2); P_DOS -0.612 vs -0.420. Small induced antiparallel sp moments (Al-0.11) are ordinary hybridization-induced polarization. Mean-field Tc is an upper-bound-type estimate (S002, S006, S011). Parser validation: valid; issues: none.
+Hypothesis outcome: supported
+
+14.3 Comparison with frozen candidates and literature
+Cross-material (complete): XA partner material_123 (CoFe2Al XA): M_cell=5.218 muB, mu_atom=1.305, P_DOS=-0.420, P_sigma=0.621, rho=8.22 muOhm cm, Tc(tc)=1053 K | planned comparator material_123 (CoFe2Al XA): M_cell=5.218 muB, mu_atom=1.305, P_DOS=-0.420, P_sigma=0.621, rho=8.22 muOhm cm, Tc(tc)=1053 K | planned comparator material_210 (CoFe2Si B2): M_cell=2.590 muB, mu_atom=1.295, P_DOS=-0.441, P_sigma=0.478, rho=45.89 muOhm cm, Tc(tc)=1026 K
+Literature: No verified quantitative comparator was identified in the inspected sources.
+(Spin-polarization convention: (up-down)/(up+down) with AkaiKKR spin 1 = up; P_DOS and P_sigma are not PCAR or TMR values.)
+
+14.4 Possible use
+No strong bulk-screen device case: mu_atom=1.495 muB, Tc(tc)=1261 K, rho=23.28 muOhm cm; design intent: hypothesis only; no device role is intended for this contrast entry [application_confidence=hypothesis_only]
+Rationale: high-Bs screen not met or not applicable
+Missing evidence: magnetocrystalline anisotropy and magnetostriction (not computed), coercivity, permeability spectrum, finite-temperature magnetization, mechanical properties
+
+14.5 Synthesis plausibility
+B2 order is the common partially ordered state of Heusler films and of FeCo; formation energy and order-disorder temperature were not computed. Raw total energies of different compositions were not used for stability claims.
+Recommended next validation: Total-energy/lattice relaxation and a k-mesh/broadening check of P_DOS/P_sigma; DLM or finite-temperature treatment for Tc; for electrodes, interface/tunneling calculations
+
+14.6 Future work (recommendation only; not executed in this campaign)
+Future (not authorized here): MAE/magnetostriction with SOC; SRO/ordering energetics
+
+Limitations: Estimated (unrelaxed) lattice; collinear scalar-relativistic PBE single-site CPA; no SRO/SOC; fixed-potential property stages; mesh/broadening sensitivity not tested (no internal sensitivity runs planned). 

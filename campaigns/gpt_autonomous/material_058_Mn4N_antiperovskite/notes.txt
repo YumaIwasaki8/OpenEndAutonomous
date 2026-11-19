@@ -1,0 +1,3 @@
+Material 058 final
+ZERO FIELD: M=0.9684;MnI=-3.93336;MnII=1.39664;P_DOS=-0.270483;Tc=686.509;P_sigma=-0.817913;rho=33.83669
+Supported zero-field ferrimagnetic parent;diagnostic seed excluded;no trigger;branch stopped.

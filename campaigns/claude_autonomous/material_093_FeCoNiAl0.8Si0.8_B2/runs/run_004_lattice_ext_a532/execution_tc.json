@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "1A1EBD0DFD291A3E16A82DAD04C324611DAD58F7ECCB7FBB4836EBED0BBA9A80",
+    "output_sha256":  "4F7233B7FA3D0747C35F0B839F2D584EE529D363450EE46117241F928B6919DF",
+    "potential_file":  "dat/FeCoNiAlSi_B2.info",
+    "potential_sha256_after":  "512351F5393D1FFAD3A4E04675F35BA272E9C060BD66A7333244A95EC459ABD7",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-30T19:54:20Z",
+    "end_utc":  "2026-09-30T19:57:17Z",
+    "elapsed_sec":  176.5,
+    "exit_code":  0
+}

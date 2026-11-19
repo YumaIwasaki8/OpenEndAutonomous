@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q170_01","2026-09-29T17:12:40Z","exact","web_primary_publishers","Mn2CoGe inverse Heusler","all","primary theory opened","S0316;S0317","theory-led"
+"Q170_02","2026-09-29T17:12:40Z","lattice","web_primary_publishers","Mn2CoGe experimental lattice5.80","all","a5.80 verified","S0316;S0317","historical lattice"
+"Q170_03","2026-09-29T17:12:40Z","exchange","web_primary_publishers","Mn2CoGe Tc579 exchange","all","Tc579 verified","S0316;S0317","mean-field"
+"Q170_04","2026-09-29T17:12:40Z","synthesis","web_primary_publishers","Mn2CoGe phase stabilization","all","stabilization risk recorded","S0316;S0317","single route"
+"Q170_05","2026-09-29T17:12:40Z","alternatives","web_primary_publishers","Mn2CoSb In As FeSi","all","four alternatives compared","S0316;S0317","mixed evidence"

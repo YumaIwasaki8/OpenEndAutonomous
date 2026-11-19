@@ -1,0 +1,4 @@
+list(material_id = "material_060", run_id = "run_002", frozen_at_utc = "2026-09-27T07:42:57Z", 
+    uncertainty = "Baseline DOS sampled only -0.699 to +0.699 Ry while validated EF=0.794704 Ry;P_DOS unavailable.", 
+    settings = list(stage = "dos", ewidth_Ry = 2, bzqlty = 12, 
+        potential_copy = "exact run_001 SCF potential"), acceptance_tolerance = "Both spin-resolved total-DOS blocks must bracket EF and parser must return finite P_DOS;one retry then close.")

@@ -1,0 +1,5 @@
+Material143 final
+The 12.5% Fe dose achieves the intended exchange-polarization compromise:P_DOS0.7515,validated P_sigma0.999322,rho7.92,Tc970.9K and M5.1026. It raises Tc well above the Mn-rich Ge/Si frontier while retaining high DOS/current polarization and low scattering.
+Versus M012 xFe=.5,P_DOS 0.2732->0.7515,P_sigma 0.993136->0.999322,rho 8.85->7.92,Tc 1090.5->970.9K:the low Fe dose recovers 0.4783 P_DOS and lowers rho while giving up 119.6K. Versus M138,Tc rises 74.9K with lower but still strong P_DOS and modest rho cost.
+S0012 predicts highly polarized ordered Co2FexMn1-xSi and severe Co-antisite sensitivity,qualitatively supporting the ordered-Co Y-site-CPA result P_DOS0.7515. S0014 gives CPP-GMR relevance but no directly comparable zero-K Kubo value.
+M143 is a validated frontier and triggers bounded exploitation. M144 must compare at least xFe=.25 and a distinct nonlocal alternative;one x=.25 point is justified to test whether Tc continues rising before P_DOS degrades. Stop the branch after that point unless it yields a material improvement over M143.

@@ -1,0 +1,4 @@
+list(material_id = "material_229", frozen_at_utc = "2026-10-01T09:02:04Z", 
+    formula = "FeGe", material_key = "Fe0.50000000Ge0.50000000|B20", 
+    a_bohr = 8.88076792267881, uFe = 0.13522, uGe = 0.84186, 
+    source_ids = c("S0395", "S0396"))

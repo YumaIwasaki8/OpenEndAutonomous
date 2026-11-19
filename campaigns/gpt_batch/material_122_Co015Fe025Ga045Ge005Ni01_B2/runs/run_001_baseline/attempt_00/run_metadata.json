@@ -1,0 +1,13 @@
+{
+  "campaign_id": "akaikkr_web300_20261008",
+  "candidate_set_id": "web300_fixed_v1",
+  "material_id": "material_122",
+  "run_id": "run_001_baseline",
+  "attempt": 0,
+  "frozen_proposal_sha256": "e2d21ab38fba7f23be681813c917fb85aee18eaba7836ec71f55f678f1fb3d4c",
+  "hypothesis": "B2 sublattice partitioning fixes Fe-Co-Ni on 1a and varies Ge=0.10 on the Ga-rich 1b site to test ordered-scattering and magnetic-dilution trends. The hypothesis is supported only if validated AkaiKKR observables improve against within_group:B2_FeCoNi_GaGe without an offsetting collapse in magnetic order or transport.",
+  "comparator": "material_121;SRC007",
+  "settings": "edelt=0.001 Ry; ewidth=1.0 Ry; sra; pbe; mag; bzqlty from prototype template; maxitr=500; pmix=0.005ch",
+  "prepared_utc": "2026-10-08T08:00:09Z",
+  "status": "prepared"
+}

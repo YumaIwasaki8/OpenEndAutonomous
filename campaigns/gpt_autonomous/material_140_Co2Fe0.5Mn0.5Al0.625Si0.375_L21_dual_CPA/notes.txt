@@ -1,0 +1,5 @@
+Material140 final
+Modest Al enrichment improves the M011 DOS polarization while retaining a highly polarized current and >1000K exchange scale:P_DOS0.6272,P_sigma0.985061,rho20.18,Tc1038.5K,M4.8498. The dual-CPA scattering cost is moderate rather than catastrophic,and the bz45 result is stable.
+Versus M011,P_DOS 0.5718->0.6272(+0.0553),P_sigma 0.986642->0.985061,rho 18.66->20.18,Tc 1067.9->1038.5K. Versus M013,the candidate gains 0.2152 P_DOS but gives up 59.1K Tc and 5.19 micro-ohm-cm;it is a new balanced local frontier rather than universal dominance.
+S0023 qualitatively supports Al/Si tuning and high transition scales in the Co2Mn parent,but no exact five-element numerical comparator exists. S0069 reinforces that the validated bulk P_sigma0.985061 does not establish interface injection because antisites and symmetry breaking can reduce polarization.
+Treat M140 as an exploitation interrupt and include at least two local neighbors in the next decision. A single Al-richer xAl=.75 point can test whether P_DOS continues rising before Tc/P_sigma degrade;compare it against a distinct low-disorder route and stop this branch if the balanced frontier worsens.

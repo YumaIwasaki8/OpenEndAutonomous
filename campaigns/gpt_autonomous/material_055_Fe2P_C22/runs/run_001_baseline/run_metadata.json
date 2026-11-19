@@ -1,0 +1,4 @@
+list(material_id = "material_055", run_id = "run_001", frozen_at_utc = "2026-09-27T05:27:51Z", 
+    settings = list(a_bohr = 11.0879680362417, c_over_a = 0.589365146996165, 
+        x3g = 0.25683, x3f = 0.59461, sites = "Fe@3g/3f;P@2d/1a", 
+        prototype = "C22_hP9"))

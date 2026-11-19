@@ -1,0 +1,4 @@
+list(material_id = "material_115", frozen_at_utc = "2026-09-28T10:19:13Z", 
+    formula = "Co1.8ZrSn", site_occupancy = "{\"4a\":{\"Sn\":1},\"4b\":{\"Zr\":1},\"4c\":{\"Co\":0.9,\"Vac\":0.1},\"4d\":{\"Co\":0.9,\"Vac\":0.1}}", 
+    a_bohr = 11.7918910176648, hypothesis = "Ten-percent vacancy disorder on each Co sublattice lowers the Slater-Pauling moment and adds scattering but preserves useful spin selectivity because it perturbs the minority gap less than Co/Zr or Co/Sn antisites.", 
+    criteria = "Support:P_sigma>=.8,rho<=100,M1.6-2.1,Tc>=350. Partial:P_sigma>=.6 and Tc>=300. Refute:P_sigma<.4 or rho>200. P_sigma>=.95 triggers bz45;one point closes defect benchmark unless Pareto/extreme.")

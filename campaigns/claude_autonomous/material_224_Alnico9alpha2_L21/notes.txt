@@ -1,0 +1,7 @@
+MATERIAL 224 - L21 alnico 9 alpha2 (reported site occupancy (Ni0.48Co0.52)2(Fe0.20Ti0.80)Al)
+Spec reload 2026-10-07T09:59:26Z; trend_review_079.
+1. Why: test T90 (Fe_Y controls alpha2 magnetism) on a Fe-depleted alpha2 with reported occupancy. Rejected: alpha1 (bracketed), Fe-free limit (unmeasured), Co-depleted X (hypothetical).
+2. Scan minimum at 11.08 end point; extension 11.16 bracketed; fit 11.069. M 0.259; Tc_tc 148 K; Fe_Y 3.23, Co_X 0.39; J Fe-Co 9.7 meV; rho 67.5.
+3. Supported; T91: superlinear Fe_Y control, Co_X induced; alnico 9 alpha2 paramagnetic to about 80 K.
+4. Next: close alnico excursion; return to core Pareto front.
+

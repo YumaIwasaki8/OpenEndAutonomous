@@ -1,0 +1,1 @@
+{"potential_name":"FeCoMo4_B2","brvtyp":"sc","a":5.47,"c_over_a":1.0,"sdftyp":"pbe","magtyp":"mag","reltyp":"sra","types":[{"name":"A","comps":[[26,0.92],[42,0.08]]},{"name":"B","comps":[[27,0.96],[26,0.04]]}],"atoms":[[0,0,0,"A"],[0.5,0.5,0.5,"B"]],"stage":{"go":{"bzqlty":10},"dos":{"bzqlty":13},"j":{"bzqlty":10},"tc":{"bzqlty":10},"cnd":{"bzqlty":44}}}

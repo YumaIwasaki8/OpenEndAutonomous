@@ -1,0 +1,14 @@
+{
+ "stage": "j",
+ "input": "input_j.in",
+ "input_sha256": "280478cf1d43984e9b0b2df6da2fde244ee80300678ec98ec0dd1e8a6ff6f50a",
+ "output": "output_j.out",
+ "started_utc": "2026-10-08T12:54:42Z",
+ "binary": "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+ "cwd": "material_101_Co0p25Fe2p75Si_D03/runs/run_001_baseline",
+ "potential_sha256_before": "121da47b1b8c3e669f1a957797038477293dd4273c5f2e9b49b5f0d61f13648b",
+ "pid": 22181,
+ "completed_utc": "2026-10-08T12:55:38Z",
+ "exit_code": 0,
+ "potential_sha256_after": "121da47b1b8c3e669f1a957797038477293dd4273c5f2e9b49b5f0d61f13648b"
+}

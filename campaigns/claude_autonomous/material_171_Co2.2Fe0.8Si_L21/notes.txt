@@ -1,0 +1,7 @@
+MATERIAL 171 - Co2.2Fe0.8Si (4a Fe0.8Co0.2 / 4c,4d Co / 4b Si)
+Spec reload 2026-10-05T15:43:59Z; trend_review_055 (T47).
+1. Why: isolate the Co_Fe antisite seen as a minority resonance in 170. Rejected: Co0.50Fe0.25Ge0.25 (Co2FeGe swap), Co0.50Fe0.225Mn0.025Si0.25 (Mn), 5% swap (internal to 170), Co0.475Fe0.275Si0.25 (Fe_Co only, approximated by 168).
+2. Fit 10.646; P_DOS -0.64; sigma_up 10.0 (8.98 at cnd 45), sigma_dn 0.080; P_sigma 0.9842 (0.9824); rho 4.31 (4.80); M 1.250; Tc_tc 1038 K.
+3. Partially supported: Co_Fe alone cuts sigma_dn by 66% vs ordered, but both antisite types are needed for 0.025.
+4. New P_sigma-rho front point (0.982 / 4.8) between 145 and 170.
+

@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "5BE040A3845460AFE80581D34CED129F8F7877D2ED74BF00620E7B981736A25A",
+    "output_sha256":  "F045CC72E6022F182195A800B83FB558EA28D381CD10677F976A0CA84AB3372B",
+    "potential_file":  "dat/Mn3GaGe_D022f_a72944.info",
+    "potential_sha256_after":  "F89F7F22EA1777EBE0428DF3C02C082731209872FAA29D2E58F1EB88F9679E3D",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-29T20:58:15Z",
+    "end_utc":  "2026-09-29T20:59:33Z",
+    "elapsed_sec":  77.7,
+    "exit_code":  0
+}

@@ -1,0 +1,6 @@
+MATERIAL 083 - Fe2(V0.8Fe0.2)Al L21
+Spec reload 2026-09-30T12:29:05Z; trend_review_022.
+1. Why: test Fe(V) antisite magnetism and a spin-split pseudogap after non-magnetic levers failed (081, 082). Rejected: Fe0.525V0.225Al0.225Si0.025 (confounded, near threshold), Fe0.50V0.25Al0.25 (low gain), Co0.50Mn0.075Fe0.175Si0.25 (duplicate of 075).
+2. a 10.80 bracketed; M 0.150 (Fe(V) 2.68); P_DOS 0.60; dn(E_F) 4.94; P_sigma -0.44; Tc_tc 188 K; rho 170.
+3. Partially supported; T20 closed (no RT device relevance).
+

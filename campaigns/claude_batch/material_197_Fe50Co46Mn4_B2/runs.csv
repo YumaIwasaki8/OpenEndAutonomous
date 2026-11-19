@@ -1,0 +1,3 @@
+material_id,run_id,run_dir,purpose,settings,stages_run,solver_invocations,started_utc,completed_utc,exit_codes,selected
+material_197,run_001,runs/run_001_baseline,SCF go,"{""ewidth"": 1.0, ""pmix"": ""0.005ch"", ""maxitr"": 500, ""bzqlty"": 8, ""record"": ""init"", ""outtyp"": ""update""}",go,1,2026-10-08T14:34:24Z,2026-10-08T14:37:52Z,0,False
+material_197,run_002,runs/run_002_scf_retry1,bounded SCF retry 1/5 (frozen schedule),"{""ewidth"": 1.1, ""pmix"": ""0.010ch"", ""maxitr"": 500, ""bzqlty"": 8, ""record"": ""init"", ""outtyp"": ""update""}",cnd;dos;go;j;tc,5,2026-10-08T14:37:52Z,2026-10-08T14:43:51Z,0;0;0;0;0,True

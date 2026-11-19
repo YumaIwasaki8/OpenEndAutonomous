@@ -1,0 +1,7 @@
+MATERIAL 182 - B2 Co45Fe50Cu5 (A Co0.9Fe0.1 / B Fe0.9Cu0.1)
+Spec reload 2026-10-06T05:54:13Z; trend_review_062 (T55 exploitation step 2).
+1. Why: test additivity of Fe_Co antisites and Cu; raise M. Rejected: Co0.50Fe0.425Cu0.075 (solubility), Co0.45Fe0.50Cu0.025Al0.025 (rho), Co0.50Fe0.45Cu0.025Ni0.025 (selectivity).
+2. Fit 5.389; P_sigma 0.973; rho 4.01; M 2.108; Tc 1768 K; sigma_dn 0.147; Cu +0.04 muB.
+3. Not supported: antagonistic; Cu needs a clean Co sublattice.
+4. Cu front = 180/181; refresh after 183.
+

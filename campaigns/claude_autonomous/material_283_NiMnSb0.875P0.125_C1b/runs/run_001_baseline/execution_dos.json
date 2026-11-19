@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "29FCFA9A1FEB674A53E658C1E1E9C613C893AE2BAEB7B6C37C77A4B4715185AF",
+    "output_sha256":  "B1B661F420399004607A2B9EE423110E7E75EA63FA42507FB7C2116F82A63521",
+    "potential_file":  "dat/NMSP125_C1b.info",
+    "potential_sha256_after":  "BBB1EE354394F3E022ADA1E28031ACFF0B8E085724267B37FDF9512B932EB580",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-09T16:58:44Z",
+    "end_utc":  "2026-10-09T16:59:31Z",
+    "elapsed_sec":  47.8,
+    "exit_code":  0
+}

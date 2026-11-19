@@ -1,0 +1,5 @@
+Material171 final
+Ordered XA Mn2CoSb recovers the near4muB branch(absM=3.9910) with Tc559.799K,P_DOS0.9500 and validation-stable P_sigma 0.994436(bz35) to 0.994273(bz45),rho 39.66 to 40.29. All targets pass.
+Versus M170 Mn2CoGe,absM NA->3.9910 follows electron count,Tc NA->559.799K remains moderate,absP NA->0.9943 strengthens and rho NA->40.29 improves.
+S0318 reports ordered melt-spun cubic Mn2CoSb with M near4muB and Tc about485K;S0317 predicts Tc567K and an FM branch. AkaiKKR gives M3.9910,Tc559.8K and P_sigma450.994273,matching both moment and exchange scale.
+Retain Mn2CoSb as a supported experiment-anchored endpoint. After full reload select a distinct composition;do not count disorder at fixed identity as a new material.

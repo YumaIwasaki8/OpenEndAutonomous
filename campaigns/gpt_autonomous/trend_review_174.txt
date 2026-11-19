@@ -1,0 +1,5 @@
+2026-10-02T19:50:06Z
+trend_review_174
+M265 closes ideal B1 TiN spin-balanced transport.
+Decision:cP5 Ni4N order-sensitive magnetism.
+Sources:S0488;S0489;S0490

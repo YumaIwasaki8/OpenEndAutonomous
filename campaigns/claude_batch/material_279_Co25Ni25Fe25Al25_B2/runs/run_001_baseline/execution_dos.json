@@ -1,0 +1,14 @@
+{
+ "stage": "dos",
+ "input": "input_dos.in",
+ "input_sha256": "9960fcb2699ca36b45d8d7fbc1ec1d2d92bcf5f4481216a08f486a4f2c2f6e25",
+ "output": "output_dos.out",
+ "started_utc": "2026-10-08T15:54:54Z",
+ "binary": "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+ "cwd": "material_279_Co25Ni25Fe25Al25_B2/runs/run_001_baseline",
+ "potential_sha256_before": "ca8c92e8021bd2fb7a72c6c253dfb7de30860a880fdb660a2229f375394690d9",
+ "pid": 46132,
+ "completed_utc": "2026-10-08T15:55:29Z",
+ "exit_code": 0,
+ "potential_sha256_after": "ca8c92e8021bd2fb7a72c6c253dfb7de30860a880fdb660a2229f375394690d9"
+}

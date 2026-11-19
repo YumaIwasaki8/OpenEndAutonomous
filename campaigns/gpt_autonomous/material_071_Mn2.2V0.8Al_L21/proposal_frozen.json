@@ -1,0 +1,5 @@
+list(material_id = "material_071", iteration_id = "iteration_071", 
+    frozen_at_utc = "2026-09-27T12:41:03Z", formula = "Mn2.2V0.8Al", 
+    prototype = "L21", site_occupancy = "{\"4a\":{\"V\":0.8,\"Mn\":0.2},\"8c\":{\"Mn\":1},\"4b\":{\"Al\":1}}", 
+    a_bohr = 11.1021409821764, hypothesis = "Mn2.2V0.8Al will retain P_DOS below-.70 and an antiparallel Mn_Y moment,but magnetic Mn_V scattering alone will weaken P_sigma above-.45 relative to Al_V-only M070 (-.5084) and reduce Tc below612.8 K;this would identify Mn_V as sufficient for most of M069's current depolarization.", 
+    criteria = "Supported if Mn_Y opposes Mn_X,P_DOS<-.70,P_sigma>-.45,Tc<612.8 K and rho<180;partial if opposition and P_DOS<-.60 but P_sigma remains between-.60 and-.45 or Tc 400-700;refuted if P_sigma<-.60 or Mn_Y is parallel. Validate |P_sigma|>=.95 or a new Pareto point.")

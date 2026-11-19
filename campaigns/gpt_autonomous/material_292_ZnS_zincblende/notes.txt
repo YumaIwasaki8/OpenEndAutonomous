@@ -1,0 +1,9 @@
+Material292 frozen
+M291 c-BN produced the expected spin-balanced intrinsic transport null after a safely resolved seed retry. M292 moves to II-VI zincblende ZnS to test a direct-gap wide semiconductor with explicit Zn-d correlation and phonon evidence.
+Ideal zincblende ZnS releases below0.05muB/atom and is spin balanced;fixed-broadening cnd cannot represent carrier mobility or phonon scattering.
+Fixed-cell PBE/SRA,no quantitative gap,Zn3d correlation correction,phonons,carrier populations,doping,temperature,defects or interfaces;fixed broadening controls cnd.
+Material292 final
+Mandatory zero-field zincblende ZnS converged at M=0 with DOS(EF)=0.09345 states/Ry-cell and P_DOS=0.J/Tc were correctly skipped;the bz35 conductivity was missing/invalid,so no rho or P_sigma claim is made and exactly zero bz45 runs were performed.The result is a spin-balanced wide-gap screen,not a quantitative gap or carrier-transport calculation.
+ZnS joins c-BN and 3C-SiC in returning invalid scalar conductivity after spin-balanced release,whereas GaP produced a finite but explicitly model-limited cnd value;these outcomes cannot rank mobility.
+S0561 establishes Zn3d-sensitive cubic ZnS bands by ARPES.S0562 supplies phonon,specific-heat and electronic benchmarks.S0563 reports a direct gap and effective masses with a different LDA-BZW-EF method.The present M0 and invalid cnd support only a qualitative spin-balanced semiconductor screen.
+Retain ZnS as a spin-balanced direct-gap II-VI control.Do not retry bz45 without valid baseline P_sigma;after full reload select a distinct exact material.

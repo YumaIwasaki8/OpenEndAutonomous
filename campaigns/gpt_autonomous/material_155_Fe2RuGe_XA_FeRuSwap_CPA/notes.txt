@@ -1,0 +1,5 @@
+Material155 final
+Measured-disorder Fe2RuGe is a supported high-moment metallic magnet:M5.2937,Tc1016.9K,rho63.32 and P_sigma0.6962. P_DOS-0.3323 confirms the explicitly anticipated two-spin metallic state rather than half-metallicity.
+Versus ordered CoFeRuSn M154,M 4.7053->5.2937,Tc 954.5->1016.9K,rho 10.74->63.32,P_sigma 0.9326->0.6962 and P_DOS -0.0114->-0.3323. Fe2RuGe raises moment/exchange but pays higher alloy scattering and lower current polarization.
+S0298 reports M4.92,Tc860K and metallic DOS in both spins for the same50:50 disorder. AkaiKKR gives M5.2937,Tc1016.9K and P_DOS-0.3323,quantitatively retaining the large-moment/high-exchange metallic regime while adding P_sigma0.6962/rho63.32.
+Retain Fe2RuGe as a supported high-moment metallic-magnet comparator,not a half-metal. No local disorder subdivision is needed because the exact measured state passes;after full reload explore a distinct lower-Ru or ordered high-exchange mechanism with stronger signed P_sigma.

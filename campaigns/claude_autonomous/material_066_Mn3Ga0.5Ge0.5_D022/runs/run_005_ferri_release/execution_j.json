@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "j",
+    "tag":  "",
+    "input":  "input_j.in",
+    "output":  "output_j.out",
+    "input_sha256":  "627AD06CBAFB65C9957B62F133C36613750BAA7C48171D430209C1F9CD5CE1CF",
+    "output_sha256":  "4BC61F3C741E4F14642D8CFF3586CA762BB4DB7B07CE8C3DC13F296CC275DC6C",
+    "potential_file":  "dat/Mn3GaGe_D022f_a72944.info",
+    "potential_sha256_after":  "83394279D16BC208B2A167934674550C8C0511EC0A3FF508E4E8E4D908353C1B",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-29T21:16:48Z",
+    "end_utc":  "2026-09-29T21:17:45Z",
+    "elapsed_sec":  56.2,
+    "exit_code":  0
+}

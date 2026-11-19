@@ -1,0 +1,4 @@
+Material277 final
+Cubic forced-FM B1 CrN converges at M1.8531muB per formula unit,Cr local spin1.6224muB,P_DOS0.6404,P_sigma0.0319,rho12.68 micro-ohm-cm and formal Tc6.6K.The near-zero formal exchange scale and literature AFM evidence show this is only a metastable constrained reference.
+S0521 measures 2.4muB/Cr in orthorhombic double-sheet AFM CrN at TN273K;calculated forced-FM Cr is1.6224muB.S0522 and S0523 place AFM below FM,so formal Tc6.6K is not TN and the primitive-cell magnetic topology is wrong.
+Close CrN as a model-limit audit.After full reload choose a distinct exact material;do not promote the constrained FM moment or formal Tc.

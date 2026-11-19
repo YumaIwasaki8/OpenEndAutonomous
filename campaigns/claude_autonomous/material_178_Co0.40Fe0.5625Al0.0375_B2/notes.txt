@@ -1,0 +1,7 @@
+MATERIAL 178 - B2 Co0.40Fe0.5625Al0.0375 (A Fe0.925Al0.075 / B Co0.8Fe0.2)
+Spec reload 2026-10-06T02:43:51Z; trend_review_060 (T53).
+1. Why: bisect the unlocated Fe_Co antisite optimum (0/10/30% -> 0.966/0.991/0.948) at the 161 Al dose and test the Ms gain. Rejected: Co0.425Fe0.5375Al0.0375 (fine step), Co0.35Fe0.6125Al0.0375 (040 precedent), Co0.45Fe0.5125Al0.01875Ga0.01875 (predictable).
+2. Fit 5.395; P_sigma 0.981 (cnd 60); rho 9.24; M 2.150; Tc 1770 K; sigma_dn 0.044 (2x 161).
+3. Not supported: optimum near 10%; no M gain.
+4. Both 0 K fronts saturated; next: new mechanism or application class; refresh due by 184.
+

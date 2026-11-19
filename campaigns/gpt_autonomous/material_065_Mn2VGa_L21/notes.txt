@@ -1,0 +1,4 @@
+Material 065 final
+Released M 2.0704 muB/cell;Mn 1.67137,V -1.18052;Tc_j 714.249 K;Tc_tc 717.884 K;P_DOS -0.764207;P_sigma -0.213503 baseline/-0.179595 dense;rho 32.018/31.965 micro-ohm cm.
+Outcome not supported for strong current polarization: magnetic,transition-scale,and resistivity criteria pass,but the central P_sigma target fails reproducibly.
+Scientific interpretation: negative DOS polarization does not transfer quantitatively to conductivity polarization under the present Kubo settings;the Ga endpoint is a useful calibrated benchmark,not the new family optimum.

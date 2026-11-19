@@ -1,0 +1,13 @@
+{
+  "campaign_id": "akaikkr_web300_20261008",
+  "candidate_set_id": "web300_fixed_v1",
+  "material_id": "material_171",
+  "run_id": "run_001_baseline",
+  "attempt": 0,
+  "frozen_proposal_sha256": "3ab6613ea856d19cd6fa0159a525cbfca25ff91c0a9e63e202b6f5e9f411b96b",
+  "hypothesis": "D03 Fe3(Al,Si) at q=0.10 tests how sp/d substitution changes Fe-sublattice exchange, DOS and residual-disorder transport. The hypothesis is supported only if validated AkaiKKR observables improve against within_group:D03_Fe3Al_Si without an offsetting collapse in magnetic order or transport.",
+  "comparator": "material_172;SRC010",
+  "settings": "edelt=0.001 Ry; ewidth=1.0 Ry; sra; pbe; mag; bzqlty from prototype template; maxitr=500; pmix=0.005ch",
+  "prepared_utc": "2026-10-08T08:00:10Z",
+  "status": "prepared"
+}

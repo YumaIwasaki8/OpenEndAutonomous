@@ -1,0 +1,5 @@
+list(material_id = "material_086", run_id = "run_003", created_at_utc = "2026-09-27T20:36:41Z", 
+    dependency = "../run_002_zero_field/output_go.out and copied potential", 
+    uncertainty = "P_sigma=.950808 exceeds .95 trigger", comparator = "run_002 cnd bz35", 
+    acceptance_tolerance = "same sign;delta P_sigma<.02;rho delta<10 percent", 
+    stopping_condition = "one bz45 validation")

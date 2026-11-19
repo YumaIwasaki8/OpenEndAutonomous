@@ -1,0 +1,4 @@
+Material 050 final interpretation
+Antisite: M=4.2555 P_DOS=0.553977 Tc=337.089 P_sigma=0.493389339 rho=55.01065
+Ordered: M=4.2272 P_DOS=0.681295 Tc=346.668 P_sigma=0.447399857 rho=17.97211
+Low Tc persists in ordered control;moderate antisites raise rho/P without harming moment;Weyl transverse claims out of scope;branch stopped.

@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "D9AF956980AD26A242C5943CD618EACE9E421BCE46423ED60780BCB36FEFDB07",
+    "output_sha256":  "234E948B2D378CA96698CA0C66564024542DBE3B2CD67FFF54BCE246F31457D7",
+    "potential_file":  "dat/MAG_L10s2.info",
+    "potential_sha256_after":  "FED8596BC5BF85CF4531F4AF1C721AB8A6D9EDC6D28DEE7827894E7EC5797E15",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-03T09:22:00Z",
+    "end_utc":  "2026-10-03T09:22:57Z",
+    "elapsed_sec":  56.8,
+    "exit_code":  0
+}

@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "j",
+    "tag":  "",
+    "input":  "input_j.in",
+    "output":  "output_j.out",
+    "input_sha256":  "58FA2A167D33A31BB84307652B38CA964B42A5A9509B34FF013B22E7C0782329",
+    "output_sha256":  "B04A7987BCDB184258D08174E1CE413FE06DC45B9E5CC8E29F209CFBAECE7C72",
+    "potential_file":  "dat/MGA_L10s.info",
+    "potential_sha256_after":  "CE98ABD58079AECBFCEE0A30E8C581470D67086FE76605E092996EDC654579D6",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-03T10:16:47Z",
+    "end_utc":  "2026-10-03T10:17:02Z",
+    "elapsed_sec":  15.4,
+    "exit_code":  0
+}

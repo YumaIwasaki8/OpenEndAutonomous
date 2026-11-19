@@ -1,0 +1,13 @@
+{
+  "campaign_id": "akaikkr_web300_20261008",
+  "candidate_set_id": "web300_fixed_v1",
+  "material_id": "material_294",
+  "run_id": "run_001_baseline",
+  "attempt": 0,
+  "frozen_proposal_sha256": "8a9bc8753d91d42c981e744c34587286817462969e64fef4614a19975cd42cad",
+  "hypothesis": "Inverse-XA Mn2Fe(Al,Ga) with q=0.55 tests whether valence tuning preserves a spin-gapless/high-polarization state and, where relevant, compensation. The hypothesis is supported only if validated AkaiKKR observables improve against within_group:XA_Mn2FeAl_Ga without an offsetting collapse in magnetic order or transport.",
+  "comparator": "material_291;SRC011",
+  "settings": "edelt=0.001 Ry; ewidth=1.0 Ry; sra; pbe; mag; bzqlty from prototype template; maxitr=500; pmix=0.005ch",
+  "prepared_utc": "2026-10-08T08:00:11Z",
+  "status": "prepared"
+}

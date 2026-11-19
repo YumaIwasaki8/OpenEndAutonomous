@@ -1,0 +1,22 @@
+c------------------------------------------------------------
+     cnd   dat/material_252
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     sc     6.7028 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    quit      35        1    0.005ch
+c    ntyp
+      2
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    B       2       0      0.0     3    26    0.500000
+                                             25    0.500000
+    A       1       0      0.0     3    28    1.000000
+c   natm
+     4
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     B
+      0.000000    0.500000    0.500000     A
+      0.500000    0.000000    0.500000     A
+      0.500000    0.500000    0.000000     A
+c------------------------------------------------------------

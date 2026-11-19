@@ -1,0 +1,6 @@
+"stage","status","reason","source_file","source_line"
+"go","converged","valid","LOCAL_HOME/Documents/Codex/20261008OpenEndAutonomousGPTsolverSequenseOnline/material_065_Co0225Fe0375Ni015V025_A2/runs/run_001_baseline/attempt_00/output_go.out",9
+"dos","calculated","fixed_potential:explicit_SCF_dependency","LOCAL_HOME/Documents/Codex/20261008OpenEndAutonomousGPTsolverSequenseOnline/material_065_Co0225Fe0375Ni015V025_A2/runs/run_001_baseline/attempt_00/output_dos.out",9
+"j","calculated","fixed_potential:explicit_SCF_dependency","LOCAL_HOME/Documents/Codex/20261008OpenEndAutonomousGPTsolverSequenseOnline/material_065_Co0225Fe0375Ni015V025_A2/runs/run_001_baseline/attempt_00/output_j.out",9
+"tc","calculated","fixed_potential:explicit_SCF_dependency","LOCAL_HOME/Documents/Codex/20261008OpenEndAutonomousGPTsolverSequenseOnline/material_065_Co0225Fe0375Ni015V025_A2/runs/run_001_baseline/attempt_00/output_tc.out",9
+"cnd","calculated","fixed_potential:explicit_SCF_dependency","LOCAL_HOME/Documents/Codex/20261008OpenEndAutonomousGPTsolverSequenseOnline/material_065_Co0225Fe0375Ni015V025_A2/runs/run_001_baseline/attempt_00/output_cnd.out",9

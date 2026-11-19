@@ -1,0 +1,20 @@
+c---------------------- dos ----------------------
+     dos   dat/FENICO_L10
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     st     4.7800 ,    1.4193,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.200      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      13        300    0.005ch
+c    ntyp
+      2
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    FeA     1       0      0.000     3   26    1.000000
+    B       2       0      0.000     3   28    0.900000
+                                            27    0.100000
+c   natm
+     2
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     FeA
+      0.500000    0.500000    0.709650     B
+c------------------------------------------------------------

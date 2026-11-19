@@ -1,0 +1,4 @@
+list(material_id = "material_053", iteration_id = "iteration_053", 
+    frozen_at_utc = "2026-09-27T05:08:36Z", formula = "Co", prototype = "HCP", 
+    a_bohr = 4.73754339443681, c_over_a = 1.62305544475469, hypothesis = "Elemental hcp Co produces 1.4-1.9 muB/atom,a high 1100-1800 K mean-field exchange scale,moderate positive longitudinal current polarization between 0.25 and 0.8,and low intrinsic residual resistivity below 15 micro-ohm cm.", 
+    criteria = "Supported if M=1.4-1.9/atom,Tc_tc=1100-1800,P_sigma=.25-.8 and rho<15;partially supported if M=1.1-2.1,Tc>800,|P_sigma|>.15 and rho<50;refuted if M<.5,Tc<400 or rho>300. Validate if |P_sigma|>=.95,new Pareto point,or mechanistic surprise.")

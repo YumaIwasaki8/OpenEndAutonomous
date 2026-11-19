@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "cnd",
+    "tag":  "",
+    "input":  "input_cnd.in",
+    "output":  "output_cnd.out",
+    "input_sha256":  "F34D9060D9AA4DA2B8367E6CFB1E2A8B745CE09DF4BC0251175175E59B158C33",
+    "output_sha256":  "7791333B55026EB40B6FEE23A86972BF3E0ECBDC7C2770691438F3F9029D1640",
+    "potential_file":  "dat/NiCoFe_A1.info",
+    "potential_sha256_after":  "DC70E142BF4A230361F237B17D83D98E2237E9F1E3788A79A07C7F4785B426CC",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-04T16:50:56Z",
+    "end_utc":  "2026-10-04T16:53:00Z",
+    "elapsed_sec":  123.2,
+    "exit_code":  0
+}

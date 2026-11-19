@@ -1,0 +1,1 @@
+{"potential_name":"CoFeMn_A1","brvtyp":"fcc","a":6.7,"c_over_a":1,"sdftyp":"pbe","magtyp":"mag","reltyp":"sra","types":[{"comps":[[27,0.85],[26,0.1],[25,0.05]],"name":"CFM"}],"atoms":[[0,0,0,"CFM"]],"stage":{"go":{"bzqlty":12},"dos":{"bzqlty":16},"j":{"bzqlty":12},"tc":{"bzqlty":12},"cnd":{"bzqlty":40}}}

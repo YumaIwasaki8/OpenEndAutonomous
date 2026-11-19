@@ -1,0 +1,6 @@
+MATERIAL 103 - Co2(Mn0.3Fe0.7)Ge L21 (X Co / Y Mn0.3Fe0.7 / Z Ge)
+Spec reload 2026-10-01T06:39:32Z; trend_review_027.
+1. Why: Fe lever near-neighbour of the 098 Pareto point; can Ge host reach 075 Tc with better P_sigma? Rejected: Co0.50Mn0.15Fe0.10Si0.125Ge0.125 L21, Co0.50Mn0.20Fe0.05Ge0.25 L21, Co0.50Fe0.25Ga0.125Ge0.125 L21. CORRECTION: duplicate DOI -> reused S0058.
+2. Minimum 10.91. M 5.46/f.u. (below SP: E_F in minority CB, P_DOS 0.12); P_sigma 0.991 (cnd 50: 0.9913); rho 8.7 (8.3); Tc_tc 1071 K.
+3. Partially supported (Tc 9 K below 1080); new non-dominated front point between 098 and 075.
+

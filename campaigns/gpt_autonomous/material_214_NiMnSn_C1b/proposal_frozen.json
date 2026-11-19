@@ -1,0 +1,5 @@
+list(material_id = "material_214", frozen_at_utc = "2026-09-30T19:36:17Z", 
+    formula = "NiMnSn", material_key = "Mn0.33333333Ni0.33333333Sn0.33333333|C1B", 
+    a_bohr = 11.3194594865084, a_ang = 5.99, real_atoms = 3, 
+    source_ids = c("S0369", "S0370"), hypothesis = "Experimental-lattice NiMnSn releases to a robust ferromagnetic state with moment near 4 muB and moderate-to-high Tc;its SRA polarization is interpreted only as a scalar-relativistic transport benchmark because SOC is known to be decisive.", 
+    criteria = "Supported:M3.7-4.4,Tc400-750,rho<=200.Partial:moment/Tc pass but rho>200.Refute:M<2.5,Tc<250 or release failure.Polarization cannot establish physical half-metallicity without SOC.")

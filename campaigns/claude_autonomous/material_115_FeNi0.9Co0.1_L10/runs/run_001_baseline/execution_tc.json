@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "0A0FD39774813BE90200D5E489235EE65EA31A40BA4312E001EEC2934B7C627A",
+    "output_sha256":  "D687C9B3C8A1261D748D28767541C8E4164C8FFAF6FF08F0446327D351D921C5",
+    "potential_file":  "dat/FENICO_L10.info",
+    "potential_sha256_after":  "DAB166A0ADC27164684995552D3B9724947A17D0747EEF7F3C3B2495387EC19D",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-03T10:59:00Z",
+    "end_utc":  "2026-10-03T10:59:51Z",
+    "elapsed_sec":  51.3,
+    "exit_code":  0
+}

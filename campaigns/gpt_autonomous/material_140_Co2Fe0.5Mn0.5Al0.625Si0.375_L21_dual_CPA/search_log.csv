@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q140_01","2026-09-28T21:33:54Z","exact","web_primary_publishers","Co2Fe0.5Mn0.5Al0.625Si0.375 Heusler","all","no exact verified report","S0012","bounded search"
+"Q140_02","2026-09-28T21:33:54Z","series","web_primary_publishers","Co2Fe0.5Mn0.5Al1-xSix","all","nearest campaign M011/M013 and parent-series literature","S0012;S0023","no exact quinary grid"
+"Q140_03","2026-09-28T21:33:54Z","mechanism","web_primary_publishers","Al Si concentration Heusler Fermi level spin polarization","all","Al/Si electron-count tuning supported qualitatively","S0012;S0023","parent-family evidence"
+"Q140_04","2026-09-28T21:33:54Z","recent","web_primary_publishers","2024 2025 Heusler electrical spin injection disorder","2024-2026","disorder/interface sensitivity reinforced","S0069","review not exact candidate"
+"Q140_05","2026-09-28T21:33:54Z","alternative","web_primary_publishers","Fe2Cr0.5Co0.5Si","all","deferred after M139 failure","S0285;S0286","different x"

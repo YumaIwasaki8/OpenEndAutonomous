@@ -1,0 +1,6 @@
+"stage","status","reason","source_file","source_line"
+"go","converged","valid","LOCAL_HOME/Documents/Codex/20261008OpenEndAutonomousGPTsolverSequenseOnline/material_092_Al045Co015Fe025Ni01Si005_B2/runs/run_001_baseline/attempt_00/output_go.out",9
+"dos","calculated","fixed_potential:explicit_SCF_dependency","LOCAL_HOME/Documents/Codex/20261008OpenEndAutonomousGPTsolverSequenseOnline/material_092_Al045Co015Fe025Ni01Si005_B2/runs/run_001_baseline/attempt_00/output_dos.out",9
+"j","not_calculated","small_net_moment_policy",NA,NA
+"tc","not_calculated","small_net_moment_policy",NA,NA
+"cnd","calculated","fixed_potential:explicit_SCF_dependency","LOCAL_HOME/Documents/Codex/20261008OpenEndAutonomousGPTsolverSequenseOnline/material_092_Al045Co015Fe025Ni01Si005_B2/runs/run_001_baseline/attempt_00/output_cnd.out",9

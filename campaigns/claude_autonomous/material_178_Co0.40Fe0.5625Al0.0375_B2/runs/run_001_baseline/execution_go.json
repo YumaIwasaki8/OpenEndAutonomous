@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "9439288E9F0BF627D257F930710A182DAB2EFC9ECFFB9ADFE292CE4BC8DC12F3",
+    "output_sha256":  "244E82100B7A6C28AEFBF536EB6686683F2ED15BBCAEBA79D73DD87AB17B71AB",
+    "potential_file":  "dat/FCA20_B2.info",
+    "potential_sha256_after":  "279A7C5B74EA89068CCC5BEDB0055AB7D041B49EFED9074E8A5E0A3A41A0E817",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-06T02:49:14Z",
+    "end_utc":  "2026-10-06T02:53:48Z",
+    "elapsed_sec":  273.2,
+    "exit_code":  0
+}

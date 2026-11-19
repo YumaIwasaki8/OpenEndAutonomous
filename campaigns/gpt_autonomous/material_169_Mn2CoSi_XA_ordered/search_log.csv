@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q169_01","2026-09-29T16:37:43Z","exact","web_primary_publishers","Mn2CoSi exact film DOI","all","exact film opened","S0314;S0315;S0316","film is D019 polymorph"
+"Q169_02","2026-09-29T16:37:43Z","structure","web_primary_publishers","Mn2CoSi XA lattice","all","XA theory qualified","S0314;S0315;S0316","5.70A theory-led"
+"Q169_03","2026-09-29T16:37:43Z","magnetism","web_primary_publishers","Mn2CoSi moment Curie","all","ferrimagnetic theory qualified","S0314;S0315;S0316","no direct cubic sample"
+"Q169_04","2026-09-29T16:37:43Z","disorder","web_primary_publishers","Mn2CoSi disorder half metallic","all","primary disorder paper opened","S0314;S0315;S0316","disorder calculations only"
+"Q169_05","2026-09-29T16:37:43Z","alternatives","web_primary_publishers","Mn2CoGe Mn2CoSb alternatives","all","alternatives compared","S0314;S0315;S0316","mixed evidence"

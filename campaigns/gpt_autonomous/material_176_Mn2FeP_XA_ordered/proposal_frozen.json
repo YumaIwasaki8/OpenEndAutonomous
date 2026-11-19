@@ -1,0 +1,3 @@
+list(material_id = "material_176", frozen_at_utc = "2026-09-30T00:12:23Z", 
+    formula = "Mn2FeP", a_bohr = 10.50309780067, hypothesis = "Shorter bonds stabilize the ferrimagnetic approximately3muB branch while retaining high exchange and useful spin polarization.", 
+    criteria = "Supported:abs(M)2.5-3.5,Tc>=500,rho<=300,abs(P_sigma)>=.50. Partial:any three including M and Tc. Refute:abs(M)>4.5,Tc<300,rho>600 or abs(P_sigma)<0.05. abs(P_sigma)>=.95 triggers exactly one bz45 cnd.")

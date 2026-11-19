@@ -1,0 +1,4 @@
+list(material_id = "material_044", iteration_id = "iteration_044", 
+    frozen_at_utc = "2026-09-27T02:48:56Z", formula = "FeCoNiCr0.2Si0.2", 
+    prototype = "A1", a_bohr = 6.74424356617691, hypothesis = "Dilute antiparallel Cr plus Si in FCC FeCoNi reduces moment and exchange versus M043 but increases intrinsic disorder scattering while retaining positive useful current polarization.", 
+    criteria = "Supported if M=1.0-1.5,Tc_tc=650-1000,P_sigma=.3-.85 and rho=10-80; partially supported if M>.8,Tc>500,P_sigma>0 and rho<150; refuted if M<.5,Tc<300,P_sigma<=0 or rho>300. Validate if P_sigma>=.95,new Pareto point,or mechanistic surprise.")

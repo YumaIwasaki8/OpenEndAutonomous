@@ -1,0 +1,1 @@
+{"depends_on":"none","hypothesis":"D209 H-ratio-decreases vs H-constant-ratio","purpose":"A1 Fe0.34Co0.248Ni0.177Cr0.152Cu0.083 a=6.74","retry_count":0,"notes":"ferromagnetic start","scf_file":"output_go.out","acceptance_and_stopping":"scan 6.70/6.74/6.78; single extension if minimum at end point","run_id":"run_001_baseline","settings":"fcc 1-site A1, go 12"}

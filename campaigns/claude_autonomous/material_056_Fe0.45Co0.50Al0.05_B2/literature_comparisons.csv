@@ -1,0 +1,2 @@
+"comparison_id","source_id","source_locator","reference_material","reference_structure_or_disorder","property","candidate_value","reference_value","unit","normalization","reference_conditions","candidate_conditions","comparability","difference","interpretation_or_limitation"
+"C056-1","S0042","arXiv:0903.3842 abstract","Fe50Co50","disordered bcc (A2), KKR-CPA","P_sigma","0.966","0.86","fraction","(s_up - s_dn)/(s_up + s_dn)","calculation, disordered","B2 Fe0.45Co0.50Al0.05 ordered, 0 K CPA","approximate","+0.11","order raises P; composition differs"

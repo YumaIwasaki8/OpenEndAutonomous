@@ -1,0 +1,9 @@
+MATERIAL 007 - CoFeMnSi Y-type with 25% Co/Fe swap (exploration, family change)
+Spec reload 2026-09-28T12:26:20Z; trend_review_002 written.
+1. Why: transfer test of disorder-contrast rule + Tc benchmark (S0019). Rejected: Fe interpolation in Co2(Mn,Fe)(Si,Ge) (why_not_exploit: predictable), CoFeMnGe DO3 (confounded), A2 soft magnet (unrelated).
+2. Results: M 4.014; Co(4c) 0.84, Fe(4c) 0.15, Mn 2.95, Fe(4d) 0.32, Co(4d) 0.90, Si -0.07 muB. DOS up 42.71 / dn 1.50 -> P_DOS 0.932. sigma up 0.323 / dn 0.0137 -> P_sigma 0.919; rho 129.3 uOhm cm. Tc_tc 517 K (Tc_j 515). J: Mn-Co 12.1/11.8, Mn-Fe 0.67/0.47 meV.
+3. Partially supported (M, P_DOS ok; P_sigma, Tc fail).
+4. Refinement: contrast must be judged by site-resolved moments; Fe nearly nonmagnetic on tetrahedral site next to Mn -> strong scattering, no exchange.
+5. No device recommendation.
+6. Next: avoid moment-collapsing site assignments; consider returning to Co2(Mn,Fe)(Si,Ge) Pareto family with Fe kept on the octahedral Y site.
+

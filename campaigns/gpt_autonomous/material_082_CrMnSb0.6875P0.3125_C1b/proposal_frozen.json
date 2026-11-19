@@ -1,0 +1,4 @@
+list(material_id = "material_082", frozen_at_utc = "2026-09-27T16:52:49Z", 
+    formula = "CrMnSb0.6875P0.3125", a_bohr = 10.9731671741707, 
+    hypothesis = "At x=.3125 the M081 minority channel remains open enough for P_DOS>.75 and P_sigma>.97,while the reduced Sb/P disorder lowers rho below80 micro-ohm cm and opposed Cr/Mn retain compensation.", 
+    criteria = "Support:M<.10,opposed Cr/Mn,P_DOS>.75,P_sigma>.97,rho<80. Partial:compensation,P_sigma>.95 and rho<100 with P_DOS>.65. Refute:P_sigma<.90,P_DOS<.55,rho>=M081 88.66 or M>.30. Small-net skips j/tc;P_sigma>=.95 triggers bz45 check.")

@@ -1,0 +1,7 @@
+MATERIAL 195 - B2 Co50Fe47.5Zn2.5 (A Co / B Fe0.95Zn0.05)
+Spec reload 2026-10-06T17:23:04Z; trend_review_066.
+1. Why: test the dilute Zn-only high-M/Tc corner (dominate 181?) and whether T59 overshoot occurs without Cu. Rejected: Co0.50Fe0.4625Zn0.0375 (interpolation), Co0.50Fe0.45Cu0.025Zn0.025 A2 (robustness, lower priority), Co0.55Fe0.40Zn0.05 (lower M, changed environment).
+2. Fit 5.3935; cnd 60 P_sigma 0.9765, rho 4.73; Tc 1816 K; M 2.188; sigma_dn 0.108; minority DOS at E_F 10.16.
+3. Not supported: H-edge-overshoot; T63 dose threshold (~5%) for closed-shell solutes; valence ranking Cu > Cu/Zn > Zn at 2.5%.
+4. Dilute corner closed; broaden family at 196 with trend refresh.
+

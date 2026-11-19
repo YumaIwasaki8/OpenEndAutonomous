@@ -1,0 +1,8 @@
+MATERIAL 249 - A2 Co2FeAl (as-deposited disorder state of the best B2-tolerant electrode)
+Spec reloads 2026-10-08T14:06:13Z and 15:22:18Z (after 133/132 validation re-closures); trend_review_094.
+0. During this decision the half-metal front points 133 (cnd 50: P 0.99994, rho 6.167) and 132 (cnd 60: 0.99998, 6.159) were mesh-validated as internal runs (Section 7).
+1. Why: B2 Co2FeAl is the best B2-tolerant electrode; A2 is the film state on Si (S0346); opposite signals (170 benign Co/Fe swap vs S0018 Co antisites). Rejected: B2 Co2FeAl0.75Ge0.25 (little gain), B2 Co2FeGe (T110), B2 Co2FeAl0.5Ga0.5 (interpolation).
+2. Scan min 5.40 (vertex 5.417). M 5.34; P_sigma 0.736; rho 34.3; Tc 1136 K; sigma_dn 0.167 (B2 0.0023); A2 +14.9 mRy/atom vs B2.
+3. Partially supported by count; decisive fail; T116: Co mixing floods the minority pseudogap; B2 order required.
+4. Next: ten-material refresh (240-249).
+

@@ -1,0 +1,1 @@
+{"run_id":"run_001_baseline","purpose":"baseline go+props for C1b Ni0.75Co0.25MnSb at experimentally anchored lattice","hypothesis":"gap > 0.022 Ry, margin >= 0.004, Tc >= 950 K, P >= 0.999, rho <= 20","settings":"fcc 4-site C1b a=11.14, go/dos/j/tc 8/12/8/8, cnd 45, PBE SRA","scf_file":"output_go.out","retry_count":0,"depends_on":"none","notes":"no E(a) scan (C1b bias)"}

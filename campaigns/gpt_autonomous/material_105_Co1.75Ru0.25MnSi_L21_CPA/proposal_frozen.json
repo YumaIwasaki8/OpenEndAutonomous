@@ -1,0 +1,4 @@
+list(material_id = "material_105", frozen_at_utc = "2026-09-28T06:22:04Z", 
+    formula = "Co1.75Ru0.25MnSi", site_occupancy = "{\"4a\":{\"Si\":1},\"4b\":{\"Mn\":1},\"4c\":{\"Co\":0.875,\"Ru\":0.125},\"4d\":{\"Co\":0.875,\"Ru\":0.125}}", 
+    a_bohr = 10.735534113999, hypothesis = "Reducing Ru from x=1 to.25 restores Co-dominated exchange and removes most Ru localization/scattering,raising P_sigma by at least.4,Tc above700K and lowering rho below50 while retaining P_DOS>=.8.", 
+    criteria = "Support:P_DOS/P_sigma>=.8,Tc>=700,rho<50,M4.6-5.1. Partial:P_DOS>=.8 and either P_sigma improves>=.3 or Tc improves>=150K. Refute:no P_sigma/Tc recovery or rho>=100. Seed excluded;P_sigma>=.95 triggers bz45.")

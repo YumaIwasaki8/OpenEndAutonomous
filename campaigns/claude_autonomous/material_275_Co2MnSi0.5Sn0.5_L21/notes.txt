@@ -1,0 +1,8 @@
+MATERIAL 275 - L21 Co2Mn(Si0.5Sn0.5) (29 e, isoelectronic random Si/Sn on Z)
+Spec reload 2026-10-09T08:37:53Z (decision drafted) and 09:22:41Z (fresh reload before commit after 184/266 re-closures); trend_review_100.
+1. Why: test whether the Co2MnSi gap tolerates isoelectronic Z-size disorder and lattice expansion (H-Si-anchored vs H-size-shift). Rejected: Co2MnSn L21 (ordered, studied), Co2MnSi0.5Ge0.5 (exists as 004), validation runs (internal).
+2. Scan 10.98/11.04/11.10 minimum at end point -> extension 11.16 (lowest; vertex 11.132). Properties on run_004.
+3. P_sigma 0.954, sigma_dn 0.148, rho 6.77, Tc_tc 752 K, M 5.05 muB/f.u. Not supported; H-size-shift supported (gap about 0.03 Ry, broadened edges conduct).
+4. T142: Z size/lattice expansion controls the Co2MnZ gap; isoelectronic Z alloying is not free in the Mn host. Leave the Co2MnZ Z-site line.
+5. Unverified leads U0208 (Co2MnSn exp a/Tc), U0209 (Co2MnSn1-ySiy half-metal for all y) recorded.
+

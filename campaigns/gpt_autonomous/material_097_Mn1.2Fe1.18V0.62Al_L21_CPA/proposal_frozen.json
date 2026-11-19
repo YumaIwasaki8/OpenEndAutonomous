@@ -1,0 +1,5 @@
+list(material_id = "material_097", iteration_id = "iteration_097", 
+    frozen_at_utc = "2026-09-28T01:24:08Z", formula = "Mn1.2Fe1.18V0.62Al", 
+    prototype = "L21", site_occupancy = "{\"4a\":{\"Al\":1},\"8c_1\":{\"Mn\":0.41,\"Fe\":0.59},\"4b\":{\"Mn\":0.38,\"V\":0.62},\"8c_2\":{\"Mn\":0.41,\"Fe\":0.59}}", 
+    a_bohr = 11.0171033065682, hypothesis = "At the parent 5.83A proxy,the exact S0221 8c Mn.41Fe.59 and 4b Mn.38V.62 occupancies retain positive 8c Mn/Fe moments opposed by robust 4b Mn/V moments,producing near compensation and high DOS polarization;the added Fe/V relative to M075 may alter Kubo current polarization.", 
+    criteria = "Support:valid release,all magnetic components nonzero with 8c versus4b opposition,|M|<.05/atom,|P_DOS|>.70 and |P_sigma|>.50 with rho<300. Partial:robust compensation but either polarization/current target misses. Refute:nonmagnetic collapse,parallel topology,|M|>.20/atom or both |P|<.35. Seed excluded;small-net skips j/tc;|P_sigma|>=.95 triggers bz45.")

@@ -1,0 +1,5 @@
+Material187 final
+Ordered inverse-XA Cr2MnGa reproduces the predicted approximately2muB branch(absM=1.9863) with Tc 921.191K,P_DOS -0.8440,P_sigma -0.559628 and rho 65.80.DOS spin asymmetry is strong,but current polarization fails;no bz45 is triggered.
+Versus M186 Cr2NiGa,absM 0.9564->1.9863 rises,Tc 1507.816->921.191K decreases but remains high,absP 0.5989->0.5596 decreases,and rho 14.33->65.80 worsens but passes.Versus M181 Cr2MnAl,Ga lowers absP 0.6438->0.5596 rather than improving it.
+S0320 predicts inverse-XA Cr2MnGa at a=5.832A with M=-1.993muB and near-half-metallicity.AkaiKKR matches the moment magnitude at 1.9863muB and gives P_DOS -0.8440,but P_sigma -0.559628 supports the competing ordinary-metal interpretation for transport.No phase-matched experiment was verified.
+Abandon Cr2Mn(Al,Ga) Z-site substitution for the frozen polarization target:both have high moment/Tc but sub-target current polarization.After full reload,pivot to a distinct mechanism with stronger current-polarization evidence.

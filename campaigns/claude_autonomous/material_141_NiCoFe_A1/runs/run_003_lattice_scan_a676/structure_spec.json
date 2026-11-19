@@ -1,0 +1,1 @@
+{"potential_name":"NiCoFe_A1","brvtyp":"fcc","a":6.76,"c_over_a":1.0,"sdftyp":"pbe","magtyp":"mag","reltyp":"sra","types":[{"name":"NCF","comps":[[28,0.3334],[27,0.3333],[26,0.3333]]}],"atoms":[[0,0,0,"NCF"]],"stage":{"go":{"bzqlty":12},"dos":{"bzqlty":16},"j":{"bzqlty":12},"tc":{"bzqlty":12},"cnd":{"bzqlty":40}}}

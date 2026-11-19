@@ -1,0 +1,1 @@
+{"potential_name":"NiFeAl_L12","brvtyp":"sc","a":6.73,"c_over_a":1.0,"sdftyp":"pbe","magtyp":"mag","reltyp":"sra","types":[{"name":"C","comps":[[26,0.80],[13,0.20]]},{"name":"F","comps":[[28,1.0]]}],"atoms":[[0,0,0,"C"],[0,0.5,0.5,"F"],[0.5,0,0.5,"F"],[0.5,0.5,0,"F"]],"stage":{"go":{"bzqlty":8},"dos":{"bzqlty":12},"j":{"bzqlty":8},"tc":{"bzqlty":8},"cnd":{"bzqlty":35}}}

@@ -1,0 +1,5 @@
+2026-10-03T01:19:07Z
+trend_review_185
+M277 closes constrained-FM CrN endpoint.
+Decision:B2 NiTi static electronic versus phonon-stability audit.
+Sources:S0524;S0525;S0526

@@ -1,0 +1,9 @@
+MATERIAL 066 - Mn3Ga0.5Ge0.5 D022 (new family: tetragonal ferrimagnet for pMTJ)
+Spec reload 2026-09-29T19:11:36Z; trend_review_018 (new).
+1. Why: 065 closed the last cheap Tc lever of the cubic Co2(Mn,Fe)Si set; D022 Mn3Z offers low Ms/high Ku for pMTJ. Rejected: Mn2.7Cr0.3Ga (2025 prior art, Cr scattering), Mn2.8Ni0.2Ge (KKR-CPA prior art S0077), Co0.50Mn0.20Fe0.05Si0.25 (mapped trade-off).
+2. Geometry verified (bct, V 360.8 bohr3). Unseeded run converged parallel; ferrimagnetic seed+release lower by 0.043 Ry/cell. Volume minimum ~7.19-7.20 bohr (-1.4%). At 7.22: Mn2b -3.12, Mn4d +2.26; M 1.39/f.u.; P_DOS -0.63; P_sigma 0.19; rho 21.5; Tc_tc 384 K. At 7.2944: P_sigma 0.06, rho 26.0, Tc 313 K.
+3. Exchange: 2b-4d +2.4 meV x8 (weak), in-plane 4d-4d -9.2 x4 (frustrating), c-axis 4d-4d +15.4 x2.
+4. Not supported. Tc conflicts with experiment (> 730 K) -> likely method limitation; D022 Mn3Ga same-method benchmark would decide.
+
+
+ADDENDUM 2026-09-29T22:41:34Z (from material_067 benchmark): same-method D022 Mn3Ga gives Tc_tc 365 K vs experiment > 730 K (S0075). Collinear mean-field Tc of frustrated Mn ferrimagnets is under-estimated by >= 50% in this method; this material's Tc/ordering scale is flagged METHOD-LIMITED for ranking. Original values and hypothesis outcome are unchanged.

@@ -1,0 +1,5 @@
+2026-10-03T03:48:53Z
+trend_review_194
+M286 closes diamond Ge comparator.
+Decision:zincblende GaAs direct-gap audit.
+Sources:S0548;S0549;S0550

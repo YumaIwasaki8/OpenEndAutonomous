@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q185_01","2026-09-30T07:47:18Z","exact","web_primary_publishers","Mn2FeGe inverse Heusler","all","primary theory and experiment","S0320;S0334","phase conflict"
+"Q185_02","2026-09-30T07:47:18Z","lattice","web_primary_publishers","Mn2FeGe lattice constant","all","theory5.72A;experiment hexagonal a5.2533 c4.2645A","S0320;S0334","different symmetry"
+"Q185_03","2026-09-30T07:47:18Z","magnetism","web_primary_publishers","Mn2FeGe magnetic moment near half metal","all","theory M2.0135;experiment1.6-1.7muB/f.u.","S0320;S0334","different phase/temperature"
+"Q185_04","2026-09-30T07:47:18Z","experiment","web_primary_publishers","Mn2FeGe synthesis Curie temperature","all","FM transition near200K","S0334","approximate from experimental paper"
+"Q185_05","2026-09-30T07:47:18Z","phase","web_primary_publishers","Mn2FeGe D019 versus XA","all","D019 experimentally preferred","S0334","metastable cubic not realized"
+"Q185_06","2026-09-30T07:47:18Z","alternatives","web_primary_publishers","Mn2FeGe Cr2MnGa Cr2NiGa","all","three finalists checked","S0320;S0334","limited candidate-specific experiment"

@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "304276082F5905AFBD4ACBC4381DEF900CF035AE89815E711D321F69E58A7686",
+    "output_sha256":  "4DB3130E4F89FEA6FFC69D54F47B44F8B79734C90AE7AE98B4AFE22B384DC9E3",
+    "potential_file":  "dat/Co2FeGe_DO3swap.info",
+    "potential_sha256_after":  "9DD949F33B3B7807EC99A830B81824A3326EE12636BAA4B3416E39E6590D87C7",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-05T18:29:32Z",
+    "end_utc":  "2026-10-05T18:30:41Z",
+    "elapsed_sec":  68.8,
+    "exit_code":  0
+}

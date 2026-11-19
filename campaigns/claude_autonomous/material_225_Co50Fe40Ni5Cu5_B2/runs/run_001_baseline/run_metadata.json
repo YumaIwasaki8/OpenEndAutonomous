@@ -1,0 +1,1 @@
+{"run_id":"run_001_baseline","purpose":"B2 Co50Fe40Ni5Cu5 a=5.39","hypothesis":"D225 H-additive vs H-interfering","depends_on":"none","settings":"sc 2-site B2, go 10, dos 13, j/tc 10, cnd 44","acceptance_and_stopping":"scan 5.35/5.39/5.43; single extension if minimum at end point","retry_count":0,"notes":"ferromagnetic start","scf_file":"output_go.out"}

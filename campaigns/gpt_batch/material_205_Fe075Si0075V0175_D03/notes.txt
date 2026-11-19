@@ -1,0 +1,20 @@
+Material: material_205 — Fe0.75Si0.075V0.175 (D03)
+
+1. Frozen proposal rationale
+Fe0.75Si0.075V0.175 is the D03_Fe3Si_V_q5 contrast point. D03 Fe3(Si,V) at q=0.70 tests how sp/d substitution changes Fe-sublattice exchange, DOS and residual-disorder transport.
+Comparator(s): material_201;SRC010. Original hypothesis: D03 Fe3(Si,V) at q=0.70 tests how sp/d substitution changes Fe-sublattice exchange, DOS and residual-disorder transport. The hypothesis is supported only if validated AkaiKKR observables improve against within_group:D03_Fe3Si_V without an offsetting collapse in magnetic order or transport.
+
+2. Result meaning
+Valid SCF gives M=1.32652 muB/atom, tc-mode Tc=1459.91 K, P_DOS=-0.0725612, P_sigma=0.0600528, and rho=98.9797 micro-ohm cm. Against the frozen thresholds, the hypothesis is partially_supported; missing values remain inconclusive and no source value was transferred to the candidate.
+Site moments and stage provenance are retained in result sidecars. A small net moment would not by itself establish a paramagnet; here the branch was selected from the parser-normalized real-atom moment.
+
+3. Frozen-candidate and literature comparison
+Frozen comparator material_201 resolved: M=1.3265 vs 1.4867 muB/atom (delta -0.16017); Tc=1459.9 vs 1196.5 K (delta 263.37); |P_DOS|=0.072561 vs 0.22333 (delta -0.15077); |P_sigma|=0.060053 vs 0.62076 (delta -0.56071); rho=98.98 vs 26.934 micro-ohm cm (delta 72.045). No verified quantitative comparator was identified in the inspected sources for this exact composition/prototype/settings. Family context is limited to SRC010; comparisons are qualitative because experiment, disorder, temperature, and normalization differ.
+4. Device/component assessment
+Design intent: high-temperature soft-magnetic core or spin-polarized electrode screen. The present result is a bulk-screening proxy only. Interface tunneling, anisotropy, damping, switching, thermal stability and fabrication compatibility are missing, so no working-device claim is made.
+
+5. Synthesis plausibility
+Unknown for this exact composition. B2/A2 disorder and competing phases are plausible; mean-field Tc and an ideal D03 cell may overstate ordered-material performance. The estimated lattice is not an equilibrium calculation and competing phases/order must be checked experimentally or with a separately authorized stability workflow.
+
+6. Future work (not authorized in this campaign)
+After this fixed campaign, consider formation-energy/phonon/order studies and direct interface/finite-temperature experiments only if the validated bulk trade-off remains competitive. No additional composition is added here.

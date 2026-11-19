@@ -1,0 +1,7 @@
+list(material_id = "material_001", run_id = "run_002", label = "transport_mesh_check", 
+    frozen_at_utc = "2026-09-26 03:29:20 UTC", uncertainty = "Baseline P_sigma=0.955627 and rho=10.6852 micro-ohm cm may be sensitive to cnd k mesh.", 
+    comparator = "run_001 cnd bzqlty=35", settings = list(stage = "cnd", 
+        bzqlty = 45, edelt = 0.001, ewidth = 1, scf_dependency = "../run_001_baseline/output_go.out", 
+        potential_dependency = "../run_001_baseline/dat/Co2FeAl05Si05_L21"), 
+    acceptance_tolerance = "abs(delta P_sigma)<=0.03 and relative delta rho<=20%; otherwise limit the transport claim and stop after this registered check.", 
+    stopping_condition = "One higher-mesh cnd check only; do not repeat unless it fails technically.")

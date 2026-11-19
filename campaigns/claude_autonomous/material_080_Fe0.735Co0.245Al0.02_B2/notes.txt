@@ -1,0 +1,6 @@
+MATERIAL 080 - (Fe0.75Co0.25)98Al2 B2 (A Fe0.96Al0.04 / B Fe0.51Co0.49)
+Spec reload 2026-09-30T10:36:40Z (after logged stamp-order deviation); trend_review_021.
+1. Why: separate order vs composition as origin of the 028 N(E_F) minimum. Rejected: Fe0.78Co0.20Al0.02 A2 (flat valley), Fe0.70Co0.25Si0.05 A2 (rho not limiting), Fe0.735Co0.245V0.02 A2 (041 contradiction).
+2. a 5.40 bracketed; B2 18.9 meV/atom below A2; M 2.290; N(E_F) 7.33 (up 2.63, dn 4.70); rho 7.5; Tc 1788 K.
+3. Not supported: order does not lower N(E_F) at Co25; the 028 minimum needs Co ~45.
+

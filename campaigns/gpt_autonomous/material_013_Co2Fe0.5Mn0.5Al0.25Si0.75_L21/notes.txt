@@ -1,0 +1,5 @@
+Material 013 final interpretation
+P_DOS=0.411951 P_sigma_bz45=0.988499 rho_bz45=14.99869 Tc_tc=1097.579 Tc_j=856.689 M_cell=5.1461
+Mesh sensitivity: delta P_sigma=-0.000085 relative rho=+0.74%
+Hypothesis partially supported: interpolation improves DOS polarization over Si-only but misses rho<14.
+The local Al/Si interpolation is smoothly bracketed and not a new Pareto point; leave this subdivision route.

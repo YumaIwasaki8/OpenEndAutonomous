@@ -1,0 +1,4 @@
+list(material_id = "material_092", iteration_id = "iteration_092", 
+    frozen_at_utc = "2026-09-27T22:38:52Z", formula = "Mn1.6Co0.7V0.7Ga", 
+    prototype = "Y", a_bohr = 11.0443153627629, hypothesis = "At the measured x=.2 lattice,A(Co.7Mn.3)-B(V.7Mn.3)-C(Mn)-D(Ga) retains opposed local moments and near compensation,while larger Mn weight increases |P_sigma| or reduces rho relative to M091.", 
+    criteria = "Support:valid CPA,opposed moments,|M|<.05/atom and either |P_sigma|>.56 or rho<198.84 with no collapse of P_DOS below.50. Partial:compensation retained without transport improvement. Refute:|M|>.20/atom,nonmagnetic collapse or both polarizations<.30. Seed excluded;small-net skips j/tc;P_sigma>=.95 triggers bz45.")

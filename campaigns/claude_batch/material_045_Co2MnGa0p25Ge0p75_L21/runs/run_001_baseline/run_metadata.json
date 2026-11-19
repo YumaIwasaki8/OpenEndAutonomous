@@ -1,0 +1,20 @@
+{
+ "material_id": "material_045",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "In ordered L21 with CPA only on the substituted sublattice, the total moment follows Zt-24=4.75 muB/cell and P_DOS stays >=0.9 because the minority gap is set by Co-Co hybridization (S003); deviation indicates EF leaving the gap.",
+ "planned_comparators": "material_044;material_046; literature: S017 (Co2MnGa antisite-governed; Co2MnGe ordinary ferromagnet)",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 6,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T11:30:53Z"
+}

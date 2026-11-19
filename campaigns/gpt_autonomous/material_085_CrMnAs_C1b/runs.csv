@@ -1,0 +1,4 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_opposed_Cr_Mn_seed","complete_diagnostic_seed_only_excluded",0,"2026-09-27T20:04:56Z","2026-09-27T20:06:59Z","material_085_CrMnAs_C1b/runs/run_001_seed","Diagnostic excluded"
+"run_002","production_zero_field","complete_valid_small_net",0,"2026-09-27T20:06:59Z","2026-09-27T20:23:07Z","material_085_CrMnAs_C1b/runs/run_002_zero_field","Exact zero-field production"
+"run_003","cnd_bz45_validation","complete_valid_property_validation",0,"2026-09-27T20:13:20Z","2026-09-27T20:23:07Z","material_085_CrMnAs_C1b/runs/run_003_cnd_bz45","Registered one-shot mesh check;SCF dependency run_002"

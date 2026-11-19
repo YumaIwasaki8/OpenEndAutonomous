@@ -1,0 +1,20 @@
+{
+ "material_id": "material_038",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "In ordered L21 with CPA only on the substituted sublattice, the total moment follows Zt-24=4.50 muB/cell and P_DOS stays >=0.9 because the minority gap is set by Co-Co hybridization (S003); deviation indicates EF leaving the gap.",
+ "planned_comparators": "material_086;material_037;material_039; literature: S017/S016 endpoint compounds only",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 6,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T11:04:50Z"
+}

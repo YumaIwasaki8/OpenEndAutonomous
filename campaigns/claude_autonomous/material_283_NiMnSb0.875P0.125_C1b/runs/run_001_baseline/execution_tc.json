@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "A0FCE10AEE395A7F4476274A99AC4DF7C2296EEF7B1D0475E3041F199C04793C",
+    "output_sha256":  "7B61E06DCB7891E9134445CCBE0354E8AF9D7A5E0FB315E40CDC8F6C4085767D",
+    "potential_file":  "dat/NMSP125_C1b.info",
+    "potential_sha256_after":  "B2D4C1D605EF2626006AFC2D61E79B07F22935C47767799AB3A41D504E23F6F8",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-09T17:00:46Z",
+    "end_utc":  "2026-10-09T17:01:48Z",
+    "elapsed_sec":  62,
+    "exit_code":  0
+}

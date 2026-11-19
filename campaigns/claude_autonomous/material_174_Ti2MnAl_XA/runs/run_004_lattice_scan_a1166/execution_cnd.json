@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "cnd",
+    "tag":  "",
+    "input":  "input_cnd.in",
+    "output":  "output_cnd.out",
+    "input_sha256":  "EFFE5AD830071122A16A05ED52C4A32E2B18B02EAF897DB7F0A0CD56ACA84E16",
+    "output_sha256":  "0F1BCC5B3389FE70C1685B6AC62A6B706BA55779C873D8F51C5883F7F3D4E2E5",
+    "potential_file":  "dat/Ti2MnAl_XA.info",
+    "potential_sha256_after":  "FA897E8C41BAC241B3341BC851827DE6233A27A5373247ED726D086EC2742581",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-05T20:20:00Z",
+    "end_utc":  "2026-10-05T20:32:25Z",
+    "elapsed_sec":  745.2,
+    "exit_code":  0
+}

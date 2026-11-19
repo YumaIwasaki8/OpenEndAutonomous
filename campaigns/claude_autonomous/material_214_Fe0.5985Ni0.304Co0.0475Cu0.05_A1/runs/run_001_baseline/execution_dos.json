@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "FBCF6A2D9CDEBF4BF0460AF87E4AD1C03D52C0A1304065D10796A1F79B0E9F39",
+    "output_sha256":  "E21128BC4A2747FBBC7F203A6EF764687D0D2B7ABDB9681C9E4E73148D5548BF",
+    "potential_file":  "dat/FeNiCoCu_Invar_mag.info",
+    "potential_sha256_after":  "5D928F5A3DF764F835022D901D48103FD69B4574CEB24CF2E59D6C19BA166184",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-07T03:34:38Z",
+    "end_utc":  "2026-10-07T03:34:55Z",
+    "elapsed_sec":  16.3,
+    "exit_code":  0
+}

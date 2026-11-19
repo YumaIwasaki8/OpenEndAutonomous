@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "35482F2345D32E49F2B72872FF405D6BC0D853E1BAE756266396346F5313F3DB",
+    "output_sha256":  "061C04BF24FA400D788B1A5F93C5368889FEBC9B1B5B832B1AD6C1BBA2E9CA20",
+    "potential_file":  "dat/Mn2CoAl5Si5_XA.info",
+    "potential_sha256_after":  "BEA299A3299AD422E3FB5DB92695234390DEBAFD73407F5EAD5A6A4151382F6A",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-01T00:17:53Z",
+    "end_utc":  "2026-10-01T00:19:17Z",
+    "elapsed_sec":  84.4,
+    "exit_code":  0
+}

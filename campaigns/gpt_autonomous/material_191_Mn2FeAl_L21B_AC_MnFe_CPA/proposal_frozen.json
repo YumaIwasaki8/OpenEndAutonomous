@@ -1,0 +1,7 @@
+list(material_id = "material_191", frozen_at_utc = "2026-09-30T10:18:38Z", 
+    formula = "Mn2FeAl", material_key = "Al0.25000000Fe0.25000000Mn0.50000000|L21B_AC_MnFe_CPA", 
+    a_bohr = 10.8659252165982, a_ang = 5.75, site_occupancy = list(
+        A = list(Mn = 0.5, Fe = 0.5), B = list(Mn = 1), C = list(
+            Mn = 0.5, Fe = 0.5), D = list(Al = 1)), source_ids = c("S0320", 
+    "S0336", "S0337"), hypothesis = "Removing the added B/D mixing improves Tc above300K,rho below100,P_DOS above.85 and retains absP_sigma above.80 relative to M190.", 
+    criteria = "Supported:all Tc>=300,rho<=100,P_DOS>=.85,absP>=.80.Partial:any three.Refuted:two or fewer.Universal absP>=.95 triggers one bz45.")

@@ -1,0 +1,4 @@
+list(material_id = "material_230", frozen_at_utc = "2026-10-01T10:47:48Z", 
+    formula = "MnGa", material_key = "Ga0.50000000Mn0.50000000|L10", 
+    a_bohr = 7.35103462479425, source_ids = c("S0397", "S0398"
+    ))

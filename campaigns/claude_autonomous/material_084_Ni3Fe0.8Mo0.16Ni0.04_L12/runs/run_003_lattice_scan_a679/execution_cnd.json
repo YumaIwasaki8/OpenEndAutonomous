@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "cnd",
+    "tag":  "",
+    "input":  "input_cnd.in",
+    "output":  "output_cnd.out",
+    "input_sha256":  "35AA4438DE7B4DE88AA7346C736E9304A2C9C8ECF310AEBC11E179EC0BEA77CB",
+    "output_sha256":  "2C3DD3402F9441614C61EFB0601D24E159AA0C52DCEAB9C9A60420C442075966",
+    "potential_file":  "dat/NiFeMo_L12.info",
+    "potential_sha256_after":  "17A895BC9CC341ADF2A2773D9AEAD51F1C78A408766C18F122F9CF43A76BA500",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-30T14:00:16Z",
+    "end_utc":  "2026-09-30T14:13:47Z",
+    "elapsed_sec":  810.5,
+    "exit_code":  0
+}

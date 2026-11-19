@@ -1,0 +1,4 @@
+list(material_id = "material_042", iteration_id = "iteration_042", 
+    frozen_at_utc = "2026-09-27T02:32:58Z", formula = "Ni0.8Fe0.2", 
+    prototype = "A1", a_bohr = 6.72742500366774, hypothesis = "Disordered FCC Ni80Fe20 permalloy gives moderate positive velocity-weighted spin polarization,low residual resistivity and high enough Tc,providing a conventional sign calibration after the nitride discrepancy.", 
+    criteria = "Supported if M=.8-1.2,Tc_tc>650,P_sigma=.25-.75 positive and rho<50; partially supported if M/Tc pass with P_sigma>0 and rho<100; refuted if P_sigma<=0,Tc<400 or rho>200. Validate if P_sigma>=.95,new Pareto point,or a preregistered mechanistic surprise.")

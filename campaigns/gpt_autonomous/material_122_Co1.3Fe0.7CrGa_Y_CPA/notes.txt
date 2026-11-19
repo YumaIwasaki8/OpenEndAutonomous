@@ -1,0 +1,5 @@
+Material122 final
+A bounded magnetic-state comparison found the Cr-antiparallel zero-field basin lower by0.007976Ry/cell than the M6.18 high-spin state. The selected ferrimagnet has M1.1371,P_DOS-0.6924,P_sigma0.4974,rho31.77 and Tc575.2K:Co-on-Fe Y ordering restores exchange and low scattering,but only moderate current polarization remains.
+Versus M116,Tc rises from240.8 to575.2K and rho falls from189.76 to31.77,but P_sigma drops from0.9620 to0.4974 and moment from1.9215 to1.1371. Versus M121,the sign of P_sigma recovers and Tc increases by559.7K.
+S0265 reports x=0.3 Tc790K and moment near2.3muB/f.u.;the selected calculation gives Tc575.2K and M1.1371. Its rho31.77 and P_sigma0.4974 are not directly comparable to finite-T conductivity or SGS labels;possible DO3/local order may explain part of the magnetic discrepancy.
+The pre-registered branch criterion is met:positive P_sigma0.497 plus large Tc/rho improvements justify exactly one x=0.4 neighbor. Test whether added Co raises exchange without further eroding current polarization;leave the family if P_sigma falls below0.4 or Tc fails to improve.

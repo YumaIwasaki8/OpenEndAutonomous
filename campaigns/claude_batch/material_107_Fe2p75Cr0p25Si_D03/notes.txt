@@ -1,0 +1,34 @@
+MATERIAL material_107 - Fe2.75Cr0.25Si (D03) - queue 107 - key Cr0.06250000Fe0.68750000Si0.25000000|D03
+Updated 2026-10-08T17:08:39Z (final cross-material pass)
+
+14.1 Why proposed (frozen Phase A rationale, unchanged)
+Fe(3-x)Cr(x)Si x=0.25: Cr on the B site removes two electrons per substituted atom relative to Fe; contrast with the Mn series to separate electron count from local-moment effects.
+Hypothesis: Cr couples antiparallel or carries a small moment, reducing the total moment faster than Mn at equal x, with P_DOS lower than the Mn partner.
+Test criteria: supported if converged moment and P_DOS follow the predicted direction (sign/trend stated in hypothesis) by at least the stated margin; partially_supported if direction holds but margin missed; not_supported if direction opposite; inconclusive if partner/SCF missing
+Planned comparators: material_108; literature: No verified quantitative comparator was identified in the inspected sources
+Evidence status at freeze: theory_only (S006: Complex magnetic behavior and high spin polarization in Fe3-xMnxSi alloys (M. Lezaic, P. Mavropoulos, S. Blugel, H. Ebert, 2011) doi:10.1103/PhysRevB.83.094434 [full_text])
+
+14.2 What the results mean
+Calculation: converged; attempts: baseline: status=converged valid=valid err=-6
+Stages: go=converged(valid); dos=calculated(fixed_potential:explicit_SCF_dependency); j=calculated(fixed_potential:explicit_SCF_dependency); tc=calculated(fixed_potential:explicit_SCF_dependency); cnd=calculated(fixed_potential:explicit_SCF_dependency)
+Converged SCF (runs/run_001_baseline, 0 retries). M_cell=3.537 muB (0.884 muB/real atom; Zt=27.50, VEC=6.875). DOS(EF) up/down=13.91/39.18 states/Ry/cell -> P_DOS=-0.476; Kubo-Greenwood P_sigma=-0.289, rho=47.45 muOhm cm; mean-field Tc(tc)=817 K (Tc(j,1.5a)=820 K); J1 status multiple_inequivalent_nearest_bonds:see_nearest_exchange_pairs. Site moments: A4a:Fe x=0.750 m=+2.718; A4a:Cr x=0.250 m=-2.009; A8c:Fe x=1.000 m=+1.057; B4b:Si x=1.000 m=-0.083. Hypothesis test: M(Cr)=3.537 vs M(Mn)=5.350 muB/cell; P_DOS -0.476 vs -0.255; Cr local moment(s): [-2.00885]. Antiparallel d-element local moments present (A4a:Cr(-2.01)): partial compensation/ferrimagnetic arrangement. Small induced antiparallel sp moments (Si-0.08) are ordinary hybridization-induced polarization. Mean-field Tc is an upper-bound-type estimate (S002, S006, S011). Parser validation: valid; issues: none.
+Hypothesis outcome: supported
+
+14.3 Comparison with frozen candidates and literature
+Cross-material (complete): Mn partner material_092 (Fe2.75Mn0.25Si D03): M_cell=5.350 muB, mu_atom=1.338, P_DOS=-0.255, P_sigma=-0.076, rho=21.01 muOhm cm, Tc(tc)=881 K | planned comparator material_108 (Fe2.5Cr0.5Si D03): M_cell=2.815 muB, mu_atom=0.704, P_DOS=0.672, P_sigma=0.283, rho=104.54 muOhm cm, Tc(tc)=488 K
+Literature: No verified quantitative comparator was identified in the inspected sources.
+(Spin-polarization convention: (up-down)/(up+down) with AkaiKKR spin 1 = up; P_DOS and P_sigma are not PCAR or TMR values.)
+
+14.4 Possible use
+Weak electrode candidate only as design intent: P_DOS=-0.476, P_sigma=-0.289, Tc(tc)=817 K [application_confidence=hypothesis_only]
+Rationale: Screening targets (P_DOS>=0.9 and Tc(tc)>=800 K) not both met; any electrode role is a hypothesis
+Missing evidence: tunneling spin polarization/TMR at interfaces, Gilbert damping, magnetocrystalline anisotropy (no SOC), finite-temperature polarization, thin-film ordering
+
+14.5 Synthesis plausibility
+Fe3Si-type D03 phases form by ordering of bcc Fe-Si; S006 notes Mn on B site with some A/C swap at x~1; site preferences of Co/Cr/Al not computed. Raw total energies of different compositions were not used for stability claims.
+Recommended next validation: Total-energy/lattice relaxation and a k-mesh/broadening check of P_DOS/P_sigma; DLM or finite-temperature treatment for Tc; for electrodes, interface/tunneling calculations
+
+14.6 Future work (recommendation only; not executed in this campaign)
+Future (not authorized here): lattice relaxation and antisite-disorder internal study; interface TMR modelling; check compensated/ferrimagnetic order with a dedicated exchange treatment
+
+Limitations: Estimated (unrelaxed) lattice; collinear scalar-relativistic PBE single-site CPA; no SRO/SOC; fixed-potential property stages; mesh/broadening sensitivity not tested (no internal sensitivity runs planned). 

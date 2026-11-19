@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "20A15B4E9B965AA5998DA9B8E595DD671DEB7AE6A7ED049021E74B8E0C20941E",
+    "output_sha256":  "534B4263CA0FFEEE168E140ECB5D6A90F8D735EF10AF25623ECD98A10BB056A9",
+    "potential_file":  "dat/CoNiFe_A1.info",
+    "potential_sha256_after":  "FF97FD5E1E1D3EEE3B0E52D708FCCB6BCA675260E983F044516CE418430DCB62",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-04T17:35:40Z",
+    "end_utc":  "2026-10-04T17:35:55Z",
+    "elapsed_sec":  14.9,
+    "exit_code":  0
+}

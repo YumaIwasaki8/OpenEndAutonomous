@@ -1,0 +1,9 @@
+Material293 frozen
+M292 ZnS was spin balanced with invalid scalar conductivity,closing the first II-VI comparison. M293 selects zincblende AlP as a lighter indirect III-V and pressure/phonon comparator against GaP and InP.
+Ideal zincblende AlP releases below0.05muB/atom and is spin balanced;fixed-broadening cnd cannot reproduce pressure-,phonon- or carrier-controlled transport.
+Fixed ambient cell,PBE/SRA,no quantitative gap,phonons,pressure transition,carrier populations,doping,temperature,defects or interfaces;fixed broadening controls cnd.
+Material293 final
+Ideal ambient zincblende AlP released to M=0;mandatory j/tc skipping applies.P_sigma=0 and P_DOS=0.The extremely large bz35 fixed-broadening scalar rho 508372.22 micro-ohm-cm is a model artifact,not physical ambient or pressurized AlP transport.The trigger was false,so exactly zero bz45 runs were made.
+AlP fixed-broadening rho 508372.22 is over two orders above GaP 4390.00 and InP 4768.64;without physical carriers and scattering this is not a mobility ranking and is best treated as a near-transport-null model response.
+S0554 supplies AlP band/mass context.S0564 establishes pressure-driven structural alternatives and metallic phases.S0565 supplies phonons,elasticity and pressure response.The ambient fixed-cell scalar cnd omits all pressure/phonon/carrier mechanisms.
+Retain AlP as a spin-balanced near-transport-null III-V control.After full reload select a distinct exact material;do not infer mobility or pressure response from cnd.

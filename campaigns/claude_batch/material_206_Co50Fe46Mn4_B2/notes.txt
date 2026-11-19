@@ -1,0 +1,34 @@
+MATERIAL material_206 - Co50Fe46Mn4 (B2) - queue 206 - key Co0.50000000Fe0.46000000Mn0.04000000|B2
+Updated 2026-10-08T17:09:01Z (final cross-material pass)
+
+14.1 Why proposed (frozen Phase A rationale, unchanged)
+B2 FeCo with Mn on the Fe sublattice (Fe46Co50Mn4): site-preference contrast to the Co-site variant of the same nominal addition.
+Hypothesis: Total moment differs by >0.05 muB/atom from the Co-site variant, demonstrating site sensitivity of Mn.
+Test criteria: supported if the converged moment per atom and mean-field Tc(tc) satisfy the stated direction/threshold relative to the planned comparator; partially_supported if only moment or Tc criterion holds; not_supported if both fail; inconclusive if SCF/tc missing
+Planned comparators: material_205;material_207; literature: No verified quantitative comparator was identified in the inspected sources
+Evidence status at freeze: theory_only (S012: Lattice constant (table of elemental lattice constants) (Wikipedia contributors, accessed 2026-10-08) https://en.wikipedia.org/wiki/Lattice_constant [database_record])
+
+14.2 What the results mean
+Calculation: converged; attempts: baseline: status=converged valid=valid err=-6.019
+Stages: go=converged(valid); dos=calculated(fixed_potential:explicit_SCF_dependency); j=calculated(fixed_potential:explicit_SCF_dependency); tc=calculated(fixed_potential:explicit_SCF_dependency); cnd=calculated(fixed_potential:explicit_SCF_dependency)
+Converged SCF (runs/run_001_baseline, 0 retries). M_cell=4.553 muB (2.277 muB/real atom; Zt=16.92, VEC=8.460). DOS(EF) up/down=3.98/10.72 states/Ry/cell -> P_DOS=-0.458; Kubo-Greenwood P_sigma=0.938, rho=5.86 muOhm cm; mean-field Tc(tc)=1839 K (Tc(j,1.5a)=1783 K); J1 status multiple_inequivalent_nearest_bonds:see_nearest_exchange_pairs. Site moments: A:Fe x=0.920 m=+2.834; A:Mn x=0.080 m=+3.090; B:Co x=1.000 m=+1.765. Hypothesis test: |mu(Fe-site)-mu(Co-site)|=0.004 muB/atom (threshold 0.05). Mean-field Tc is an upper-bound-type estimate (S002, S006, S011). Parser validation: valid; issues: none.
+Hypothesis outcome: not_supported
+
+14.3 Comparison with frozen candidates and literature
+Cross-material (complete): Co-site variant material_197 (Fe50Co46Mn4 B2): M_cell=4.561 muB, mu_atom=2.281, P_DOS=-0.376, P_sigma=0.876, rho=11.37 muOhm cm, Tc(tc)=1812 K | planned comparator material_205 (Co50Fe46V4 B2): M_cell=4.239 muB, mu_atom=2.120, P_DOS=-0.451, P_sigma=-0.258, rho=28.05 muOhm cm, Tc(tc)=1684 K | planned comparator material_207 (Co50Fe46Al4 B2): M_cell=4.222 muB, mu_atom=2.111, P_DOS=-0.498, P_sigma=0.944, rho=8.09 muOhm cm, Tc(tc)=1750 K
+Literature: No verified quantitative comparator was identified in the inspected sources.
+(Spin-polarization convention: (up-down)/(up+down) with AkaiKKR spin 1 = up; P_DOS and P_sigma are not PCAR or TMR values.)
+
+14.4 Possible use
+High-saturation soft-magnetic core / write-pole material (bulk screen): mu_atom=2.277 muB, Tc(tc)=1839 K, rho=5.86 muOhm cm [application_confidence=supported_bulk_screen]
+Rationale: mu_atom>=2.0 muB and Tc(tc)>=1000 K meet the high-Bs screen
+Missing evidence: magnetocrystalline anisotropy and magnetostriction (not computed), coercivity, permeability spectrum, finite-temperature magnetization, mechanical properties
+
+14.5 Synthesis plausibility
+B2 order is the common partially ordered state of Heusler films and of FeCo; formation energy and order-disorder temperature were not computed. Raw total energies of different compositions were not used for stability claims.
+Recommended next validation: Total-energy/lattice relaxation and a k-mesh/broadening check of P_DOS/P_sigma; DLM or finite-temperature treatment for Tc; for electrodes, interface/tunneling calculations
+
+14.6 Future work (recommendation only; not executed in this campaign)
+Future (not authorized here): MAE/magnetostriction with SOC; SRO/ordering energetics
+
+Limitations: Estimated (unrelaxed) lattice; collinear scalar-relativistic PBE single-site CPA; no SRO/SOC; fixed-potential property stages; mesh/broadening sensitivity not tested (no internal sensitivity runs planned). 

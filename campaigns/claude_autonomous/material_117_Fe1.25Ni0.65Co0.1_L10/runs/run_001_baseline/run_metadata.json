@@ -1,0 +1,1 @@
+{"run_id":"run_001_baseline","purpose":"scan centre (a_st=4.80, c/a 1.4193), L1_0 Fe(Ni0.65Fe0.25Co0.10)","hypothesis":"H-cont: M >= 1.88, Tc_tc >= 1000 K, Fe(B) >= 2.2 muB; else Invar onset","acceptance_and_stopping":"3-point scan; one extension if the minimum is at an end point","settings":"as 115/116","scf_file":"output_go.out","retry_count":0,"depends_on":"none","notes":""}

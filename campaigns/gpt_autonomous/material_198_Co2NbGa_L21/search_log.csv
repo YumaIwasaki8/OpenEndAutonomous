@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q198_01","2026-09-30T13:19:24Z","exact","primary_publishers","Co2NbGa JMMM166604","all","exact experiment","S0344","one bulk experiment"
+"Q198_02","2026-09-30T13:19:24Z","structure","primary_publishers","Co2NbGa normal L21 order","all","high-order normal Heusler","S0344","order parameter not modeled"
+"Q198_03","2026-09-30T13:19:24Z","lattice","primary_publishers","Co2NbGa a5.9579","all","measured","S0344","room temperature"
+"Q198_04","2026-09-30T13:19:24Z","magnetism","primary_publishers","Co2NbGa moment1.81 Tc351","all","measured itinerant magnet","S0344","spin fluctuations"
+"Q198_05","2026-09-30T13:19:24Z","electronic","primary_publishers","Co2NbGa half metal105237","all","independent ideal half-metal prediction","S0345","method-sensitive ideal prediction"
+"Q198_06","2026-09-30T13:19:24Z","alternatives","primary_publishers","Co2ZrSn Co2HfSn","all","bounded comparators","S0345","not fully opened"

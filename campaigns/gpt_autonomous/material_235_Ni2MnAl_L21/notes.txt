@@ -1,0 +1,5 @@
+Material235 final
+Ideal ordered L21 Ni2MnAl gives M4.1015muB/f.u. (Mn3.5625,Ni0.3408 each),Tc395.1K,P_DOS-0.2216,P_sigma0.5331 and rho3.66.The moment/Tc closely reproduce the ordered ferromagnetic parent and reveal a very good but only moderately spin-polarized metal;real B2 disorder can reverse the magnetic state.
+Versus M209 Ni2MnGa,M4.0979->4.1015,Tc371.0->395.1K,P_sigma0.5701->0.5331 and rho4.04->3.66.Ni2MnAl has similar moment,lower exchange scale and substantially lower ideal rho under matched L21 modeling.
+S0405 reports ordered-L21 theory M4.03muB and experimental Tc375K;calculated M4.1015/Tc395.1K agree within0.07muB/20K.S0406 warns that one-electron FM/PM calculations do not fully reproduce optical spectra,so low calculated rho is not a complete electronic validation.
+Retain ordered L21 Ni2MnAl as a supported intrinsic parent,but make no claim for typical mixed-order material.Order sensitivity is experimentally decisive;future disorder CPA would be a separately justified question,not automatic exploitation.

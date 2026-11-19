@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "5F919A6AFD5F6F36439D58790143815DA06C47582E8497A57248F8E5E17BCC1A",
+    "output_sha256":  "E12A3947889E868006437F1850B8EF5756FA21EA2DDC7582303557CE2AC6F1F7",
+    "potential_file":  "dat/FCA_B2t.info",
+    "potential_sha256_after":  "8FF2EB1C429920D047D190416179409B4F2BFC5526D0978657F938A13A118ED8",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-05T04:26:13Z",
+    "end_utc":  "2026-10-05T04:26:47Z",
+    "elapsed_sec":  34.3,
+    "exit_code":  0
+}

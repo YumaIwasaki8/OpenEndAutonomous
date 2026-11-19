@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "50112AEE31F865BBAC2587EE9720A01FBEFBD345E85049B78F7EEAD6D6FFAF80",
+    "output_sha256":  "F0217667BDA9E31C644B0D40801CE2A55E33CFD076C6D0400F0B707CD99AB119",
+    "potential_file":  "dat/NMS_C1b.info",
+    "potential_sha256_after":  "F23BBA25631F6288655DA2FC276347E4521AECE0FF4C72C8EE92BBE166EA69DA",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-04T08:21:24Z",
+    "end_utc":  "2026-10-04T08:25:17Z",
+    "elapsed_sec":  233.6,
+    "exit_code":  0
+}

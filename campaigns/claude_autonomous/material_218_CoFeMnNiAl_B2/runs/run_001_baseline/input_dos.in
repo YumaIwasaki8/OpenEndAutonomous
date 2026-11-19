@@ -1,0 +1,26 @@
+c---------------------- dos ----------------------
+     dos   dat/HEB2_CoFeMnNiAl
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     sc     5.4500 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.200      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      13        300    0.005ch
+c    ntyp
+      2
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    A       4       0      0.000     3   27    0.250000
+                                            26    0.250000
+                                            25    0.250000
+                                            28    0.250000
+    B       5       0      0.000     3   27    0.150000
+                                            26    0.150000
+                                            25    0.150000
+                                            28    0.150000
+                                            13    0.400000
+c   natm
+     2
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     A
+      0.500000    0.500000    0.500000     B
+c------------------------------------------------------------

@@ -1,0 +1,4 @@
+Material 022 final interpretation
+M=5.3576 P_DOS=0.216433 Tc_j=798.664 Tc_tc=1040.517 P_sigma_bz45=0.993826 rho_bz45=8.73773
+bz45 validation passed: dP=-0.000341 relative drho=+0.0585
+Overall hypothesis not supported because total P_DOS misses; transport sub-hypothesis strongly supported.

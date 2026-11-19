@@ -1,0 +1,5 @@
+Material167 final
+After one type-label mapping retry,the seeded compensated M1.6063 branch converged but mandatory zero-field release selected a high-moment state(abs(M)=4.5975) with Tc202.180K,abs(P_sigma)=0.2028,rho46.47 and P_DOS0.1688. Moment and exchange explicitly refute the hypothesis;ideal collinear D022 does not reproduce experimental Mn3Ga.
+Versus M166,abs(M) 4.7763->4.5975 and Tc 167.935->202.180K improve only slightly while remaining explicitly refuted;rho 44.42->46.47 and abs(P_sigma) 0.2656->0.2028 remain secondary. Removing Fe does not cure zero-field branch instability.
+S0308/S0310 report low-moment D022 Mn3Ga with Tc770-785K and predicted polarization up to88%,whereas the selected branch gives abs(M)=4.5975,Tc202.180K,P_DOS0.1688 and P_sigma0.2028. S0311 documents site-specific canting/noncollinearity absent from this model.
+Close the ideal collinear tetragonal Mn3Ga/Mn2FeGa branch after repeated zero-field instability. Do not promote excluded seed states or tune fields;after full reload move to a distinct exact prototype or quantified disorder that the collinear solver can represent.

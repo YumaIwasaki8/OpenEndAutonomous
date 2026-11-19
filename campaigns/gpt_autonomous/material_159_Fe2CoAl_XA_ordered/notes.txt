@@ -1,0 +1,5 @@
+Material159 final
+Ordered Fe2CoAl recovers the joint high-exchange conductor objective:M5.1744,Tc1071.8K,P_sigma0.6157,rho8.21 all pass. P_DOS-0.4987 remains negative,consistent with the plain-PBE metallic rather than GGA+U half-metal branch.
+Versus Fe2NiGe M158,M 4.8417->5.1744,Tc 615.8->1071.8K,rho 4.65->8.21,P_sigma 0.8224->0.6157,P_DOS -0.5350->-0.4987. Co-Al restores 456K of Tc at modest transport cost and supports the intended exchange recovery.
+S0302 reports XA-FM,a5.73A,GGA+U M4.44/Tc1164K but plain-PBE metallicity. AkaiKKR PBE gives M5.1744,Tc1071.8K and P_DOS-0.4987,matching the high-exchange metallic branch; S0074 requires treating real disorder as a separate quantified question.
+Retain ideal Fe2CoAl as a supported high-Tc low-rho metallic frontier,but do not claim half-metallicity or extrapolate to arbitrary disorder. After full reload select a distinct exact experimentally constrained composition or a quantitatively specified disorder state.

@@ -1,0 +1,5 @@
+2026-10-01T04:02:02Z
+trend_review_131
+M223 validated high polarization and closes immediate Co2MnZ exploitation.
+Decision:pivot to ideal ordered Fe3Pt L12 as a stability/order-sensitive parent.
+Sources:S0383;S0384

@@ -1,0 +1,5 @@
+list(material_id = "material_077", iteration_id = "iteration_077", 
+    frozen_at_utc = "2026-09-27T14:59:21Z", formula = "Co0.5Mn1.5Al", 
+    prototype = "C1b", site_occupancy = "{\"4a\":{\"Al\":1},\"4b\":{\"Mn\":1},\"4c\":{\"Co\":0.5,\"Mn\":0.5},\"4d\":{\"vacancy\":1}}", 
+    a_bohr = 10.3934936854417, hypothesis = "Short-range antiferromagnetic Mn-4b/Mn-4c coupling plus weaker Co-4c moment will nearly cancel the three-real-atom C1b cell,while chemically inequivalent spin channels retain semimetallic polarization and finite bulk conduction unlike M076's exactly spin-symmetric state.", 
+    criteria = "Supported if released |M_cell|<.20,opposed nonzero Mn-4b/Mn-4c moments,|P_DOS|>.60,|P_sigma|>.50 and rho<500;partial if |M_cell|<.40 and either |P|>.40;refuted if |M_cell|>.40 or local opposition is lost. Skip j/tc for |M_atom|<.05;validate cnd only for |P_sigma|>=.95 or rho<20.")

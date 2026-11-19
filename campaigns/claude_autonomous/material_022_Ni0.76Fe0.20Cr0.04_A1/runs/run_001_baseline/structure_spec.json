@@ -1,0 +1,1 @@
+{"potential_name":"Ni76Fe20Cr4_A1","brvtyp":"fcc","a":6.7150,"c_over_a":1.0,"sdftyp":"pbe","magtyp":"mag","reltyp":"sra","types":[{"name":"NFC","comps":[[28,0.76],[26,0.20],[24,0.04]]}],"atoms":[[0,0,0,"NFC"]],"stage":{"go":{"bzqlty":12},"dos":{"bzqlty":16},"j":{"bzqlty":12},"tc":{"bzqlty":12},"cnd":{"bzqlty":40}}}

@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q218_01","2026-09-30T20:39:52Z","exact","primary_full_text","CrTe exact","all","phase-pure exact study","S0375","298K near transition"
+"Q218_02","2026-09-30T20:39:52Z","structure","primary_full_text","CrTe NiAs P63/mmc","all","hexagonal alpha phase","S0375","average structure"
+"Q218_03","2026-09-30T20:39:52Z","lattice","primary_full_text","CrTe lattice 298K","all","a3.97000 c6.19000","S0375","local deviations"
+"Q218_04","2026-09-30T20:39:52Z","moment","primary_full_text","CrTe moment","all","2.86muB/f.u.","S0375","ambient-pressure"
+"Q218_05","2026-09-30T20:39:52Z","transition","primary_full_text","CrTe Tc340","all","first-order318K","S0375","not a simple Heisenberg Tc"
+"Q218_06","2026-09-30T20:39:52Z","theory","primary_full_text","CrTe magnetostructural DFT","all","volume/distortion-sensitive exchange","S0376","theory method differs"
+"Q218_07","2026-09-30T20:39:52Z","alternatives","primary_full_text","CrTe MnP substituted CrTe","all","bounded alternatives","S0375;S0376","not frozen"

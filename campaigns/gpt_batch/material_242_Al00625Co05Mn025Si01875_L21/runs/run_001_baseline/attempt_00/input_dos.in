@@ -1,0 +1,24 @@
+c----------------------dos----------------------------------
+     dos   dat/potential
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     fcc     10.837200 , 1.0000, , , , ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      10        300    0.005ch
+c    ntyp
+      3
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    X_8c        1       0      0.0     3   27    1.0000000000
+    Y_4a        1       0      0.0     3   25    1.0000000000
+    Z_4b        2       0      0.0     3   13    0.2500000000
+                                                   14    0.7500000000
+c   natm
+      4
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     Y_4a
+      0.250000    0.250000    0.250000     X_8c
+      0.500000    0.500000    0.500000     Z_4b
+      0.750000    0.750000    0.750000     X_8c
+c------------------------------------------------------------
+end

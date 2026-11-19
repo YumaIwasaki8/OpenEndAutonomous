@@ -1,0 +1,4 @@
+list(material_id = "material_106", frozen_at_utc = "2026-09-28T07:00:45Z", 
+    formula = "Co1.875Ru0.125MnSi", site_occupancy = "{\"4a\":{\"Si\":1},\"4b\":{\"Mn\":1},\"4c\":{\"Co\":0.9375,\"Ru\":0.0625},\"4d\":{\"Co\":0.9375,\"Ru\":0.0625}}", 
+    a_bohr = 10.702463906818, hypothesis = "Reducing Ru from x=.25 to .125 preserves the minority-gap/current channel and Co-driven exchange while decreasing alloy-disorder scattering:rho should fall below30microohmcm,with P_sigma>=.95,Tc>=815K,P_DOS>=.90 and M4.8-5.1.", 
+    criteria = "Support:all P_sigma>=.95,rho<30,Tc>=815,P_DOS>=.90,M4.8-5.1. Partial:polarization/Tc retained but rho not below30,or rho improves while one electronic threshold narrowly misses. Refute:P_sigma<.8 or Tc<750 or rho>=M105. P_sigma>=.95 triggers one bz45 cnd validation.")

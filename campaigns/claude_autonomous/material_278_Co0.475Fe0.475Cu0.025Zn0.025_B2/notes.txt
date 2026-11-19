@@ -1,0 +1,8 @@
+MATERIAL 278 - B2 Co0.475Fe0.475Cu0.025Zn0.025 (Co-poor neighbour of the front filter 185)
+Spec reload 2026-10-09T12:03:29Z; trend_review_100.
+1. Why: map the Co-poor composition window of the front 185 (realistic sputtering error, S0368); T141 says Fe_A is benign but Cu-containing pairs weakened off Co50 (272). Rejected: Co-rich side (predicted harmful by T134/T141), Zn-rich pair at Co47.5 (premature), NiMn1.05Sb (characterised).
+2. Scan bracketed (vertex 5.389). P_sigma 0.9896, sigma_dn 0.0435, rho 5.19, Tc_tc 1758 K, M 2.081.
+3. Not supported; H-undershoot supported. Cu minority DOS 7.2 states/Ry/atom at E_F (resonance tail); Fe(A) benign.
+4. T145: 185's window is one-sided on both sides; Zn-only filters (184/266) are the composition-robust choice.
+5. cnd 60 formally triggered but not run ((a) fails by 0.0044 >> mesh shifts); S = 0.8 run not triggered.
+

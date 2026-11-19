@@ -1,0 +1,5 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q108_01","2026-09-28T08:07:20Z","exact","web_primary_records","Co1.5Ru0.5MnSi transport Curie","all","S0233 exact synthesized midpoint","S0233","no P_sigma scalar"
+"Q108_02","2026-09-28T08:07:20Z","mechanism","web_primary_records","Co2-xRuxMnSi x=.5 semiconductive resistance","all","S0233 low-T semiconductive resistance and Tc>750","S0233","method differs from Kubo"
+"Q108_03","2026-09-28T08:07:20Z","recent_exit","web_primary_records","2024 2025 disordered Heusler spin polarization","2024-2026","recent disorder studies motivate exit but do not replace exact midpoint","S0059","different families"
+"Q108_04","2026-09-28T08:07:20Z","alternative","web_primary_records","FeMnVGa disordered spin polarization","all","S0122 exact quantified-disorder alternative","S0122","different magnetic family"

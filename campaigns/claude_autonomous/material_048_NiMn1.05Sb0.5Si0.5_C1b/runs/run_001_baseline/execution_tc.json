@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "56973C92AF064CAB74414ECDF58EA05B0DB0818590ADC5118BE65BE5A97337AF",
+    "output_sha256":  "CD80395F07FAD48F80608F6E1E5F7928B2954FAC7BF3B40EDD81AB5B8780856B",
+    "potential_file":  "dat/NiMn105Sb5Si5_C1b.info",
+    "potential_sha256_after":  "4840DF1D756F1A80703F5291DBC5E3C91835866C937614E6785153996F91C11A",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-29T06:38:17Z",
+    "end_utc":  "2026-09-29T06:40:08Z",
+    "elapsed_sec":  111.1,
+    "exit_code":  0
+}

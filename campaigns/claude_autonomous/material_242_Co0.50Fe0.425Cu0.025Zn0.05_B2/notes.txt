@@ -1,0 +1,7 @@
+MATERIAL 242 - B2 Co50Fe42.5Cu2.5Zn5 (dose extension of the B2 Cu/Zn front)
+Spec reload 2026-10-08T09:36:43Z; trend_review_093.
+1. Why: 185 (Cu2.5Zn2.5) showed super-additive minority suppression; the dose axis above 5% was unmapped. Rejected: Cu3.75Zn3.75 (Cu solubility, 186 trend), Zn7.5 (no Cu resonance), C1b Cu/Si (T101 additive).
+2. Scan min 5.395 (vertex 5.389). cnd 60: P_sigma 0.9884, rho 6.08; Tc 1686 K; sigma_dn 0.0416; minority DOS 10.1.
+3. Partially supported by count (2/3) but H-overshoot; T109: synergy is a narrow optimum at Zn/Cu about 1, 5% total.
+4. Next: close B2 front at 5%; re-check coverage for the next decision.
+

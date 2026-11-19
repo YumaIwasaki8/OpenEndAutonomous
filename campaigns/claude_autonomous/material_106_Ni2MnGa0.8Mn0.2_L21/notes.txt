@@ -1,0 +1,6 @@
+MATERIAL 106 - Ni2Mn(Ga0.8Mn0.2) L21 (X Ni / Y Mn / Z Ga0.8Mn0.2)
+Spec reload 2026-10-01T10:35:35Z (first half host-deduplicated, NOTE logged); trend_review_028.
+1. Why: test the Mn-rich T25 branch (antiparallel Z-site Mn, S0136) after the 105 calibration. Rejected: Ni0.45Co0.05Mn0.25Ga0.25 L21 and Ni0.45Fe0.05Mn0.25Ga0.25 L21 (TC sign already known from S0137), Ni0.50Mn0.1875Cu0.0625Ga0.1875Ge0.0625 L21 (TM target not CPA-accessible).
+2. The default start and a +/-0.02 seed gave parallel Mn(Z) (+3.63, M 5.02/f.u.); the +/-0.10 seed released to antiparallel Mn(Z) -3.64, 2.05 meV/atom lower. M 3.29/f.u.; Tc_tc 319 K, Tc_j 381 K; J Mn(Y)-Ni 4.05, Mn(Z)-Ni -4.17 meV; rho 17.3, P_sigma 0.10.
+3. Supported (a, b). The frustration expectation was wrong: Mn(Z) is strongly bound antiparallel via Ni. Method lesson: Z-site Mn requires a strong seed and release.
+

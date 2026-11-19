@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "7448B36ECC24C45E8CBAB07DEC8A3C43ADF5C5834E0E9198C86D8B1A48011D72",
+    "output_sha256":  "4EFF5A6B310E2C5B447A30C74D89870B32EE1351940B8A661AEBF29CC8E1A0FA",
+    "potential_file":  "dat/CoMnFeSi_ZFe_L21_a1071.info",
+    "potential_sha256_after":  "1C12EACBBD50BEB734C3EF8DFB152BB9E1D4F4B4EAC78F0AD12397A7287D2D50",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-29T18:25:21Z",
+    "end_utc":  "2026-09-29T18:33:38Z",
+    "elapsed_sec":  496,
+    "exit_code":  0
+}

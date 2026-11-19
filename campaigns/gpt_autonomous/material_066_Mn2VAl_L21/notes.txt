@@ -1,0 +1,3 @@
+Material 066 final
+M 2.0203;Mn 1.61717,V -1.13681;Tc_j 742.901;Tc_tc 746.620;P_DOS -0.828355;P_sigma -0.746966;rho 37.964.
+Supported: all frozen criteria pass. Isovalent Al versus Ga produces a large transport-polarization shift,isolating chemistry/hybridization beyond electron count.

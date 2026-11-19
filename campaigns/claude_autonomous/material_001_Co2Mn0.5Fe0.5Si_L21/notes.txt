@@ -1,0 +1,19 @@
+MATERIAL 001 - Co2Mn0.5Fe0.5Si, L21 with Mn/Fe CPA on Y (benchmark)
+
+Spec reload: v4.2 sha256 CA9A1F59... read in full at session start; recorded 2026-09-28T08:14:13Z.
+
+1. Why proposed: first calculation; calibration of PBE+CPA gap placement, Kubo transport and tc-mode Tc on the best-documented multi-component L21 half-metal (S0005, S0007, S0008). Alternatives: Co2FeGa0.5Ge0.5 (device benchmark; comparability issues), Co1.9Mn1.1Si (Mn-rich, S0006; needs baseline first), CoFeMnGe with DO3-type swap (S0004; two unknowns). Excluded search hits: Kubo-Greenwood HEA method papers (not family-specific), Mn2RuGa leads (unverified, pre-2020).
+
+2. Results (run_001): converged, M=5.271 muB/cell (1.318/atom); Mn 3.13, Fe 2.92, Co 1.18, Si -0.07 muB. DOS at E_F up 12.72 / down 9.04 states/Ry/cell -> P_DOS 0.169. Minority DOS 2.9 at -0.02 Ry, 9.0 at E_F, 72 at +0.02 Ry: E_F at the upper edge of the minority pseudogap. sigma up 5.045 / down 0.0195 a.u. -> P_sigma 0.992, rho 8.59 uOhm cm. J: Co-Mn 17.5, Co-Fe 21.1 meV nearest pairs; Tc_tc 1099 K, Tc_j 1101 K.
+   run_002: cnd bzqlty 45 -> P_sigma 0.99199, rho 8.93 (PASS tolerances).
+
+3. Hypothesis: not supported per frozen criteria (P_DOS<0.5); P_sigma and Tc sub-criteria met. The frozen hypothesis predicted E_F mid-gap; PBE places it at the gap edge, in line with S0009 (GGA U=0 puts Co2FeSi E_F in minority conduction band).
+
+4. Interpretation: P_sigma >> P_DOS because minority states at E_F are heavy d states strongly scattered by Mn/Fe disorder; bulk transport asymmetry is robust even when the DOS criterion fails. This distinction matters for CPP-GMR (bulk) vs TMR (interface DOS).
+
+5. Applications: CPP-GMR spin-injection / MTJ electrode design intent, supported_bulk_screen only for bulk spin asymmetry.
+
+6. Next: exploitation interrupt triggered. Lower valence electron count slightly (Mn-richer Y site, Al/Ga on Z) to move E_F into the gap; test antisite robustness. Keep Tc>900 K as constraint.
+
+
+ADDENDUM 2026-09-30T08:57:29Z - robustness run_090_antisite_CoY5: 5% Co/(Mn,Fe) antisites keep P_sigma (0.992) and Tc (1080 K); rho 8.6 -> 17.1 (x2.0); Mn(X) +0.52 parallel. Antisite x-map (Co2Mn1-xFexSi): x=0.1 Mn(X) -0.53, rho x3.8; x=0.5 Mn(X) +0.52, x2.0; x=0.7 Mn(X) +1.12, x2.2 (Co/Mn) / Fe(X) x1.03 (Co/Fe). The Mn(X) moment turns parallel between x=0.1 and 0.5, removing the worst antisite penalty.

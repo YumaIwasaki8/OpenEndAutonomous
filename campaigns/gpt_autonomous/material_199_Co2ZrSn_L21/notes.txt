@@ -1,0 +1,5 @@
+Material199 final
+Ordered measured-lattice Co2ZrSn gives M 1.5964muB,Tc 190.807K,P_DOS -0.1575,P_sigma 0.341138 and rho 16.78.Like Co2NbGa,it is a weakly polarized low-exchange metal in this workflow,not an ideal half-metal.
+Versus M198 Co2NbGa,M 1.5191->1.5964,Tc 153.933->190.807K,absP 0.233633->0.341138 and rho 14.04->16.78.ZrSn modestly improves exchange and polarization but remains far from experiment and the high-polarization objective.
+S0243/S0347 report M2.0muB,Tc452-454K and ideal half-metallic DOS.AkaiKKR gives M1.5964,Tc190.8K,P_DOS-0.1575 and P_sigma0.341138:all magnetic/electronic observables fall below those claims despite using the measured lattice.
+Close the Co2ZrSn/HfSn ideal-half-metal direction after two normal-Heusler failures;do not continue to HfSn.After full reload,pivot to a structurally or chemically distinct experimentally anchored magnet.

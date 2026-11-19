@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q150_01","2026-09-29T06:31:30Z","exact","web_primary_publishers","Co2FeSi0.5Ge0.5","all","exact bulk composition verified","S0294","abstract-level"
+"Q150_02","2026-09-29T06:31:30Z","structure","web_primary_publishers","Co2FeSi0.5Ge0.5 L21 order","all","highest L21 order in series","S0294","exact order fraction unavailable"
+"Q150_03","2026-09-29T06:31:30Z","transport","web_primary_publishers","Co2FeSi half substitution resistivity","all","temperature-dependent rho reported","S0294","exact rho unavailable"
+"Q150_04","2026-09-29T06:31:30Z","magnetism","web_primary_publishers","Co2FeSi0.5Ge0.5 magnetization","all","SP behavior reported","S0294","exact moment unavailable"
+"Q150_05","2026-09-29T06:31:30Z","alternatives","web_primary_publishers","Co2FeSi Al Ga Ge In Sn","all","Ge selected;Sn phase risk","S0294","bounded series"

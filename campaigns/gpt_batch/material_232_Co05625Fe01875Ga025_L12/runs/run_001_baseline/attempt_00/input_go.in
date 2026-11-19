@@ -1,0 +1,23 @@
+c----------------------go----------------------------------
+     go   dat/potential
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     sc     6.859800 , 1.0000, , , , ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      init
+c   outtyp    bzqlty   maxitr   pmix
+    update      7        500    0.005ch
+c    ntyp
+      2
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    A_faces     2       0      0.0     3   27    0.7500000000
+                                                   26    0.2500000000
+    B_corner    1       0      0.0     3   31    1.0000000000
+c   natm
+      4
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     B_corner
+      0.000000    0.500000    0.500000     A_faces
+      0.500000    0.000000    0.500000     A_faces
+      0.500000    0.500000    0.000000     A_faces
+c------------------------------------------------------------
+end

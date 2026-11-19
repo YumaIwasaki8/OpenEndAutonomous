@@ -1,0 +1,4 @@
+list(material_id = "material_140", frozen_at_utc = "2026-09-28T21:33:54Z", 
+    formula = "Co2Fe0.5Mn0.5Al0.625Si0.375", a_bohr = 10.77, 
+    hypothesis = "Reducing Z-site electron count by Al enrichment shifts EF deeper into the minority pseudogap,raising P_DOS above.60 while retaining P_sigma>.98,rho<22 and Tc>1000K from the Fe/Mn exchange network.", 
+    criteria = "Supported:P_DOS>=.60,P_sigma>=.98,rho<=22,Tc>=1000,M4.7-5.2. Partial:any four including P_sigma>=.95 and Tc>=900. Refute:P_sigma<.80,rho>100 or Tc<700. P_sigma>=.95 triggers exactly one bz45 cnd.")

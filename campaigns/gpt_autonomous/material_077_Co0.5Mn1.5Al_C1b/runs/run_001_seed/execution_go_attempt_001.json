@@ -1,0 +1,11 @@
+{
+  "stage": "go",
+  "attempt": 1,
+  "exit_code": 2,
+  "status": "launch_path_error",
+  "working_directory": "campaigns/gpt_autonomous",
+  "input": "material_077_Co0.5Mn1.5Al_C1b/runs/run_001_seed/input_go.in",
+  "stdout": "material_077_Co0.5Mn1.5Al_C1b/runs/run_001_seed/output_go_attempt_001.out",
+  "stderr": "material_077_Co0.5Mn1.5Al_C1b/runs/run_001_seed/output_go_attempt_001.err",
+  "error": "Relative potential path dat/Co05Mn15Al_C1b was resolved from campaign root; solver stopped before SCF. Frozen input unchanged."
+}

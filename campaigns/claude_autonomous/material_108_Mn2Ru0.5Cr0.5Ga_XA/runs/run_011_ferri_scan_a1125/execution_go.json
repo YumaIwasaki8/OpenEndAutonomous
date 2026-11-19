@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "28FBAC25ACA684581EDCD8EB92183B8564F8F9559FA648BEA069532C8D746779",
+    "output_sha256":  "4D562F2438E7E83185FA740226D71C6395086DEC91887D41EB9B5BBF6F1F4C22",
+    "potential_file":  "dat/MRCG_XAs.info",
+    "potential_sha256_after":  "8FD04A7C1B5534B955F879709D1424133533BF4703A8151272C8F0CB6BBF13B0",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-02T22:51:39Z",
+    "end_utc":  "2026-10-02T22:57:43Z",
+    "elapsed_sec":  363.5,
+    "exit_code":  0
+}

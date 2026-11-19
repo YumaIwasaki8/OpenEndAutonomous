@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q116_01","2026-09-28T10:43:04Z","exact","web_primary_publishers","CoFeCrGa theory experiment","all","exact primary verified","S0245","older bulk sample"
+"Q116_02","2026-09-28T10:43:04Z","mechanism","web_primary_publishers","CoFeCrGa B2 site randomization","all","explicit occupancy and a verified","S0246","experimental diffraction cannot uniquely resolve all order"
+"Q116_03","2026-09-28T10:43:04Z","recent","web_primary_publishers","2026 CoFeCrGa disorder topology","2024-2026","current disorder mechanism verified","S0040","Berry curvature not calculated here"
+"Q116_04","2026-09-28T10:43:04Z","synthesis","web_primary_publishers","CoFeCrGa sputtered film lattice Tc","2020-2026","film synthesis and values verified","S0246","thin film differs from bulk CPA"
+"Q116_05","2026-09-28T10:43:04Z","alternative","web_primary_publishers","CoVGe magnetic transport 2026","2025-2026","low-Tc alternative rejected","S0248","different family"
+"Q116_06","2026-09-28T10:43:04Z","alternative","web_primary_publishers","CoCrGe MTJ 2025","2024-2026","theory-led alternative rejected","S0249","no experimental comparator"
+"Q116_07","2026-09-28T10:43:04Z","device","web_primary_publishers","CoFeCrGa spin injector anomalous Hall","2020-2026","bulk/surface context verified","S0246;S0040","surface polarization is not bulk P_sigma"

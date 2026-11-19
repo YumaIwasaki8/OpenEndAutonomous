@@ -1,0 +1,5 @@
+Material 179 final
+Ordered inverse-XA Cr2CoP realizes the intended finite ferrimagnetic branch (absM=2.0040) with Tc 697.614 K and P_DOS 0.9199. Transport is mesh-stable from P_sigma 0.999336 and rho 18.52 at bz35 to 0.999309 and 19.26 at bz45; all targets pass.
+Versus M178 Cr2CoGa, absM 0.0790->2.0040 restores a finite branch, calculated Tc becomes available at 697.614 K, absP 0.4901->0.9993 improves sharply, and rho 33.80->19.26 decreases.
+S0320 predicts inverse-XA Cr2CoP at a=5.619 A with M=2 muB, negative formation energy and a 0.48 eV half-metallic gap. AkaiKKR gives absM 2.0040, P_DOS 0.9199 and validated P_sigma 0.999309, closely reproducing that magnetic/electronic branch while adding a mean-field Tc of 697.6 K.
+Retain Cr2CoP as a supported theoretical endpoint. After full specification reload, choose a distinct composition from the deferred alternatives and avoid treating the validated mesh as an additional material.

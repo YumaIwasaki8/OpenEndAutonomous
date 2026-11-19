@@ -1,0 +1,5 @@
+list(material_id = "material_020", run_id = "run_001", frozen_at_utc = "2026-09-26T11:34:43Z", 
+    hypothesis = "Ge's larger p-state/volume environment will preserve the Cr-derived minority gap, yield the 27-electron three-muB state, and raise the matched exchange scale above 600 K; S0050 warns that EF placement may make polarization fragile.", 
+    criteria = "Supported if M=2.8-3.2,P_DOS>0.85,Tc_tc>600 and, after eligibility, P_sigma>0.90,rho<100; partially supported if M/polarization pass but Tc=450-600 or transport misses; refuted if Tc<500 or P_DOS<0.60; inconclusive on invalid stages.", 
+    settings = list(a_bohr = 10.903, occupancy = list(A = c(Ge = 1), 
+        B = c(Co = 1), C = c(Cr = 1), D = c(Fe = 1))))

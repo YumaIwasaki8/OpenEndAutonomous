@@ -1,0 +1,1 @@
+{"potential_name":"CuZnGa_A2","brvtyp":"bcc","a":5.6,"c_over_a":1,"sdftyp":"pbe","magtyp":"mag","reltyp":"sra","types":[{"comps":[[29,0.5],[30,0.45],[31,0.05]],"name":"CZG"}],"atoms":[[0,0,0,"CZG"]],"stage":{"go":{"bzqlty":12},"dos":{"bzqlty":16},"j":{"bzqlty":12},"tc":{"bzqlty":12},"cnd":{"bzqlty":40}}}

@@ -1,0 +1,10 @@
+Material270 frozen
+M269 established spin-balanced B2 FeTi with moderate ideal resistivity. M270 follows the preregistered compact-material guidance by returning to B1 nitride chemistry,using exact single-crystal VN diffraction and primary electronic/transport theory to test whether one extra d electron relative to TiN preserves a nonmagnetic metal or reveals an itinerant moment.
+At a4.13711A,ideal B1 VN releases below0.05muB/atom and remains a spin-balanced metal with finite rho and no bz45.
+Support if released abs(M)<.05 with metallic spin-balanced transport.Partial if weak magnetism develops.Refute if robust FM or invalid transport;retain cubic-stability caveat.
+Ideal stoichiometric B1 bulk,PBE/SRA,no vacancies,anharmonic phonons,superconductivity,finite-temperature scattering,grain boundaries or surfaces;fixed broadening controls Kubo rho.
+Material270 final
+Ideal B1 VN released exactly to M=0,so mandatory j/tc skipping applies.The residual DOS and current polarizations are numerical zero(P_DOS 1.27e-05,P_sigma -2.45e-06),and bz35 ideal-bulk resistivity is 10.66 micro-ohm-cm.The trigger was false,so exactly zero bz45 runs were made.This supports a spin-balanced metallic VN endpoint only within the frozen cubic model.
+VN is spin-balanced like M265 B1 TiN,but its ideal rho 10.66 is slightly below TiN 11.38 micro-ohm-cm;relative to elemental bcc V(M263,rho 1.79),nitrogen raises resistivity substantially while suppressing the small released V moment from 0.0361 to zero.
+S0500 predicts metallic rocksalt VN,consistent with M=0 and finite conductivity.S0501 fixes the near-stoichiometric single-crystal lattice at 4.13711A used here.S0502 shows that cubic VN stability and transport involve anharmonic finite-temperature physics,so the calculated rho 10.66 is only an ideal electronic baseline and not a low-temperature phase-stability claim.
+Retain VN with TiN as a spin-balanced B1 nitride pair.Do not run bz45 because abs(P_sigma) is far below0.95.Next avoid a third immediate B1 nitride and select a compact distinct carbide or magnetic intermetallic.

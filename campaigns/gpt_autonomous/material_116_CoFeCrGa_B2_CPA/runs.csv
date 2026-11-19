@@ -1,0 +1,4 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_positive_seed","complete_seed_excluded",0,"2026-09-28T10:43:04Z","2026-09-28T11:24:11Z","material_116_CoFeCrGa_B2_CPA/runs/run_001_seed","seed excluded;B2 pair CPA"
+"run_002","production_zero_field","complete_valid_baseline",0,"2026-09-28T10:49:07Z","2026-09-28T11:24:11Z","material_116_CoFeCrGa_B2_CPA/runs/run_002_zero_field","mandatory release"
+"run_003","cnd_mesh_validation_bz45","complete_valid_bz45",0,"2026-09-28T11:09:21Z","2026-09-28T11:24:11Z","material_116_CoFeCrGa_B2_CPA/runs/run_003_cnd_bz45","extreme P_sigma trigger"

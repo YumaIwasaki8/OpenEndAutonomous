@@ -1,0 +1,5 @@
+Material227 final
+Ideal B2 FeAl gives M0.7617muB,Tc106.8K,P_DOS-0.7912,P_sigma-0.4470 and rho4.52.The small released moment and low exchange reproduce the known static-PBE marginal ferromagnet,not the experimentally supported dynamically nonmagnetic/paramagnetic ground state.
+Versus M054 D03 Fe3Al,M6.1997->0.7617,Tc1089.2->106.8K,P_sigma0.7141->-0.4470 and rho7.92->4.52.Stoichiometric B2 FeAl is a much weaker marginal ferromagnet under the matched static model.
+S0391 finds lattice dynamics selects NM B2 FeAl despite competing static electronic states;the calculated M0.7617/Tc106.8K expose the expected static-PBE artifact.S0392 attributes ordered itinerant and disorder-localized Fe3d states to phase coexistence,which is absent here.
+Use FeAl as a method-control warning:do not promote the small static moment to application evidence.No immediate disorder interpolation;select a distinct exact material after reload.

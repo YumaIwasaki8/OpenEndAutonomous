@@ -1,0 +1,2 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","baseline","complete_valid_eligible_stages",0,"2026-09-26T11:34:43Z","2026-09-26T11:38:02Z","material_020_CoFeCrGe_Y/runs/run_001_baseline","go/dos/j/tc valid; cnd skipped after Tc refutation gate"

@@ -1,0 +1,7 @@
+MATERIAL 175 - CrVTiAl Y (18 e)
+Spec reload 2026-10-05T21:08:39Z; trend_review_058 (T50).
+1. Why: test whether the 174 antisite fragility is generic for 18-e FCF Heuslers, using CrVTiAl with measured comparators and a published configuration-to-phase map. Rejected: Ti0.50Mn0.25Al0.125Si0.125 (low information), Cr0.70Mn0.05Al0.25 A2 (CPA symmetry limitation), Ti0.25Nb0.25Cr0.25Al0.25 (no experiment).
+2. Configurations at 11.60: III nonmagnetic lowest (two retries plus a seed/release check), II +6.5, I +23.4 mRy/cell. Configuration I fit 11.692; compensated, N_up 0.93 / N_dn 1.60; assumed-order Tc_tc 1713 K. 25% Ti/Cr exchange: compensated, both channels filled (3.42 / 8.23), rho 1615, +20.6 mRy/cell.
+3. Partially supported: compensation robust, gaps fragile; configuration energetics disfavour the gapped arrangement.
+4. The FCF line has delivered its mechanism answer; next, weigh a return to the transport front or other property classes.
+

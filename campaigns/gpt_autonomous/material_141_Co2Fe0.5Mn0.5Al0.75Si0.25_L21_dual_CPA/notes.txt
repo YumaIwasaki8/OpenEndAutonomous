@@ -1,0 +1,5 @@
+Material141 final
+The Al-rich step keeps Tc1005.4K and rho21.09 useful,but P_DOS falls to0.6153 and validated P_sigma to0.963199. The M140 optimum does not extend monotonically:additional Al weakens both polarization metrics despite acceptable transport magnitude.
+Versus M140,P_DOS 0.6272->0.6153,P_sigma 0.985061->0.963199,rho 20.18->21.09,Tc 1038.5->1005.4K,M 4.8498->4.7444. M141 is worse on every targeted objective except remaining above absolute partial thresholds;M140 is the local optimum among tested xAl=.5,.625,.75 points.
+S0023 reports the parent xSi=.25 composition below its half-metal threshold,qualitatively consistent with P_DOS0.6153 and P_sigma0.963199 being lower than M140. S0069 warns that real interfaces may further reduce polarization.
+Close the Al-rich continuation:M140 is the local balanced optimum and M141 worsens both P_DOS and P_sigma. After full reload,choose either a distinct low-disorder high-Tc-parent mechanism or one composition on the opposite side only if it resolves a concrete curvature question;do not subdivide M140-M141.

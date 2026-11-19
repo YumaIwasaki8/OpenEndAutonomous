@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q195_01","2026-09-30T12:06:14Z","exact","primary_publishers","Fe2NiGa PhysicaB 477 113","all","exact full-text study","S0342","single detailed study"
+"Q195_02","2026-09-30T12:06:14Z","structure","primary_publishers","Fe2NiGa F-43m a5.7961","all","measured lattice and inverse positions","S0342","room-temperature lattice"
+"Q195_03","2026-09-30T12:06:14Z","disorder","primary_publishers","Fe2NiGa disorder Mossbauer","all","significant but fractions unresolved","S0300;S0342","no unique CPA occupancy"
+"Q195_04","2026-09-30T12:06:14Z","magnetism","primary_publishers","Fe2NiGa moment Curie586","all","Ms3.00,Tc586K","S0342","heat-treatment dependent"
+"Q195_05","2026-09-30T12:06:14Z","electronic","primary_publishers","Fe2NiGa half metallic","all","ordered calculation predicts half-metal","S0342","ideal calculation"
+"Q195_06","2026-09-30T12:06:14Z","stability","primary_publishers","Fe2NiGa heat treatment decomposition","all","decomposes above about500K","S0342","thermal degradation"

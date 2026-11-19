@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "5CF1F243328542930FE3823752F9A75E58757B14A3ABFAC5E6D3CBBAB276829A",
+    "output_sha256":  "E55C4B3554982212CD852F0E33B0378A4F287772338283FCE7A2D29B388E7901",
+    "potential_file":  "dat/Fe65Co27Si4Cr4_A2.info",
+    "potential_sha256_after":  "78C7E0E154BD318410A26627C6521976274458DE70B5E1CD6F2D40956CD708CB",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-28T17:07:49Z",
+    "end_utc":  "2026-09-28T17:08:06Z",
+    "elapsed_sec":  17.7,
+    "exit_code":  0
+}

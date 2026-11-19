@@ -1,0 +1,9 @@
+Material295 frozen
+M295 cubic BP was spin balanced and gave finite but explicitly model-limited scalar cnd. M296 selects zincblende AlAs to close the Al-pnictide and arsenide cross-comparison against quantitative band,phonon,dielectric and pressure-phase evidence,without conflating scalar cnd with carrier transport.
+Ideal zincblende AlAs releases below0.05muB/atom and is spin balanced;fixed-broadening cnd cannot quantitatively reproduce its indirect gap,dielectric/phonon response or pressure-dependent transport.
+Fixed-cell ambient PBE/SRA,no quantitative indirect gap,phonons,dielectric/optical response,pressure phases,carrier populations,defects,temperature or interfaces;fixed broadening controls cnd.
+Material295 final
+Ideal zincblende AlAs released to M=0,so mandatory j/tc skipping applies.P_sigma=0 and P_DOS=0.The bz35 fixed-broadening scalar rho 93017.95 micro-ohm-cm is neither a quantitative band gap,phonon/dielectric response or pressure-dependent transport.The trigger was false,so exactly zero bz45 runs were made.
+AlAs fixed-broadening rho 93017.95 is modestly above BP 545.21,while c-BN lacked a valid scalar cnd result.This phosphide/arsenide ordering is a fixed-broadening solver response,not a mobility or band-gap ranking.
+S0572 reports zincblende AlAs indirect X and L gaps2.15 and2.38eV with DOS and effective mass.S0573 compares AlAs-GaAs-InAs electronic,dielectric and phonon properties and anchors the lattice near5.66A.S0574 finds pressure-driven B3-to-NiAs behavior with band,DOS and optical response.The present ambient scalar cnd lacks quantitative gap,phonons,dielectric response,pressure phases,carriers and scattering and cannot reproduce those observables.
+Retain AlAs as a spin-balanced III-V band/phonon/pressure model-limitation benchmark.After full reload select a distinct exact material;do not infer gaps,phonons or pressure transport from scalar cnd.

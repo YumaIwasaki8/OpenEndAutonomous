@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "cnd",
+    "tag":  "",
+    "input":  "input_cnd.in",
+    "output":  "output_cnd.out",
+    "input_sha256":  "ACCB9BAEBA419C2FD52C2528D2E4F54F0AF30041D74C3C9740920AE15C51E483",
+    "output_sha256":  "5D3883FE057A22969D6506598E10585111D2BAEF0B4CB936DE35920133B64B01",
+    "potential_file":  "dat/HEB2_MnFeCoNiCuAl.info",
+    "potential_sha256_after":  "8EDFCAFC452BB63845F7747968479B58831CCE22399849874CA030EEDA33EF12",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-07T05:51:26Z",
+    "end_utc":  "2026-10-07T05:59:30Z",
+    "elapsed_sec":  483.5,
+    "exit_code":  0
+}

@@ -1,0 +1,7 @@
+MATERIAL 268 - B2 Co40Fe55Zn5 (Fe-rich extension of the Zn filter: lower Co, higher moment)
+Spec reload 2026-10-09T02:20:46Z; trend_review_098.
+1. Why: T133/T134 asymmetric window favours Fe-rich; Fe-rich = higher Ms and less Co. Rejected: Co0.45Fe0.50Zn0.05 (interpolation), Co0.40Fe0.55Cu0.025Zn0.025 (Cu confound), Co0.35Fe0.60Zn0.05 (order doubtful).
+2. Scan min 5.405 (vertex 5.3985). P 0.967, rho 6.63, Tc 1756 K, M 2.109; sigma_dn 0.107; valley above E_F.
+3. Not supported (1/3); H-valley-exit; T135: valley pinned to total count; iso-count map (Cu/Zn at Co50, Al/Ga at Co45).
+4. Next: B2 map complete; leave B2 FeCo; refresh trend_review_099 before 270.
+

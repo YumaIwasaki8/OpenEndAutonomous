@@ -1,0 +1,6 @@
+Material 006 final interpretation
+P_DOS=0.143267 P_sigma=0.825373 rho=71.83283 Tc_tc=1006.615 Tc_j=1006.244 M_cell=4.2414
+Hypothesis outcome: not supported.
+Ti is antiparallel, but the valid calculation shows lower DOS and transport polarization plus a large resistivity penalty.
+No bz45 run was registered because there is no favorable extreme result to validate; the baseline is closed with a bz35 transport limitation.
+The Ti route meets its leaving criterion.

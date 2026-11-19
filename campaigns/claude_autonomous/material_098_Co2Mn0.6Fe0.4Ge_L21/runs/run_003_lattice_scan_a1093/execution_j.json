@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "j",
+    "tag":  "",
+    "input":  "input_j.in",
+    "output":  "output_j.out",
+    "input_sha256":  "D27E9ABB4DB44C8C5096E117AD7DC4E7E7FBB728D06AD3DE7BE96D21FDF1EF3F",
+    "output_sha256":  "D0D5116C5C3228638B8CDF00419B434C195C024AA014B08B322F3C59B2009168",
+    "potential_file":  "dat/CMFG_L21.info",
+    "potential_sha256_after":  "674B23598C903CE238716C6095C264839B93BA4BDBBC48561718AB2542CD3D0C",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-01T01:22:32Z",
+    "end_utc":  "2026-10-01T01:25:26Z",
+    "elapsed_sec":  174,
+    "exit_code":  0
+}

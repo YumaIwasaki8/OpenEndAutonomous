@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "6FAB50F6C57AE82C7B8287BE3947B30F779EB83777ABC48FB55FC8BFEACD1271",
+    "output_sha256":  "5B37F5CFF90FDF1B47B60B96D8AE52FF20E2214C6027EB74A6FEFD859EBC7E46",
+    "potential_file":  "dat/Co2MnSiGe_L21.info",
+    "potential_sha256_after":  "C3E65D33A7E8032CC6607C3B983FD2B34F0DE6FC29514769428D5F7F5C476982",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-28T10:30:44Z",
+    "end_utc":  "2026-09-28T10:31:56Z",
+    "elapsed_sec":  71.6,
+    "exit_code":  0
+}

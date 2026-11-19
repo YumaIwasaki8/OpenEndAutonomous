@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q144_01","2026-09-29T03:36:46Z","exact","web_primary_publishers","Co2Fe0.25Mn0.75Si","all","exact theoretical support","S0289","DFT+U"
+"Q144_02","2026-09-29T03:36:46Z","series","web_primary_publishers","Co2Mn1-xFexSi x=.25","all","ordered x=.25 99% in S0012","S0012","different disorder models"
+"Q144_03","2026-09-29T03:36:46Z","mechanism","web_primary_publishers","Co2Fe0.25Mn0.75Si minority gap","all","S0289 centered sizable gap","S0289","method difference"
+"Q144_04","2026-09-29T03:36:46Z","recent","web_primary_publishers","2024 2025 Co2FeMnSi","2024-2026","no stronger exact recent result","S0069;S0271","not exact candidate"
+"Q144_05","2026-09-29T03:36:46Z","alternative","web_primary_publishers","Co2Fe0.4Mn0.6Si","all","nearby film but lower information","S0022","x=.4"

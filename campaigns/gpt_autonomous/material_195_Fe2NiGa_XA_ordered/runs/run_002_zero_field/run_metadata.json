@@ -1,0 +1,2 @@
+list(material_id = "material_195", run_id = "run_002", frozen_at_utc = "2026-09-30T12:12:04Z", 
+    dependency = "exact seed potential", seed_input_retry = "split inequivalent Fe labels after mapping failure")

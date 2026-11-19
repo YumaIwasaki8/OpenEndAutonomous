@@ -1,0 +1,7 @@
+MATERIAL 200 - A2 Fe0.72Co0.28 (benchmark)
+Spec reload 2026-10-06T21:31:52Z; trend_review_070 (+T67).
+1. Why: clean same-settings control to quantify the Mn (199) and Al (079) moment effects. Rejected: Fe0.65Co0.30Mn0.05 (needs control first), Fe0.68Co0.27Mn0.05 partial order (internal run), Ni0.3333Mn0.3333Sb0.30Si0.0333 (low information).
+2. Fit 5.405; M 2.3666; Tc 1864 K; rho 5.18; DOS(E_F) 7.30.
+3. dM_Mn = -0.007 (negligible/negative); dM_Al = -0.061. T67 corrected: Mn does not raise the Fe-Co maximum.
+4. High-Bs substitution thread closed; correction appended to 199.
+

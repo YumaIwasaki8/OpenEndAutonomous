@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "FFB38F67D91FEA3BA989CD85EF08FB52F0A1F6220354F3E9CADE3EBD2CE4DA0D",
+    "output_sha256":  "2B087BB75986A36FBCDCAFDF0FABE8859ADAFBEA3759F7DBB325CF060AE6B116",
+    "potential_file":  "dat/Fe3SiAl_D03.info",
+    "potential_sha256_after":  "5CB8F5149CFD54F4F507B5343FC4027C536DF849ABE9DA43AC994EB52183841A",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-29T23:07:40Z",
+    "end_utc":  "2026-09-29T23:09:01Z",
+    "elapsed_sec":  81.7,
+    "exit_code":  0
+}

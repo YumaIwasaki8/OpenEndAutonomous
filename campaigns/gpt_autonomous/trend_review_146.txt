@@ -1,0 +1,5 @@
+2026-10-01T14:00:01Z
+trend_review_146
+M237 closed as no-U PBE 4f failure;no family extension.
+Decision:stoichiometric cubic SrCoO3 3d itinerant oxide parent.
+Sources:S0412;S0413;S0414

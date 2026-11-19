@@ -1,0 +1,5 @@
+2026-10-01T20:38:47Z
+trend_review_159
+Co2MnAl order branch closed after B2 trade-off.
+Decision:tetragonal D022 Mn3Ge ferrimagnet.
+Sources:S0446;S0447;S0448

@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "127ECF4FB40E766195C98CBA488CA56A0391CD960FBCB2DE93EC58C485E21A6C",
+    "output_sha256":  "9016CB85C6C451C58DD629368A29BC3D0BBFC5FDF28EA7CBC7279CDE6BA470F4",
+    "potential_file":  "dat/FeCoNiCuMn_A1.info",
+    "potential_sha256_after":  "CBB53C8007BB9175500EEBA470D764E603FDD9BE261D7AC073B115D788ADC77D",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-07T02:16:35Z",
+    "end_utc":  "2026-10-07T02:16:53Z",
+    "elapsed_sec":  17.7,
+    "exit_code":  0
+}

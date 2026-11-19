@@ -1,0 +1,5 @@
+2026-10-03T01:48:50Z
+trend_review_187
+M279 closes bcc Mo refractory endpoint.
+Decision:fcc Al nearly-free-electron metal control.
+Sources:S0530;S0531;S0532

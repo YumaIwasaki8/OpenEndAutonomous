@@ -1,0 +1,7 @@
+MATERIAL 177 - Co2Fe(Si0.5Ge0.5) L21 with 10% DO3-type Co/Fe exchange (30 e)
+Spec reload 2026-10-06T01:28:45Z; trend_review_059 (+176 addendum, T52).
+1. Why: separate Z randomness from electron count after 176. Rejected: Co0.50Mn0.25Sb0.25 (phase basis), Co0.45Fe0.5125Al0.0375 (reopening for finite T, planned at 184), Co0.525Fe0.225Si0.125Ge0.125 (two variables).
+2. Fit 10.753; P_sigma 0.9926; rho 6.73 (cnd 45); sigma_up 6.44; sigma_dn 0.024; Tc 1084 K; P_DOS -0.24.
+3. Supported: isoelectronic Z mixing benign; 176 loss due to heterovalent Ga / electron count.
+4. Heusler antisite route fully mapped; next: finite-T robustness or new mechanism toward B2-level Tc/M.
+

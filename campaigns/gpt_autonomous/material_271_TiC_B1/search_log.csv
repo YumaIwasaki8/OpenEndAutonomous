@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q271_01","2026-10-02T22:39:00Z","exact","primary_web_and_registry","TiC exact","all","three exact primaries","S0503;S0504;S0505","Ideal stoichiometric B1 PBE/SRA bulk omits carbon vacancies,phonons,temperature and microstructure"
+"Q271_02","2026-10-02T22:39:00Z","structure","primary_web_and_registry","TiC rocksalt B1","all","two-site B1","S0503;S0504","Ideal stoichiometric B1 PBE/SRA bulk omits carbon vacancies,phonons,temperature and microstructure"
+"Q271_03","2026-10-02T22:39:00Z","lattice","primary_web_and_registry","stoichiometric TiC a4.325A","all","freeze a4.325A","S0504","Ideal stoichiometric B1 PBE/SRA bulk omits carbon vacancies,phonons,temperature and microstructure"
+"Q271_04","2026-10-02T22:39:00Z","electronic","primary_web_and_registry","TiC bulk electronic structure","all","metallic band structure","S0503","Ideal stoichiometric B1 PBE/SRA bulk omits carbon vacancies,phonons,temperature and microstructure"
+"Q271_05","2026-10-02T22:39:00Z","transport","primary_web_and_registry","epitaxial TiCx resistivity","all","film benchmark retained","S0504;S0505","Ideal stoichiometric B1 PBE/SRA bulk omits carbon vacancies,phonons,temperature and microstructure"
+"Q271_06","2026-10-02T22:39:00Z","alternatives","primary_web_and_registry","CoTi NbC Ni2MnSn CrN","all","five alternatives compared","S0503;S0504","Ideal stoichiometric B1 PBE/SRA bulk omits carbon vacancies,phonons,temperature and microstructure"

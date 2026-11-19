@@ -1,0 +1,7 @@
+MATERIAL 245 - A2 Cu50Zn45Ga5 (disorder counterpart of the 244 spacer)
+Spec reload 2026-10-08T11:52:29Z; trend_review_095.
+1. Why: test whether the VCA disorder tolerance of Cu-Zn spacers (S0269) holds for bulk resistance. Rejected: Cu-rich B2 (refinement), Ge-doped B2 (predictable), B2 Co2MnGe (pair incomplete).
+2. Scan min 5.60 (vertex 5.596); nonmagnetic; rho 8.18 (cnd 55); A2/B2 = 2.02; B2 lower by 2.69 mRy/atom.
+3. Supported; T112: Cu-Zn spacer is disorder tolerant in resistance; Ga is the stronger per-atom scatterer.
+4. Next: spacer pair complete; return to magnetic families or final-ranking validation after a coverage re-check.
+

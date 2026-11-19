@@ -1,0 +1,1 @@
+{"potential_name":"CoFeNi10_A2","brvtyp":"bcc","a":5.38,"c_over_a":1,"sdftyp":"pbe","magtyp":"mag","reltyp":"sra","types":[{"comps":[[27,0.5],[26,0.4],[28,0.1]],"name":"CFN"}],"atoms":[[0,0,0,"CFN"]],"stage":{"go":{"bzqlty":12},"dos":{"bzqlty":16},"j":{"bzqlty":12},"tc":{"bzqlty":12},"cnd":{"bzqlty":40}}}

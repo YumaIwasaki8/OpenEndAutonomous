@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "cnd",
+    "tag":  "",
+    "input":  "input_cnd.in",
+    "output":  "output_cnd.out",
+    "input_sha256":  "BD685B4B303AEF9B4AA06A390A52757761381B58BDC44B1887C93F80DD01F95C",
+    "output_sha256":  "6E571E8C5361CC849640DD1F192F5683CA93EE7228DD409F504DD636556A068E",
+    "potential_file":  "dat/Co35Fe60Ni5_B2.info",
+    "potential_sha256_after":  "E4A27933C847C0A7D0ADB146CE858D7E2A6C02C774EEE3229F5C74582967D92A",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-04T19:08:27Z",
+    "end_utc":  "2026-10-04T19:16:17Z",
+    "elapsed_sec":  470.8,
+    "exit_code":  0
+}

@@ -1,0 +1,5 @@
+list(material_id = "material_096", iteration_id = "iteration_096", 
+    frozen_at_utc = "2026-09-28T00:47:28Z", formula = "CoVMnAl", 
+    prototype = "L21B", site_occupancy = "{\"4a\":{\"Al\":1},\"8c_1\":{\"Co\":0.5,\"Mn\":0.5},\"4b\":{\"V\":1},\"8c_2\":{\"Co\":0.5,\"Mn\":0.5}}", 
+    a_bohr = 10.9604115228295, hypothesis = "At the neutron lattice,the L21b Co/Mn-random 8c state releases to a compensated ferrimagnet with V opposed to the Co/Mn sublattice and retains useful DOS/current polarization.", 
+    criteria = "Support:valid L21b CPA,opposed nonzero components,|M|<.05/atom and either |P_DOS|>.60 or |P_sigma|>.60 with rho<200. Partial:compensation with weaker polarization or finite net<.20/atom with strong polarization. Refute:collapsed/parallel state,|M|>.20/atom or both |P|<.35. Seed excluded;small-net skips j/tc;|P_sigma|>=.95 triggers bz45.")

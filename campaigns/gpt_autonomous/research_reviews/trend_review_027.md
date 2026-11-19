@@ -1,0 +1,8 @@
+# Trend review 027 — neutron-resolved collinear compensation in CoVMnAl
+
+Material 095 exposed a model-representability failure rather than a poor experimental material: the cubic collinear Mn2.4Ru0.5Ga proxy converged to 5.1352 μB/cell and Tc=209.5 K, while the exact strained film has 0.03 μB/f.u. and Tc=577 K. The source itself attributes the film behavior to practical full occupancy, multiple antisites, competing exchange, and noncollinearity. Further nominal MRG tuning would therefore vary an underdetermined Hamiltonian rather than test a clean composition trend.
+
+S0220 provides a better constrained alternative. Neutron diffraction determines CoVMnAl as L21b (Fm-3m): Co and Mn randomly share the 8c positions, with Al and V on the distinct 4a/4b sites. The 873 K annealed specimen has a 5 K saturation moment of 0.04 μB/f.u.; the reported neutron lattice parameter is 0.580 nm. A quenched state becomes B2-like through V/Al disorder, giving an experimentally specified future internal order perturbation without inventing fractions. S0186 independently places CoMnVAl among current compensated half-metallic Heusler systems.
+
+Decision: first test the exact refined L21b limit at a=5.80 Å, with Al at 4a, V at 4b, and Co0.5Mn0.5 on both symmetry-equivalent 8c positions. Compare against the ordered LiMgPdSn alternative, the B2-like quenched internal state, exact Mn1.2Fe1.18V0.62Al, and AlCrTiV. This material is selected because it offers the strongest combination of exact synthesis, neutron-resolved collinear occupancy, near-zero measured moment, and direct relevance to the previous model-fidelity failure.
+

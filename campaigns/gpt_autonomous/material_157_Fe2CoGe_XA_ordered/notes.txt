@@ -1,0 +1,5 @@
+Material157 final
+Ordered inverse Fe2CoGe is a supported all-3d metallic frontier:M5.3202,Tc967.3K,P_sigma0.8585 and rho6.42. P_DOS-0.2454 confirms the literature non-half-metal state while velocity weighting produces useful positive current polarization.
+Versus Fe2RhSi M156,M 5.0317->5.3202,Tc 1086.8->967.3K,rho 16.65->6.42,P_sigma 0.9335->0.8585,P_DOS -0.1896->-0.2454. Replacing Rh/Si by Co/Ge lowers cost and rho while retaining high exchange,with a modest polarization penalty.
+S0300 reports ordered inverse stability,M5.0-5.4 and non-half-metallic DOS. AkaiKKR gives M5.3202,P_DOS-0.2454,Tc967.3K and adds P_sigma0.8585/rho6.42,quantitatively supporting the lower-cost metallic-magnet objective.
+Retain Fe2CoGe as a supported lower-cost metallic frontier. No local antisite subdivision is justified without quantified occupancy;after full reload explore a distinct exact all-3d composition that may improve P_sigma without sacrificing rho/Tc.

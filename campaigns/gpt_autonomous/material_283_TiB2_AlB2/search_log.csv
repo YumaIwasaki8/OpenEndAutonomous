@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q283_01","2026-10-03T02:34:43Z","exact","primary_web_and_registry","TiB2 exact","all","three sources","S0538;S0539;S0540","Scalar fixed-broadening screen omits phonon scattering,temperature,anisotropy,defects and surfaces"
+"Q283_02","2026-10-03T02:34:43Z","structure","primary_web_and_registry","TiB2 P6/mmm","all","three-atom cell","S0540","Scalar fixed-broadening screen omits phonon scattering,temperature,anisotropy,defects and surfaces"
+"Q283_03","2026-10-03T02:34:43Z","lattice","primary_web_and_registry","TiB2 a3.0292 c3.2284","all","geometry frozen","S0540","Scalar fixed-broadening screen omits phonon scattering,temperature,anisotropy,defects and surfaces"
+"Q283_04","2026-10-03T02:34:43Z","transport","primary_web_and_registry","TiB2 resistivity phonons","all","metallic but phonon limitation","S0538;S0539","Scalar fixed-broadening screen omits phonon scattering,temperature,anisotropy,defects and surfaces"
+"Q283_05","2026-10-03T02:34:43Z","alternatives","primary_web_and_registry","HfB2 NbB2 AlB2 TaB2","all","five alternatives compared","S0538","Scalar fixed-broadening screen omits phonon scattering,temperature,anisotropy,defects and surfaces"

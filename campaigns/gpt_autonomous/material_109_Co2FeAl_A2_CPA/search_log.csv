@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q109_01","2026-09-28T08:31:05Z","exact","web_primary_records","Co2FeAl A2 nanoalloy lattice moment Curie temperature 2025","2025","S0235 exact A2 phase,a=5.72A,M,Tc","S0235","nanoalloy versus bulk CPA"
+"Q109_02","2026-09-28T08:31:05Z","mechanism","web_primary_records","Co2FeAl A2 disorder spin polarization 25 50 percent","all","S0235 quantified polarization collapse;S0001 ordered-film contrast","S0235;S0001","published fractions are not identical to one-site full randomness"
+"Q109_03","2026-09-28T08:31:05Z","recent","web_primary_records","2024 2025 Co2FeAl disorder transport","2024-2026","S0235 and S0059 establish recent disorder/order activity","S0235;S0059","composition and order co-vary in S0059"
+"Q109_04","2026-09-28T08:31:05Z","device","web_primary_records","Co2FeAl nanoalloy giant magnetoresistance","2025","S0235 GMR is microstructure-dependent and not a bulk P_sigma scalar","S0235","interfaces/grain boundaries omitted"
+"Q109_05","2026-09-28T08:31:05Z","alternative","web_primary_records","FeMnVGa Fe Mn disorder polarization Curie","all","S0122 exact comparator already screened as material047","S0122","different chemistry and low experimental Tc"

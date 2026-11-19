@@ -1,0 +1,6 @@
+list(material_id = "material_215", frozen_at_utc = "2026-09-30T19:47:09Z", 
+    formula = "Co2TiGe", material_key = "Co0.50000000Ge0.25000000Ti0.25000000|L21", 
+    a_bohr = 11.0038752236959, a_ang = 5.823, site_occupancy = list(
+        `8c` = list(Co = 1), `4a` = list(Ge = 1), `4b` = list(
+            Fe = 1)), source_ids = "S0358", hypothesis = "Measured-lattice ordered Co2TiGe retains its experimental high moment and high Tc and gives strong direct current polarization in the same workflow that favored ordered Co2FeAl.", 
+    criteria = "Supported:M5.5-6.5,Tc>=900,rho<=100,absP>=.80.Partial:any three including M and Tc.Refute:M<4.5,Tc<600,rho>300 or absP<.40.")

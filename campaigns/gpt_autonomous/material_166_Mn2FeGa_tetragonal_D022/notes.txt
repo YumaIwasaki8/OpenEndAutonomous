@@ -1,0 +1,5 @@
+Material166 final
+Mandatory zero-field release leaves the seeded compensated M~0.68 branch and converges to a high-moment state(abs(M)=4.7763) with Tc167.935K,abs(P_sigma)=0.2656,rho44.42 and P_DOS-0.0792. Both moment and exchange explicitly refute the frozen hypothesis;the ideal collinear D022 cell does not reproduce the annealed exchange-spring material.
+Versus M165,abs(M) 1.9287->4.7763 leaves the compensated window,Tc 491.248->167.935K collapses,rho 120.61->44.42 improves,and abs(P_sigma) 0.1717->0.2656 rises slightly but remains below target. Tetragonal distortion did not preserve the desired branch under zero field.
+S0308 reports M0.71 and Tc720K for low-annealed D022 Mn2FeGa;the selected zero-field calculation gives abs(M)=4.7763 and Tc167.935K. S0309 reports exchange-spring behavior and Tc650K,underscoring that one ideal collinear branch omits the experimental magnetic-state mixture.
+Close ideal collinear D022 Mn2FeGa as doubly refuted. Do not report the excluded seeded compensated branch;after full reload choose a distinct exact composition or a literature-quantified disorder/noncollinear model supported by occupancies.

@@ -1,0 +1,7 @@
+MATERIAL 266 - B2 Co47.5Fe47.5Zn5 (2.5 at.% Fe-rich composition-tolerance validation of the Zn filter 184)
+Spec reload 2026-10-09T01:24:22Z; trend_review_098.
+1. Why: Fe-rich deviation was harmful for Cu (182) and Co2FeAl (251); Zn tolerance unknown; films deviate by a few at.%. Rejected: Co0.525Fe0.425Zn0.05 (mild direction), Co0.50Fe0.45Zn0.05 at S = 0.8 (internal run), Co0.475Fe0.475Cu0.025Zn0.025 (mixed solutes).
+2. Scan min 5.40 (vertex 5.393). P 0.9946, rho 6.35, Tc 1762 K; sigma_up 6.83 (184: 7.46), sigma_dn 0.0185 (0.0176); E_F at the valley minimum.
+3. Supported (3/3); H-tolerant; T133: Zn filter composition-robust (about 0.0003 per at.% vs 0.0035 for Cu).
+4. Next: B2 validation line complete; refresh at 270; move outside the saturated B2 line.
+

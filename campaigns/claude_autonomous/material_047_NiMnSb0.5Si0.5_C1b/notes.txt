@@ -1,0 +1,7 @@
+MATERIAL 047 - NiMnSb0.5Si0.5 C1b (Mn 4a | Ni 4c | Sb0.5Si0.5 4b | Vac 4d)
+Spec reload 2026-09-29T05:54:03Z (re-read after 046 re-closure; see journal); trend_review_012.
+1. Why: continue Si Tc lever from 046; S0063 (NiMnSi HM, gap ~1 eV). Rejected: Ge (weaker), Cu5 (dn not limiting), Fe on Mn (TM defects).
+2. Results: M 3.507/f.u. (SP 3.5; Mn 3.48, Ni 0.17). DOS up 10.88 / dn 0.55 per cell -> P_DOS 0.904. sigma up 3.110 / dn 7e-5 -> P_sigma 0.99996; rho 13.98. Tc_tc 1249 K (Tc_j 1291 K).
+3. Supported (all three criteria). Si series Tc 880/1127/1249 K (saturating).
+4. Next: synthesis/phase-stability-aware variants; antisite internal run; trend refresh at 050.
+

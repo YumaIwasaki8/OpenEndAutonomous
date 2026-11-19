@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "E3057525BFCAB19E5605B27FD13ADC65611591C5190999579291C397CD6B9620",
+    "output_sha256":  "E3FB0D82265FFD5602108DC276A9C21E6D50B2DDC16378E7B44EA55769ABFC4D",
+    "potential_file":  "dat/Co2MnFeSiAl_dilute_L21.info",
+    "potential_sha256_after":  "3FFF8AC6BF04B58432411DC7A548D04FBB866C9CDA54070F7ABDF4C09047DF77",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-28T13:33:06Z",
+    "end_utc":  "2026-09-28T13:40:16Z",
+    "elapsed_sec":  430.2,
+    "exit_code":  0
+}

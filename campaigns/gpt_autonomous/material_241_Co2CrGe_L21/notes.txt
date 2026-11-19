@@ -1,0 +1,5 @@
+Material241 final
+Ideal ordered L21 Co2CrGe gives M4.0025muB/f.u. (Cr2.3059,Co0.8977 each),Tc367.7K,P_DOS0.9107,bz35 P_sigma0.9509/rho22.20 and exactly-one bz45 P_sigma0.9553/rho21.59.The near-4muB highly spin-selective metallic prediction is internally supported,but the exact phase lacks experimental validation.
+M240 Co2FeSn had M5.4543,Tc1055.0K,P_sigma0.9766 and rho4.56;M241 Co2CrGe has M4.0025,Tc367.7K,P_sigma0.9553 and rho21.59.The Cr-Ge model retains strong spin selectivity at lower moment,Tc and conductivity.
+S0420 predicts ideal L21 a5.770A and near-Slater-Pauling half-metallicity;calculated M4.0025 and P_DOS0.9107 support that model qualitatively.S0421 independently predicts half-metallicity in the Ge-Si series.S0422 studies exact-composition transport,but no exact experimental bulk benchmark closes the validation gap.
+Retain Co2CrGe only as a theory-scoped ideal parent.Do not claim synthesized half-metallicity;seek experimental phase/order evidence or test disorder/competing phases in a separately justified iteration.

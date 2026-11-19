@@ -1,0 +1,7 @@
+MATERIAL 042 - Co2FeGa0.5Ge0.5 L21 (Fe 4a | Co 8c | Ga0.5Ge0.5 4b)
+Spec reload 2026-09-29T02:33:43Z (after correction of a premature reload record at 02:33:22Z); trend_review_011.
+1. Why: bcc FeCo proxy exhausted (040/041); half-metal minority-gap proxy (S0056); CFGG real low-damping film material (S0016). Rejected: CFMS (close to 001), CFAS (Al/Si pair sampled), B2 Al4 (small step).
+2. Results: M 1.318/atom = 5.27/f.u. (Fe 2.89, Co 1.27). DOS up 11.28 / dn 9.40 per cell -> P_DOS +0.09. sigma up 4.498 / dn 0.072 -> P_sigma 0.968; rho 9.51. Tc_tc 1211 K.
+3. Not supported: E_F above the minority gap (moment 0.23 below SP).
+4. Exploitation signal for CPP-GMR (P 0.968, Tc 1211 K, rho 9.5); next: lower VEC in Co2Fe host.
+

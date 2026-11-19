@@ -1,0 +1,5 @@
+2026-10-02T22:54:00Z
+trend_review_180
+M271 closes B1 TiC comparator.
+Decision:B2 CoTi order-sensitive titanide.
+Sources:S0506;S0507;S0508

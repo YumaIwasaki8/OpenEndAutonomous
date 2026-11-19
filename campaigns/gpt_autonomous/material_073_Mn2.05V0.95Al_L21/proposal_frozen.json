@@ -1,0 +1,5 @@
+list(material_id = "material_073", iteration_id = "iteration_073", 
+    frozen_at_utc = "2026-09-27T13:35:18Z", formula = "Mn2.05V0.95Al", 
+    prototype = "L21", site_occupancy = "{\"4a\":{\"V\":0.95,\"Mn\":0.05},\"8c\":{\"Mn\":1},\"4b\":{\"Al\":1}}", 
+    a_bohr = 11.1659192388825, hypothesis = "Mn2.05V0.95Al will retain P_sigma below-.85 while recovering Tc above700 K and reducing rho below65 relative to M072;this would locate a more favorable low-dose balance before the resistivity plateau.", 
+    criteria = "Supported if opposition,M1.75-2.1,Tc700-750,P_DOS<-.85,P_sigma<-.85,rho<65;partial if Tc630-780,P_DOS<-.7,P_sigma<-.7,rho<110;refuted if P_sigma>-.7,Tc<550,rho>200 or parallel Mn_Y. Validate |P_sigma|>=.95 or new global Pareto behavior.")

@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q226_01","2026-10-01T06:31:14Z","exact","primary_full_text","Co2VAl exact","all","high-quality single crystal","S0389","SOC transverse claims outside SRA"
+"Q226_02","2026-10-01T06:31:14Z","structure","primary_full_text","Co2VAl L21","all","L21 verified","S0389","SOC transverse claims outside SRA"
+"Q226_03","2026-10-01T06:31:14Z","lattice","primary_full_text","Co2VAl lattice","all","a5.7798A","S0389","SOC transverse claims outside SRA"
+"Q226_04","2026-10-01T06:31:14Z","moment","primary_full_text","Co2VAl moment","all","6.27muB/f.u.","S0389","SOC transverse claims outside SRA"
+"Q226_05","2026-10-01T06:31:14Z","transition","primary_full_text","Co2VAl Tc","all",">800K","S0389","SOC transverse claims outside SRA"
+"Q226_06","2026-10-01T06:31:14Z","transport","primary_full_text","Co2VAl magnetoresistivity","all","RRR5 plus topological transverse response","S0389","SOC transverse claims outside SRA"
+"Q226_07","2026-10-01T06:31:14Z","disorder","primary_full_text","Co2VAl disorder stability","all","perfect-order instability","S0390","different model"

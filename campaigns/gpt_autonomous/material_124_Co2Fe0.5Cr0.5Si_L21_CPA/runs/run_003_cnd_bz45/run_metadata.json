@@ -1,0 +1,4 @@
+list(material_id = "material_124", run_id = "run_003", frozen_at_utc = "2026-09-28T14:08:40Z", 
+    uncertainty = "bz35 transport mesh at P_sigma0.9590 crossed mandatory threshold", 
+    comparator = "run002 cnd bz35", acceptance = "same positive sign;P_sigma>=0.93;absolute P change<=0.03;rho change<=20percent", 
+    stopping_condition = "exactly one bz45 cnd", scf_dependency = "../run_002_zero_field/output_go.out")

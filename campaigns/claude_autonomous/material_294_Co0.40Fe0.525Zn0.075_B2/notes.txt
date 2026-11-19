@@ -1,0 +1,7 @@
+MATERIAL 294 - B2 Co40Fe52.5Zn7.5, iso-count test of the Fe-rich Zn filter
+Spec reload 2026-10-10T02:38:23Z; trend_review_103.
+1. Why: separate the count rule (T135) from Fe_A antisite filling at the 184 count (8.70). Rejected: Co0.45Fe0.475Zn0.075 (confounded), Co0.50Fe0.45Zn0.025Mg0.025 (predicted), 195 partial order (internal).
+2. Scan bracketed (vertex 5.401). cnd 60: P_sigma 0.966, rho 8.24, Tc 1692 K, M 2.014; Fe(A) minority DOS 11.3.
+3. Not supported; H-antisite.
+4. T161: Fe on the Co sublattice above about 10% fills the valley; corrects T135; Zn window about Co45-50.
+

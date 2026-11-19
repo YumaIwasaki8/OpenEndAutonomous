@@ -1,0 +1,2 @@
+list(material_id = "material_133", run_id = "run_002", frozen_at_utc = "2026-09-28T17:56:54Z", 
+    dependency = "exact seed potential", normalization = "two-site B2 cP2 cell equals half Co2FeAl0.5Si0.5 formula;formula moment is2x cell")

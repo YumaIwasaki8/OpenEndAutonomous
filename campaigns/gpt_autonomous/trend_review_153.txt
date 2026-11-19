@@ -1,0 +1,5 @@
+2026-10-01T18:14:04Z
+trend_review_153
+M244 restored strong-FM calibration;no elemental sweep.
+Decision:ideal prediction-scoped L21 Co2MnSb.
+Sources:S0431;S0432;S0433

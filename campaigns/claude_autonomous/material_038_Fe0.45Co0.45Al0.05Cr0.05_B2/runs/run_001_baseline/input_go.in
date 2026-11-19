@@ -1,0 +1,22 @@
+c---------------------- go ----------------------
+     go   dat/Fe45Co45Al5Cr5_B2
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     sc     5.4100 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      10        500    0.005ch
+c    ntyp
+      2
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    A       3       0      0.000     3   26    0.800000
+                                            13    0.100000
+                                            24    0.100000
+    B       2       0      0.000     3   27    0.900000
+                                            26    0.100000
+c   natm
+     2
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     A
+      0.500000    0.500000    0.500000     B
+c------------------------------------------------------------

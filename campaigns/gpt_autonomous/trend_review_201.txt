@@ -1,0 +1,5 @@
+2026-10-03T05:34:25Z
+trend_review_201
+M293 closes AlP near-transport-null control.
+Decision:BAs high-mobility model-limitation audit.
+Sources:S0566;S0567;S0568

@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "C700C1D0A24BE23E0BC6FAFEA90B7B9635AFEE8677C9F9537BB2DFD671582BDE",
+    "output_sha256":  "3484AA74E164C417A95087BA6D871423E4F41887F8F0D8A89D23FEFD8D31DF15",
+    "potential_file":  "dat/Co2MnFeSiGe_L21.info",
+    "potential_sha256_after":  "B896ECA4B6644CDB38D996A0214D492F3860273A159D1E1BDA07DAD249A20926",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-28T11:34:57Z",
+    "end_utc":  "2026-09-28T11:36:46Z",
+    "elapsed_sec":  109.4,
+    "exit_code":  0
+}

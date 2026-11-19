@@ -1,0 +1,9 @@
+# Trend review 045
+
+Material 121 showed that an exact symmetric 50:50 tetrahedral disorder model can reproduce a near-literature moment yet still invert current polarization and collapse exchange: FeCrRhGe gave M=2.5161 muB/f.u., P_sigma=-0.5243, rho=41.87 microohm cm, and Tc_tc=15.60 K. This rules out immediate continuation of the Rh-disorder branch and strengthens the campaign-wide conclusion that spin-semimetal or half-metal labels do not determine Kubo current polarization.
+
+A controlled return to the Co-Fe-Cr-Ga family is justified by a specific earlier validated signal rather than structural rotation. Material 116's full-B2 CoFeCrGa had mesh-validated P_sigma=0.9620, but Tc_tc=240.81 K and rho=189.76 microohm cm. The Co-rich Co1+xFe1-xCrGa series provides a source-defined way to test whether adding Co on the Fe sublattice and restoring Y-type sublattice distinction can recover exchange without losing the favorable spin-selective-current tendency. The primary 2019 study reports LiMgPdSn-type structure across x=0.1-0.5, lattice parameter 5.78 A at x=0.3, Tc=790 K at x=0.3, and retention of spin-gapless transport through x=0.4; x=0.5 reaches 870 K but becomes metallic.
+
+Material 122 therefore selects Co1.3Fe0.7CrGa with 30% Co on the Fe site. This is a distinct composition and Y prototype, not an occupancy-only rerun of material 116. The critical uncertainty is that XRD allows some DO3 disorder and does not uniquely establish the idealized site-specific CPA model. The branch stopping rule is result-driven: continue to x=0.4 only if x=0.3 retains positive useful P_sigma and materially improves Tc or rho over material 116; leave the family if transport polarization collapses or the calculated Tc remains below room temperature.
+
+Sources: S0265, S0245, S0246, S0247, and S0040.

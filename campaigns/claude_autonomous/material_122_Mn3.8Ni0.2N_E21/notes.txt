@@ -1,0 +1,6 @@
+MATERIAL 122 - Mn3.8Ni0.2N antiperovskite (E21; key ANTIPEROVSKITE)
+Spec reload 2026-10-03T16:32:47Z; trend_review_036 (T31 closed; T32 opened).
+1. Why: test CPA moment balance against the measured Ni compensation window (S0175) in a device-relevant RE-free ferrimagnet (S0174). Rejected: Mn3.8Cu0.2N (dilution only), Mn3.8Co0.2N (site switching), Fe2Mn(Si,Ge) (T31 Tc-limited).
+2. ewidth 1.0 invalid (N 2s core leakage, 1.49 Ry energy jumps); ewidth 2.0 fixes N but Mn(II) 3p leakage leaves E(a) monotonic, so properties at the experimental a = 7.31 bohr. Mn(I) 3.59, Ni -0.89, Mn(II) -1.46 muB; M -2.33 muB/f.u.; P_sigma -0.63 (net-majority conducts); rho 55; Tc_tc 617 K.
+3. Partially supported: alignments right, compensation wrong (collinear Mn(II)). T32 closed.
+

@@ -1,0 +1,4 @@
+list(material_id = "material_131", frozen_at_utc = "2026-09-28T17:06:04Z", 
+    formula = "Cu0.2Ni0.8MnSb", site_occupancy = "{\"4a\":{\"Cu\":0.2,\"Ni\":0.8},\"4c\":{\"Mn\":1},\"4b\":{\"vacancy\":1},\"4d\":{\"Sb\":1}}", 
+    a_bohr = 11.2627677027696, hypothesis = "At xCu0.2,the Mn-dominated moment and spin-selective channel remain intact,but X-site disorder raises rho and electron filling plus exchange dilution lowers Tc more than at x0.1;the changes should remain within the frozen useful window.", 
+    criteria = "Support:P_sigma>=.98,rho<=15,Tc_tc>=820K,M4.0-4.3. Partial:any three including P_sigma>=.90. Refute:P_sigma<.80 or rho>100 or Tc<700. P_sigma>=.95 triggers exactly one bz45 cnd validation.")

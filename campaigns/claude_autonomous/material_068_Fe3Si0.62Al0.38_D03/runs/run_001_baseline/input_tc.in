@@ -1,0 +1,23 @@
+c---------------------- tc ----------------------
+     tc   dat/Fe3SiAl_D03
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     fcc     10.7830 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      8        300    0.005ch
+c    ntyp
+      3
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    FeY     1       0      0.000     3   26    1.000000
+    FeX     1       0      0.000     3   26    1.000000
+    Z       2       0      0.000     3   14    0.620000
+                                            13    0.380000
+c   natm
+     4
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     FeY
+      0.250000    0.250000    0.250000     FeX
+      0.500000    0.500000    0.500000     Z
+      0.750000    0.750000    0.750000     FeX
+c------------------------------------------------------------

@@ -1,0 +1,10 @@
+Material258 frozen
+M257 reproduced cubic Fe3Ge local moments but overestimated Tc by about424K and yielded weak current polarization. M258 changes to the C15 Laves family and tests experimentally constrained ZrFe2,whose moment and Tc are known but strongly sensitive to volume and off-stoichiometry.
+Stoichiometric C15 ZrFe2 at a7.06A releases ferromagnetic with M2.7-3.6muB/f.u.,Tc450-800K,rho<100 and a transport polarization that is not assumed half-metallic.
+Support if M2.7-3.6,Tc450-800,rho<100.Partial if robust FM outside one bound.Refute if zero-field nonmagnetic or incompatible branch.
+Fixed ideal stoichiometric C15 lattice,PBE/SRA,no pressure,antisites,SOC anisotropy,phonons,finite-temperature spin disorder or surfaces;mean-field Tc and zero-T Kubo.
+Material258 final
+Stoichiometric C15 ZrFe2 releases to a ferromagnetic metal with M6.3015muB per six-atom primitive cell=3.1507muB/f.u.,Tc_j/tc 819.9/818.7K,P_DOS -0.0503,P_sigma 0.0654 and rho 10.80 micro-ohm-cm.The moment agrees closely with S0464's 3.14muB/f.u.;metallicity passes;mean-field Tc is about189K above the approximately630K experiment and just above the frozen upper bound.
+Relative to M257 Fe3Ge,ZrFe2 changes moment per atom 1.5779->1.0502,Tc 1173.7->818.7K,P_sigma 0.0864->0.0654 and rho 14.26->10.80.The new C15 family lowers the exchange overestimate and retains low resistivity,but current polarization remains weak.Relative to M254 Fe2B,the six-site C15 transport completed without symmetry repair.
+S0464 predicts 3.14muB/f.u. at experimental a7.06A;AkaiKKR gives 3.1507muB/f.u.,a 0.34-percent difference.S0466 reports Tc630K and 1.6muB/Fe;the calculated Tc818.7K is about189K high.S0465 warns that small off-stoichiometry changes moment and Tc,so the comparison is restricted to ideal stoichiometric C15.
+Retain ZrFe2 as a quantitatively successful moment calibration and qualified exchange benchmark.Do not run bz45 because P_sigma is weak.Reload the full specification and diversify away from C15 before the next candidate.

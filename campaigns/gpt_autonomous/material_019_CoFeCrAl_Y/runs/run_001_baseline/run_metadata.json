@@ -1,0 +1,5 @@
+list(material_id = "material_019", run_id = "run_001", frozen_at_utc = "2026-09-26T11:25:19Z", 
+    hypothesis = "Removing the remaining half-Si from M018 will lower the moment toward 2 muB while retaining strong DOS spin asymmetry; Tc should remain in the 350-600 K method-consistent range rather than follow the anomalously high mixed-Z experiment, and low carrier density may increase rho.", 
+    criteria = "Supported if M=1.8-2.2,P_DOS>0.90,Tc_tc=350-600 and, after eligibility, P_sigma>0.85,rho<220; partially supported if M/Tc pass but either polarization or rho misses; refuted if M outside 1.5-2.4 or P_DOS<0.70; inconclusive on invalid stages.", 
+    settings = list(a_bohr = 10.847, occupancy = list(A = c(Fe = 1), 
+        B = c(Cr = 1), C = c(Co = 1), D = c(Al = 1))))

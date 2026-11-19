@@ -1,0 +1,7 @@
+MATERIAL 207 - A1 CoCrFeNi (benchmark)
+Spec reload 2026-10-07T00:23:24Z; trend_review_074 (family/application change: magnetocaloric fcc HEAs).
+1. Why: calibrate mean-field Tc for weak Cr-diluted fcc magnets before 300 K designs. Rejected: CoCrFeNiPd0.10 (uncalibrated), Fe0.30Co0.275Ni0.225Cr0.20 (no comparator), Fe-Co Mo+Cr B2 (family closed).
+2. Fit 6.719 (extension run_004 needed); M 0.680; Fe 2.11, Co 1.22, Ni 0.35, Cr -0.84; Tc_tc 359 K; rho 43.0; P_sigma -0.31.
+3. Partially supported; T74: Tc ratio about 3-3.6, M ratio 2.2.
+4. Next: second calibration point near room temperature (Fe/Co-enriched or Pd).
+

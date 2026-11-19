@@ -1,0 +1,5 @@
+Material202 final
+Ordered measured-lattice Co2CrGa gives M3.0572muB,Tc132.0K,P_DOS0.9292,P_sigma0.733557 and rho23.23.It reproduces the experimental moment and is a strong-current-polarization metal rather than a DOS half-metal.
+Versus M204 Co2FeGe,M NA->3.0572,Tc NA->132.0K,P_DOS NA->0.9292,P_sigma NA->0.733557,rho NA->23.23.Ga lowers moment/current polarization but raises Tc and reverses the DOS-polarization sign.
+S0354 reports a5.727A,M5.15muB and59% PCAR polarization;S0355 reports M5.05muB and disorder.The calculated M3.0572 agrees closely;P_sigma0.7336 is an ideal-order Kubo ceiling and should not be equated directly with PCAR.
+Close the Co2CrGa ordered benchmark after this exact calculation.Do not add a disorder interpolation after M201 nonconvergence;after full reload pivot to a distinct experimentally anchored family.

@@ -1,0 +1,2 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","baseline","complete_valid_baseline",0,"2026-09-27T00:46:07Z","2026-09-27T00:52:17Z","material_035_Fe3Si_D03/runs/run_001_baseline","all stages valid; no extreme/Pareto mesh trigger"

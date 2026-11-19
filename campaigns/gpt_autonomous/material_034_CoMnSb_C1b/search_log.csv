@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q034_01","2026-09-27T00:36:27Z","ideal","web_search","CoMnSb C1b half metal","all","S0079 ideal a=5.87,M=3 half-metal","S0079","theoretical ideal"
+"Q034_02","2026-09-27T00:36:27Z","exchange","web_search","CoMnSb Curie exchange","all","S0079 predicts MFA/RPA 815/671 K; exp 490 K","S0079","experimental value is other structure"
+"Q034_03","2026-09-27T00:36:27Z","experiment","web_search","2023 CoMnSb atomic order","2021-2026","S0080 vacancy filling/swaps and Tc 474-507","S0080","doped/complex"
+"Q034_04","2026-09-27T00:36:27Z","superstructure","web_search","CoMnSb superstructure 11.835","all","S0081 ideal C1b not synthesized; real a=11.835,Tc~470,M~4","S0081","noncomparable prototype"
+"Q034_05","2026-09-27T00:36:27Z","transport","web_search","CoMnSb transport","all","S0081 metallic/topological superstructure","S0081","SOC/Weyl metric"
+"Q034_06","2026-09-27T00:36:27Z","alternatives","web_search","PtMnSb PdMnSb","all","S0079 alternatives","S0079","secondary"
+"Q034_07","2026-09-27T00:36:27Z","branch","web_search","M033 neighbor","campaign","one neighbor then stop","M033","campaign"

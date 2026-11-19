@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "7A5A6F7EA1FE71D0FC4A34C792B5E16B5EE3C67A28B4357EC288A76C720BB188",
+    "output_sha256":  "914642F2B429D5077F1A0F11D5B00131E095E7E8E71FC181BAADD3F2A6916B18",
+    "potential_file":  "dat/FENICO_L10F.info",
+    "potential_sha256_after":  "35F0048B308A9C5526D82748EC00D9F961F510DE6F3429CD3FDFAECF346AC516",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-03T11:31:02Z",
+    "end_utc":  "2026-10-03T11:37:25Z",
+    "elapsed_sec":  383,
+    "exit_code":  0
+}

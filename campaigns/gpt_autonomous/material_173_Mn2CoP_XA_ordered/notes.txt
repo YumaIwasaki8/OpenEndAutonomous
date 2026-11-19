@@ -1,0 +1,5 @@
+Material 173 final
+Ordered inverse-XA Mn2CoP stabilizes the expected ferrimagnetic branch (absM=3.9302) with Tc 564.681 K, P_DOS 0.8622, P_sigma 0.9435 and rho 37.43. All frozen targets pass without the bz45 trigger.
+Versus M172 Mn2CoIn, absM NA->3.9302 returns to the literature-consistent four-muB branch, Tc NA->564.681 K becomes physically plausible, absP 0.9617->0.9435 remains high, and rho 5.16->37.43 stays low.
+S0319/S0320 predict dynamically and mechanically stable inverse-XA Mn2CoP with 4 muB and half-metallicity near a=5.581 A; AkaiKKR gives absM 3.9302 and strong transport polarization 0.9435, consistent with that branch.
+Retain Mn2CoP as a supported theoretical inverse-Heusler candidate. After a full reload, test distinct Mn2CoAs as the heavier-pnictogen comparison.

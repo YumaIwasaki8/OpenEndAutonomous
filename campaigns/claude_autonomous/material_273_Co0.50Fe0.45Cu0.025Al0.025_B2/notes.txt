@@ -1,0 +1,8 @@
+MATERIAL 273 - B2 Co0.50Fe0.45Cu0.025Al0.025 (Cu2.5 + Al2.5 pair at Co50)
+Spec reload 2026-10-09T06:57:33Z; trend_review_099.
+1. Why: 272 placed the pair valley at E_F at Co47.5 but filtered weakly; 187 (Cu+Ga at Co50) reached the minority floor, and Al is cheaper than Ga in the majority channel. Rejected: Co0.525Fe0.425Cu0.025Al0.025 (Co-rich critical side), Co0.50Fe0.45Cu0.0375Al0.0125 (less soluble), Fe0.60Co0.30Al0.05Si0.05 A2 (application change, near 017).
+2. Scan 5.355/5.395/5.435 bracketed (vertex 5.389). cnd 44: 0.9947 / 6.82; cnd 60: 0.9948 / 6.76, sigma_dn 0.0167; Tc_tc 1749 K, M 2.084.
+3. Supported; H-Co50-pair (sigma_dn at the floor). T140: the total count must centre the narrow dip for full filter depth.
+4. Section 7 order test run_005 (S = 0.8): 0.9745 / 7.30 (185: 0.9822 / 5.49) - more order-sensitive; +3.50 mRy/cell.
+5. Near-front, more synthesis-friendly filter (2.5% insoluble Cu); solute-pair line closed. Trend refresh due after 279.
+

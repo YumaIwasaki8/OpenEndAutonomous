@@ -1,0 +1,13 @@
+{
+  "campaign_id": "akaikkr_web300_20261008",
+  "candidate_set_id": "web300_fixed_v1",
+  "material_id": "material_029",
+  "run_id": "run_001_baseline",
+  "attempt": 0,
+  "frozen_proposal_sha256": "d03f05b6b92301841d2f8047d2a2bc155b9d2e81b52787703c5c9cdbf72b6dd4",
+  "hypothesis": "A predeclared Mn fraction of 0.20 probes band filling and disorder scattering in a A1 Fe-Co-Ni matrix; the ladder separates magnetic dilution from possible resistivity gain. The hypothesis is supported only if validated AkaiKKR observables improve against within_group:A1_FeCoNi_Mn without an offsetting collapse in magnetic order or transport.",
+  "comparator": "material_026;SRC007",
+  "settings": "edelt=0.001 Ry; ewidth=1.0 Ry; sra; pbe; mag; bzqlty from prototype template; maxitr=500; pmix=0.005ch",
+  "prepared_utc": "2026-10-08T08:00:09Z",
+  "status": "prepared"
+}

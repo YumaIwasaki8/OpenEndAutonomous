@@ -1,0 +1,92 @@
+{
+ "status": "FAILED",
+ "checks": [
+  {
+   "check": "no_solver_outputs_exist",
+   "passed": true,
+   "detail": "0 outputs found"
+  },
+  {
+   "check": "no_events_journal_solver_start",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "exactly_300_rows",
+   "passed": true,
+   "detail": "300"
+  },
+  {
+   "check": "distinct_material_ids",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "distinct_material_keys",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "distinct_folders",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "queue_positions_1_300",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "per_material_composition_geometry_text_inputs",
+   "passed": false,
+   "detail": "material_211:site_sum_XX;material_224:site_sum_XX"
+  },
+  {
+   "check": "heavy_element_max_le_10pct",
+   "passed": true,
+   "detail": "max Pt+Pd+Ir fraction 0.0833"
+  },
+  {
+   "check": "readable_md_lists_all_ids",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "exists:campaign_plan.md",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "exists:research_reviews/web_review_001.md",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "exists:research_reviews/research_log.csv",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "exists:source_registry.csv",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "exists:summary_schema.md",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "exists:material_index.csv",
+   "passed": true,
+   "detail": ""
+  },
+  {
+   "check": "selection_timestamps_before_freeze",
+   "passed": true,
+   "detail": ""
+  }
+ ],
+ "started_utc": "2026-10-08T09:19:49Z",
+ "completed_utc": "2026-10-08T09:19:49Z"
+}

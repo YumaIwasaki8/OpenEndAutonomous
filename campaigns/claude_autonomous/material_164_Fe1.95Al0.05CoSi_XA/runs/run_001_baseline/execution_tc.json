@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "C4E710EA0ED61082D07E80EABC9AEFABE5B64E3966F80AB2430FB77668A3CFD5",
+    "output_sha256":  "76F453E94C6B802E12B020FF636537AB069A76219844DB066E4F9755B5545F6F",
+    "potential_file":  "dat/Fe2CoSi_Al4c_XA.info",
+    "potential_sha256_after":  "3C74E395A1342D8E6F9E0742D364F28D0108A6AD40BDDBBC2DBBDCBC4A318201",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-05T07:08:54Z",
+    "end_utc":  "2026-10-05T07:10:16Z",
+    "elapsed_sec":  81.7,
+    "exit_code":  0
+}

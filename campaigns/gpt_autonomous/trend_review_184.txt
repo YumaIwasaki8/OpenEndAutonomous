@@ -1,0 +1,5 @@
+2026-10-03T01:03:45Z
+trend_review_184
+M276 closes as constrained-FM CrSe model-limit audit.
+Decision:cubic B1 CrN forced-FM reference against established orthorhombic AFM ground state.
+Sources:S0521;S0522;S0523

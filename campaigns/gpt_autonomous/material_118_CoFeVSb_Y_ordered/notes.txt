@@ -1,0 +1,5 @@
+Material118 final
+Ordered CoFeVSb is a low-resistivity positive-current-polarization conductor(M2.7397muB/f.u.,P_sigma0.8893,rho29.77) but not a strict half-metal in this calculation(P_DOS0.4384). Tc232.7K lies near but below the ordered theoretical scale and far below the disordered experimental850K scale.
+Versus M117,P_sigma improves from-0.4109 to0.8893 and rho falls from46.70 to29.77,but Tc falls by452.2K. Versus M116,rho improves by160.00 and Tc is similar within-8.1K,but P_sigma is lower than0.9620.
+S0038 gives ordered M3.00muB and Tc308K;M118 gives M2.7397 and Tc232.7K. S0257/S0254 report disordered-bulk M~2.2 and Tc~850K,showing that the experimental high-Tc state cannot be represented by simply transferring the ordered result.
+Do not exploit the ordered CoFeVSb point locally:it improves P_sigma/rho but loses the high exchange scale. Seek a distinct experimentally constrained candidate combining Tc above400K with positive P_sigma and rho below100;return to CoFeVSb disorder only after exact occupancies are available.

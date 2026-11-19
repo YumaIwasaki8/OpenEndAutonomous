@@ -1,0 +1,34 @@
+MATERIAL material_269 - Co70Mn20Fe10 (A2) - queue 269 - key Co0.70000000Fe0.10000000Mn0.20000000|A2
+Updated 2026-10-08T17:09:15Z (final cross-material pass)
+
+14.1 Why proposed (frozen Phase A rationale, unchanged)
+Metastable bcc Co70Mn20Fe10: bcc Co-Mn-based alloys are a search lead for high-TMR electrodes (unverified); tests whether Fe stabilizes a high bcc moment with Mn parallel.
+Hypothesis: Mn couples ferromagnetically and moment per atom >= 1.8 muB.
+Test criteria: supported if the converged moment per atom and mean-field Tc(tc) satisfy the stated direction/threshold relative to the planned comparator; partially_supported if only moment or Tc criterion holds; not_supported if both fail; inconclusive if SCF/tc missing
+Planned comparators: material_270; literature: No verified quantitative comparator was identified in the inspected sources
+Evidence status at freeze: theory_only (S018: Magnetic anisotropy energy of disordered tetragonal Fe-Co systems from ab initio alloy theory (I. Turek, J. Kudrnovsky, K. Carva, 2012) doi:10.1103/PhysRevB.86.174430 [abstract_only])
+
+14.2 What the results mean
+Calculation: converged; attempts: baseline: status=converged valid=valid err=-6.031
+Stages: go=converged(valid); dos=calculated(fixed_potential:explicit_SCF_dependency); j=calculated(fixed_potential:explicit_SCF_dependency); tc=calculated(fixed_potential:explicit_SCF_dependency); cnd=calculated(fixed_potential:explicit_SCF_dependency)
+Converged SCF (runs/run_001_baseline, 0 retries). M_cell=2.096 muB (2.096 muB/real atom; Zt=8.50, VEC=8.500). DOS(EF) up/down=4.04/13.68 states/Ry/cell -> P_DOS=-0.544; Kubo-Greenwood P_sigma=0.502, rho=20.03 muOhm cm; mean-field Tc(tc)=1430 K (Tc(j,1.5a)=1405 K); J1 status multiple_inequivalent_nearest_bonds:see_nearest_exchange_pairs. Site moments: XX:Co x=0.700 m=+1.835; XX:Mn x=0.200 m=+2.842; XX:Fe x=0.100 m=+2.640. Hypothesis test: Mn spin [2.84157] (parallel to net: True); mu_atom=2.096. Mean-field Tc is an upper-bound-type estimate (S002, S006, S011). Parser validation: valid; issues: none.
+Hypothesis outcome: supported
+
+14.3 Comparison with frozen candidates and literature
+Cross-material (complete): planned comparator material_270 (Co60Fe20Mn20 A2): M_cell=2.164 muB, mu_atom=2.164, P_DOS=-0.426, P_sigma=0.431, rho=22.67 muOhm cm, Tc(tc)=1455 K
+Literature: No verified quantitative comparator was identified in the inspected sources.
+(Spin-polarization convention: (up-down)/(up+down) with AkaiKKR spin 1 = up; P_DOS and P_sigma are not PCAR or TMR values.)
+
+14.4 Possible use
+High-saturation soft-magnetic core / write-pole material (bulk screen): mu_atom=2.096 muB, Tc(tc)=1430 K, rho=20.03 muOhm cm [application_confidence=supported_bulk_screen]
+Rationale: mu_atom>=2.0 muB and Tc(tc)>=1000 K meet the high-Bs screen
+Missing evidence: magnetocrystalline anisotropy and magnetostriction (not computed), coercivity, permeability spectrum, finite-temperature magnetization, mechanical properties
+
+14.5 Synthesis plausibility
+Random bcc solid solution; real alloys may order (B2/D03) or decompose; phase stability not computed. Raw total energies of different compositions were not used for stability claims.
+Recommended next validation: Total-energy/lattice relaxation and a k-mesh/broadening check of P_DOS/P_sigma; DLM or finite-temperature treatment for Tc; for electrodes, interface/tunneling calculations
+
+14.6 Future work (recommendation only; not executed in this campaign)
+Future (not authorized here): MAE/magnetostriction with SOC; SRO/ordering energetics
+
+Limitations: Estimated (unrelaxed) lattice; collinear scalar-relativistic PBE single-site CPA; no SRO/SOC; fixed-potential property stages; mesh/broadening sensitivity not tested (no internal sensitivity runs planned). 

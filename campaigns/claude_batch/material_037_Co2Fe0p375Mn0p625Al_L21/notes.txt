@@ -1,0 +1,34 @@
+MATERIAL material_037 - Co2Fe0.375Mn0.625Al (L21) - queue 37 - key Al0.25000000Co0.50000000Fe0.09375000Mn0.15625000|L21
+Updated 2026-10-08T17:08:23Z (final cross-material pass)
+
+14.1 Why proposed (frozen Phase A rationale, unchanged)
+Co2(Mn1-xFex)Al series point x=0.375 (Zt=28.375 e/f.u., VEC=7.094 e/atom). The series rigidly raises the electron count in steps so that EF moves through the Co-derived minority gap; this point tests whether EF sits inside the gap at Slater-Pauling moment 4.38 muB/f.u. while CPA scattering on the mixed sublattice stays weak.
+Hypothesis: In ordered L21 with CPA only on the substituted sublattice, the total moment follows Zt-24=4.38 muB/cell and P_DOS stays >=0.9 because the minority gap is set by Co-Co hybridization (S003); deviation indicates EF leaving the gap.
+Test criteria: supported if converged SCF gives |M_cell-(Zt-24)|<=0.15 muB AND P_DOS>=0.90; partially_supported if P_DOS>=0.50 or the Slater-Pauling deviation is <=0.30 muB but not both; not_supported if P_DOS<0.50 and deviation >0.30 muB; inconclusive if SCF or DOS is missing/invalid
+Planned comparators: material_036;material_038; literature: S017/S016 endpoint compounds only
+Evidence status at freeze: limited (S003: Slater-Pauling behavior of the half-ferromagnetic full-Heusler alloys (I. Galanakis, P. H. Dederichs, N. Papanikolaou, 2002) doi:10.1103/PhysRevB.66.174429 [abstract_only] | S017: Co2MnZ (Z = Al, Si, Ga, Ge, Sn) Heusler alloys as candidate materials for spintronic and microelectronic applications: electronic structure, transport, and magnetism (V. V. Marchenkov et al., 2026) doi:10.1016/j.solidstatesciences.2025.108155 [abstract_only] | S016: Regularities and features in the behavior of electrical and magnetic properties of Co2FeZ (Z = Al, Si, Ga, Ge, Sn, Sb) half-metallic ferromagnetic Heusler alloys (Yu. A. Perevozchikova, V. Yu. Irkhin, A. A. Semiannikova, V. V. Marchenkov, 2024) doi:10.1134/S0031918X24602695 [abstract_only])
+
+14.2 What the results mean
+Calculation: converged; attempts: baseline: status=converged valid=valid err=-6.014
+Stages: go=converged(valid); dos=calculated(fixed_potential:explicit_SCF_dependency); j=calculated(fixed_potential:explicit_SCF_dependency); tc=calculated(fixed_potential:explicit_SCF_dependency); cnd=calculated(fixed_potential:explicit_SCF_dependency)
+Converged SCF (runs/run_001_baseline, 0 retries). M_cell=4.472 muB (1.118 muB/real atom; Zt=28.38, VEC=7.094). DOS(EF) up/down=13.99/4.99 states/Ry/cell -> P_DOS=0.474; Kubo-Greenwood P_sigma=0.752, rho=24.95 muOhm cm; mean-field Tc(tc)=797 K (Tc(j,1.5a)=793 K); J1 status multiple_inequivalent_nearest_bonds:see_nearest_exchange_pairs. Site moments: Y:Mn x=0.625 m=+3.003; Y:Fe x=0.375 m=+2.847; X:Co x=1.000 m=+0.857; Z:Al x=1.000 m=-0.106. Hypothesis test: M_cell=4.472 muB vs SP target 4.38 muB (|dev|=0.097, tol 0.15); P_DOS=0.474 (threshold 0.9). Small induced antiparallel sp moments (Al-0.11) are ordinary hybridization-induced polarization. Mean-field Tc is an upper-bound-type estimate (S002, S006, S011). Parser validation: valid; issues: none.
+Hypothesis outcome: partially_supported
+
+14.3 Comparison with frozen candidates and literature
+Cross-material (complete): planned comparator material_036 (Co2Fe0.25Mn0.75Al L21): M_cell=4.373 muB, mu_atom=1.093, P_DOS=0.435, P_sigma=0.614, rho=28.13 muOhm cm, Tc(tc)=679 K | planned comparator material_038 (Co2Fe0.5Mn0.5Al L21): M_cell=4.567 muB, mu_atom=1.142, P_DOS=0.594, P_sigma=0.859, rho=20.64 muOhm cm, Tc(tc)=901 K
+Literature: No verified quantitative comparator was identified in the inspected sources.
+(Spin-polarization convention: (up-down)/(up+down) with AkaiKKR spin 1 = up; P_DOS and P_sigma are not PCAR or TMR values.)
+
+14.4 Possible use
+Weak electrode candidate only as design intent: P_DOS=0.474, P_sigma=0.752, Tc(tc)=797 K [application_confidence=hypothesis_only]
+Rationale: Screening targets (P_DOS>=0.9 and Tc(tc)>=800 K) not both met; any electrode role is a hypothesis
+Missing evidence: tunneling spin polarization/TMR at interfaces, Gilbert damping, magnetocrystalline anisotropy (no SOC), finite-temperature polarization, thin-film ordering
+
+14.5 Synthesis plausibility
+L21 Co2-type ordering usually requires post-annealing; B2/A2 and Co-antisite disorder are common in films (S017 Co2MnGa antisites, S023 Co2FeSi P loss). Phase stability vs competing phases was not computed; the lattice is a Vegard estimate (+-2%). Raw total energies of different compositions were not used for stability claims.
+Recommended next validation: Total-energy/lattice relaxation and a k-mesh/broadening check of P_DOS/P_sigma; DLM or finite-temperature treatment for Tc; for electrodes, interface/tunneling calculations
+
+14.6 Future work (recommendation only; not executed in this campaign)
+Future (not authorized here): lattice relaxation and antisite-disorder internal study; interface TMR modelling
+
+Limitations: Estimated (unrelaxed) lattice; collinear scalar-relativistic PBE single-site CPA; no SRO/SOC; fixed-potential property stages; mesh/broadening sensitivity not tested (no internal sensitivity runs planned). 

@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q164_01","2026-09-29T14:27:43Z","exact","web_primary_publishers","Fe2MnGa exact cubic","all","primary full text","S0305","older study"
+"Q164_02","2026-09-29T14:27:43Z","structure","web_primary_publishers","Fe2MnGa L21 lattice5.83","all","experimental/calculated lattice","S0305","ordering assignment sensitive"
+"Q164_03","2026-09-29T14:27:43Z","magnetism","web_primary_publishers","Fe2MnGa Tc750 moment","all","quantitative Tc","S0305","moment depends on phase"
+"Q164_04","2026-09-29T14:27:43Z","phase_competition","web_primary_publishers","Fe2MnGa FM AFM transition","all","mixed-phase exchange bias","S0305","single ideal state cannot model coexistence"
+"Q164_05","2026-09-29T14:27:43Z","alternatives","web_primary_publishers","Fe2MnGa polymorphs","all","three polymorphs compared","S0305","bounded alternatives"

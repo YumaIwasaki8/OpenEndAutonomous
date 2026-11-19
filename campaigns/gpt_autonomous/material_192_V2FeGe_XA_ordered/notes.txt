@@ -1,0 +1,5 @@
+Material192 final
+Ordered inverse-XA V2FeGe stabilizes the predicted two-muB branch(absM=1.8983) with Tc 415.606K,P_DOS -0.8058,P_sigma -0.702182 and rho 27.79.All frozen targets pass narrowly on current polarization;absP<.95 suppresses bz45.
+Versus M191 Mn2FeAl L21B control,absM 1.0404->1.8983,Tc 371.235->415.606K,absP 0.2853->0.7022 and rho 148.89->27.79 all improve materially.Versus two-muB M180 Cr2NiSi,absP rises from 0.0234 to 0.7022 while retaining useful Tc and rho.
+S0320 predicts V2FeGe at a=5.891A with M about1.98muB,negative formation energy and near-half-metallicity;S0338 independently predicts XA high-temperature half-metallicity.AkaiKKR gives M 1.8983muB,Tc 415.6K and P_sigma -0.702182,supporting the branch and useful spin selectivity but not near-unity transport polarization.
+Retain V2FeGe as a supported theoretical screen but note its polarization margin is only0.0022 above target.After full reload,test one lighter V2FeSi paired analogue or pivot to an experimentally anchored family;do not claim robust half-metallicity without disorder/strain validation.

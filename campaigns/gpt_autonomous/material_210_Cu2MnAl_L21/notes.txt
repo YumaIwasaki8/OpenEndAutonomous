@@ -1,0 +1,5 @@
+Material210 final
+Ordered Cu2MnAl gives M3.5701muB,Tc872.4K,P_DOS-0.0522,P_sigma0.826685 and rho4.19.It reproduces localized-Mn ferromagnetism and strong current asymmetry,but the mean-field Tc overshoots experiment and the DOS polarization is small.
+Versus M209 Ni2MnGa,M4.0979->3.5701,Tc371.0->872.4K,P_sigma.5701->0.8267 and rho4.04->4.19.Cu2MnAl strengthens current asymmetry/exchange while remaining a DOS-unpolarized metal.
+S0362 reports a5.949A,M4.12muB and Tc603K with Mn-dominated magnetism.Calculated M3.5701 is close and Mn carries3.6162muB,but Tc872.4K overshoots by269.4K;P_sigma0.8267 is an ideal-order Kubo prediction.
+Close Cu2MnAl as a partial exact prototype benchmark.Do not extend Cu2MnZ immediately;after full reload choose a distinct experimentally anchored chemistry or topology.

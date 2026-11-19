@@ -1,0 +1,6 @@
+list(material_id = "material_207", frozen_at_utc = "2026-09-30T17:18:27Z", 
+    formula = "Co2TiSn", material_key = "Co0.50000000Sn0.25000000Ti0.25000000|L21", 
+    a_bohr = 11.4763067548523, a_ang = 6.073, site_occupancy = list(
+        `8c` = list(Co = 1), `4a` = list(Sn = 1), `4b` = list(
+            Ti = 1)), source_ids = "S0358", hypothesis = "Measured-lattice ordered Co2TiSn reproduces the near-2muB experimental moment and ferromagnetic scale and tests whether its proposed half-metallicity survives the campaign's direct-current metric.", 
+    criteria = "Supported:M1.7-2.2,Tc250-500,rho<=200,absP>=.55.Partial:any three including M.Refute:M<0.5,Tc<100,rho>600 or absP<.20.")

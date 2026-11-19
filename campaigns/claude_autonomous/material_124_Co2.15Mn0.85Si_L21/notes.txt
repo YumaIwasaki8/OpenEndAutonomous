@@ -1,0 +1,6 @@
+MATERIAL 124 - Co2(Mn0.85Co0.15)Si = Co2.15Mn0.85Si L21
+Spec reload 2026-10-03T23:20:35Z; trend_review_037 (T33).
+1. Why: the experimentally harmful Co_Mn antisite (S0179, S0018) after all other tested CMS defects were tolerated (010, 086, 123). Rejected: Co0.50Mn0.30Si0.20 (Z antisite), Co0.375Fe0.125Mn0.25Si0.25 (internal run of 123), Co0.50Mn0.20Fe0.05Si0.25 (confounded swap).
+2. Fit 10.684. Co(Y) 1.60 muB; M 4.84 (SP 5.30); minority DOS 16.5 at E_F (in-gap peak); P_DOS -0.04; P_sigma 0.997; rho 7.4; Tc_tc 935 K.
+3. Partially supported: DOS-killing, transport-neutral defect; TMR loss vs CPP-GMR robustness.
+

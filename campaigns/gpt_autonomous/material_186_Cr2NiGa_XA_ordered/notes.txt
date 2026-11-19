@@ -1,0 +1,5 @@
+Material186 final
+Ideal ordered inverse-XA Cr2NiGa stabilizes a 0.9564muB ferrimagnetic branch with very high mean-field Tc 1507.816K and low rho 14.33,but P_DOS 0.7293 and P_sigma 0.598871 remain below the polarization target.No bz45 is triggered.
+Versus M185 ideal cubic Mn2FeGe,absM 2.0241->0.9564 enters the one-muB regime,Tc 346.490->1507.816K rises sharply,absP 0.6608->0.5989 decreases,and rho 57.04->14.33 improves.
+S0335 finds Ni/Ga-disordered B2 Cr2NiGa paramagnetic to2K with mu_eff0.71muB/f.u. and rho about5micro-ohm cm at4K;S0320 motivates an ordered inverse-Heusler gap test.The ideal XA calculation instead gives M 0.9564muB and Tc 1507.8K,showing a strong order effect,but P_sigma 0.5989 remains sub-target and cannot describe the measured B2 state.
+Do not recommend ideal Cr2NiGa as a spin electrode despite high calculated Tc;ordering creates magnetism but not target polarization.After full reload,seek a distinct composition with stronger polarization evidence or test a disorder-tolerant mechanism.

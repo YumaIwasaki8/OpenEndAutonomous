@@ -1,0 +1,7 @@
+MATERIAL 299 - B2 Co47.5Fe50Al2.5, Al site-preference test (Al analogue of 289/291)
+Spec reload 2026-10-10T05:58:27Z; trend_review_103.
+1. Why: Al is the last untested filter solute of the B2 front (161/273/287). Rejected: Co0.475Fe0.50Mg0.025 (no ranking impact), NiMnSb0.625P0.375 (T150), Co0.50Fe0.45Zn0.05 A2 (predicted).
+2. Scan bracketed (vertex 5.395). Alpha 0.9681 / 6.95 / 1808 K; beta 0.920; dE +3.46 mRy/cell; cnd 60 check -0.7% rho.
+3. Not supported (P_sigma); H-Al-Fe-site supported energetically and functionally.
+4. T166: Al and Zn site-robust, Cu site-fragile; Al alone needs Co45 or a Cu/Zn partner.
+

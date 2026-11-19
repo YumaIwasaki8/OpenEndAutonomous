@@ -1,0 +1,1 @@
+REOPEN 2026-10-01 08:02:39Z: internal run_005 (10% Mn4c/Co4d swap) registered because run_004 energy shows Co/Z antisites cost ~2.5 eV/pair (E run_004 - run_001 = +18.55 mRy/cell at 0.1 pair/cell).

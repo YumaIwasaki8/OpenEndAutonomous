@@ -1,0 +1,8 @@
+MATERIAL 013 - Fe0.63Co0.27Ge0.10 A2 (isoelectronic heavier sp additive)
+Spec reload 2026-09-28T15:35:25Z; trend_review_004 written (Al/Si reversal challenges T3).
+1. Why: discriminate valence-count vs level-depth explanation of Si > Al scattering. Rejected: Al+Si (predictable), P (phase-implausible), Si 5% (no mechanism test).
+2. Results: M 2.037 (Fe 2.54, Co 1.76, Ge -0.08). DOS up 2.84 / dn 7.39 -> P_DOS -0.45. sigma up 1.138 / dn 0.164 -> P_sigma 0.748; rho 33.40. Tc_tc 1586 K; J Fe-Fe 24.9, Fe-Co 26.4, Co-Co 19.1 meV.
+3. Supported: Ge ~ Si >> Al -> valence count controls.
+4. Rule: 4-e sp additives ~1.9x Al scattering in bcc FeCo at no moment penalty.
+5. Next: Co-enriched Si alloy to recover moment; Al+Si; TM additive.
+

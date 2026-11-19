@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "05B96B215D60A7A2125D26D3F217DB92A0D115B58E761DAE6CD2A5A979C9984F",
+    "output_sha256":  "D62F5D71AD605BD66ACD7C70FD12E00BB23B672E8DF41FF9075C7A474F64BB5A",
+    "potential_file":  "dat/FeCoNiCrCu_lowCr_A1.info",
+    "potential_sha256_after":  "0258ADDA073097505554EAB8FA97E4041D143378D0220356A6AA38E9E53FEB69",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-07T01:53:43Z",
+    "end_utc":  "2026-10-07T01:54:01Z",
+    "elapsed_sec":  17.6,
+    "exit_code":  0
+}

@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q105_01","2026-09-28T06:22:04Z","exact","web_primary_records","Co1.75Ru0.25MnSi","all","S0233 exact synthesized point","S0233","no PCAR"
+"Q105_02","2026-09-28T06:22:04Z","mechanism","web_primary_records","Co2-xRuxMnSi x.25 half metal transport","all","S0233 rigorous HM and T3 resistivity","S0233","band polarization not Kubo"
+"Q105_03","2026-09-28T06:22:04Z","series","web_primary_records","Co2-xRuxMnSi Tc lattice phase","all","S0233 single phase/Tc>750/lattice endpoints","S0233","lattice interpolated from endpoints"
+"Q105_04","2026-09-28T06:22:04Z","recent","web_primary_records","2024 2025 CoRuMnSi","2024-2026","no newer exact scalar verified","S0233","recent exact gap"
+"Q105_05","2026-09-28T06:22:04Z","alternative","web_primary_records","CoFeRuSn disorder","all","S0227/S0234 but disorder ambiguous","S0227;S0234","different composition"

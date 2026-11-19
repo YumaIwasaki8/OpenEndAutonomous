@@ -1,0 +1,24 @@
+c---------------------- dos ----------------------
+     dos   dat/Co2MnFeSiAl_L21
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     fcc     10.7000 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.200      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      12        300    0.005ch
+c    ntyp
+      3
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    Y       2       0      0.000     3   25    0.300000
+                                            26    0.700000
+    X       1       0      0.000     3   27    1.000000
+    Z       2       0      0.000     3   14    0.850000
+                                            13    0.150000
+c   natm
+     4
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     Y
+      0.250000    0.250000    0.250000     X
+      0.500000    0.500000    0.500000     Z
+      0.750000    0.750000    0.750000     X
+c------------------------------------------------------------

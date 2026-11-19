@@ -1,0 +1,5 @@
+list(material_id = "material_074", iteration_id = "iteration_074", 
+    frozen_at_utc = "2026-09-27T13:56:01Z", formula = "Mn2V0.5Co0.5Al", 
+    prototype = "L21", site_occupancy = "{\"4a\":{\"V\":0.5,\"Co\":0.5},\"8c\":{\"Mn\":1},\"4b\":{\"Al\":1}}", 
+    a_bohr = 11.0548978290608, hypothesis = "The 24-electron ideal L21 V0.5Co0.5 Y-site state will converge to nearly compensated ferrimagnetism with finite opposing Mn and V/Co moments and strong absolute DOS/current polarization;because |M| is expected below0.05 muB/atom,the protocol will skip j/tc and compare only DOS/transport to literature-reported high ordering temperatures.", 
+    criteria = "Supported if released |M_cell|<.20 with nonzero opposing local moments,|P_DOS|>.80,|P_sigma|>.80,rho<200;partial if |M|<.4 and either |P_DOS|>.6 or |P_sigma|>.6;refuted if local opposition/compensation is lost or both polarizations<.4. Skip j/tc when |M|<.05 muB/atom;validate |P_sigma|>=.95.")

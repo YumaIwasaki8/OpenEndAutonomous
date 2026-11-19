@@ -1,0 +1,9 @@
+MATERIAL 002 - Co2Mn0.5Fe0.5Al0.5Si0.5, L21, Y=Mn0.5Fe0.5, Z=Al0.5Si0.5 (exploitation of material_001)
+Spec reload 2026-09-28T09:11:57Z (v4.2 sha CA9A1F59...).
+1. Why: material_001 had E_F 0.02 Ry above minority pseudogap minimum (P_DOS 0.169, M 5.27<5.5) but P_sigma 0.992 / Tc 1099 K. Hole doping by Al on Z (S0011 mechanism) chosen over Mn-richer Y (ALT1, known series S0005), isoelectronic Ge (ALT3, cannot fix e-count), CoFeMnSi Y-type (ALT4, would ignore exploitation interrupt).
+2. Results run_001: M 4.951 muB/cell (1.238/atom); Mn 3.06, Fe 2.90, Co 1.07, Al -0.10, Si -0.09. DOS up 14.92 / dn 4.01 -> P_DOS 0.576 (run_002 bzqlty16: 0.579). Minority DOS minimum at E_F (4.1 at -0.01, 7.2 at +0.01, 21.6 at +0.02 Ry). sigma up 2.275 / dn 0.0156 -> P_sigma 0.986; rho 18.98 uOhm cm. Tc_tc 1070 K (Tc_j 1074 K); Co-Mn 15.3, Co-Fe 21.7 meV.
+3. Hypothesis supported (all four frozen criteria).
+4. Trade-off: Z-site sp disorder halves majority conductivity; P_DOS gain comes with rho x2.2. Pseudogap not a clean gap.
+5. Application: MTJ/CPP-GMR electrode design intent, supported_bulk_screen.
+6. Next: separate Y-site vs Z-site disorder effects on rho at fixed 29.0 e/f.u.; consider B2-type disorder risk.
+

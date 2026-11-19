@@ -1,0 +1,5 @@
+Material 014 final interpretation
+P_DOS=0.838777 P_sigma_bz45=0.927298 rho_bz45=17.26798 Tc_tc=673.546 Tc_j=673.949 M_cell=4.5348
+Mesh sensitivity: delta P_sigma=+0.005315 relative rho=+0.72%
+Hypothesis partially supported: full Mn creates the strongest DOS polarization but misses transport-polarization and Tc floors.
+Treat as a DOS-only benchmark; leave Mn subdivision and test a distinct structural mechanism next.

@@ -1,0 +1,5 @@
+2026-10-02T20:33:27Z
+trend_review_176
+M267 confirms no-U localized4f model failure.
+Decision:B20 CoSi chiral semimetal endpoint.
+Sources:S0494;S0495;S0496

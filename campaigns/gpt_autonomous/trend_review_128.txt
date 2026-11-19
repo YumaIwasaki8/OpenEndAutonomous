@@ -1,0 +1,5 @@
+2026-09-30T21:11:29Z
+trend_review_128
+M213-M216 include one policy exclusion,qualified C1b benchmark,failed Co2Ti pair,and supported Co2MnSn.
+Decision:independent Mn1.1Sb NiAs interstitial CPA magnetostructural topology.
+Sources:S0377;S0378

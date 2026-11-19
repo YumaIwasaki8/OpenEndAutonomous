@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q189_01","2026-09-30T09:16:29Z","exact","web_primary_publishers","Mn2FeAl inverse Heusler","all","theory and experiment","S0320;S0336;S0337","multiple phases"
+"Q189_02","2026-09-30T09:16:29Z","lattice","web_primary_publishers","Mn2FeAl lattice5.75","all","S0320 a5.75A","S0320","calculated"
+"Q189_03","2026-09-30T09:16:29Z","ideal_electronic","web_primary_publishers","Mn2FeAl half metal","all","near-half-metal M1.0009","S0320","ideal order"
+"Q189_04","2026-09-30T09:16:29Z","epitaxy","web_primary_publishers","Mn2FeAl B2 epitaxial","all","B2 film","S0336","film differs"
+"Q189_05","2026-09-30T09:16:29Z","order","web_primary_publishers","Mn2FeAl quantitative atomic order","all","L21B33percent disorder;non-HM AMR","S0337","disordered film"
+"Q189_06","2026-09-30T09:16:29Z","alternatives","web_primary_publishers","Mn2FeAl Cr2NiGe V2FeGe","all","three finalists checked","S0320;S0336;S0337","mixed"

@@ -1,0 +1,5 @@
+Material223 final
+Ordered L21 Co2MnGe gives M5.0135muB,Tc764.4K,P_DOS0.8302,validated P_sigma0.977344 and rho6.28.The near-integer released moment and mesh-stable high current asymmetry support the bulk benchmark,but do not establish interface or finite-temperature polarization.
+Versus M216 Co2MnSn,M5.0834->5.0135,Tc742.6->764.4K,P_sigma0.9164->0.9773 and rho6.38->6.28.Co2MnGe is the stronger validated current filter.Versus M200 Co2FeGe,the Mn endpoint tests the five-muB Slater-Pauling branch.
+S0381 reports exact L21 Co2MnGe crystallography,photoemission and transport at a about5.747A;the calculated M5.0135 is near the expected five-muB Slater-Pauling value.S0382 directly observes sub-10-fs element-to-element spin transfer in half-metallic Co2MnGe;the static calculation addresses only the equilibrium bulk baseline.
+Retain Co2MnGe as a validated bulk high-polarization comparator,but do not infer device-interface performance.Next material should be distinct rather than another immediate Co2MnZ interpolation.

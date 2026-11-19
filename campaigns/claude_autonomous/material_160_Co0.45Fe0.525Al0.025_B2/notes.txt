@@ -1,0 +1,6 @@
+MATERIAL 160 - B2 Co0.45Fe0.525Al0.025 (A Fe0.95Al0.05 / B Co0.9Fe0.1)
+Spec reload 2026-10-05T03:16:51Z; trend_review_051.
+1. Why: dose response of the 028 mechanism (Al essential per 159). Rejected: Co0.45Fe0.50Ni0.025Al0.025 B2 (confounded), Co0.45Fe0.5375Al0.0125 B2 (near-null risk), Co0.45Fe0.50Ga0.05 B2 (chemistry not dose), new family (premature).
+2. Fit 5.394; P_DOS -0.31; sigma_dn 0.055 (linear midpoint 0.095, sub-linear); P_sigma 0.9825; rho 6.99 (cnd 44) / 7.17 (cnd 60); M 2.197; Tc_tc 1810 K.
+3. Not supported on the frozen thresholds (a, b miss by 0.0025 and 0.17); sub-linear mechanism supported; new Pareto-front point; exploitation signal.
+

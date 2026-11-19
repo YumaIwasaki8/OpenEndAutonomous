@@ -1,0 +1,5 @@
+Material 028 final interpretation
+M=5.6178 P_DOS=0.194633 Tc_j=827.452 Tc_tc=909.292 P_sigma_bz45=0.995759 rho_bz45=11.92618
+Mesh validation passed: delta P_sigma=+0.000067; relative delta rho=-0.0156
+Frozen hypothesis partially supported: transport/exchange preserved, predicted P_DOS increase falsified.
+No Pareto advance over M027; stop the one-neighbor local branch.

@@ -1,0 +1,7 @@
+MATERIAL 051 - Mn2V0.5Co0.5Al XA (MnA 4a | MnB 4c | Al 4b | V0.5Co0.5 4d)
+Spec reload 2026-09-29T08:10:01Z; trend_review_013.
+1. Why: test the 050 site-assignment diagnosis (inequivalent Mn in XA). Rejected: seeded L21 (mechanism excluded), Mn2CoAl0.5Si0.5 (not compensated), Co2MnSi0.75Al0.25 (mapped).
+2. Results: M 0.045/f.u. (MnA +2.34, MnB -1.92, Co +1.00, V -1.40). DOS up 37.15 / dn 4.89 per cell -> P_DOS 0.77. sigma up 0.149 / dn 0.119 -> P_sigma 0.11; rho 162.0. j/tc skipped (compensated policy).
+3. Partially supported: compensation yes (matches S0065), transport polarization no.
+4. Next: reduce 4d disorder (ordered 24-e XA with Z tuning).
+

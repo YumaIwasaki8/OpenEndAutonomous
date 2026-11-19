@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "C61812A5ADE7E7505D77C22A8E684EAECF5F04FC4335D4A8463D15B5E0B9457B",
+    "output_sha256":  "0E33479003A34BE6117FE07FB8E29528773DB740A8C2BD823A62466625522641",
+    "potential_file":  "dat/NCFZ_A1.info",
+    "potential_sha256_after":  "61F308E1EE4E16A4CCB67FDC9BD8CD48DEB2E0FE6F9ECAA5FD1B9C7432B5628A",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-08T20:37:39Z",
+    "end_utc":  "2026-10-08T20:40:13Z",
+    "elapsed_sec":  154.3,
+    "exit_code":  0
+}

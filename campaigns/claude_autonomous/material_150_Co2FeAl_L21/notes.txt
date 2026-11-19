@@ -1,0 +1,6 @@
+MATERIAL 150 - Co2FeAl L21 (ordered counterpart of 149)
+Spec reload 2026-10-04T20:49:27Z; trend_review_048.
+1. Why: order effect at 29.0 e; hoped for low rho at kept P. Rejected: Co0.50Fe0.25Al0.1875Si0.0625 B2 (does not address rho), Co0.50Fe0.20Mn0.05Al0.25 B2 (E_F out of valley), Co0.50Fe0.25Al0.125Ga0.125 B2 (small gain).
+2. Fit 10.799; M 4.90/f.u.; minority pseudogap at E_F (6.14); Tc_tc 1282 K; transport diagnostic only (ordered).
+3. Inconclusive on transport (decision-design error: transport criteria for an ordered compound); Tc criterion holds.
+4. REOPENED 2026-10-05 (T48): run_004 10% DO3 Co/Fe exchange: P_sigma 0.982, rho 7.37, Tc 1185 K, P_DOS -0.27 (in-gap antisite states; S0118 consistent); cost 11.1 mRy/cell. Antisite benefit confined to 30-e edge regime.\n

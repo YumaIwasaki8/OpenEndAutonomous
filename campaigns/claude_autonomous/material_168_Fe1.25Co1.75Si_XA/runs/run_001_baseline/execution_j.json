@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "j",
+    "tag":  "",
+    "input":  "input_j.in",
+    "output":  "output_j.out",
+    "input_sha256":  "3F8DFC0AE0CFBD8F92446B80378DB0AA972FC856C4F7AEF63D8F12CC46CBBBA6",
+    "output_sha256":  "026E638FD61CA844FDFB1AAC2E94136C225E3D1461DBD1ED0883D682DF293A03",
+    "potential_file":  "dat/Fe125Co175Si_XA.info",
+    "potential_sha256_after":  "F3E29D6219312D5F5BF68B9139C44AD7941E4034B9D7F8C2F3FCBC7966DF9230",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-05T12:14:06Z",
+    "end_utc":  "2026-10-05T12:15:39Z",
+    "elapsed_sec":  93.2,
+    "exit_code":  0
+}

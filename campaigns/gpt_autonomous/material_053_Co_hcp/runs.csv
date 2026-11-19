@@ -1,0 +1,2 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","baseline","complete_valid_baseline",0,"2026-09-27T05:08:36Z","2026-09-27T05:11:23Z","material_053_Co_hcp/runs/run_001_baseline","all stages valid;realized hcp geometry verified;no trigger"

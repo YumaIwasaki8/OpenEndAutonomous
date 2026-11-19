@@ -1,0 +1,5 @@
+Material 180 final
+Ordered inverse-XA Cr2NiSi stabilizes a finite ferrimagnetic branch (absM=1.7870) with high mean-field Tc 956.852 K and low rho 33.88, but P_DOS -0.2016 and P_sigma -0.023369 show weak, nearly unpolarized metallic transport. No bz45 validation is triggered.
+Versus M179 Cr2CoP, absM 2.0040->1.7870 remains near two muB and Tc 697.614->956.852 K rises, but absP 0.999309->0.023369 collapses while rho 19.26->33.88 remains low.
+S0320 predicts inverse-XA Cr2NiSi at a=5.705 A with M=1.8915 muB and near-half-metallicity; S0328 independently predicts a ferrimagnetic but metallic state. AkaiKKR gives M 1.7870 muB with P_DOS -0.2016 and P_sigma -0.023369, supporting the finite ferrimagnetic branch but favoring S0328's metallic classification.
+Retain Cr2NiSi as a high-Tc low-resistivity but nearly unpolarized partial result. After full reload, do not extend the Cr2Ni(Si,Ge) pair automatically;select a distinct candidate with stronger polarization evidence.

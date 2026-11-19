@@ -1,0 +1,7 @@
+MATERIAL 229 - Y-type CoFeCrGe (low-Ms Tc calibration benchmark)
+Spec reload 2026-10-08T00:29:57Z; trend_review_083.
+1. Why: 118/119 meet P >= 0.99 at M < 0.7 muB/atom but Tc < 500 K; Y-type Tc under-estimated vs experiment (102, 007); S0326 reports CoFeCrGe Ms 3, Tc 866 K. Rejected: L21 Co2Cr0.6Fe0.4Al (Cr exchange limit), CoFeCr0.5Mn0.5(Al,Si) (confounded; CoMnCrAl 358 K), Co2MnAl (outside gap).
+2. Scan min at 10.81 (vertex 10.86). Type-I: M 2.99, P_sigma 0.994, Tc 450 K, rho 34.7, Fe(4d) nonmagnetic. Registered type-II run_004: 17 meV/f.u. lower, ferrimagnetic M 2.08, P 0.07, Tc 479 K, rho 23.7 - selected by the frozen rule but contradicts measured Ms.
+3. H-Ge-exchange not supported; H-method-limit supported (Tc -45..-48% in both orderings). T96.
+4. Next: exploitation interrupt on the rho axis of type-I CoFeCrGe (near-gap point using experimental Tc).
+

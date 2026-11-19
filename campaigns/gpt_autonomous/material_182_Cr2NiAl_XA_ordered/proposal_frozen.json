@@ -1,0 +1,7 @@
+list(material_id = "material_182", frozen_at_utc = "2026-09-30T04:46:44Z", 
+    formula = "Cr2NiAl", material_key = "Al0.25000000Cr0.50000000Ni0.25000000|XA", 
+    a_bohr = 10.7714389103669, a_ang = 5.7, site_occupancy = list(
+        `4a` = list(Si = 1), `4b` = list(Cr = 1), `4c` = list(
+            Ni = 1), `4d` = list(Cr = 1)), source_ids = c("S0320", 
+    "S0328"), hypothesis = "Cr2NiAl retains a finite approximately2muB ferrimagnetic branch with useful exchange and measurable spin selectivity.", 
+    criteria = "Supported:abs(M)1.4-2.4,Tc>=300,rho<=300,abs(P_sigma)>=.70. Partial:any three including M and Tc. Refute:abs(M)>4,Tc<100,rho>600 or abs(P_sigma)<0.05.")

@@ -1,0 +1,4 @@
+list(material_id = "material_062", iteration_id = "iteration_062", 
+    frozen_at_utc = "2026-09-27T08:33:28Z", formula = "Mn2VAl0.5Si0.5", 
+    prototype = "L21", a_bohr = 11.3194594865084, hypothesis = "After seed release,Mn2VAl0.5Si0.5 retains ferrimagnetic Mn/V opposition and shifts the negative current channel toward |P_sigma|>.90 while keeping M=1.0-2.0 muB/f.u.,Tc=450-900 K and rho<200 micro-ohm cm.", 
+    criteria = "Supported only on zero-field run if Mn*V<0,M=1-2,Tc=450-900,P_sigma<-.90,rho<200;partially supported if opposition persists,M=.5-2.5,Tc=250-1100,P_sigma<-.50,rho<400;refuted if opposition lost,M<.05/cell,Tc<100,|P_sigma|<.2 or rho>1000. Validate |P_sigma|>=.95,new Pareto point,or mechanistic surprise. Seed diagnostic only.")

@@ -1,0 +1,6 @@
+MATERIAL 109 - Cr2Mn(Sb0.75Bi0.25) L21 (X Cr / Y Mn / Z Sb0.75Bi0.25)
+Spec reload 2026-10-03T03:12:13Z; trend_review_029.
+1. Why: test the rule 'compensated half-metallic transport needs ordered TM sublattices' on a second Nv 24 family after 108 (TM disorder, P_sigma 0.155). Rejected: Cr0.50Mn0.25Sb0.25 L21 (ordered, broadening-limited transport), Mn0.375Fe0.25V0.125Al0.25 L21 (TM disorder), Mn0.50Ru0.25Ga0.125Ge0.125 XA (not compensated).
+2. run_001 oscillated (not converged); retry 1 (ewidth 1.2, pmix 0.003) converged. Scan 11.18-11.48 monotonic (minimum about 11.7, unbracketed). At 11.48: M 0.091/f.u., P_DOS 0.79, P_sigma 0.68, rho 31.6; j/tc skipped.
+3. Partially supported; sp-disorder rule supported (0.68 vs 0.155 for TM disorder). T26 closed.
+

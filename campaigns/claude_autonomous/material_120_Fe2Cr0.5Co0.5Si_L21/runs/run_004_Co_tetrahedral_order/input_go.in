@@ -1,0 +1,25 @@
+c---------------------- go ----------------------
+     go   dat/FCCS_XAm
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     fcc     10.6000 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      8        500    0.005ch
+c    ntyp
+      4
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    Z       1       0      0.000     3   14    1.000000
+    X1      1       0      0.000     3   26    1.000000
+    Y       2       0      0.000     3   26    0.500000
+                                            24    0.500000
+    X2      2       0      0.000     3   26    0.500000
+                                            27    0.500000
+c   natm
+     4
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     Z
+      0.250000    0.250000    0.250000     X1
+      0.500000    0.500000    0.500000     Y
+      0.750000    0.750000    0.750000     X2
+c------------------------------------------------------------

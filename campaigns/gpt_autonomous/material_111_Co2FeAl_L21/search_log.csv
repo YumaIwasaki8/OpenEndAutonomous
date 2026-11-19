@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q111_01","2026-09-28T08:56:49Z","exact","web_primary_records","Co2FeAl L21 ordered polarization","all","S0009 ideal ordered calculations;S0001 exact experimental family","S0009;S0001","ideal phase hard to realize"
+"Q111_02","2026-09-28T08:56:49Z","mechanism","web_primary_records","Co2FeAl L21 versus B2 Fe Al antisite","all","S0009 explicitly treats B2 antisites versus L21","S0009","method differs from AkaiKKR"
+"Q111_03","2026-09-28T08:56:49Z","recent","web_primary_records","2024 2025 ordered Co2FeAl based half metallic films","2024-2026","S0011/S0059 show current order-control activity","S0011;S0059","composition changes in recent studies"
+"Q111_04","2026-09-28T08:56:49Z","device","web_primary_records","L21 Co2FeAl MgO MTJ","all","interface calculations and S0001 warn bulk-to-device transfer","S0001","no direct device property calculated here"
+"Q111_05","2026-09-28T08:56:49Z","alternative","web_primary_records","Co2FeAlSi order spin polarization","all","S0009/S0011 retain Al/Si branch as alternative","S0009;S0011","not fixed composition"

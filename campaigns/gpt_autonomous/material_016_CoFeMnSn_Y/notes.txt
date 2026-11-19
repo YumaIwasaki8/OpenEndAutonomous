@@ -1,0 +1,4 @@
+Material 016 final interpretation
+M=5.7315 P_DOS=-0.399215 P_sigma=0.714058 rho=6.11723 Tc_j=598.134 Tc_tc=603.541
+Hypothesis not supported: exchange recovery is real, but the moment and both polarization criteria fail.
+The ideal calculated state must not be identified with the experimental SGS; retain exact literature synthesis evidence and model discrepancy.

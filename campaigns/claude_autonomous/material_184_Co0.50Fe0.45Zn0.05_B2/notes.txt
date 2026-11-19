@@ -1,0 +1,9 @@
+MATERIAL 184 - B2 Co50Fe45Zn5 (A Co / B Fe0.9Zn0.1)
+Spec reload 2026-10-06T06:43:40Z; trend_review_063 (d10 core vs sp valence).
+1. Why: separate Cu's d10 core from its single s-p electron. Rejected: Co0.50Fe0.225Cu0.025Si0.225Al0.025 (confounded Heusler transfer), Co0.50Fe0.45Ag0.05 (immiscible, size confound), Co0.50Fe0.45Al0.05 (changes d shell and valence at once).
+2. Fit 5.393; P_sigma 0.9953 (cnd 60 0.9953); rho 5.81 (5.83); M 2.084; Tc 1770 K; Zn -0.063; sigma_up 7.46 (Cu 11.22); sigma_dn 0.0176 (Cu 0.0535).
+3. Partially supported: valence controls the majority penalty; deeper d band improves minority selectivity (T56). Campaign-maximum P_sigma, new Pareto point.
+4. Exploitation interrupt: Zn dose and Cu/Zn co-substitution next.
+
+REOPEN 2026-10-06: run_005 Zn partial order -> P_sigma 0.9832 (order-sensitive); Zn site preference +0.65 eV per swap (Fe sublattice favoured).
+

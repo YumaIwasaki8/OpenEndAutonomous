@@ -1,0 +1,24 @@
+c---------------------- tc ----------------------
+     tc   dat/MRCG_XAs
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     fcc     11.2500 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      8        300    0.005ch
+c    ntyp
+      4
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    MnA     1       0      0.000     3   25    1.000000
+    MnC     1       0      0.000     3   25    1.000000
+    GaB     1       0      0.000     3   31    1.000000
+    RuCrD   2       0      0.000     3   44    0.500000
+                                            24    0.500000
+c   natm
+     4
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     MnA
+      0.250000    0.250000    0.250000     MnC
+      0.500000    0.500000    0.500000     GaB
+      0.750000    0.750000    0.750000     RuCrD
+c------------------------------------------------------------

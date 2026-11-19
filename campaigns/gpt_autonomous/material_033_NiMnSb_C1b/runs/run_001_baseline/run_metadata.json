@@ -1,0 +1,5 @@
+list(material_id = "material_033", run_id = "run_001", frozen_at_utc = "2026-09-27T00:19:14Z", 
+    hypothesis = "C1b NiMnSb preserves a minority gap and a conducting majority band,so it should retain the 4-muB Slater-Pauling moment and high Tc while lowering resistivity by at least an order of magnitude from spin-gapless M032.", 
+    criteria = "Supported if M=3.8-4.2,P_DOS>.7,P_sigma>.85,rho<100 and Tc_tc>600; partially supported if M/Tc pass and either polarization>.5 with rho<300; refuted if Tc<300,both polarizations<.3 or rho>1000. Validate if P_sigma>=.95 or a new Pareto point.", 
+    settings = list(a_bohr = 11.2060759190308, X = "Ni", Y = "Mn", 
+        Vc = "empty", Z = "Sb", real_atoms = 3))

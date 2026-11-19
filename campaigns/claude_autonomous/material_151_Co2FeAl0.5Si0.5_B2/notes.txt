@@ -1,0 +1,7 @@
+MATERIAL 151 - Co2FeAl0.5Si0.5 B2 (B2 counterpart of L21 064)
+Spec reload 2026-10-04T21:28:42Z; trend_review_048.
+1. Why: test the 149 valley at 29.5 e with Al/Si; close the B2/L21 CFAS pair; experimental B2 > L21 TMR (S0237). Rejected: Co0.50Fe0.25Al0.1875Si0.0625 B2 (interpolation), Co0.50Fe0.20Mn0.05Al0.25 B2 (lower edge, no device link), Co0.50Fe0.25Al0.125Ga0.125 B2 (isoelectronic), partial order of 149/150 (internal run).
+2. Fit 5.367; P_sigma 0.9925 (sigma_dn 0.0041); E_F at upper minority valley edge (min 2.52 at -0.02 Ry; 5.23 at E_F); rho 40.3; Tc_tc 1113 K; M 5.16/f.u. (SP 5.5).
+3. Partially supported (rho fails). B2 > L21 bulk P_sigma (0.9925 vs 0.957), same direction as S0237 TMR.
+Process: first launch stopped before solver (re-commit refused); a Select-String was mistakenly pointed at the host transcript directory while locating R (nothing used).
+

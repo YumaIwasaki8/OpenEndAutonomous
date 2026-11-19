@@ -1,0 +1,4 @@
+list(material_id = "material_040", run_id = "run_002", frozen_at_utc = "2026-09-27T01:36:52Z", 
+    uncertainty = "Baseline P_sigma=+0.061 contradicts published near-perfect negative transport despite P_DOS=-0.472; verify sign/magnitude at bz45", 
+    settings = list(stage = "cnd", bzqlty = 45, potential_copy = "exact local copy"), 
+    acceptance_tolerance = "abs(delta P_sigma)<=0.03 and abs(relative delta rho)<=20%")

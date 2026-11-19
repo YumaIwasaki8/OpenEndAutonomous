@@ -1,0 +1,3 @@
+"comparison_id","source_id","source_locator","reference_material","reference_structure_or_disorder","property","candidate_value","reference_value","unit","normalization","reference_conditions","candidate_conditions","comparability","difference","interpretation_or_limitation"
+"C091-1","S0025","Sci Rep 3 1455 abstract","FeCoNi(AlSi)0.2","as-cast HEA (phase not read)","saturation magnetization","1.300","1.129","muB/atom","1.15 T converted with calculated volume 11.44 A^3/atom","RT","0 K CPA A1","semi_quantitative","+15.1%","partly thermal (Tc ~940 K)"
+"C091-2","S0025","Sci Rep 3 1455 abstract","FeCoNi(AlSi)0.2","as-cast HEA","electrical resistivity","23.2","69.5","uOhm cm","none","RT","0 K residual CPA","lower_bound_only","-67%","residual part only; phonon/magnon excluded"

@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "cnd",
+    "tag":  "",
+    "input":  "input_cnd.in",
+    "output":  "output_cnd.out",
+    "input_sha256":  "F491F55D6A4F6A2030E9AE580D3D7EDE80CE561A774BB2FD32D5A446F9827BE8",
+    "output_sha256":  "77FAFAAB198B79F4B53ACF698904C42A86F2A7A6289FBA1AC81AB0C1EC28E35C",
+    "potential_file":  "dat/L21_Co2FeSn.info",
+    "potential_sha256_after":  "C98EEE33194F01CF85DF1F357B81CC74A62DD4BBFF1D699A2C137D083DE6B331",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-07T12:45:02Z",
+    "end_utc":  "2026-10-07T12:57:21Z",
+    "elapsed_sec":  738.8,
+    "exit_code":  0
+}

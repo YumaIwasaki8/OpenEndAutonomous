@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "cnd",
+    "tag":  "",
+    "input":  "input_cnd.in",
+    "output":  "output_cnd.out",
+    "input_sha256":  "E04091A1AF440D9EAC468A44C442F89AF5DACC08A85CCB8BB04F77B2D138A857",
+    "output_sha256":  "003CEE04A1970FB1E3207451F7A9303533F073C99F017DBE4D298C91C36963DA",
+    "potential_file":  "dat/Fe22V08Al_L21.info",
+    "potential_sha256_after":  "951274B0A4BC9E02A6CDDD2B8482F87ECEC78CE3A959F305CE0A1D114DF5C398",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-30T13:01:27Z",
+    "end_utc":  "2026-09-30T13:13:52Z",
+    "elapsed_sec":  745,
+    "exit_code":  0
+}

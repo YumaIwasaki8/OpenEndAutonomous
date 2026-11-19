@@ -1,0 +1,28 @@
+c---------------------- cnd ----------------------
+     cnd   dat/HEB2_MnFeCoNiCuAl
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     sc     5.4500 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      44        300    0.005ch
+c    ntyp
+      2
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    A       5       0      0.000     3   25    0.200000
+                                            26    0.200000
+                                            27    0.200000
+                                            28    0.200000
+                                            29    0.200000
+    B       6       0      0.000     3   25    0.100000
+                                            26    0.100000
+                                            27    0.100000
+                                            28    0.100000
+                                            29    0.100000
+                                            13    0.500000
+c   natm
+     2
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     A
+      0.500000    0.500000    0.500000     B
+c------------------------------------------------------------

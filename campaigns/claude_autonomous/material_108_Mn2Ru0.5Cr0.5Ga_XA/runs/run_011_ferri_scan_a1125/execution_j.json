@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "j",
+    "tag":  "",
+    "input":  "input_j.in",
+    "output":  "output_j.out",
+    "input_sha256":  "3BD4983DA5B721B3C1FF85BDC07EBEB297B94B7A221B32E7488BDAC40FEE806C",
+    "output_sha256":  "1A4B0930980D10171A0A5BFA3E5353498438BF80DD2716A5599DE84497B146E6",
+    "potential_file":  "dat/MRCG_XAs.info",
+    "potential_sha256_after":  "F64A8AD8B456571F9CEE9BB037D711E830AD0DAAAA6B881024FA9FB52606F57D",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-02T22:59:25Z",
+    "end_utc":  "2026-10-02T23:00:56Z",
+    "elapsed_sec":  91.3,
+    "exit_code":  0
+}

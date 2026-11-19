@@ -1,0 +1,7 @@
+MATERIAL 246 - B2 Co2MnGe (near-gap Mn host test of B2 filtering)
+Spec reload 2026-10-08T12:12:49Z; trend_review_094 (re-entry addendum).
+1. Why: T110 classified B2 filtering for Fe hosts only; Co2MnGe L21 (239) is near-gap (P 0.968). Rejected: Co2MnSn L21 (T106-predictable), NiAl-Cu spacer (line closed), B2 Co2MnSi (095 indicates).
+2. Scan min 5.46 (vertex 5.476). M 5.02; P_sigma 0.943; rho 59.6; Tc 576 K; sigma_up /10.4, sigma_dn /5.8 vs L21; DOS at E_F unparsed (diagnostic 10.3/1.4).
+3. Partially supported by count but decisive P criterion failed; T113: filtering needs large localized minority DOS (Fe/Al-Ga hosts).
+4. Next: refresh due after 249; consider final-ranking validation runs (133/132 lack cnd-mesh checks).
+

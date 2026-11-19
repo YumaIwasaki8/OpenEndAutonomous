@@ -1,0 +1,4 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_positive_seed","complete_seed_excluded",0,"2026-09-28T05:23:37Z","2026-09-28T05:56:44Z","material_103_Co1.96Mn1.04Si_L21_CPA/runs/run_001_seed","seed excluded;M=5.3680 cell;all transition-metal components positive;valid fcc geometry"
+"run_002","production_zero_field","complete_valid_supported",0,"2026-09-28T05:27:01Z","2026-09-28T05:56:44Z","material_103_Co1.96Mn1.04Si_L21_CPA/runs/run_002_zero_field","exact seed potential copied and renamed before field removal"
+"run_003","cnd_mesh_validation_bz45","complete_valid_bz45",0,"2026-09-28T05:42:16Z","2026-09-28T05:56:44Z","material_103_Co1.96Mn1.04Si_L21_CPA/runs/run_003_cnd_bz45","Frozen extreme-P_sigma trigger;explicit run_002 SCF dependency"

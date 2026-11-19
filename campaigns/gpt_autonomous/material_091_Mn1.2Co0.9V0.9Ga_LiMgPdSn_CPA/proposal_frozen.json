@@ -1,0 +1,4 @@
+list(material_id = "material_091", iteration_id = "iteration_091", 
+    frozen_at_utc = "2026-09-27T22:19:06Z", formula = "Mn1.2Co0.9V0.9Ga", 
+    prototype = "Y", a_bohr = 10.990458168211, hypothesis = "At the measured ribbon lattice,the endpoint-derived A/B antisite CPA model retains nonzero opposed local moments after seed removal and a small net 0K moment,with useful spin-dependent DOS/current despite disorder.", 
+    criteria = "Support:valid four-site CPA,opposed magnetic sublattices,|M|<.05/atom and either |P_DOS|>.50 or |P_sigma|>.50 with rho<300. Partial:opposed moments but |M|=.05-.20/atom or weak polarization. Refute:nonmagnetic collapse,parallel state,|M|>.20/atom or invalid geometry. Seed excluded;small-net skips j/tc;P_sigma>=.95 triggers bz45.")

@@ -1,0 +1,3 @@
+Material 069 final
+M 2.0029;Tc 544.343;P_DOS -0.783931;P_sigma bz35 -0.191210,bz45 -0.205625;rho bz35 93.951,bz45 95.233.
+Partially supported: exact literature DOS polarization is reproduced,but the frozen bulk-current and Tc targets fail. Dense transport confirms the DOS/current divergence.

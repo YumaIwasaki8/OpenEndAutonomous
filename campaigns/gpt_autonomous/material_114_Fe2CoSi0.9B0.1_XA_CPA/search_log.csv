@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q114_01","2026-09-28T10:03:16Z","exact","web_primary_records","Fe2CoSi0.9B0.1","all","S0241 exact x=.1 phase-pure endpoint","S0241","no measured transport polarization"
+"Q114_02","2026-09-28T10:03:16Z","mechanism","web_primary_records","Fe2CoSi B substitution half metallic","all","S0241 EF shift and secondary-phase trend","S0241","DOS polarization differs from Kubo"
+"Q114_03","2026-09-28T10:03:16Z","recent","web_primary_records","2026 Fe2CoSi boron","2024-2026","S0240 recent inverse half-metal transition","S0240","abstract only"
+"Q114_04","2026-09-28T10:03:16Z","alternative","web_primary_records","Fe2CoSi0.75B0.25","all","S0241 exact high-B phase caveat","S0241","secondary phase"
+"Q114_05","2026-09-28T10:03:16Z","alternative","web_primary_records","Fe1.75Cr0.25CoSi","2024","S0056 exact Cr series;M024 local x=.5 adverse","S0056;material_024","x=.25 local not yet computed"
+"Q114_06","2026-09-28T10:03:16Z","device","web_primary_records","Fe2CoSiB spintronics","all","S0241 spintronics motivation","S0241","bulk screen only"

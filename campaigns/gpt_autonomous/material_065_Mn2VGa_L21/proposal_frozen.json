@@ -1,0 +1,4 @@
+list(material_id = "material_065", iteration_id = "iteration_065", 
+    frozen_at_utc = "2026-09-27T10:15:57Z", formula = "Mn2VGa", 
+    prototype = "L21", a_bohr = 11.1588327659152, hypothesis = "At the measured 5.905 A lattice,zero-field ordered Mn2VGa will retain antiparallel Mn/V moments,M=1.2-2.3 muB/f.u.,Tc=600-950 K,negative P_sigma below -.70,and rho below300 micro-ohm cm;relative to M064 it should recover transition scale without losing the negative-current sign.", 
+    criteria = "Supported only on zero-field run if Mn*V<0,M=1.2-2.3,Tc=600-950,P_sigma<-.70,rho<300;partial if opposition,Tc400-1100,P_sigma<-.30,rho<600;refuted if opposition lost,Tc<250,|P_sigma|<.10 or rho>1500. Validate |P_sigma|>=.95,new Pareto behavior,or mesh-sensitive transport.")

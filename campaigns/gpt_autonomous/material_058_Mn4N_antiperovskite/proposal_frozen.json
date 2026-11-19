@@ -1,0 +1,5 @@
+list(material_id = "material_058", iteration_id = "iteration_058", 
+    frozen_at_utc = "2026-09-27T06:57:52Z", formula = "Mn4N", 
+    prototype = "ANTIPEROVSKITE", a_bohr = 7.31324010230173, 
+    hypothesis = "After opposite diagnostic seed fields are removed, cubic Mn4N retains a collinear ferrimagnetic zero-field solution with Mn(I) and Mn(II) moments of opposite sign,a 0.5-1.6 muB/cell net moment,500-950 K exchange scale,metallic rho below300 micro-ohm cm and nonzero longitudinal current polarization.", 
+    criteria = "Supported only on released-field run if MnI*MnII<0,M=0.5-1.6,Tc=500-950,|P_sigma|>.1 and rho<300;partially supported if opposition persists with M=.2-2.5,Tc=300-1100 and rho<600;refuted if zero-field state loses opposition or M<.05/cell. Validate if |P_sigma|>=.95,new Pareto point,or mechanistic surprise. Seed run is diagnostic only.")

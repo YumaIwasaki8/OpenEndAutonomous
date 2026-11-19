@@ -1,0 +1,2 @@
+﻿duplicate_id,canonical_id,basis,flagged_utc,affected_records
+S0056,S0020,"same title/first author/year (Guillemard 2019, Ultralow magnetic damping in Co2Mn-based Heusler compounds); S0020 lacked DOI so DOI dedup missed it; DOI 10.1103/PhysRevApplied.11.064009 belongs to S0020",2026-09-29T03:07:55Z,"material_042 decision/interpretation cite S0056; treat as S0020 from material_043 on"

@@ -1,0 +1,3 @@
+Material 060 final
+M=0.8426;P_DOS=NA_invalid;Tc_j=78.321;Tc_tc=80.114;Tc_j_bz12=77.607;Tc_tc_bz12=80.502;P_sigma=-0.048662;rho=19.01663
+Not supported: low moment,exchange and current polarization;DOS retry invalid;low-Tc surprise validated;B2 branch not justified.

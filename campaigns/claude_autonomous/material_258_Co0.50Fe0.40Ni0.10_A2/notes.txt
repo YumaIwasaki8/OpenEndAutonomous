@@ -1,0 +1,8 @@
+MATERIAL 258 - A2 Co50Fe40Ni10 (Ni-dose follow-up of the order-insensitive bcc filter 144)
+Spec reloads 2026-10-08T20:53:12Z and 21:26:33Z (after the 133 order-sensitivity re-closure); trend_review_097 (re-entry addendum).
+0. During this decision 133 got an internal 10% Co/Mn swap run: P 0.9875, rho 47 (x7.6); existing 001 run_090 shows Fe on Y halves the antisite penalty.
+1. Why: front points are order-sensitive; A2 Ni5 (144) is the best order-insensitive point with a still-fast minority channel. Rejected: Ni+Cu (Cu immiscible), Ni+Zn (two variables), Co45Fe45Ni10 (Co/Fe confound).
+2. Scan min 5.38 (vertex 5.371). P 0.9267, rho 3.63, Tc 1634 K; sigma_up 11.53 (144: 10.99), sigma_dn 0.439 (0.464).
+3. Partially supported (2/3; P short by 0.003); T125: Ni speeds the majority channel; new A2 Pareto point.
+4. Next: ten-material refresh (due); local follow-ups Ni15 or Ni+Cu in A2.
+

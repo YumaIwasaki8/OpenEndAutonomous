@@ -1,0 +1,1 @@
+{"potential_name":"Fe735Co245Al2_A2","brvtyp":"bcc","a":5.40,"c_over_a":1.0,"sdftyp":"pbe","magtyp":"mag","reltyp":"sra","types":[{"name":"FCA","comps":[[26,0.735],[27,0.245],[13,0.02]]}],"atoms":[[0,0,0,"FCA"]],"stage":{"go":{"bzqlty":12},"dos":{"bzqlty":16},"j":{"bzqlty":12},"tc":{"bzqlty":12},"cnd":{"bzqlty":40}}}

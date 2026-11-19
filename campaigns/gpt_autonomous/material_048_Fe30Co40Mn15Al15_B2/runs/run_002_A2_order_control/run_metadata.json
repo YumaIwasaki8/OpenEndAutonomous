@@ -1,0 +1,4 @@
+list(material_id = "material_048", run_id = "run_002", registered_at_utc = "2026-09-27T03:48:54Z", 
+    validation_reason = "B2 baseline overpredicts M/Tc and underpredicts experimental rho by 7.7x; bound chemical-order effect", 
+    settings = list(a_bohr = 5.44241123892222, sites = "Fe.3Co.4Mn.15Al.15@A2", 
+        prototype = "A2 order control", matched_to = "run_001 same composition/lattice"))

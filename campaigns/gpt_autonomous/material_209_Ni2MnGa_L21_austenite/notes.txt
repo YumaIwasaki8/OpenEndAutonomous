@@ -1,0 +1,5 @@
+Material209 final
+Cubic experimental-lattice Ni2MnGa gives M4.0979muB,Tc371.0K,P_DOS-0.3212,P_sigma0.570085 and rho4.04.It reproduces the austenite magnetic benchmarks and supports a moderately spin-polarized metal,not an ideal half-metal.
+M208 Fe2VAl was the nonmagnetic pseudogap branch-control;M209 restores M4.0979muB,Tc371.0K and P_sigma0.5701 with much lower rho4.04.The comparison demonstrates the intentionally distinct magnetic-shape-memory question.
+S0360/S0361 report cubic L21 a5.833A,Tc363-370K and moment about4.5muB/f.u.Calculated M4.0979 and Tc371.0K agree closely;P_sigma0.5701 is a workflow prediction for the ideal cubic parent.S0360 also establishes that the cubic phase transforms below220-235K.
+Close cubic Ni2MnGa as a successful exact austenite benchmark.Do not launch tetragonal/modulated variants automatically;after full reload select a distinct experimentally anchored material unless a later portfolio review prioritizes magnetostructural phase comparison.

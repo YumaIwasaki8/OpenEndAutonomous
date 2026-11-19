@@ -1,0 +1,4 @@
+list(material_id = "material_046", iteration_id = "iteration_046", 
+    frozen_at_utc = "2026-09-27T03:08:54Z", formula = "Fe0.49Co0.49V0.02", 
+    prototype = "B2", a_bohr = 5.39894753805583, hypothesis = "Two atomic percent randomly distributed V raises intrinsic residual scattering and improves the physical rationale for ductility while B2 FeCo order preserves most of the exceptional moment,exchange and positive current polarization of M036.", 
+    criteria = "Supported if M=4.3-4.6,Tc_tc>1400,P_sigma>.75 and rho=5-50; partially supported if M>4,Tc>1100,P_sigma>.5 and rho<100; refuted if M<3,Tc<700,P_sigma<=0 or rho>300. Validate if P_sigma>=.95,new Pareto point,or mechanistic surprise.")

@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "F47E8E68AD72FA16DFEF905D6D61589E9050C6AB83C93583600D3EB96B034B39",
+    "output_sha256":  "A7CBB3F18EE08362261F1ED877F90FF42D4412321CD02A7549427205BD25006C",
+    "potential_file":  "dat/FCCS_XAm.info",
+    "potential_sha256_after":  "2C85A603C65DEFBA1CAADA1E98C9E6E17795CD5D5192204B96455A61FB55E6F9",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-03T15:27:12Z",
+    "end_utc":  "2026-10-03T15:28:23Z",
+    "elapsed_sec":  71.5,
+    "exit_code":  0
+}

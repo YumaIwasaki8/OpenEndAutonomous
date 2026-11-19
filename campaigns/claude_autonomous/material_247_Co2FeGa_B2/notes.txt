@@ -1,0 +1,7 @@
+MATERIAL 247 - B2 Co2FeGa (prediction test of T113 in an Fe/group-III host)
+Spec reload 2026-10-08T12:43:58Z; trend_review_094.
+1. Why: T113 predicts B2 filtering for Fe hosts with group-III Z; Co2FeGa untested; Ga is the CFGG Z element. Rejected: L21 Co2FeGa (benchmark), A2 Co2FeAl (outside rule), B2 Co2FeAl0.5Ga0.5 (interpolation).
+2. Scan min 5.43 (vertex 5.440). M 4.94; P_sigma 0.969; rho 23.9; Tc 1019 K; minority DOS 6.0; sigma_dn 0.0282 (149: 0.0023).
+3. Partially supported by count; decisive P failed; T114: filtering needs E_F inside the B2 minority pseudogap (Al or Ga+Ge, not Ga at 29 e).
+4. Next: ten-material refresh after 249; half-metal front validation runs pending.
+

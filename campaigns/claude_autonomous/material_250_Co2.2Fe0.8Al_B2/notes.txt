@@ -1,0 +1,8 @@
+MATERIAL 250 - B2 Co2.2Fe0.8Al (Co-rich off-stoichiometric Co2FeAl; Co antisites on the Fe/Al sublattice)
+Spec reloads 2026-10-08T15:39:39Z and 16:02:27Z (after the 149 cnd 60 re-closure); trend_review_096 (ten-material refresh 240-249).
+0. During this decision 149 was mesh-validated (run_005 cnd 60: P 0.99722, rho 26.66; accepted).
+1. Why: A2 (249) collapsed P to 0.736 but mixes Co_B and Fe/Al_A defects; literature (S0118, S0179, S0018) singles out Co antisites. Rejected: Co-poor B2 Co1.8Fe1.2Al (ALT2, deferred), Co2Fe1.1Al0.9 (e-count, T115/151), Co2FeAl0.9Si0.1 (interpolation).
+2. Scan min 5.39 (vertex 5.392). M 4.72 (SP 5.2); P_sigma 0.9922; rho 26.1; Tc 1045 K; sigma_dn 0.0065 (x2.8); minority DOS 7.9.
+3. Partially supported (2/3), discriminator intermediate; T117: Co_B is a moderate defect; linear share of the A2 collapse about a tenth.
+4. Next: Co-poor side (Fe on the Co sublattice) to finish the T116 attribution.
+

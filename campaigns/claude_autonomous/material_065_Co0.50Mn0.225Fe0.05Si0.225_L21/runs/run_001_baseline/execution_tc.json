@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "8AD27A198987EBCFF8131276CF3FB653217040A00D097EB9B99E9CD900D14A6E",
+    "output_sha256":  "2203D0D2693A26C0D777EB52AAC721EC69E3CFD4C113D19A3FA3C5BD24B70205",
+    "potential_file":  "dat/CoMnFeSi_ZFe_L21_a1071.info",
+    "potential_sha256_after":  "47630ED2A86ADB3799DCE3D95156F14FC3CDFA3F2F5C1E8BC9FE5DD2E406F937",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-29T18:55:00Z",
+    "end_utc":  "2026-09-29T18:56:50Z",
+    "elapsed_sec":  109.5,
+    "exit_code":  0
+}

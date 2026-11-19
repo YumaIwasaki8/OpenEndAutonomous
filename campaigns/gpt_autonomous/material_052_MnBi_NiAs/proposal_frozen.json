@@ -1,0 +1,5 @@
+list(material_id = "material_052", iteration_id = "iteration_052", 
+    frozen_at_utc = "2026-09-27T04:47:38Z", formula = "MnBi", 
+    prototype = "HCP_NiAs", a_bohr = 8.10238973194545, c_over_a = 1.42629909506484, 
+    hypothesis = "Stoichiometric low-temperature NiAs MnBi retains a 3.2-4.3 muB moment and 500-900 K exchange scale while its clean-crystal metallic bands yield low intrinsic residual resistivity below 20 micro-ohm cm and at least modest longitudinal spin-current polarization; anisotropy and magnetoresistance are not tested.", 
+    criteria = "Supported if M=3.2-4.3,Tc_tc=500-900,|P_sigma|>.2 and rho<20; partially supported if M=2.5-4.8,Tc>350 and rho<100 with either |P_sigma|>.1 or |P_DOS|>.2; refuted if M<1.5,Tc<200 or rho>500. Validate if |P_sigma|>=.95,new Pareto point,or mechanistic surprise.")

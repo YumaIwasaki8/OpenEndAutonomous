@@ -1,0 +1,8 @@
+MATERIAL 016 - Fe0.63Co0.27Si0.07V0.03 A2 (Si-rich ratio of the complementary pair)
+Spec reload 2026-09-28T16:22:42Z.
+1. Why: 5% V nearly saturated majority blocking in material_015; shift ratio to Si to recover moment. Rejected: Al+Si control (deferred), Si+Cr (generality later), lower total (confounded).
+2. Results: M 1.989 (Fe 2.52, Co 1.77, Si -0.10, V -1.17). DOS up 3.16 / dn 6.77 -> P_DOS -0.36. sigma up 0.689 / dn 0.195 -> P_sigma 0.56; rho 49.24. Tc_tc 1597 K.
+3. Partially supported (both thresholds narrowly missed; refutation not met).
+4. Ratio line trades ~2.9 uOhm cm per 0.01 muB/atom; V moment grows at lower V.
+5. Next: Al+Si control, then Si+Cr.
+

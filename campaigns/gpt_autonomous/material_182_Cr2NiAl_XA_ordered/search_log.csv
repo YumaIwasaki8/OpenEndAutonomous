@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q182_01","2026-09-30T04:46:44Z","exact","web_primary_publishers","Cr2NiAl inverse Heusler DOI","all","primary survey","S0320","computational survey"
+"Q182_02","2026-09-30T04:46:44Z","lattice","web_primary_publishers","Cr2NiAl lattice5.700","all","a5.700A","S0320","calculated"
+"Q182_03","2026-09-30T04:46:44Z","magnetism","web_primary_publishers","Cr2NiAl moment half-metal","all","M1muB half-metal","S0320","theory"
+"Q182_04","2026-09-30T04:46:44Z","independent_theory","web_primary_publishers","Cr2NiAl 2024 half-metal","all","independent half-metal confirmation","S0328","abstract-level"
+"Q182_05","2026-09-30T04:46:44Z","experiment","web_primary_publishers","Cr2NiAl experimental XA room temperature magnetism","all","nanocrystalline XA soft RT ferromagnet","S0331","nanocrystalline;no direct P or Tc"
+"Q182_06","2026-09-30T04:46:44Z","alternatives","web_primary_publishers","Cr2NiAl Cr2NiGa Cr2CoSi Mn2FeSi Cr2MnGa","all","five alternatives","S0320;S0328;S0331","mixed"

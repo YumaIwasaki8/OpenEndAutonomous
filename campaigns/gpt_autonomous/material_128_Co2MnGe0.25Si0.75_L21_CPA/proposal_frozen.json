@@ -1,0 +1,4 @@
+list(material_id = "material_128", frozen_at_utc = "2026-09-28T15:33:59Z", 
+    formula = "Co2MnGe0.25Si0.75", site_occupancy = "{\"4a\":{\"Mn\":1},\"4b\":{\"Ge\":0.25,\"Si\":0.75},\"4c\":{\"Co\":1},\"4d\":{\"Co\":1}}", 
+    a_bohr = 10.6731731518863, hypothesis = "Isovalent Si enrichment preserves the near5muB count and minority gap while reducing Ge/Si CPA scattering;the smaller lattice may maintain or strengthen exchange,subject to distortion/antisite sensitivity.", 
+    criteria = "Support:P_sigma>=.995,Tc_tc>=850K,rho<=8,M4.9-5.1. Partial:any three including P_sigma>=.98. Refute:P_sigma<.95 or rho>20 or Tc<800. P_sigma>=.95 triggers exactly one bz45 cnd validation.")

@@ -1,0 +1,4 @@
+list(material_id = "material_123", frozen_at_utc = "2026-09-28T13:32:47Z", 
+    formula = "Co1.4Fe0.6CrGa", site_occupancy = "{\"4a\":{\"Ga\":1},\"4b\":{\"Co\":1},\"4c\":{\"Fe\":0.6,\"Co\":0.4},\"4d\":{\"Cr\":1}}", 
+    a_bohr = 10.9037197390907, hypothesis = "Increasing Co-on-Fe substitution from x=0.3 to x=0.4 strengthens Co-mediated exchange without pushing the ideal Y-type CPA state below useful positive current polarization;the test determines whether the Tc-polarization trade-off remains favorable at the experimental SGS boundary.", 
+    criteria = "Support:Tc_tc>575.25K,P_sigma>=.50,rho<=100. Partial:Tc improves and P_sigma>=.40. Refute:P_sigma<.40 or Tc fails to improve versus M122. P_sigma>=.95 triggers exactly one bz45 validation.")

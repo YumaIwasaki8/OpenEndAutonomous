@@ -1,0 +1,17 @@
+     j   dat/Co2FeAl_A2_release
+c brvtyp a c/a b/a alpha beta gamma
+     bcc 5.40461672, 1.000000,      ,      ,       ,      ,
+c edelt ewidth reltyp sdftyp magtyp record
+    0.001 1.000 sra pbe mag 2nd
+c outtyp bzqlty maxitr pmix
+    update 12 400 0.005ch
+c ntyp
+ 1
+c type ncmp rmt field mxl anclr conc
+ CFA 3 0  0.000 3 27 0.50000000
+                 26 0.25000000
+                 13 0.25000000
+c natm
+ 1
+c atmicx atmtyp
+ 0.000000 0.000000 0.000000 CFA

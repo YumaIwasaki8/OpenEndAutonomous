@@ -1,0 +1,13 @@
+{
+  "campaign_id": "akaikkr_web300_20261008",
+  "candidate_set_id": "web300_fixed_v1",
+  "material_id": "material_058",
+  "run_id": "run_001_baseline",
+  "attempt": 0,
+  "frozen_proposal_sha256": "43398055d0e7a4575dfd7c9018593f948efe0503727f2983180e690a5c06a0df",
+  "hypothesis": "A predeclared Ti fraction of 0.15 probes band filling and disorder scattering in a A2 Fe-Co-Ni matrix; the ladder separates magnetic dilution from possible resistivity gain. The hypothesis is supported only if validated AkaiKKR observables improve against within_group:A2_FeCoNi_Ti without an offsetting collapse in magnetic order or transport.",
+  "comparator": "material_056;SRC007",
+  "settings": "edelt=0.001 Ry; ewidth=1.0 Ry; sra; pbe; mag; bzqlty from prototype template; maxitr=500; pmix=0.005ch",
+  "prepared_utc": "2026-10-08T08:00:09Z",
+  "status": "prepared"
+}

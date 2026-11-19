@@ -1,0 +1,20 @@
+{
+ "material_id": "material_081",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "Y-Z disorder preserves the Co-Co minority gap to first order, so the B2 moment stays within 0.3 muB of the L21 value and P_DOS decreases by <0.2 relative to L21 (Co2FeGa).",
+ "planned_comparators": "material_047;material_080;material_082;material_003; literature: no verified quantitative comparator for B2 CPA of this exact composition in inspected sources",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 8,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T12:28:34Z"
+}

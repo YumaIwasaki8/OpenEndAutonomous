@@ -1,0 +1,8 @@
+MATERIAL 282 - C1b NiMnSb0.65P0.25Si0.10 (P compression + Si acceptor)
+Spec reload 2026-10-09T15:53:17Z; trend_review_101.
+1. Why: first local follow-up of the 281 interrupt; test additivity of the T148 levers. Rejected: P0.125 (second follow-up), P0.5 (NiMnP Tc risk), Ni-site Co in the P host (less calibrated).
+2. run_001 (10.82): P_sigma 0.99997, rho 13.17, Tc 1066 K, M 1.298, window -0.017..+0.017 (0.46 eV). run_002 (10.89): 0.999962 / 13.70 / 1061 K, window -0.011..+0.019.
+3. Partially supported ((b) fails); H-additive supported.
+4. T149: levers and solute costs add; 0.1 hole = +80 K and +4.5 uOhm cm.
+5. Process note: an empty directory LOCAL_DRIVE/t was created by mistake outside the campaign root during research (logged); removal blocked as protected.
+

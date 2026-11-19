@@ -1,0 +1,4 @@
+list(material_id = "material_166", frozen_at_utc = "2026-09-29T15:09:01Z", 
+    formula = "Mn2FeGa", a_bohr = 7.15809358746996, c_over_a = 1.91549407323319, 
+    hypothesis = "Tetragonal Mn-Mn compensation retains strong exchange while Fe supports polarized transport.", 
+    criteria = "Supported:abs(M)0.5-1.5,Tc>=650,rho<=300,abs(P_sigma)>=.40. Partial:any three including M and Tc. Refute:abs(M)>3,Tc<450,rho>500 or abs(P_sigma)<0.05. abs(P_sigma)>=.95 triggers exactly one bz45 cnd.")

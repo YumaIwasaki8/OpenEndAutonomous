@@ -1,0 +1,42 @@
+# trend_review_098 - Ten-material refresh (materials 250-259): order fragility of the electrode fronts and the chemistry of the order-insensitive bcc CoFe route (2026-10-08 UTC)
+
+Trigger (Section 6.1): ten-material refresh (last full refresh trend_review_096 at 250; bridge review 097 at 254) and a result that challenges the current interpretation (259: at equal VEC the Ni gain of T125 is not reproduced by a Co-richer binary, T126).
+
+## 1. What was re-checked across 250-259 and what changed
+| ID | Material | Key result (P_sigma / rho uOhm cm / Tc_tc K) | Rule |
+|---|---|---|---|
+| 250 | B2 Co2.2Fe0.8Al | 0.9922 / 26.1 / 1045 | T117 Co_B antisites mild |
+| 251 | B2 Co1.8Fe1.2Al | 0.980 / 41.2 / 982 | T118 Fe_X antisites worst |
+| 252 | B2 Co1.9FeAl1.1 | 0.9939 / 35.5 / 1065 | T119 A2 collapse is collective |
+| 253 | B2 Co50Fe37.5Al12.5 bridge | 0.994 / 16.4 / 1516 | T120 pseudogap forms at 5-12.5% Al; dominated by 185 |
+| 254 | B2 Co50Fe40Al5Cu2.5Zn2.5 | 0.984 (S=0.8: 0.965) / 10.65 | T121 Al does not make the filter order-robust |
+| 255 | A1 Co85Fe10Zn5 | 0.716 / 5.09 / 1427 | T122 fcc Zn filter works on a fast-minority host |
+| 256 | A1 Co80Fe10Zn10 | 0.731 / 7.69 / 1317 | T123 fcc Zn filter saturates |
+| 257 | A1 (NiCoFe)95Zn5 | 0.857 / 6.49 / 1160 | T124 filter is host-selective |
+| 258 | A2 Co50Fe40Ni10 | 0.927 / 3.63 / 1634 | T125 Ni speeds the majority channel |
+| 259 | A2 Co70Fe30 (iso-VEC, binary) | 0.839 / 4.88 / 1665 | T126 Ni gain is chemical, not VEC |
+
+Internal order checks in this block (same materials, no new IDs): 185 run_005 (B2 Co50Fe45Cu2.5Zn2.5 at S = 0.8): P 0.982 (ordered 0.9964), rho 5.49 (4.83), Tc 1734 K; ordering energy 1.68 mRy/atom. 133 run_005 (L21 Co2MnSi, 10% Co/Mn swap): P 0.9875, rho 47.3 (x7.6), Tc 883 K. 001 run_090 (existing, 5% Co/Y antisite): rho x2.0 only - Fe on Y mitigates. 149 re-validated at cnd 60 (P 0.99722, rho 26.66).
+
+Unchanged: the spin Pareto front remains C1b 132/045/228/047, L21 133/010/196/190, B2 FeCo 180/185/184, B2 Co2FeAl 149 and B2 Co2FeGa-Ge 248; the order-insensitive (A2) front is now 258 (0.927 / 3.63 / 1634 K) ahead of 144 and 183. Changed: (i) every high-P ordered front point loses P (B2 FeCo-Cu/Zn) or gains rho (L21 Co2MnSi) under realistic partial disorder, so order control is the main practical limitation of the campaign's best electrodes; (ii) the fcc filter route is closed (cap about 0.73 on CoFe hosts, harmful on NiCoFe); (iii) in disordered bcc CoFe the only additive that improves P and rho together is Ni, and 259 shows this is a chemical effect: at the same VEC 8.7 and the same moment (2.00 vs 2.03 muB/atom), Co70Fe30 has a slower majority channel (sigma_up 8.19 vs 11.53) and a faster minority channel (0.715 vs 0.439) because E_F lies on the rising flank of the Co-Fe minority d peak (16.7 vs 14.4 states/Ry).
+
+## 2. External evidence (re-checked and new)
+- S0331 Ahn, Shin, Loloee, Bass, Pratt 2010 (J. Appl. Phys. 108, 023908; abstract): CPP-MR of Co50Fe50 and Co70Fe30 with Cu gives unusually large bulk scattering asymmetries (beta about 0.88) and l_sf about 10 nm. The campaign's A2 Co70Fe30 P_sigma (0.839) is in this range (approximate comparison; per-alloy split and measurement temperature not verified at abstract level).
+- S0233 Shiokawa 2015 (J. Appl. Phys. 118; registry abstract record): the Valet-Fert beta of Co1-xFex and the nano-contact MR are maximised at Co0.5Fe0.5; oxygen impurities lower beta. This is an experimental composition maximum that the campaign has not yet tested in its own method for the binary (only Fe72Co28 200 and Co70Fe30 259 exist as binaries).
+- S0042 Kota, Takahashi, Tsuchiura, Sakuma 2009 (J. Appl. Phys. 105, 07B716; arXiv abstract re-opened): KKR-CPA Kubo-Greenwood resistivities of Fe-Co agree with low-temperature experiment; the conductivity polarization (86%) has the opposite sign to the DOS polarization (-73%), with s electrons carrying the current and minority s electrons scattered more by the d states. Independent same-type calculation that matches 259 (P_sigma 0.84, P_DOS -0.81) - the sign inversion is a property of Fe-Co, not a campaign artefact.
+- S0351 Chadov, D'Souza, Wollmann, Kiss, Fecher, Felser 2015 (Phys. Rev. B 91, 094203; arXiv 1412.3394 abstract, new): spin polarization of metals can be engineered through the spin-dependent mobilities rather than the carrier numbers, using chemical disorder from non-stoichiometry (Kubo-Greenwood, Mn3Ga). This is the closest published framing of T125/T126: Ni works on the mobility of the majority carriers, not on the DOS.
+- S0235 Starikov, Liu, Yuan, Kelly 2018 (Phys. Rev. B 97, 214415; abstract re-opened): first-principles scattering calculations including thermal lattice/spin disorder reproduce the temperature-dependent resistivity and damping of permalloy - finite-temperature scattering is computable, but not in the campaign's 0 K CPA-Kubo set-up (limitation for comparing P_sigma with room-temperature beta).
+- S0288 Barwal 2023 (STAM Methods, registry record; DOAJ page 403 this session): composition-gradient CoxFe1-x CPP-GMR; search summary (not verified against the paper) states an MR maximum over a broad Co range of about 0.3-0.65 - consistent with S0233.
+- Recent device need: S0247 Duan et al. 2026 (MetalMat; arXiv 2609.29857 abstract re-opened): effective electrode polarization is a momentum-, orbital-, symmetry- and interface-resolved transport property, not a scalar bulk quantity - bulk P_sigma screening ranks candidates but cannot settle device polarization. S0106 Barwal 2025 (Sci. Rep. 16, 1948; registry) and S0041 Taparia 2024 (STAM; search summary this session: CoFe/CFGG bilayer electrodes nearly triple the CPP-GMR ratio of single CoFe) show that CoFe layers remain the practical partner of Heusler electrodes in current CPP-GMR work.
+Primary papers from independent groups: S0331 (MSU/KIST), S0233, S0042 (Tohoku), S0351 (MPI Dresden), S0235 (Twente) - five. Recent (<= 24 months): S0247 (2026), S0106 (2025), S0041 (2024).
+
+## 3. Problem -> evidence -> gap -> implication
+Problem: the best ordered electrodes are order-fragile (185, 133), and device work still pairs Heusler electrodes with CoFe layers (S0041, S0106) whose bulk asymmetry is composition-dependent and maximal near Co50Fe50 (S0233, S0288). Evidence: the campaign's order-insensitive A2 route is Ni-driven and chemical (T125/T126); its two binary anchors (200 Fe72Co28: 0.732; 259 Co70Fe30: 0.839) bracket but do not include the experimental maximum composition Co50Fe50, and the campaign has no undoped binary at Co50 in either A2 or B2. Gap: without the A2 Co50Fe50 baseline the size of the Ni effect (144: 0.919, 258: 0.927) cannot be separated from the Co/Fe-ratio effect, and the campaign cannot test in its own method whether the binary asymmetry peaks at Co50 as measured (S0233) or rises monotonically toward Co70 (259). Implication: compute the binary A2 Co50Fe50 as a bounded benchmark (stopping condition: one material). If P_sigma(Co50) > P_sigma(Co70) = 0.839, the measured composition maximum is reproduced and the Ni gain at Co50 is measured from the right baseline; if it is lower, the measured maximum must come from interfaces/order rather than bulk A2 scattering. The undoped B2 Co50Fe50 (the reference of the whole B2 FeCo-X front) is the complementary benchmark and should compete in the following decision.
+
+## 4. Conflicting / negative evidence
+- T92 (225): in ordered B2 FeCo, Ni and Cu do not add up (Ni minority states at E_F refill the Cu valley) - Ni helps only in the disordered A2 state, so T125/T126 cannot simply be transferred to the B2 front.
+- A2 Cu and Zn lose their minority selectivity (183, 202): in A2 the only effective lever is majority-channel speed (Ni), so a combined A2 Ni+Cu/Zn filter is not expected to be additive.
+- S0247 warns that bulk P is not device polarization; the beta benchmark (S0331) is the closest bulk-transport quantity but still a device fit.
+
+## 5. Coverage
+Searches Q852-Q855 (decision 259) and Q856-Q859 (this refresh: recent CPP-GMR CoFe electrodes; disordered-alloy spin transport CPA 2025-2026; CoFeNi films 2026; plus re-opening of S0042, S0351, S0235, S0247 abstracts). Failures: KIST repository certificate error (S0331 page), DOAJ 403 (S0288), arXiv 1305.3848 PDF unreadable. New source this refresh: S0351 (Chadov 2015). AkaiKKR CPA can compute bulk A2/B2 binary transport at 0 K; it cannot include thermal spin/lattice disorder (S0235), interfaces (S0247), or short-range order.

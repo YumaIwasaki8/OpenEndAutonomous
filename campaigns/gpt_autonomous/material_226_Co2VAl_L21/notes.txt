@@ -1,0 +1,5 @@
+Material226 final
+Ideal L21 Co2VAl gives M1.8016muB,Tc176.5K,P_DOS0.3588,P_sigma0.4142 and rho18.93.The expected low moment and metallicity are reproduced,but weak exchange and moderate polarization refute a robust high-performance bulk half-metal screen under matched PBE/SRA.
+Versus M193 Co2VGa,M1.8662->1.8016,Tc344.9->176.5K,P_sigma-0.6244->0.4142 and rho35.20->18.93.The Al endpoint is weaker in exchange/current polarization under the matched ideal-order model.
+S0389 reports Co2VAl's pressure-dependent moment is affected by bcc precipitates rather than clean half-metal rigidity.S0390 finds unconventional critical behavior and magnetic disorder;calculated Tc176.5K and moderate P_sigma0.4142 are consistent with a fragile rather than robust idealized half-metal.
+Close Co2VAl as a weak-exchange moderate-polarization parent under this workflow.Do not pursue immediate B2 interpolation;select a distinct experimentally anchored material after reload.

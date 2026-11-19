@@ -1,0 +1,1 @@
+{"run_id":"run_001_baseline","purpose":"baseline go+props for B2 Fe0.60Co0.35Al0.05","hypothesis":"N(E_F) <= 7.0 states/Ry/atom with M >= 2.15 muB/atom","settings":"sc B2 a=5.415, go/dos/j/tc bzqlty 10/13/10/10, cnd 44 (validated 028 run_002), PBE SRA","scf_file":"output_go.out","retry_count":0,"depends_on":"none","notes":"B2 mesh settings as 028/036-038"}

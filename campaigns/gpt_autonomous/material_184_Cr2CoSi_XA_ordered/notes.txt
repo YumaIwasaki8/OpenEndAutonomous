@@ -1,0 +1,5 @@
+Material184 final
+Ordered inverse-XA Cr2CoSi stabilizes the predicted approximately1muB branch(absM=1.0381),with mean-field Tc 600.823K,P_DOS 0.8782,P_sigma 0.792994 and rho 37.42.All targets pass;abs(P_sigma)<.95 correctly suppresses bz45.
+Versus M183 Mn2FeSi,absM 2.0157->1.0381 enters the intended one-muB regime,Tc 167.454->600.823K rises above room temperature,absP 0.6624->0.7930 passes target,and rho 76.89->37.42 improves.
+S0320 predicts inverse-XA Cr2CoSi at a=5.657A with M=1.0086muB and near-half-metallicity;S0333 reports magnetic ball-milled Cr2CoSi nanoparticles but assigns L21 order.AkaiKKR reproduces the one-muB branch at M 1.0381 and yields strong P_sigma 0.792994 with Tc 600.8K,while the structural assignment remains unresolved.
+Retain Cr2CoSi as a supported order-sensitive candidate.After full reload,select a distinct composition and prioritize direct structural and magnetic evidence rather than assuming XA from composition alone.

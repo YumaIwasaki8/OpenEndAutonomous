@@ -1,0 +1,4 @@
+list(material_id = "material_223", frozen_at_utc = "2026-10-01T02:49:41Z", 
+    formula = "Co2MnGe", material_key = "Co0.50000000Ge0.25000000Mn0.25000000|L21", 
+    a_bohr = 10.8602560382243, source_ids = c("S0381", "S0382"
+    ))

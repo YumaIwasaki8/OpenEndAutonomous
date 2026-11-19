@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "9EBD06E979485AE2A4CC3BA61FADBC65FBE06D57FB7C097F1E293DDEE33BFA0D",
+    "output_sha256":  "112A94663E3418AE0E11C598B0081FFF87EB72D317EFD95C4728810CE30BF568",
+    "potential_file":  "dat/NZMS_C1b.info",
+    "potential_sha256_after":  "E0B8D246D0312B5596CFADC608F14BE11E3A4A5C0901BDE7296BB04D82AE552D",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-09T14:02:54Z",
+    "end_utc":  "2026-10-09T14:08:08Z",
+    "elapsed_sec":  313.7,
+    "exit_code":  0
+}

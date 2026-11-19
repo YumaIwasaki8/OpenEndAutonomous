@@ -1,0 +1,7 @@
+MATERIAL 174 - Ti2MnAl XA (inverse Heusler, 18 e)
+Spec reload 2026-10-05T19:20:48Z (repeated after the 150 re-close); trend_review_057 (family change, T49).
+1. Why: leave the saturated Co2FeZ antisite line; test whether the FCF-SGS state survives Ti/Mn antisite disorder, given conflicting experiments (SGS-like films S0259 vs paramagnetic disordered bulk S0261/U0126) and the Cr3Al counter-example (S0264). Rejected: Nb0.267Ti0.067Fe0.333Sb0.333 (thermoelectric; key observables not computable), Co0.50Fe0.25Sn0.25 (T47 saturated), Ti0.25V0.25Cr0.25Al0.25 (snippet-level evidence).
+2. Scan 11.54-12.02 bohr (two extensions); fit 11.666. Ordered: M 0.007 muB/atom, Mn 1.94, Ti -0.75/-0.85; N_up 1.08, N_dn 16.5, P_DOS -0.877. 25% exchange: +36.9 mRy/cell, Mn(4d) 2.20, Mn_4a -0.40, P_DOS +0.08, M 0.072 muB/atom, Tc_tc 445 K, P_sigma -0.47, rho 140.
+3. Frozen predicates met (c via the P_DOS branch); moment quenching contradicted, so Ti/Mn antisites do not explain paramagnetism.
+4. Next: different disorder channel or composition (Ti2Mn(Al,Si), Cr-Mn-Al A2), or return to the transport front with a new mechanism.
+

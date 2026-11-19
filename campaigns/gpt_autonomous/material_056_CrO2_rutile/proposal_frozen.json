@@ -1,0 +1,5 @@
+list(material_id = "material_056", iteration_id = "iteration_056", 
+    frozen_at_utc = "2026-09-27T06:08:09Z", formula = "CrO2", 
+    prototype = "RUTILE", a_bohr = 8.35447919697053, c_over_a = 0.659579280705723, 
+    u = 0.301, hypothesis = "Ideal rutile CrO2 has an integer-like 1.8-2.2 muB/f.u. moment,300-650 K exchange scale,metallic intrinsic rho below 200 micro-ohm cm and at least 85% velocity-weighted current polarization because one spin channel is gapped at low temperature.", 
+    criteria = "Supported if M=1.8-2.2 muB/f.u.,Tc_tc=300-650 K,|P_sigma|>=.85 and rho<200;partially supported if M=1.5-2.5,Tc=200-850,|P_sigma|>.5 and rho<500;refuted if M<.5,Tc<100,|P_sigma|<.2 or rho>1000. Validate if |P_sigma|>=.95,new Pareto point,or mechanistic surprise including DOS/current sign mismatch.")

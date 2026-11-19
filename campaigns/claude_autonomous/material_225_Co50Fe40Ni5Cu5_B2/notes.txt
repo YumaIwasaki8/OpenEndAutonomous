@@ -1,0 +1,7 @@
+MATERIAL 225 - B2 Co50Fe40Ni5Cu5 (additivity test of Ni majority short circuit + Cu minority valley)
+Spec reload 2026-10-07T10:54:36Z; trend_review_080 (return to core front).
+1. Why: combine T40 (145) and T55 (180) mechanisms acting on different spin channels. Rejected: more Cu/Zn (rho rises), double Cu (solubility), Ni+Zn (Zn costlier).
+2. Fit 5.377; rho 4.19; P_sigma 0.973; Tc 1675 K; sigma_dn 0.141 = 145's; M 1.969.
+3. Not supported; T92: Ni minority states override closed-shell suppression - mechanisms interfere.
+4. Next: front saturated for solute pairs; order robustness, Heusler front, or ranking validation.
+

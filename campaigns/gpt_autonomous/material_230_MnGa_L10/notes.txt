@@ -1,0 +1,5 @@
+Material230 final
+Equiatomic L10 MnGa gives M4.3920muB/f.u. (Mn4.3460,Ga-0.1008),Tc140.4K,P_DOS-0.4946,P_sigma0.5983 and rho9.93.The ideal static parent strongly overpolarizes Mn relative to the cited2.51muB and underestimates the experimental high exchange scale,so the magnetic target is not supported despite low rho and finite current asymmetry.
+Versus M225 L10 MnAl,M2.4446->4.3920,Tc561.6->140.4K,P_sigma0.5901->0.5983 and rho7.05->9.93.MnGa is more strongly spin split but has a much weaker calculated exchange scale under the matched model.
+S0398 reports equiatomic L10 sublattice moments Mn2.51/Ga-0.09muB;the calculated Mn4.3460/Ga-0.1008 shows a large static-PBE/ASA moment discrepancy.S0397 finds strong composition sensitivity and large SOC anisotropy;calculated Tc140.4K does not support the intended high-Tc parent and anisotropy is uncomputed.
+Do not promote ideal equiatomic MnGa as a supported hard-magnet screen.The two SCF failures plus moment/Tc discrepancy close this parent question;composition/antisite studies require a separately justified same-material follow-up,not immediate exploitation.

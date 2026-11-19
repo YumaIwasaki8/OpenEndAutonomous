@@ -1,0 +1,5 @@
+list(material_id = "material_103", iteration_id = "iteration_103", 
+    frozen_at_utc = "2026-09-28T05:23:37Z", formula = "Co1.96Mn1.04Si", 
+    prototype = "L21", site_occupancy = "{\"4a\":{\"Si\":1},\"4b\":{\"Mn\":1},\"4c\":{\"Co\":0.98,\"Mn\":0.02},\"4d\":{\"Co\":0.98,\"Mn\":0.02}}", 
+    a_bohr = 10.6845115086341, hypothesis = "Replacing2% of each Co sublattice by Mn recovers substantially more DOS polarization than M102's matched Co_Mn disorder while retaining P_sigma>=.99 and Tc>=800K;rho may rise but should remain below25 at half M100's Mn_Co dose.", 
+    criteria = "Support:P_DOS>=.70 and improves over M102 by>=.10,P_sigma>=.99,rho<25,Tc>=800. Partial:P_DOS improves by>=.10 and P_sigma>=.95 but rho25-40. Refute:P_DOS<=M102+.05,P_sigma<.95,rho>=40 or Tc<750. Seed excluded;P_sigma>=.95 triggers one bz45 cnd validation.")

@@ -1,0 +1,8 @@
+MATERIAL 281 - C1b NiMnSb0.75P0.25 (isoelectronic chemical compression)
+Spec reload 2026-10-09T14:55:52Z; trend_review_101.
+1. Why: count tuning only redistributes the C1b window (T147); test whether fixed-count compression widens it. Rejected: Co2(Mn,Ru)Si (Ru cost, no evidence), Ni(Co,Cu)MnSb pair (predicted), NiMnSb0.5Si0.25P0.25 (confounded).
+2. run_001 (10.89): P_sigma 0.99998, rho 8.72, Tc 980 K, M 1.330, window -0.017..+0.015 (0.44 eV). run_002 (10.96): 0.999975 / 9.05 / 983 K, window -0.011..+0.017 (0.38 eV) = same width as 046 Si0.25 at 10.96 but 0.010 Ry lower.
+3. Supported; H-compress.
+4. T148: lattice sets gap width, count sets E_F position and Tc; isoelectronic P compression widens and centres the gap at unchanged Tc, rho +2.7.
+5. Exploitation interrupt triggered: next decisions should test P dose and P + small acceptor.
+

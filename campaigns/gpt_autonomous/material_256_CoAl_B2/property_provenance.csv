@@ -1,0 +1,6 @@
+"property","run_id","stage","settings","source_file","status","unit","normalization"
+"SCF_energy_moment","run_002","go","mandatory zero-field release","runs/run_002_zero_field/output_go.out","calculated_valid","mixed","two-atom CoAl formula cell"
+"P_DOS","run_002","dos","bz12","runs/run_002_zero_field/output_dos.out","calculated_valid","fraction","intensive"
+"j_tc_policy","run_002","policy","abs(total_moment_atom)<0.05 mandatory skip","campaign specification v4.2","not_calculated_by_policy","policy","intensive"
+"P_sigma_baseline","run_002","cnd","bz35 trigger baseline","runs/run_002_zero_field/output_cnd.out","calculated_valid","fraction","intensive"
+"rho_baseline","run_002","cnd","bz35 trigger baseline","runs/run_002_zero_field/output_cnd.out","calculated_valid","micro_ohm_cm","intensive"

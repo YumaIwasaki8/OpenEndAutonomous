@@ -1,0 +1,1 @@
+{"run_id":"run_001_baseline","purpose":"B2 Co50Fe45Zn2.5Al2.5 baseline at 5.40","hypothesis":"D203 H-Al-pinning vs H-no-gain","acceptance_and_stopping":"scan 5.36/5.40/5.44; properties at lowest point","settings":"sc 2-site B2, go 10 (as 184)","scf_file":"output_go.out","retry_count":0,"depends_on":"none","notes":""}

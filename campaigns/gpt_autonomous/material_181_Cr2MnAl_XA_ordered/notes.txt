@@ -1,0 +1,5 @@
+Material181 final
+Ordered inverse-XA Cr2MnAl reproduces the approximately2muB ferrimagnetic branch (absM=2.0044),with high mean-field Tc 926.898K,P_DOS -0.8331,P_sigma -0.643795 and rho 84.54.The current polarization is substantial but below target,so no bz45 validation is triggered.
+Versus M180 Cr2NiSi,absM 1.7870->2.0044 stays near two muB,Tc 956.852->926.898K is similar,absP 0.0234->0.6438 recovers strongly,and rho 33.88->84.54 increases but remains within target.
+S0320 predicts inverse-XA Cr2MnAl at a=5.831A with M=-2muB and a0.204eV half-metal gap;S0329/S0330 report synthesized cubic/XA material with only low-temperature magnetic order.AkaiKKR reproduces absM 2.0044 and strong DOS polarization -0.8331,but P_sigma -0.643795 is not half-metal-like while mean-field Tc 926.9K highlights the ideal-order versus experiment conflict.
+Retain Cr2MnAl as a strong but sub-target polarization candidate and treat high calculated Tc as ideal-order evidence,not an experimental prediction.After full reload,select a distinct composition rather than extending the Cr2Mn pair.

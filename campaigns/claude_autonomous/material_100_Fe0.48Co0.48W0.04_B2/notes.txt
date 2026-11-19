@@ -1,0 +1,6 @@
+MATERIAL 100 - Fe0.48Co0.48W0.04 B2 (A Fe0.92W0.08 / B Co0.96Fe0.04)
+Spec reload 2026-10-01T03:19:42Z (second half deduplicated by host; NOTE logged); trend_review_027.
+1. Why: test 5d (W) vs 4d (Mo) resonant scattering at the 090 frontier composition. Rejected: Fe0.48Co0.48Ta0.04 B2, Fe0.48Co0.48Mo0.02W0.02 B2, Fe0.47Co0.47V0.02Mo0.04 B2.
+2. Minimum 5.46. M 2.206 (W +0.05); rho 56.7; P_sigma 0.22; Tc_tc 1669 K.
+3. Partially supported (rho 0.3 below threshold): W equivalent to Mo within uncertainty; group-6 lever characterized; line closed.
+

@@ -1,0 +1,6 @@
+MATERIAL 135 - Ni1.3MnSb (Ni0.3 on C1b 4d) - NOT CONVERGED
+Spec reload 2026-10-04T10:09:29Z; trend_review_043.
+1. Why: test whether excess Ni on the vacant site kills bulk P_sigma or only the DOS gap (S0214 composition; S0215 device context). Rejected: Ni0.3226Mn0.3548Sb0.3226 (repeats 048), Co0.50Mn0.125Fe0.10Cr0.025Si0.25 (closed line), Ni0.3333Mn0.30Cr0.0333Sb0.3333 (small gain).
+2. go not_converged: run_001 plateau -3.58 at 500 itr; retries ewidth 1.1 / pmix 0.010 / bzqlty 12 / pmix 0.015 / ewidth 0.9 all failed (noise floor). Energy stationary but criterion not met; no properties published.
+3. Inconclusive. Method lesson: high-fraction TM/vacancy CPA on 4d does not converge here.
+

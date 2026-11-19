@@ -1,0 +1,10 @@
+MATERIAL 068 - Fe3(Si0.62Al0.38) D03 (Sendust BENCHMARK, new application: MHz soft magnets)
+Spec reload 2026-09-29T22:41:51Z; trend_review_019 (new).
+1. Why: calibrate Ms and residual rho for MHz soft magnets before a Sn-on-Al substitution study (S0083). Rejected: Fe0.75Si0.155Al0.07Sn0.025 (needs comparator), Fe0.75Si0.155Al0.095 A2 (less relevant order), 032 antisite internal check.
+2. E(a) min ~10.74 bohr. Fe(0) 2.53, Fe(1/4) 1.66 muB; M 1.418 muB/atom = 162 emu/g (0 K) vs 144 emu/g RT measured; rho 11.8; P_sigma 0.50; Tc_tc 1110 K (vs ~733 K reported).
+3. Supported. Method reproduces Ms; Tc over-estimated ~50% (use comparatively).
+
+
+ADDENDUM 2026-09-30T01:16:56Z - internal validation run_004_partial_order_S05 (registered after material_070 exploitation interrupt; selected material-level properties unchanged):
+Order-parameter map at fixed composition Fe0.75Si0.155Al0.095 (residual rho, uOhm cm / M muB/atom / Tc_tc K): S=1 D03 (run_001) 11.8 / 1.418 / 1110; S=0.5 (run_004) 55.7 / 1.391 / 1035; S=0 B2 (material_070) 64.0 / 1.357 / 992.
+rho(S) is strongly nonlinear: half loss of D03 order gives 84% of the full B2 increase, close to a 1-S^2 (Nordheim-like) estimate of 51. Energy of S=0.5 is +0.0095 Ry/4-atom cell above D03 at the same a (random-antisite CPA), similar to B2 (+0.0091), so the D03 driving force is concentrated near full order. Practical meaning: small residual antisite disorder in annealed Sendust would already raise intrinsic rho strongly; the high-rho state does not require complete B2 disorder.

@@ -1,0 +1,5 @@
+2026-10-03T03:33:35Z
+trend_review_193
+M285 closes diamond Si baseline.
+Decision:diamond Ge narrow-gap control.
+Sources:S0544;S0545;S0547

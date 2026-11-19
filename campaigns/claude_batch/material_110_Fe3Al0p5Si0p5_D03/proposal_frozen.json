@@ -1,0 +1,150 @@
+{
+ "baseline_settings": {
+  "a_bohr": 10.8409,
+  "brvtyp": "fcc",
+  "c_over_a": 1.0,
+  "field_Ry": 0.0,
+  "go": {
+   "bzqlty": 6,
+   "edelt": 0.001,
+   "ewidth": 1.0,
+   "magtyp": "mag",
+   "maxitr": 500,
+   "outtyp": "update",
+   "pmix": "0.005ch",
+   "record": "init",
+   "reltyp": "sra",
+   "sdftyp": "pbe"
+  },
+  "mxl": 3,
+  "post": {
+   "bzqlty": {
+    "cnd": 35,
+    "dos": 10,
+    "j": 6,
+    "tc": 6
+   },
+   "ewidth": "same_as_selected_go",
+   "j_range": "default (1.5a)",
+   "maxitr": 1,
+   "mode": "fixed_potential",
+   "outtyp": "quit",
+   "record": "2nd"
+  },
+  "rmt": "auto(0)",
+  "template": "template_D03.in",
+  "vacancy_site": "none"
+ },
+ "campaign_id": "AKKR_WEB300_20261008",
+ "candidate_dir": "material_110_Fe3Al0p5Si0p5_D03",
+ "candidate_role": "discovery",
+ "candidate_set_id": "CANDSET_WEB300_v1",
+ "comparison_group_id": "G16_Fe3SiAl",
+ "composition_per_cell": {
+  "Al": 0.5,
+  "Fe": 3.0,
+  "Si": 0.5
+ },
+ "evidence_cutoff_utc": "2026-10-08T09:08:13Z",
+ "evidence_status": "limited",
+ "evidence_to_proposal": "S006 support the family mechanism (see literature.csv for claim-level mapping); candidate-specific numbers are not taken from any source",
+ "expected_benefit": "resistivity tuning for eddy-current suppression",
+ "formula": "Fe3Al0.5Si0.5",
+ "geometry": {
+  "brvtyp": "fcc",
+  "coordinate_convention": "Cartesian in units of a (AkaiKKR atmicx)",
+  "positions_fraction_of_a": [
+   {
+    "type": "A4a",
+    "xyz": [
+     0,
+     0,
+     0
+    ]
+   },
+   {
+    "type": "A8c",
+    "xyz": [
+     0.25,
+     0.25,
+     0.25
+    ]
+   },
+   {
+    "type": "B4b",
+    "xyz": [
+     0.5,
+     0.5,
+     0.5
+    ]
+   },
+   {
+    "type": "A8c",
+    "xyz": [
+     0.75,
+     0.75,
+     0.75
+    ]
+   }
+  ]
+ },
+ "hypothesis_test_criteria": "supported if converged moment and P_DOS follow the predicted direction (sign/trend stated in hypothesis) by at least the stated margin; partially_supported if direction holds but margin missed; not_supported if direction opposite; inconclusive if partner/SCF missing",
+ "initial_magnetic_model": "ferromagnetic_start; magtyp=mag, record=init atomic-like starting potential, field=0.0 Ry on all sites (no seed field)",
+ "intended_application": "high-frequency soft magnetic core / sensor layer (design intent)",
+ "internal_validation_policy": "SCF retries (max 5, record=init each): r1 ewidth=1.1 pmix=0.010ch; r2 ewidth=0.9 pmix=0.003ch; r3 ewidth=1.2 pmix=0.002ch; r4 ewidth=0.8 pmix=0.010ch; r5 ewidth=1.0 pmix=0.001ch maxitr=800. Property stages run once each in fixed-potential mode against the selected converged go. Conditional internal check (cap 1 extra run per material): if a property stage ends with a fatal error/incomplete output, re-run only that stage once with maxitr=0; no other sensitivity runs are planned. Close material after these caps.",
+ "internet_research_performed": "true",
+ "internet_research_policy": "allowed_required",
+ "iteration_id": "iteration_110",
+ "key_references": "S006: Complex magnetic behavior and high spin polarization in Fe3-xMnxSi alloys (M. Lezaic, P. Mavropoulos, S. Blugel, H. Ebert, 2011) doi:10.1103/PhysRevB.83.094434 [full_text]",
+ "lattice_a_bohr": "10.8409",
+ "lattice_estimation_basis": "Vegard-like atomic-volume sum: a^3 relation for D03 with effective volumes Al=13.30A3(assumption), Fe=11.65A3(S012), Si=11.20A3(assumption); a=5.7368 A = 10.8409 bohr; uncertainty +-2% (theory estimate, unrelaxed); calibration checks Mn2CoAl 5.798 A (S024) and Fe3Si 5.653 A (S006) within ~1%",
+ "local_evidence_reviewed_at_utc": "2026-10-08T09:08:13Z",
+ "local_evidence_scope": "local: specification, 8 AkaiKKR templates, parse_akaikkr.R (method/geometry conventions only); no local literature or historical calculations present",
+ "main_risks": "Fe3Al-Fe3Si miscibility and ordering not computed",
+ "material_id": "material_110",
+ "material_key": "Al0.12500000Fe0.75000000Si0.12500000|D03",
+ "nearest_prior_art": "S006 (Fe3Si endpoint)",
+ "novelty_assessment": "Composition Fe3Al0.5Si0.5 / prototype D03 (aliases: BiF3-type); date-bounded scope: family-level web searches up to 2026-10-08T09:08:13Z; no exact-composition search performed - novelty not assessed; absence of evidence is not novelty",
+ "novelty_status": "not_assessed",
+ "physical_hypothesis": "Moment increases slightly and P_DOS becomes more negative as Al replaces Si (EF lowered); resistivity rises from sp-site CPA scattering.",
+ "planned_comparator_ids": "material_109;material_111; literature: S006 (Fe3Si endpoint)",
+ "planned_property_stages": "go -> dos -> [j -> tc if |mu_atom|>=0.05 muB/real atom] -> cnd",
+ "proposal_rationale": "Fe3(Si(1-x)Al(x)) x=0.5: sp-sublattice electron-count tuning of D03 Fe3Si (Sendust-related chemistry) at fixed Fe content.",
+ "queue_position": 110,
+ "real_atoms_per_cell": 4.0,
+ "research_limitations": "Most sources inspected at abstract level only (see source_registry.csv evidence_access); several leads inaccessible (HTTP 403/429, unreadable PDF); English-language arXiv-centred coverage; no paywalled full texts; no exhaustive composition-level search",
+ "research_mode": "web_and_local",
+ "research_review_id": "research_reviews/web_review_001.md",
+ "selection_evidence_summary": "Evidence available at freeze (limited): S006 (Fe3Si endpoint). VEC=6.8750 e/atom; Zt(cell)=27.500; heavy (Pt/Pd/Ir) fraction=0.00 at.%.",
+ "selection_timestamp_utc": "2026-10-08T09:19:56Z",
+ "site_occupancy": [
+  {
+   "multiplicity": 1,
+   "occupancy": {
+    "Fe": 1.0
+   },
+   "type": "A4a"
+  },
+  {
+   "multiplicity": 2,
+   "occupancy": {
+    "Fe": 1.0
+   },
+   "type": "A8c"
+  },
+  {
+   "multiplicity": 1,
+   "occupancy": {
+    "Al": 0.5,
+    "Si": 0.5
+   },
+   "type": "B4b"
+  }
+ ],
+ "structure": "D03",
+ "summary_schema_version": "4.1",
+ "target_properties": "screening targets: moment, P_DOS, resistivity trend",
+ "theoretical_assumptions": "Collinear zero-field scalar-relativistic GGA(PBE) KKR-CPA at an estimated unrelaxed lattice; single-site CPA neglects short-range order and local relaxation; mean-field Tc overestimates experiment; no SOC (orbital moments not calculated); site assignment of the ordered prototype assumed as stated in rationale",
+ "web_research_reviewed_at_utc": "2026-10-08T09:08:13Z",
+ "web_research_scope": "Phase A web review 2026-10-08T09:00-09:08Z (WebSearch + WebFetch on arXiv/ar5iv, academeia.github.io, Wikipedia); family-level queries listed in research_reviews/research_log_at_freeze.csv; no exact-composition novelty search was performed for this entry"
+}

@@ -1,0 +1,7 @@
+MATERIAL 295 - B2 Co52.5Fe45Zn2.5, Co-rich antisite/count separation
+Spec reload 2026-10-10T03:27:44Z; trend_review_103.
+1. Why: separate Co_B harm from the count overshoot of 267 (mirror of 294). Rejected: Co0.525Fe0.4125Zn0.0625 (overshoot), Co0.50Fe0.475Mg0.025 (predictable), A2 Co0.50Fe0.45Zn0.05 (predicted loss).
+2. Scan bracketed (vertex 5.389). cnd 60: P_sigma 0.9667, rho 4.73, Tc 1785 K, M 2.157; Co(B) minority DOS 40.2 at E_F.
+3. Not supported; H-CoB-intrinsic.
+4. T162: asymmetric antisite map; window Co 45-50 at.%, Co-rich deviations most damaging.
+

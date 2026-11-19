@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q001_01","2026-09-26 03:17:13 UTC","exact_prior_art","web_search","Co2FeAl0.5Si0.5 L21 spin polarization TMR","all","Exact device-relevant composition found via S0001 references; direct primary article not fully retrieved","S0001","Nearest direct MTJ paper only cited within opened full text"
+"Q001_02","2026-09-26 03:17:13 UTC","mechanism_disorder","web_search","Co2FeAlSi disorder CPA spin polarization","all","Family evidence shows atomic disorder can reduce half-metallicity","S0001;S0007","No exact CPA transport comparator opened"
+"Q001_03","2026-09-26 03:17:13 UTC","recent_device_need","web_search","2024 2025 Heusler spin injector disorder","2024-09-26_to_2026-09-26","Recent primary studies show disorder and phase-control bottlenecks","S0006;S0007;S0008","Some sources abstract-only"
+"Q001_04","2026-09-26 03:17:13 UTC","finalist_exact","web_search","Co2MnSi room temperature spin polarization","all","Strong experimental benchmark found","S0002","none_identified_within_scope"
+"Q001_05","2026-09-26 03:17:13 UTC","finalist_mechanism","web_search","Co2Fe0.5Ti0.5Si disorder spin polarization","all","Mechanism-specific thin-film literature found but full text not verified","S0007","Abstract-level coverage"
+"Q001_06","2026-09-26 03:17:13 UTC","recent_multicomponent","web_search","2025 magnetic high entropy alloy transport","2024-09-26_to_2026-09-26","Recent HEA transport study found","S0005","Abstract-level coverage"

@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q163_01","2026-09-29T11:04:40Z","exact","web_primary_publishers","Fe2CuGa exact","all","primary full text","S0300","older study"
+"Q163_02","2026-09-29T11:04:40Z","structure","web_primary_publishers","Fe2CuGa inverse cubic","all","inverse cubic","S0300","lattice approximated within reported family range"
+"Q163_03","2026-09-29T11:04:40Z","magnetism","web_primary_publishers","Fe2CuGa moment Tc","all","M~4.2/Tc~798","S0300","Tc cross-source"
+"Q163_04","2026-09-29T11:04:40Z","disorder","web_primary_publishers","Fe2CuGa ordered disordered domains","all","coexisting domains","S0300","fractions unavailable"
+"Q163_05","2026-09-29T11:04:40Z","alternatives","web_primary_publishers","Fe2CuAl comparison","all","bounded alternatives","S0300","not opened fully"

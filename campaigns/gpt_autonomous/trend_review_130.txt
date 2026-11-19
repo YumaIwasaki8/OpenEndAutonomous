@@ -1,0 +1,5 @@
+2026-10-01T02:49:42Z
+trend_review_130
+M221-M222 closed pyrite collapse and established strong but moderate-polarization D03 Fe3Ga.
+Decision:exploit exact ordered Co2MnGe as a high-polarization L21 benchmark against M216 Co2MnSn and M200 Co2FeGe.
+Sources:S0381;S0382

@@ -1,0 +1,4 @@
+list(material_id = "material_025", iteration_id = "iteration_025", 
+    frozen_at_utc = "2026-09-26T13:27:04Z", formula = "Co2FeAl0.4Sn0.6", 
+    prototype = "L21", a_bohr = 11.10403, hypothesis = "Al/Sn Z-site alloying tunes EF so the dispersive sp-derived conduction channel remains strongly spin asymmetric even when total d-dominated DOS polarization is near zero; consequently Kubo P_sigma should exceed 0.90 with rho below 30 while Co-Fe exchange retains Tc above 800 K.", 
+    criteria = "Supported if M=5.0-5.6,P_sigma>0.90,rho<30,Tc_tc>800 K; partially supported if P_sigma>0.80,rho<50,Tc_tc>700 K with M in range; refuted if P_sigma<=0.8163 (M024),rho>=80,or Tc_tc<=600 K; P_DOS sign/magnitude is diagnostic only; inconclusive on invalid stages.")

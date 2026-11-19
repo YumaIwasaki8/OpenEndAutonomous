@@ -1,0 +1,6 @@
+MATERIAL 113 - Mn(Al0.6Ga0.25Mn0.15) L1_0 (st, c/a 1.28)
+Spec reload 2026-10-03T08:05:06Z; trend_review_031 (T28 opened).
+1. Why: antisite-Mn physics in rare-earth-free tau-type magnets (S0146, S0148). Rejected: Mn0.45Fe0.05Al0.50 L10 (MAE target), Mn0.50Al0.35Ga0.15 L10 (AFM superstructure not representable), Co0.50Fe0.25Mn0.125Si0.125 L21 (closed front). A high-entropy Co2 Y-site idea was dropped as a near-duplicate of 003.
+2. Geometry verified. Default: parallel Mn(B). Seeds: +/-0.10 failed (oscillation); +/-0.05 with pmix 0.003 converged; release: Mn(B) -3.32, 32.6 meV/atom lower; minimum about 5.20. M 1.96/cell (-34%); Tc_tc 245 K (Tc_j 333); in-plane J(Mn-Mn) -3.65 meV AFM vs FM +11.6/+7.6; P_sigma +0.64 (P_DOS -0.43); rho 39.9.
+3. Partially supported: antisite reproduced, Tc too low (competing AFM superexchange).
+

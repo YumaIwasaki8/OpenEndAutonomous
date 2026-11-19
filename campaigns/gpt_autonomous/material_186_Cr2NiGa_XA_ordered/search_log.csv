@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q186_01","2026-09-30T08:10:54Z","exact","web_primary_publishers","Cr2NiGa inverse Heusler","all","theory plus experiment","S0320;S0335","ordered theory/disordered experiment"
+"Q186_02","2026-09-30T08:10:54Z","lattice","web_primary_publishers","Cr2NiGa lattice parameter","all","B2 a_bcc2.8967A","S0335","metric converted to Heusler cell"
+"Q186_03","2026-09-30T08:10:54Z","magnetism","web_primary_publishers","Cr2NiGa magnetism","all","paramagnetic to2K;mu_eff0.71","S0335","different order"
+"Q186_04","2026-09-30T08:10:54Z","transport","web_primary_publishers","Cr2NiGa magnetoresistance","all","rho4K about5;MR112percent","S0335","high-field low-T experiment"
+"Q186_05","2026-09-30T08:10:54Z","order","web_primary_publishers","Cr2NiGa B2 XA disorder","all","Ni/Ga disorder established","S0335","ideal XA not synthesized"
+"Q186_06","2026-09-30T08:10:54Z","alternatives","web_primary_publishers","Cr2NiGa Cr2MnGa Mn2FeAl","all","three finalists checked","S0320;S0335","uneven exact evidence"

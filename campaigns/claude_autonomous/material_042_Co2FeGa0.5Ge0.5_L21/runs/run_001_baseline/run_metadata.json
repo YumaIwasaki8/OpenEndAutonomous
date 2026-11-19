@@ -1,0 +1,1 @@
+{"run_id":"run_001_baseline","purpose":"baseline go+props for L21 Co2FeGa0.5Ge0.5","hypothesis":"minority DOS at E_F <= 2.0 states/Ry/cell with M >= 1.30 muB/atom","settings":"fcc 4-site L21 a=10.85, go/dos/j/tc bzqlty 8/12/8/8, cnd 35 (validated 031 run_004), PBE SRA","scf_file":"output_go.out","retry_count":0,"depends_on":"none","notes":"Ga/Ge CPA on Z"}

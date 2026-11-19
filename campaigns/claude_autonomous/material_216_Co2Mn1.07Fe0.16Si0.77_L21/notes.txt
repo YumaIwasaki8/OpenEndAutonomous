@@ -1,0 +1,7 @@
+MATERIAL 216 - L21 Co2Mn1.07Fe0.16Si0.77 (Co-full)
+Spec reload 2026-10-07T04:32:52Z; trend_review_076.
+1. Why: separate Mn_Co vs Mn_Si effects found in 215. Rejected: Fe-free variant (confounded), Fe_Si variant (no basis), 215 cnd-45 internal.
+2. Fit 10.728; M 5.83/cell (SP 5.85); P_sigma 0.996; rho 31.9; Tc_tc 919 K.
+3. Partially supported; T83: Mn_Co dominates rho (~8x per at% vs Mn_Si); Mn_Si limits Tc.
+4. Next: leave off-stoichiometry; new low-rho/high-Tc route or ranking robustness.
+

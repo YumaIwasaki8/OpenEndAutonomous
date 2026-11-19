@@ -1,0 +1,7 @@
+MATERIAL 253 - B2 Co50Fe37.5Al12.5 (midpoint of the Co50 bridge between B2 FeCo-Al and B2 Co2FeAl)
+Spec reload 2026-10-08T17:54:42Z; trend_review_097 (new bridge review).
+1. Why: two validated B2 filtering fronts on the Co50 line (185 FeCo-Cu-Zn; 149 Co2FeAl), x35 minority-conduction drop between Al5 (056) and Al25 (149) with no intermediate data. Rejected: Al7.5 (near known points), Al17.5 (near Co2FeAl), Ga analogue (T114 confound), partial-order internal run of 185.
+2. Scan min 5.40 (vertex 5.395). P_sigma 0.994 (cnd 60 identical), rho 16.4, Tc 1516 K, minority DOS 5.3 with pseudogap at -0.01 Ry, sigma_dn 0.0079.
+3. Partially supported (2/3; rho misses by 2.6%); H-early-gap supported; T120: pseudogap forms between 5 and 12.5% Al; knee of the Al route; dominated by 185.
+4. Next: bridge closed (stopping rule); consider combining Al pseudogap with Cu/Zn filtering, or another front.
+

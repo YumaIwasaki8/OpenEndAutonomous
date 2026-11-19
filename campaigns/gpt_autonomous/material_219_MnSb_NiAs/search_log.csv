@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q219_01","2026-09-30T20:54:49Z","exact","primary_full_text","MnSb exact","all","phase-pure exact study","S0377","298K near transition"
+"Q219_02","2026-09-30T20:54:49Z","structure","primary_full_text","MnSb NiAs P63/mmc","all","hexagonal alpha phase","S0377","average structure"
+"Q219_03","2026-09-30T20:54:49Z","lattice","primary_full_text","MnSb lattice 298K","all","a3.97000 c6.19000","S0377","local deviations"
+"Q219_04","2026-09-30T20:54:49Z","moment","primary_full_text","MnSb moment","all","2.86muB/f.u.","S0377","ambient-pressure"
+"Q219_05","2026-09-30T20:54:49Z","transition","primary_full_text","MnSb Tc340","all","first-order318K","S0377","not a simple Heisenberg Tc"
+"Q219_06","2026-09-30T20:54:49Z","theory","primary_full_text","MnSb magnetostructural DFT","all","volume/distortion-sensitive exchange","S0378","theory method differs"
+"Q219_07","2026-09-30T20:54:49Z","alternatives","primary_full_text","MnSb MnP substituted MnSb","all","bounded alternatives","S0377;S0378","not frozen"

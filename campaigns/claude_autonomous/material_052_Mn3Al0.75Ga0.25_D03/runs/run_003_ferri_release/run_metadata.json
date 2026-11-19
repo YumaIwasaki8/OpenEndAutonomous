@@ -1,0 +1,1 @@
+{"run_id":"run_003_ferri_release","purpose":"field-free continuation of run_002 ferrimagnetic seed (validation of seeded state)","hypothesis":"ferrimagnetic state is a stable field-free SCF solution","settings":"as run_001, zero field, potential restarted from run_002 dat","scf_file":"output_go.out","retry_count":0,"depends_on":"run_002_ferri_seed (dat copied)","notes":""}

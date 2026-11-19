@@ -1,0 +1,20 @@
+{
+ "material_id": "material_106",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "Moment increases with x and P_DOS remains below the Si counterpart at the same x.",
+ "planned_comparators": "material_105; literature: No verified quantitative comparator was identified in the inspected sources",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 6,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T12:58:20Z"
+}

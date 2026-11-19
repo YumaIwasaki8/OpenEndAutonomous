@@ -1,0 +1,4 @@
+list(material_id = "material_078", run_id = "run_001b", frozen_at_utc = "2026-09-27T15:25:55Z", 
+    role = "diagnostic_initialization_only", settings = list(
+        ordered_Cr_Fe_initialization = TRUE, fields = "Cr +.02;Fe -.02", 
+        production_identity = "unchanged exact Cr/Fe CPA"))

@@ -1,0 +1,7 @@
+MATERIAL 267 - B2 Co52.5Fe42.5Zn5 (Co-rich side of the Zn-filter composition window; test of the T131 count-overshoot prediction)
+Spec reload 2026-10-09T01:53:14Z; trend_review_098.
+1. Why: 266 showed Fe-rich tolerance; T131 predicts a Co-rich penalty. Rejected: Co0.525Fe0.425Cu0.025Zn0.025 (mixed counts), Co0.50Fe0.45Zn0.05 with Zn on A (internal), Co0.50Fe0.425Zn0.075 (bracketed by 242).
+2. Scan min 5.395 (vertex 5.3905). P 0.9819, rho 5.77, Tc 1744 K; sigma_up 7.46 (unchanged), sigma_dn 0.068 (x3.9); E_F on the minority-peak flank.
+3. Targets not supported (1/3); discriminator supports H-count-overshoot; T134: asymmetric window (~20x); target Fe-rich side.
+4. Next: B2 line complete; refresh trend_review_099 before 270; other families.
+

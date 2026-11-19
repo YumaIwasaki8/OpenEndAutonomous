@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "64EA702B9D5A5A6B7BA31BC01A5D99D536F2AEBFE6FA73D08520CBE0166F8802",
+    "output_sha256":  "9677E744C79CB3C29A914802CB93F56DBB324DEDD811EDBEB4469641C95480B6",
+    "potential_file":  "dat/Co2MnFeSiAl_dilute_L21.info",
+    "potential_sha256_after":  "F13BE8B3D36C4E6EFA80F0929AA7392C250C99DE1E00752CDE7B9550DE287AC9",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-28T13:40:30Z",
+    "end_utc":  "2026-09-28T13:41:50Z",
+    "elapsed_sec":  80,
+    "exit_code":  0
+}

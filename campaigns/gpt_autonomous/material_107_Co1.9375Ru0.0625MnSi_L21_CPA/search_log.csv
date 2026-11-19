@@ -1,0 +1,5 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q107_01","2026-09-28T07:33:51Z","exact","web_primary_records","Co1.9375Ru0.0625MnSi OR Co2-xRuxMnSi 0.0625","all","no exact primary report;S0233 grid brackets candidate","S0233","bounded off-grid search"
+"Q107_02","2026-09-28T07:33:51Z","mechanism","web_primary_records","Co2-xRuxMnSi low Ru transport half metal","all","S0233 continuous tuning,Co/Ru hybridization and decreasing Tc","S0233","no conductivity polarization"
+"Q107_03","2026-09-28T07:33:51Z","alternative","web_primary_records","Co2-xRuxMnSi x=0.5 resistance Curie","all","S0233 exact x=.5 nearly/rigorous-band wording but semiconductive low-T resistance","S0233","no matched AkaiKKR Kubo value"
+"Q107_04","2026-09-28T07:33:51Z","device","web_primary_records","Co2MnSi MgO MTJ composition dependence","all","S0228 exact CMS/MgO composition-sensitive MTJ experiment","S0228","undoped electrode,not Ru alloy"

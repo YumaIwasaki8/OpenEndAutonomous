@@ -1,0 +1,18 @@
+{
+  "campaign_id": "AKKR_OpenEnd_20260928",
+  "target_material_count": "300",
+  "resolved_unique_material_count": "300",
+  "current_material_id": "material_300",
+  "current_run_id": "run_001_baseline",
+  "phase": "complete",
+  "next_action": "none: 300/300 materials resolved; final audit passed; final_summary.txt written",
+  "last_event_utc": "2026-10-10T07:57:37Z",
+  "solver_job_id": null,
+  "solver_workdir": "material_300_Co0.45Fe0.50Zn0.025Al0.025_B2/runs/run_004_cnd_mesh60",
+  "resume_evidence": null,
+  "research_status": null,
+  "last_validated_master": "2026-10-10T07:54:07Z",
+  "last_spec_reload_utc": "2026-10-10T07:03:46Z",
+  "specification_revision_or_hash": "v4.2;sha256=CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10",
+  "user_stop_requested": "FALSE"
+}

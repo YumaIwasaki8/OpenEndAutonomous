@@ -1,0 +1,4 @@
+list(material_id = "material_132", frozen_at_utc = "2026-09-28T17:27:11Z", 
+    formula = "Cu0.05Ni0.95MnSb", site_occupancy = "{\"4a\":{\"Cu\":0.05,\"Ni\":0.95},\"4c\":{\"Mn\":1},\"4b\":{\"vacancy\":1},\"4d\":{\"Sb\":1}}", 
+    a_bohr = 11.2202488649655, hypothesis = "Five-percent Cu preserves the M33/M130 spin-selective channel and SP-like M near4.05 while reducing CPA scattering and recovering exchange from M130,thus improving rho and Tc simultaneously relative to x0.1.", 
+    criteria = "Support:P_sigma>=.98,rho<=10,Tc_tc>=900K,M3.95-4.15. Partial:any three including P_sigma>=.90. Refute:P_sigma<.80 or rho>50 or Tc<800. P_sigma>=.95 triggers exactly one bz45 cnd validation.")

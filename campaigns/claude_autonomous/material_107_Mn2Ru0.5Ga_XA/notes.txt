@@ -1,0 +1,6 @@
+MATERIAL 107 - Mn2Ru0.5Ga XA (4a Mn / 4c Mn / 4b Ga / 4d Ru0.5Vac0.5)
+Spec reload 2026-10-01T12:12:17Z; trend_review_029 (T25 closed, T26 opened).
+1. Why: zero-moment ferrimagnetic half-metal anchor (S0138) with CPA-native Ru/vacancy disorder. Rejected: Mn0.50Ru0.25Ga0.25 XA (no disorder), Mn0.533333Ru0.186667Ga0.28 XA (no anchor), Ni0.45Co0.05Mn0.30Ga0.20 L21 (T25 closed).
+2. go did not converge in run_001 and 5 retries (runs 004-008); the vacancy component stalls at rms -1.4..-2.0 while the atomic components reach -7..-10.7. run_002 scan was interrupted; run_003 and the order test were not run.
+3. Inconclusive; method-map addition: a 50% empty-sphere CPA component on a TM site is not convergeable here. Next: vacancy-free MRG representative.
+

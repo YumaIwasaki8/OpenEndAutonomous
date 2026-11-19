@@ -1,0 +1,5 @@
+Material164 final
+Ideal regular-L21 Fe2MnGa reaches the desired moderate ferrimagnetic magnitude(abs(M)=2.0171),polarized conduction(abs(P_sigma)=0.6587) and acceptable rho41.88,but Tc41.589K decisively refutes the exchange objective. P_DOS0.7739 shows a strongly spin-asymmetric Fermi-level DOS;the failure is the exchange scale of this ideal magnetic branch.
+Versus M163,abs(M) 4.4307->2.0171 moves into the frozen moderate-moment window,while rho 3.79->41.88 worsens but remains acceptable and abs(P_sigma) 0.7108->0.6587 remains useful;Tc 437.9->41.6K collapses further.
+S0305 reports a cubic Fe2MnGa phase with Tc about750K and disorder-driven mixed FM/AFM behavior. The ideal regular-L21 branch gives Tc41.589K(difference -708.4K),so the measured high ordering scale cannot be assigned to this ordered branch without explicit disorder/magnetic-phase modeling.
+Close ideal regular-L21 Fe2MnGa as exchange-refuted. After full reload, choose a distinct exact composition or a literature-quantified disorder model;do not infer phase fractions from the mixed-phase report.

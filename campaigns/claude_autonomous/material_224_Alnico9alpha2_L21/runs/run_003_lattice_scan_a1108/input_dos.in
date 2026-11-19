@@ -1,0 +1,24 @@
+c---------------------- dos ----------------------
+     dos   dat/L21_alnico9_alpha2
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     fcc     11.0800 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.200      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      12        300    0.005ch
+c    ntyp
+      3
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    Y       2       0      0.000     3   22    0.800000
+                                            26    0.200000
+    X       2       0      0.000     3   28    0.480000
+                                            27    0.520000
+    Z       1       0      0.000     3   13    1.000000
+c   natm
+     4
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     Y
+      0.250000    0.250000    0.250000     X
+      0.500000    0.500000    0.500000     Z
+      0.750000    0.750000    0.750000     X
+c------------------------------------------------------------

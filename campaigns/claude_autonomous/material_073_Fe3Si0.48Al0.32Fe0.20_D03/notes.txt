@@ -1,0 +1,6 @@
+MATERIAL 073 - Fe0.80Si0.12Al0.08 D03 (+ internal S=0.5)
+Spec reload 2026-09-30T02:19:41Z (second half deduplicated by host; sha256 identical); trend_review_020.
+1. Why: map the order axis at the 072 Pareto composition. Rejected: Fe0.775Si0.135Al0.09 B2 (bracketed), Fe0.80Si0.20 B2 (Si/Al not judgeable), Co0.50Fe0.30Mn0.10Si0.10 L21 antisite (deferred).
+2. D03: M 1.653, rho 34.9, Tc 1229 K, P_sigma 0.69; 22 meV/atom below B2. S=0.5: M 1.652, rho 52.5, Tc 1232 K.
+3. Partially supported. Order lever weaker at Fe excess; partial order is the best point. Family consolidated.
+

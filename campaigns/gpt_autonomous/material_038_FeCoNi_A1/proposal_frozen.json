@@ -1,0 +1,4 @@
+list(material_id = "material_038", iteration_id = "iteration_038", 
+    frozen_at_utc = "2026-09-27T01:12:06Z", formula = "FeCoNi", 
+    prototype = "A1", a_bohr = 6.74821199103863, hypothesis = "Equiatomic FCC FeCoNi retains a high Curie temperature and high atomic moment while substitutional disorder yields moderate residual resistivity and a useful positive current polarization.", 
+    criteria = "Supported if M=1.4-1.9,Tc_tc=800-1200,P_sigma>.3 and rho<100; partially supported if M/Tc pass and either P_sigma>0 or rho<200; refuted if Tc<500,M<0.8 or rho>300. Validate if P_sigma>=.95 or a new Pareto point.")

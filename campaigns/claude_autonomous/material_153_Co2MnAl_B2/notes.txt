@@ -1,0 +1,6 @@
+MATERIAL 153 - Co2MnAl B2 (benchmark + T42 entry)
+Spec reload 2026-10-04T22:35:39Z; trend_review_049.
+1. Why: measured B2 Tc/Ms (S0245) -> B2 Tc calibration; transfer test of the T41 localisation rule. Rejected: Co0.50Mn0.25Al0.125Si0.125 B2 (no baseline), Co0.50Mn0.125Fe0.125Al0.25 B2 (no benchmark), Co0.50Fe0.25Al0.1875Si0.0625 B2 (exhausted), Co2MnAl L21 (L21 factor known).
+2. Fit 5.407; M 4.10 (exp 4.16); E_F 0.011 Ry below minority gap; P_sigma 0.70; rho 88.5; Tc_tc 323 K (exp 677; f = 0.48); Mn-Mn B-sublattice -8.0 meV.
+3. Not supported (b, c fail). Localisation rule refined (needs E_F at or above valley); Mn-specific Tc factor.
+

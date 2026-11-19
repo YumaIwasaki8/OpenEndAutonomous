@@ -1,0 +1,8 @@
+MATERIAL 259 - A2 Co70Fe30 (iso-VEC Ni-free comparator of 258; CPP-GMR benchmark alloy)
+Spec reload 2026-10-08T21:43:15Z; trend_review_097.
+1. Why: test whether the T125 Ni gain is a band-filling (VEC) effect; Co70Fe30 has VEC 8.7 like Co50Fe40Ni10 and a measured bulk asymmetry (S0331). Rejected: Ni15 (bcc limit), Ni+Cu (two variables, Cu immiscible), Co50Fe50 (different VEC).
+2. Scan min 5.36 (vertex 5.357). P 0.839, rho 4.88, Tc 1665 K; sigma_up 8.19 (258: 11.53), sigma_dn 0.715 (0.439); minority DOS 16.7 rising steeply at E_F.
+Correction note (post-calculation): the frozen decision text calls the S0331 beta a room-temperature value; the abstract does not state the temperature, so that qualifier is withdrawn here (decision record preserved).
+3. Partially supported (2/3); H-VEC refuted, H-Ni-specific supported; T126: the Ni gain is chemical. Benchmark: P 0.84 vs beta about 0.88 (S0331).
+4. Next: ten-material refresh trend_review_098 (due at 260).
+

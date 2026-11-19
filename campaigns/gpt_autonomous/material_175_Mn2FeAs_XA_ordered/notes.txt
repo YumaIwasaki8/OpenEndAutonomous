@@ -1,0 +1,5 @@
+Material 175 final
+Ordered inverse-XA Mn2FeAs recovers the predicted ferrimagnetic three-muB branch (absM=2.9734) and high P_DOS 0.9083. Transport is stable from P_sigma 0.971390/rho 36.42 at bz35 to 0.971661/36.78 at bz45, but mean-field Tc 240.978 K is below target.
+Versus M174 Mn2CoAs, absM 3.9692->2.9734 follows the electron-count prediction, Tc 562.014->240.978 K drops by 321.0 K, while absP 0.9971->0.9717 and rho 34.79->36.78 remain favorable.
+S0322 predicts inverse-XA Mn2FeAs as a robust 3 muB ferrimagnetic half-metal with a 0.46 eV minority gap; S0320 gives a=5.72 A and the same integer moment. AkaiKKR matches the branch at absM 2.9734 and P_sigma45 0.971661, while adding a low mean-field Tc 241.0 K caution.
+Retain Mn2FeAs as a partial low-temperature high-polarization candidate, not an above-room-temperature device candidate. After full reload test a distinct composition with stronger exchange evidence.

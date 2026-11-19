@@ -1,0 +1,4 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_ferromagnetic_seed","complete_seed_excluded",0,"2026-09-28T17:53:55Z","2026-09-28T17:56:54Z","material_133_Co2FeAl0.5Si0.5_B2_CPA/runs/run_001_seed","seed excluded;positive Co and mixed-site fields"
+"run_002","production_zero_field","complete_valid_baseline",0,"2026-09-28T17:56:54Z","2026-09-28T18:03:05Z","material_133_Co2FeAl0.5Si0.5_B2_CPA/runs/run_002_zero_field","mandatory zero-field release"
+"run_003","cnd_mesh_validation_bz45","complete_validated_selected",0,"2026-09-28T18:03:05Z","2026-09-28T18:08:05Z","material_133_Co2FeAl0.5Si0.5_B2_CPA/runs/run_003_cnd_bz45","mandatory trigger;exactly one check"

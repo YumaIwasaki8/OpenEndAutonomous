@@ -1,0 +1,8 @@
+MATERIAL 279 - L21 Co2.15(Mn0.9Fe0.1)0.85Si (top Heusler front 010 with 15% Co antisites on Y)
+Spec reload 2026-10-09T12:35:17Z; trend_review_100.
+1. Why: 010's realistic defect (Co on Mn/Fe, S0023) was untested with Fe; Fe moves E_F toward the minority conduction edge, which could compound the antisite cost (T144 analogue). Rejected: Co antisite in 004 (less ranking-relevant), Zn+Mg B2 pair (completed line), CoFeMnSi0.75Al0.25 Y-type (unlikely to rank).
+2. Scan bracketed (vertex 10.681). P_sigma 0.9966 (cnd 45 0.9966), rho 8.04 (cnd 45 7.98), Tc 968 K, M 1.227 muB/atom.
+3. Supported ((b) marginal); H-neutral: sigma_dn 0.0092 = 124.
+4. T146: Co_Y impurity band pins E_F; antisite transport cost host-independent; DOS polarization destroyed.
+5. Registry note for the final audit: S0023 first_author field is a placeholder; the author is Moges (Q919).
+

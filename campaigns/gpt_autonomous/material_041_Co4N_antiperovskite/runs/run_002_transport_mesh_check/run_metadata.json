@@ -1,0 +1,4 @@
+list(material_id = "material_041", run_id = "run_002", frozen_at_utc = "2026-09-27T02:12:24Z", 
+    uncertainty = "Baseline P_DOS=-0.860 and P_sigma=-0.588 contradict positive literature sign; verify current-polarization magnitude/sign at bz45", 
+    settings = list(stage = "cnd", bzqlty = 45, potential_copy = "exact local copy"), 
+    acceptance_tolerance = "abs(delta P_sigma)<=0.03 and abs(relative delta rho)<=20%")

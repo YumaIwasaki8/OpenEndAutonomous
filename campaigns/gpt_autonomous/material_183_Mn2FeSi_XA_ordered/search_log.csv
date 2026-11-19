@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q183_01","2026-09-30T05:03:54Z","exact","web_primary_publishers","Mn2FeSi inverse Heusler DOI","all","primary theory and experiment","S0320;S0332","method conflict"
+"Q183_02","2026-09-30T05:03:54Z","lattice","web_primary_publishers","Mn2FeSi lattice5.6006","all","theory5.6006A;experiment near5.68A","S0320;S0332","order/strain difference"
+"Q183_03","2026-09-30T05:03:54Z","magnetism","web_primary_publishers","Mn2FeSi moment near half metal","all","theory M2.0077","S0320","theory"
+"Q183_04","2026-09-30T05:03:54Z","experiment","web_primary_publishers","Mn2FeSi inverse Heusler Neel48K","all","experimental AFM TN48K","S0332","growth dependent"
+"Q183_05","2026-09-30T05:03:54Z","disorder","web_primary_publishers","Mn2FeSi disorder magnetic states","all","nearly degenerate AFM/FIM states","S0332","ideal model"
+"Q183_06","2026-09-30T05:03:54Z","alternatives","web_primary_publishers","Mn2FeSi Cr2CoSi Mn2FeGe Cr2MnGa Cr2NiGa","all","five alternatives","S0320;S0332","mixed"

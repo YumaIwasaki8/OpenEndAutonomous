@@ -1,0 +1,5 @@
+2026-10-01T10:47:48Z
+trend_review_138
+M229 closed as exact B20 longitudinal parent with omitted chiral physics.
+Decision:equiatomic L10 MnGa rare-earth-free parent.
+Sources:S0397;S0398

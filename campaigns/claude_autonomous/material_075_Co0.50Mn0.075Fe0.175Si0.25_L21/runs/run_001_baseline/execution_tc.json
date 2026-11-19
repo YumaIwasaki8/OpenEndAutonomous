@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "D5FC513A75CE8F4E62CFB68A7F69423EBE42EF55B2068717238A11CB6A1DEA37",
+    "output_sha256":  "24E0094F9D7B837C80C32FAC073146754685E9D0BC3E2E7379D7EA5E23F4832E",
+    "potential_file":  "dat/Co2Mn3Fe7Si_L21.info",
+    "potential_sha256_after":  "1236EED1882F7F2B50BC32AC2C4CD271A934086C5BAC862915E51ADB45F744D1",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-30T05:56:22Z",
+    "end_utc":  "2026-09-30T05:57:43Z",
+    "elapsed_sec":  80.8,
+    "exit_code":  0
+}

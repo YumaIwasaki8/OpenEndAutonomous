@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "j",
+    "tag":  "",
+    "input":  "input_j.in",
+    "output":  "output_j.out",
+    "input_sha256":  "4FE85A105C307C4267C0D6A7A1727B5E2B73FE56843C73DFCD987F8966094C0A",
+    "output_sha256":  "20568359D26B7BE42651DD823E9645288AEF32FAD8796F5BCE03270BBED169DC",
+    "potential_file":  "dat/CFACZ_B2.info",
+    "potential_sha256_after":  "FACD624D664D647D011AC83C4E7E8C33E0A51E0592A1765985F0450D3134116D",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-08T19:28:38Z",
+    "end_utc":  "2026-10-08T19:28:56Z",
+    "elapsed_sec":  18.3,
+    "exit_code":  0
+}

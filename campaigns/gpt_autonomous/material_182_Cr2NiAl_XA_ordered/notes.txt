@@ -1,0 +1,5 @@
+Material182 final
+Ordered inverse-XA Cr2NiAl reproduces the predicted approximately1muB branch(absM=0.9962),with high mean-field Tc 1048.006K,P_DOS 0.8721,P_sigma 0.898876 and rho 23.49.All targets pass;abs(P_sigma)<.95 correctly suppresses bz45.
+Versus M181 Cr2MnAl,absM 2.0044->0.9962 enters the intended one-muB regime,Tc 926.898->1048.006K rises,absP 0.6438->0.8989 strengthens above target,and rho 84.54->23.49 improves.
+S0320 predicts inverse-XA Cr2NiAl at a=5.700A with M=1muB and a0.142eV half-metal gap;S0328 independently predicts100% polarization;S0331 reports nanocrystalline XA material with soft RT ferromagnetism.AkaiKKR matches M 0.9962 and gives strong but nonideal P_sigma 0.898876 with Tc 1048.0K.
+Retain Cr2NiAl as a supported theoretical/experimental-anchor candidate.After full reload,choose a distinct composition and do not infer100percent polarization from the literature label.

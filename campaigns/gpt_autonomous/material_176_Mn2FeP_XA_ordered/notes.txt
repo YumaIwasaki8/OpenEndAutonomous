@@ -1,0 +1,5 @@
+Material 176 final
+Ordered inverse-XA Mn2FeP stabilizes the predicted ferrimagnetic branch (absM=2.8968) with P_DOS 0.8645, P_sigma 0.9260 and rho 34.18, but mean-field Tc 214.445 K is below target. No bz45 validation is triggered.
+Versus M175 Mn2FeAs, absM 2.9734->2.8968 remains near three muB, Tc 240.978->214.445 K decreases rather than recovers, absP 0.9717->0.9260 weakens, and rho 36.78->34.18 remains low.
+S0320 reports inverse-XA Mn2FeP at a=5.558 A with M=3 muB, negative formation energy and near-half-metallicity. AkaiKKR matches the branch at absM 2.8968 and high P_sigma 0.9260, while predicting a low Tc 214.4 K.
+Retain Mn2FeP as a partial low-temperature candidate. The lighter pnictogen did not recover exchange, so after full reload pivot to a distinct higher-exchange composition rather than extending this local pair.

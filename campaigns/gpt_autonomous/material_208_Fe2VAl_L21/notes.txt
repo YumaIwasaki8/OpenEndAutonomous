@@ -1,0 +1,5 @@
+Material208 final
+Experimental-lattice ideal Fe2VAl releases exactly nonmagnetic (M=0.0000muB/cell),with DOS(EF)=6.4990 states/Ry-cell,P_DOS=0.0000,P_sigma=0.0000 and rho=208.41.J/Tc were correctly skipped rather than assigned zero.
+M207 Co2TiSn remained magnetic but weakly polarized;M208 Fe2VAl collapses M 1.4687->0.0000 and P_sigma 0.0700->0.0000,while rho 22.48->208.41.The materials answer different branch questions and Tc is unavailable for M208 by policy.
+S0359 reports single-phase L21 Fe2VAl,a5.76A,absence of ferromagnetic order,and a pseudogap semimetal.The exact calculated M0.0000 and spin-symmetric DOS/transport support that magnetic classification;finite DOS(EF)=6.4990 and rho208.41 are consistent with a pseudogap metal rather than a perfect gap.
+Close Fe2VAl as a successful nonmagnetic pseudogap branch-control.Do not extend its doping series immediately;after full reload choose a distinct experimentally anchored material with a different decision question.

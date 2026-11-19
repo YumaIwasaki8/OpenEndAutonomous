@@ -1,0 +1,5 @@
+Material244 final
+Ambient bcc Fe gives M2.4276muB/atom,Tc_j1070.4K,Tc_tc787.6K,P_DOS-0.1126,P_sigma0.3022 and rho2.42.The strong-ferromagnetic metallic ground state is recovered;moment is about9.4percent above bulk2.22,and the two exchange summaries bracket rather than uniquely reproduce experimental Tc1043K.
+M243 Ni3Ga was a documented false magnetic positive abs(M)0.6522,Tc98.0K for an experimental paramagnet;M244 bcc Fe has M2.4276 and robust exchange scales 1070.4/787.6K,restoring a physically correct strong-FM anchor.
+S0428/S0429 establish robust bcc Fe ferromagnetism near the experimental lattice;calculated M2.4276 is+0.2076muB versus bulk about2.22.S0430 uses experimental Tc1043K:calculated Tc_j differs+27.4K while tc-mode differs-255.4K,and finite-T vibrations limit both.
+Retain bcc Fe as a strong-FM moment/metallicity control and report both Tc_j and Tc_tc.Do not tune this elemental benchmark;select a distinct exact material after reload.

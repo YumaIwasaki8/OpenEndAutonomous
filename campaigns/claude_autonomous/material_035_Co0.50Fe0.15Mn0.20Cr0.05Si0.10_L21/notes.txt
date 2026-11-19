@@ -1,0 +1,7 @@
+MATERIAL 035 - Co0.50Fe0.15Mn0.20Cr0.05Si0.10 L21 (X: Co | Y: Mn0.80Cr0.20 | Z: Fe0.60Si0.40)
+Spec reload 2026-09-28T23:24:56Z; trend_review_010.
+1. Why: test Y-site Fe as minority leak (S0050). Rejected: Mn5+Cr5 interpolation, more Cr, internal antisite run of 033.
+2. Results: M 1.772 (Mn 3.10, Cr 1.63, Co 1.33, Fe_Z 2.91, Si -0.12). sigma up 0.4972 / dn 0.00325 -> P_sigma 0.987; rho 86.88. Tc_tc 1090 K.
+3. Supported; Pareto: 034 (Tc) / 033 (balanced) / 035 (P x rho).
+4. Next: robustness checks; consider exploration soon.
+

@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q230_01","2026-10-01T10:47:48Z","exact","primary_full_text","MnGa exact","all","high-quality single crystal","S0397","SOC transverse claims outside SRA"
+"Q230_02","2026-10-01T10:47:48Z","structure","primary_full_text","MnGa L10","all","L10 verified","S0397","SOC transverse claims outside SRA"
+"Q230_03","2026-10-01T10:47:48Z","lattice","primary_full_text","MnGa lattice","all","a3.890A","S0397","SOC transverse claims outside SRA"
+"Q230_04","2026-10-01T10:47:48Z","moment","primary_full_text","MnGa moment","all","6.27muB/f.u.","S0397","SOC transverse claims outside SRA"
+"Q230_05","2026-10-01T10:47:48Z","transition","primary_full_text","MnGa Tc","all",">800K","S0397","SOC transverse claims outside SRA"
+"Q230_06","2026-10-01T10:47:48Z","transport","primary_full_text","MnGa magnetoresistivity","all","RRR5 plus topological transverse response","S0397","SOC transverse claims outside SRA"
+"Q230_07","2026-10-01T10:47:48Z","disorder","primary_full_text","MnGa disorder stability","all","perfect-order instability","S0398","different model"

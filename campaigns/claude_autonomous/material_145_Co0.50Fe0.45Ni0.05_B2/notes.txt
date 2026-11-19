@@ -1,0 +1,6 @@
+MATERIAL 145 - Co0.50Fe0.45Ni0.05 B2 (ordered T40 front composition)
+Spec reload 2026-10-04T18:03:25Z; trend_review_047.
+1. Why: order effect on the 144 front point (S0035: rho decreases on ordering at 50% Co). Rejected: Co0.49Fe0.49V0.02 B2 (V majority scatterer), Co0.45Fe0.45Ni0.10 A2 (bracketed), unrelated family (Section 7.2).
+2. Ni prefers the Fe sublattice (-0.86 mRy/cell vs Ni on Co). Fit about 5.380. P_sigma 0.974 (cnd 60 0.975), rho 4.01 (cnd 60 3.88 vs A2 4.50), M 2.133, Tc_tc 1763 K, B2 3.6 mRy/atom below A2.
+3. Supported; new campaign front point (rho-P_sigma-M).
+

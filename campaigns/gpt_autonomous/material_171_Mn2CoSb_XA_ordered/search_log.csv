@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q171_01","2026-09-29T17:30:42Z","exact","web_primary_publishers","Mn2CoSb exact","all","primary experiment opened","S0318;S0317;S0316","melt-spun ribbon"
+"Q171_02","2026-09-29T17:30:42Z","lattice","web_primary_publishers","Mn2CoSb a5.862","all","experimental lattice verified","S0318;S0317;S0316","phase sensitive"
+"Q171_03","2026-09-29T17:30:42Z","magnetism","web_primary_publishers","Mn2CoSb M4 Tc485","all","moment/Tc verified","S0318;S0317;S0316","sample dependent"
+"Q171_04","2026-09-29T17:30:42Z","transport","web_primary_publishers","Mn2CoSb transport half metal","all","transport evidence","S0318;S0317;S0316","no direct polarization"
+"Q171_05","2026-09-29T17:30:42Z","alternatives","web_primary_publishers","Mn2CoIn As FeSb NiSb","all","four alternatives compared","S0318;S0317;S0316","mixed evidence"

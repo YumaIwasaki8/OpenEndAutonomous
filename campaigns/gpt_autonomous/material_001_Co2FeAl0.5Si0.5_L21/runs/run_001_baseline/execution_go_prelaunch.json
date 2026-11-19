@@ -1,0 +1,4 @@
+list(created_utc = "2026-09-26 03:17:45 UTC", material_id = "material_001", 
+    run_id = "run_001", stage = "go", executable = "../../../specx_dosmse601_cndmse1_brilF_FullPalla.exe", 
+    input = "input_go.in", output = "output_go.out", intended_structure = "L21 fcc conventional cell; four sites; Co2FeAl0.5Si0.5", 
+    occupancy_sums = c(X = 1, Y = 1, Z = 1), status = "ready")

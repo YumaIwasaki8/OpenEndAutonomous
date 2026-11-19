@@ -1,0 +1,24 @@
+c---------------------- go ----------------------
+     go   dat/MNN_E21w
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     sc     7.3100 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    2.000      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      8        500    0.005ch
+c    ntyp
+      3
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    MnI     2       0      0.000     3   25    0.800000
+                                            28    0.200000
+    MnII    1       0      0.000     3   25    1.000000
+    N       1       0      0.000     3   7    1.000000
+c   natm
+     5
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     MnI
+      0.500000    0.500000    0.000000     MnII
+      0.500000    0.000000    0.500000     MnII
+      0.000000    0.500000    0.500000     MnII
+      0.500000    0.500000    0.500000     N
+c------------------------------------------------------------

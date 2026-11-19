@@ -1,0 +1,8 @@
+MATERIAL 288 - B2 Co47.5Fe47.5(Cu,Zn,Al)1.67 each (Co-poor window of the triple filter)
+Spec reload 2026-10-09T21:19:57Z; trend_review_102.
+1. Why: test whether the triple filter (287) removes the one-sided window of Cu-containing filters (T145). Rejected: Co-rich side (T141 predicted), lower total dose (188 failure direction), S = 0.8 test (internal run).
+2. Scan bracketed (vertex 5.390). P_sigma 0.99348, sigma_dn 0.0205, rho 6.92, Tc 1748 K, M 2.081.
+3. Not supported ((a) marginal, (b) 6.5% over); H-window-tolerant supported.
+4. T155: Cu dilution removes most of the window asymmetry in sigma_dn; rho cost on the Co-poor side.
+5. cnd 60 formally triggered but not run (outcome-insensitive).
+

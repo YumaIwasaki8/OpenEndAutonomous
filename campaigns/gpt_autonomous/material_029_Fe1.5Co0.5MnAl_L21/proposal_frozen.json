@@ -1,0 +1,4 @@
+list(material_id = "material_029", iteration_id = "iteration_029", 
+    frozen_at_utc = "2026-09-26T14:59:08Z", formula = "Fe1.5Co0.5MnAl", 
+    prototype = "L21", a_bohr = 10.65806, hypothesis = "At xCo=.5, added electron count opens/stabilizes a minority gap while the Fe-Co-Mn majority d channel remains conducting; P_DOS should exceed .7 and Kubo P_sigma .8, but exchange may remain below the campaign 800 K aspiration as the measured series suggests.", 
+    criteria = "Supported if M=2.3-2.7,P_DOS>.7,P_sigma>.8,rho<80 and Tc_tc>450 K; partially supported if P_DOS>.5 or P_sigma>.7 with valid M/Tc; refuted if both P_DOS<.3 and P_sigma<.5 or Tc<300; inconclusive on invalid stages. Validate transport only if P_sigma>=.95 or a new Pareto trade-off appears.")

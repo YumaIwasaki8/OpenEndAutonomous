@@ -1,0 +1,5 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_ferromagnetic_seed","complete_seed_excluded",0,"2026-09-28T13:32:47Z","2026-09-28T13:35:22Z","material_123_Co1.4Fe0.6CrGa_Y_CPA/runs/run_001_seed","seed excluded;all magnetic components positive"
+"run_002","production_zero_field","complete_valid_higher_energy_diagnostic",0,"2026-09-28T13:35:22Z","2026-09-28T13:37:50Z","material_123_Co1.4Fe0.6CrGa_Y_CPA/runs/run_002_zero_field","mandatory release"
+"run_003","diagnostic_ferrimagnetic_seed","complete_seed_excluded",0,"2026-09-28T13:37:50Z","2026-09-28T13:40:09Z","material_123_Co1.4Fe0.6CrGa_Y_CPA/runs/run_003_ferrimagnetic_seed","Cr negative bounded state test"
+"run_004","ferrimagnetic_zero_field_release","complete_valid_selected",0,"2026-09-28T13:40:09Z","2026-09-28T13:51:26Z","material_123_Co1.4Fe0.6CrGa_Y_CPA/runs/run_004_ferrimagnetic_release","mandatory zero-field release and final state selection"

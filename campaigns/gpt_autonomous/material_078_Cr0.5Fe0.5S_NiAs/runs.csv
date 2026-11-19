@@ -1,0 +1,4 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_common_metal_seed","complete_diagnostic_wrong_ferromagnetic_basin",0,"2026-09-27T15:19:01Z","2026-09-27T15:46:58Z","material_078_Cr0.5Fe0.5S_NiAs/runs/run_001_seed","Diagnostic:common metal field;Cr/Fe component signs must oppose before release"
+"run_002","production_zero_field","complete_valid_small_net",0,"2026-09-27T15:31:52Z","2026-09-27T15:46:58Z","material_078_Cr0.5Fe0.5S_NiAs/runs/run_002_zero_field","Exact Cr/Fe CPA production;all fields zero;initialized from opposed ordered component potentials"
+"run_001b","ordered_antiparallel_initialization","complete_diagnostic_antiparallel_excluded",1,"2026-09-27T15:25:55Z","2026-09-27T15:46:58Z","material_078_Cr0.5Fe0.5S_NiAs/runs/run_001b_ordered_antiparallel_seed","Internal diagnostic only:ordered Cr/Fe positions impose opposite fields;component potentials may initialize exact CPA release"

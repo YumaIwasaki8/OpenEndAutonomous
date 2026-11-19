@@ -1,0 +1,20 @@
+{
+ "material_id": "material_208",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "B2 ordering raises moment and lowers resistivity relative to the A2 partner.",
+ "planned_comparators": "material_191; literature: No verified quantitative comparator was identified in the inspected sources",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 8,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T14:40:59Z"
+}

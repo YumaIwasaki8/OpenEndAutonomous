@@ -1,0 +1,20 @@
+Material: material_094 — Al0.4Co0.15Fe0.25Ni0.1Si0.1 (B2)
+
+1. Frozen proposal rationale
+Al0.4Co0.15Fe0.25Ni0.1Si0.1 is the B2_FeCoNi_AlSi_x4 contrast point. B2 sublattice partitioning fixes Fe-Co-Ni on 1a and varies Si=0.20 on the Al-rich 1b site to test ordered-scattering and magnetic-dilution trends.
+Comparator(s): material_091;SRC007. Original hypothesis: B2 sublattice partitioning fixes Fe-Co-Ni on 1a and varies Si=0.20 on the Al-rich 1b site to test ordered-scattering and magnetic-dilution trends. The hypothesis is supported only if validated AkaiKKR observables improve against within_group:B2_FeCoNi_AlSi without an offsetting collapse in magnetic order or transport.
+
+2. Result meaning
+Valid SCF gives M=0 muB/atom, tc-mode Tc=NA, P_DOS=0, P_sigma=0, and rho=36.5117 micro-ohm cm. Against the frozen thresholds, the hypothesis is inconclusive; missing values remain inconclusive and no source value was transferred to the candidate.
+Site moments and stage provenance are retained in result sidecars. A small net moment would not by itself establish a paramagnet; here the branch was selected from the parser-normalized real-atom moment.
+
+3. Frozen-candidate and literature comparison
+Frozen comparator material_091 resolved: M=0 vs 0 muB/atom (delta 0); Tc unavailable/inconclusive (NA vs NA); |P_DOS|=0 vs 0.00040083 (delta -0.00040083); |P_sigma|=0 vs 0.00031063 (delta -0.00031063); rho=36.512 vs 30.696 micro-ohm cm (delta 5.8157). No verified quantitative comparator was identified in the inspected sources for this exact composition/prototype/settings. Family context is limited to SRC005;SRC007; comparisons are qualitative because experiment, disorder, temperature, and normalization differ.
+4. Device/component assessment
+Design intent: high-resistivity soft-magnetic core or reference-layer screening proxy. The present result is a bulk-screening proxy only. Interface tunneling, anisotropy, damping, switching, thermal stability and fabrication compatibility are missing, so no working-device claim is made.
+
+5. Synthesis plausibility
+Unknown for this exact composition. Real samples may decompose into A2/B2/L12 regions; fixed ideal B2 order and estimated lattice can misrepresent phase stability. The estimated lattice is not an equilibrium calculation and competing phases/order must be checked experimentally or with a separately authorized stability workflow.
+
+6. Future work (not authorized in this campaign)
+After this fixed campaign, consider formation-energy/phonon/order studies and direct interface/finite-temperature experiments only if the validated bulk trade-off remains competitive. No additional composition is added here.

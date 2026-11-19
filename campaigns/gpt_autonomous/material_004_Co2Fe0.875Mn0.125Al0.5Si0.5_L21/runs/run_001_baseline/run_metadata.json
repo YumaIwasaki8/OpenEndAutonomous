@@ -1,0 +1,5 @@
+list(material_id = "material_004", run_id = "run_001", frozen_at_utc = "2026-09-26T05:02:11Z", 
+    hypothesis = "If the material_003 resistivity penalty is primarily Y-site alloy scattering, 12.5% Mn should reduce rho nonlinearly toward iteration_001 while P_DOS and P_sigma remain above their material_001 values; S0012 supports composition/disorder sensitivity and S0016 flags Mn redistribution in films.", 
+    settings = list(a_bohr = 10.77, occupancy = list(X = c(Co = 1), 
+        Y = c(Fe = 0.875, Mn = 0.125), Z = c(Al = 0.5, Si = 0.5
+        ))))

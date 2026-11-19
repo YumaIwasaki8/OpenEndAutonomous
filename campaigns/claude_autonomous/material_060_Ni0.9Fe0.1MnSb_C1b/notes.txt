@@ -1,0 +1,6 @@
+MATERIAL 060 - Ni0.9Fe0.1MnSb C1b (Mn 4a | Ni0.9Fe0.1 4c | Sb 4b | Vc 4d)
+Spec reload 2026-09-29T15:02:36Z; trend_review_017. Before decision: 045 E(a) validation -> C1b E(a) method bias (~+3%), 047 downgrade qualified.
+1. Why: opposite electron shift to 045 on the same 4c site to raise Tc at an anchored lattice. Rejected: Ni0.9Co0.1MnSb (weaker lever), Ni0.8Cu0.2MnSb (lowers Tc), Ni0.9Pt0.1MnSb (lattice change, Pt unjustified).
+2. M 3.80/f.u. (Fe -0.98 antiparallel); Tc_tc 982 K; P_sigma 0.99974; rho 62.0; dn 0.60; E_F 0.005 Ry above minority VBM.
+3. Partially supported: Tc up, rho badly up (antiparallel Fe scatterer).
+

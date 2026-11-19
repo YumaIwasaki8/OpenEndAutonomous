@@ -1,0 +1,4 @@
+list(material_id = "material_093", iteration_id = "iteration_093", 
+    frozen_at_utc = "2026-09-27T23:00:16Z", formula = "Mn1.77Co0.44V0.83Al0.96", 
+    prototype = "A2", a_bohr = 11.0681259119331, hypothesis = "A fully random A2-like Mn1.77Co0.44V0.83Al0.96 proxy retains opposed local moments after release but exhibits lower current polarization and higher resistivity than ordered M090,consistent with S0215's disorder-sensitive transport.", 
+    criteria = "Support:valid random cell,noncollapsed opposed local moments and rho/P_sigma showing a disorder penalty versus M090. Partial:magnetism survives but the state is finite-net or transport is unexpectedly good. Refute:nonmagnetic collapse or invalid geometry. Seed excluded;finite-net runs dos/j/tc/cnd;small-net skips j/tc;|P_sigma|>=.95 triggers bz45.")

@@ -1,0 +1,13 @@
+{
+  "campaign_id": "akaikkr_web300_20261008",
+  "candidate_set_id": "web300_fixed_v1",
+  "material_id": "material_272",
+  "run_id": "run_001_baseline",
+  "attempt": 0,
+  "frozen_proposal_sha256": "ede8a92c10d31c9ea906a4df3fba6581e04f3c1d5b9f2794aa3f2776561fe9be",
+  "hypothesis": "The ordered L21 backbone fixes Ni2Mn while q=0.25 Sn->Sb substitution shifts valence count through the predicted minority-gap region. The hypothesis is supported only if validated AkaiKKR observables improve against within_group:L21_Ni2MnSn_Sb without an offsetting collapse in magnetic order or transport.",
+  "comparator": "material_271;SRC012",
+  "settings": "edelt=0.001 Ry; ewidth=1.0 Ry; sra; pbe; mag; bzqlty from prototype template; maxitr=500; pmix=0.005ch",
+  "prepared_utc": "2026-10-08T08:00:10Z",
+  "status": "prepared"
+}

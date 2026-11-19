@@ -1,0 +1,5 @@
+2026-10-01T20:06:19Z
+trend_review_157
+M248 calibrated Ni moment/metal but not Tc.
+Decision:experiment-anchored Co2MnAl local-moment L21 benchmark.
+Sources:S0443;S0444;S0445

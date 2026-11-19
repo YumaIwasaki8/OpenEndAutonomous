@@ -1,0 +1,7 @@
+MATERIAL 226 - L21 Co2Mn0.5V0.5Si (low-Ms half-metal attempt)
+Spec reload 2026-10-07T11:20:46Z; trend_review_081.
+1. Why: fill the low-Ms gap (M < 1, P >= 0.99, rho < 20, Tc > 800) via Y-site V dilution; S0323 theory suggests a clean minority channel. Rejected: V0.25 (does not reach target M), Cr0.5 (AF risk), Zn on Co2FeSi Y (covered).
+2. Scan minimum at 10.76 end point; extension 10.84 bracketed; fit 10.741. M 0.957 (3.83/f.u. < SP 4.0); P_sigma -0.27; rho 78.1; Tc 624 K; V 0.41 muB weakly coupled.
+3. Not supported; T93: early-TM Y-site dilution closes the gap from above.
+4. Next: avoid early-TM Y dilution; compensated closed-shell route or final-ranking robustness.
+

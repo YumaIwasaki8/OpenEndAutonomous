@@ -1,0 +1,1 @@
+{"potential_name":"Fe63Co27Si10_A2","brvtyp":"bcc","a":5.3930,"c_over_a":1.0,"sdftyp":"pbe","magtyp":"mag","reltyp":"sra","types":[{"name":"FCS","comps":[[26,0.63],[27,0.27],[14,0.10]]}],"atoms":[[0,0,0,"FCS"]],"stage":{"go":{"bzqlty":12},"dos":{"bzqlty":16},"j":{"bzqlty":12},"tc":{"bzqlty":12},"cnd":{"bzqlty":40}}}

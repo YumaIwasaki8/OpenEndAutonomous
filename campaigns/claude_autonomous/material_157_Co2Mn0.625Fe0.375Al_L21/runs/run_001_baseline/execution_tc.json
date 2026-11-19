@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "E477DEC92C9DFAF0D6819ED1947B8C80DCEE7DFA75D08C818428AA8483745BD6",
+    "output_sha256":  "8F53306D46662B17E1342FB88235AE32BDF71FC0805BC8A36A3E6622BC766C35",
+    "potential_file":  "dat/CMFA_L21.info",
+    "potential_sha256_after":  "DFAAB81981A4C35C4F713DD9F825C2184EFC1264EE4BA09383828DCEAC0EC9E7",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-05T01:22:56Z",
+    "end_utc":  "2026-10-05T01:24:18Z",
+    "elapsed_sec":  82.4,
+    "exit_code":  0
+}

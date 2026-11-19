@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q223_01","2026-10-01T02:49:41Z","exact","primary_full_text","Co2MnGe exact","all","high-quality single crystal","S0381","SOC transverse claims outside SRA"
+"Q223_02","2026-10-01T02:49:41Z","structure","primary_full_text","Co2MnGe L21","all","L21 verified","S0381","SOC transverse claims outside SRA"
+"Q223_03","2026-10-01T02:49:41Z","lattice","primary_full_text","Co2MnGe lattice","all","a5.747A","S0381","SOC transverse claims outside SRA"
+"Q223_04","2026-10-01T02:49:41Z","moment","primary_full_text","Co2MnGe moment","all","6.27muB/f.u.","S0381","SOC transverse claims outside SRA"
+"Q223_05","2026-10-01T02:49:41Z","transition","primary_full_text","Co2MnGe Tc","all",">800K","S0381","SOC transverse claims outside SRA"
+"Q223_06","2026-10-01T02:49:41Z","transport","primary_full_text","Co2MnGe magnetoresistivity","all","RRR5 plus topological transverse response","S0381","SOC transverse claims outside SRA"
+"Q223_07","2026-10-01T02:49:41Z","disorder","primary_full_text","Co2MnGe disorder stability","all","perfect-order instability","S0382","different model"

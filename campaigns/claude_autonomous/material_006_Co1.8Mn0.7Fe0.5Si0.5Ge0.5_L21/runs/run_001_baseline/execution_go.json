@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "E2111F612B13257222CFADDB5669169B50501AA0AC1AD5A76EBCB91ADF803D97",
+    "output_sha256":  "D819CD3793BEDC696242E01E812F8734E5C0B153E45F1E02A6387B971506C86B",
+    "potential_file":  "dat/CoMnFeSiGe_MnrichL21.info",
+    "potential_sha256_after":  "A73A610877922530F1DA1BBDCB710153CD9231B14FD604E819471B760FF7A962",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-28T11:54:52Z",
+    "end_utc":  "2026-09-28T12:02:54Z",
+    "elapsed_sec":  482.5,
+    "exit_code":  0
+}

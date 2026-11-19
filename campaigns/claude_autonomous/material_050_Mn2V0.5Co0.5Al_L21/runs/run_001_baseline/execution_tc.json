@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "4499463B63D045A3FB1AC4F3DCEDE4A710F9785F573F43D0B2B53998C06A032E",
+    "output_sha256":  "63F22A80746A39E33F6E3261739E1AB77354E12F3A073D7447851F932A789DC2",
+    "potential_file":  "dat/Mn2V5Co5Al_L21.info",
+    "potential_sha256_after":  "5EAD36E918D5852CCC5F32A59B80D7ABE86E9D833DE216FAD16151E2B6E985FA",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-29T07:53:49Z",
+    "end_utc":  "2026-09-29T07:55:12Z",
+    "elapsed_sec":  83.1,
+    "exit_code":  0
+}

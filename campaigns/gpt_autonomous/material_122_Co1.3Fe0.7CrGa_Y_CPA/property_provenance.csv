@@ -1,0 +1,7 @@
+"property","run_id","stage","settings","source_file","status","unit","normalization"
+"SCF_energy_moment","run_004","go","bz8 zero-field selected lower-energy ferrimagnetic state","runs/run_004_ferrimagnetic_release/output_go.out","calculated_valid","mixed","four-real-atom Y formula cell_or_intensive"
+"P_DOS","run_004","dos","bz12","runs/run_004_ferrimagnetic_release/output_dos.out","calculated_valid","fraction","four-real-atom Y formula cell_or_intensive"
+"Tc_j_K","run_004","j","bz12 finite range","runs/run_004_ferrimagnetic_release/output_j.out","calculated_valid","K","four-real-atom Y formula cell_or_intensive"
+"Tc_tc_K","run_004","tc","bz12 tc mode","runs/run_004_ferrimagnetic_release/output_tc.out","calculated_valid","K","four-real-atom Y formula cell_or_intensive"
+"P_sigma","run_004","cnd","bz35","runs/run_004_ferrimagnetic_release/output_cnd.out","calculated_valid","fraction","four-real-atom Y formula cell_or_intensive"
+"rho","run_004","cnd","bz35","runs/run_004_ferrimagnetic_release/output_cnd.out","calculated_valid","micro_ohm_cm","four-real-atom Y formula cell_or_intensive"

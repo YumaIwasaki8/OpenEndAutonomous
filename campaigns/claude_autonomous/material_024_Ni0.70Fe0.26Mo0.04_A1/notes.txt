@@ -1,0 +1,8 @@
+MATERIAL 024 - Ni0.70Fe0.26Mo0.04 A1 (Fe-enriched Mo-permalloy)
+Spec reload 2026-09-28T18:32:21Z.
+1. Why: recover Tc lost with Mo (575 K) via more Fe-containing exchange pairs. Rejected: half Mo (loses rho), Mo+Cr (moment penalty), Si control (lower priority).
+2. Results: M 1.049 (Ni 0.59, Fe 2.59, Mo -0.29). DOS up 3.94 / dn 12.76 -> P_DOS -0.53. sigma up 0.692 / dn 0.490 -> P_sigma 0.17; rho 36.78. Tc_tc 628 K.
+3. Partially supported (Tc 628 in 600-650 window). Dominates 023.
+4. Tc slope ~9 K per at.% Fe.
+5. Next: Si control or new family.
+

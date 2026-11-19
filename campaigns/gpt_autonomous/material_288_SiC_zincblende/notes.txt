@@ -1,0 +1,9 @@
+Material288 frozen
+M287 established spin-balanced zincblende GaAs but its large fixed-broadening rho cannot represent intrinsic carrier transport. M288 retains the binary zincblende prototype while moving to wide-gap 3C-SiC,with explicit phonon-limited transport evidence and the same strict interpretation limit.
+Ideal 3C-SiC releases below0.05muB/atom and is spin balanced;fixed-broadening cnd cannot reproduce phonon-limited carrier mobility.
+Fixed-cell PBE/SRA,no quantitative gap,full SOC,phonons,electron-phonon coupling,carrier populations,doping,temperature or defects;fixed broadening controls cnd.
+Material288 final
+Mandatory zero-field 3C-SiC converged at M=0 with DOS(EF)=0.10776 states/Ry-cell and P_DOS=0.J/Tc were correctly skipped;the bz35 conductivity was missing/invalid,so no rho or P_sigma claim is made and exactly zero bz45 runs were performed.The result is a spin-balanced bulk screen,not a quantitative gap or carrier-transport calculation.
+M287 GaAs produced model-limited finite fixed-broadening rho 1488.13,whereas M288 SiC returned no valid conductivity;neither result ranks physical mobility because phonon,carrier,doping and temperature physics are absent.
+S0551 establishes explicitly phonon-limited and temperature-dependent 3C-SiC mobility.S0552 benchmarks its fundamental-gap band structure.S0553 provides zincblende band/effective-mass context.The present M0 and invalid cnd are compatible only with a spin-balanced semiconductor screen and cannot reproduce those transport observables.
+Retain 3C-SiC as a spin-balanced wide-gap zincblende control.Do not retry bz45 without valid baseline P_sigma;after full reload select a distinct exact material.

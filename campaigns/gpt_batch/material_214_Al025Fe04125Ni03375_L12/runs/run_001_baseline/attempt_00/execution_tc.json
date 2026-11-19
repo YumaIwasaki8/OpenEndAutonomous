@@ -1,0 +1,14 @@
+{
+  "material_id": "material_214",
+  "run_id": "run_001_baseline",
+  "stage": "tc",
+  "input_path": "material_214_Al025Fe04125Ni03375_L12\\runs\\run_001_baseline\\attempt_00\\input_tc.in",
+  "output_path": "material_214_Al025Fe04125Ni03375_L12\\runs\\run_001_baseline\\attempt_00\\output_tc.out",
+  "input_sha256": "03eb5e5c102ff0ceaf47a0394ab97077f8240825f05ab7d12158ff125bad0c15",
+  "potential_dependency": "dat/potential",
+  "started_utc": "2026-10-09T00:05:38Z",
+  "ended_utc": "2026-10-09T00:06:11Z",
+  "process_id": 6112,
+  "exit_code": 0,
+  "output_sha256": "ca9c6a7347fbc0ced432a48c9a0c990b721c28a9b583bfdd4aa5fd2001331242"
+}

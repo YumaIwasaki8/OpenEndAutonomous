@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "DDB313368F82B82FF45372DADD2240C8D17C8A2CE0BC3C11DA99EE03EDDC3851",
+    "output_sha256":  "8C1AED06EF879EB537513F4DC53DE1E8046BD567AC454F221086F2EF51DA68BC",
+    "potential_file":  "dat/Co50Fe225Mn10Si175_L21_a1072.info",
+    "potential_sha256_after":  "F29DCFC7E79394A82D4EC7DC5B885D80E419CAA63EB8AE3BEEEEB4FB3C2DE5EE",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-29T13:29:53Z",
+    "end_utc":  "2026-09-29T13:37:40Z",
+    "elapsed_sec":  467.2,
+    "exit_code":  0
+}

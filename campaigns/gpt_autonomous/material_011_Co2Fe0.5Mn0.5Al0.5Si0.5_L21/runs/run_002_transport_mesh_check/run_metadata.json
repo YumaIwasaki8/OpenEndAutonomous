@@ -1,0 +1,6 @@
+list(material_id = "material_011", run_id = "run_002", frozen_at_utc = "2026-09-26T08:16:14Z", 
+    uncertainty = "Baseline P_DOS=0.57184, P_sigma=0.98653, rho=18.8298 and Tc_tc=1067.86 meet all frozen criteria and create a new P_DOS extreme; verify transport k-mesh sensitivity", 
+    comparator = "run_001 cnd bz35", settings = list(stage = "cnd", 
+        bzqlty = 45, scf_dependency = "run_001/output_go.out", 
+        potential_copy = "exact local copy"), acceptance_tolerance = "abs(delta P_sigma)<=0.03 and abs(relative delta rho)<=20%", 
+    stopping_condition = "one bz45 transport check")

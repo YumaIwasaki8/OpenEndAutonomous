@@ -1,0 +1,7 @@
+MATERIAL 167 - Fe1.5Co1.5Si (4a Fe / 4c Fe0.5Co0.5 / 4b Si / 4d Co)
+Spec reload 2026-10-05T10:44:43Z; trend_review_053.
+1. Why: x scan after the 166 strong signal; c(1-c) scattering vs E_F-edge prediction. Rejected: Fe0.40625Co0.34375Si0.25 (x = 0.625), Fe0.4125Co0.3125Si0.25Mn0.025 (Mn on 4a), Fe0.425Co0.3125Si0.25Al0.0125 (sp), Fe0.46875Co0.28125Si0.25 (x = 0.875).
+2. Scan fit 10.639; selected run_004 at 10.64: P_sigma 0.9734, rho 9.13, Tc 1180 K, M 1.294, P_DOS 0.165, sigma_dn 0.063 (run_001 10.62: 0.9737 / 9.23 / 1184 K).
+3. Supported: minority-selective scattering grows with 4c Fe/Co mixing; E_F now close to the minority edge.
+4. The calculated transport optimum (x <= 0.5) differs from the experimental TMR optimum (x = 0.75).
+

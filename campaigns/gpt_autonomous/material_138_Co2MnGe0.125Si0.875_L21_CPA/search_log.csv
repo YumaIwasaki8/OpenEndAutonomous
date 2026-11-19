@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q138_01","2026-09-28T20:33:56Z","exact","web_primary_publishers_and_repositories","Co2MnGe0.125Si0.875 Heusler alloy","all","no exact verified report","S0270","bounded search"
+"Q138_02","2026-09-28T20:33:56Z","series","web_primary_publishers_and_repositories","Co2MnGe1-xSix x 0.875 spin polarization Curie temperature","all","published grid includes x=.75 and endpoints,not x=.875","S0270","no exact composition"
+"Q138_03","2026-09-28T20:33:56Z","recent","web_primary_publishers_and_repositories","2024 2025 Co2MnSi Ge substitution spin polarization disorder","2024-2026","surface thermal depolarization and endpoint conflict identified","S0271;S0273","different observables"
+"Q138_04","2026-09-28T20:33:56Z","endpoint","web_primary_publishers_and_repositories","Co2MnSi lattice Curie temperature","all","endpoint benchmark available","S0270;S0271","mixed source lattice"
+"Q138_05","2026-09-28T20:33:56Z","alternative","web_primary_publishers_and_repositories","Cu doped NiMnSb spin transport","all","campaign branch already stronger mapped","S0260","not selected"

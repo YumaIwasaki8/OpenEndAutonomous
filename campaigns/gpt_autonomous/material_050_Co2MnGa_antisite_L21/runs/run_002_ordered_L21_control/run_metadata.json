@@ -1,0 +1,4 @@
+list(material_id = "material_050", run_id = "run_002", registered_at_utc = "2026-09-27T04:23:10Z", 
+    validation_reason = "Antisite baseline Tc=337 K vs experimental 650-700 K and P_sigma=.493;test whether order restores exchange/polarization", 
+    settings = list(a_bohr = 10.9037197390907, sites = "Ga@4a;Co@8c;Mn@4b", 
+        prototype = "ordered L21", matched_to = "run_001 same composition/lattice"))

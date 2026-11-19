@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q157_01","2026-09-29T09:23:20Z","exact","web_primary_publishers","Fe2CoGe PRB064411","all","exact full text","S0300","older exact study"
+"Q157_02","2026-09-29T09:23:20Z","structure","web_primary_publishers","Fe2CoGe inverse order lattice","all","ordered inverse lowest","S0300","small disorder remains"
+"Q157_03","2026-09-29T09:23:20Z","magnetism","web_primary_publishers","Fe2CoGe moment Curie","all","M5-5.4 high Tc","S0300","Tc family-level"
+"Q157_04","2026-09-29T09:23:20Z","electronic","web_primary_publishers","Fe2CoGe DOS half metal","all","non-half-metal","S0300","no direct P_sigma"
+"Q157_05","2026-09-29T09:23:20Z","alternatives","web_primary_publishers","Fe2NiGe Fe2CuGa","all","five compared","S0300","bounded family"

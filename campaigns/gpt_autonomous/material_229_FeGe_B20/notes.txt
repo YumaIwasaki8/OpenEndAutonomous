@@ -1,0 +1,5 @@
+Material229 final
+Exact B20 FeGe in the collinear SRA parent gives M4.7782muB/eight-atom cell (1.1946/f.u.),Tc 350.8K,P_DOS -0.5713,P_sigma 0.6435 and rho 32.36 micro-ohm-cm.This is a longitudinal ferromagnetic-parent result only and cannot establish the SOC-driven helix,DMI,skyrmions or Hall response.
+Versus M228 cubic-parent SrRuO3,M/atom 0.4067->0.5973,Tc 265.9->350.8K,P_sigma 0.2166->0.6435 and rho 20.51->32.36.The B20 cell retains a sizable parent moment while moving to a noncentrosymmetric 3d chiral family.
+S0395 fixes the exact B20 geometry used here.S0396 identifies FeGe as a helical/skyrmion host and finds exchange,moment and Tc highly sensitive to structure,correlation and numerics,with experiment near278K;the calculated collinear mean-field Tc 350.8K must therefore be interpreted as a parent exchange scale,not the chiral transition itself.
+Use FeGe only as an exact-coordinate longitudinal parent benchmark.Do not infer skyrmion-device performance;select a distinct eligible material after reload because SOC/DMI treatment lies outside this solver campaign.

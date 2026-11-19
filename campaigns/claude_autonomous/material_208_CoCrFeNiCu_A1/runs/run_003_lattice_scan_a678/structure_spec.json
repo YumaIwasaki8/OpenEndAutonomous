@@ -1,0 +1,1 @@
+{"sdftyp":"pbe","c_over_a":1,"reltyp":"sra","a":6.78,"stage":{"go":{"bzqlty":12},"dos":{"bzqlty":16},"j":{"bzqlty":12},"tc":{"bzqlty":12},"cnd":{"bzqlty":40}},"types":[{"comps":[[27,0.2],[24,0.2],[26,0.2],[28,0.2],[29,0.2]],"name":"HEA"}],"magtyp":"mag","atoms":[[0,0,0,"HEA"]],"brvtyp":"fcc","potential_name":"CoCrFeNiCu_A1"}

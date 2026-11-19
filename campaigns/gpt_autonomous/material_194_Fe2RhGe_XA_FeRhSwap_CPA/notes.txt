@@ -1,0 +1,5 @@
+Material194 final
+Measured-disorder Fe2RhGe gives M 5.3427muB,Tc 999.177K,P_DOS -0.3138,P_sigma 0.894613 and rho 21.11.It preserves the high-moment/high-exchange low-rho state,but Kubo current polarization remains strong rather than falling below .70;no bz45 is triggered.
+Against matched M156 Fe2RhSi,M 5.0317->5.3427,Tc 1086.793->999.177K,absP_sigma 0.933550->0.894613,rho 16.65->21.11 and P_DOS -0.1896->-0.3138.Ge lowers current polarization modestly but raises moment and retains the same high-Tc transport class.
+S0299 reports Ms5.19muB,metallic transport and non-half-metallicity from smaller exchange splitting;S0341 uses experimental a5.88A.AkaiKKR reproduces the large moment (5.3427muB),metallicity (P_DOS -0.3138,rho 21.11) and high exchange scale,but P_sigma 0.894613 shows that non-half-metallicity does not imply weak current polarization.
+Retain Fe2RhGe as a strong-polarization high-Tc metallic comparator,but do not extend the pair because neither member triggers bz45.After full reload,pivot to a different experimentally anchored chemistry with an unresolved transport mechanism.

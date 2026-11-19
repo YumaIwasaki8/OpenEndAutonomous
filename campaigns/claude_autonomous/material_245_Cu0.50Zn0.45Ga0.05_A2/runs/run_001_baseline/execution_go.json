@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "9DCE9810CBB0022A53B4C4270EEA3886F6B0FF0AA32CAA6C18B06E7E45E40168",
+    "output_sha256":  "DCEAA6A249667492798A28EAD289DDB87CCFCBD56B8DC2C009232E171C5F3D55",
+    "potential_file":  "dat/CuZnGa_A2.info",
+    "potential_sha256_after":  "A3A250C183A235FCA8B12029C2475EAAA833F15EDBF9BAE6F3593ABFA7C3310D",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-08T11:54:37Z",
+    "end_utc":  "2026-10-08T11:56:51Z",
+    "elapsed_sec":  133.7,
+    "exit_code":  0
+}

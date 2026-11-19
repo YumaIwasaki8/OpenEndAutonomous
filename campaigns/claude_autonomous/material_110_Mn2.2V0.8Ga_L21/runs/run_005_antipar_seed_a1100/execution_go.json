@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "190CD362213BBD7219FE828DDF910F3EB7810B68D0A54C55DD0636BDE914007B",
+    "output_sha256":  "3C5D9172229DD6046535907F14992D627FAF42296B7097C63BA7F331EB9450FC",
+    "potential_file":  "dat/MVMG_L21s.info",
+    "potential_sha256_after":  "AFCC7BAACB00A146EA6F8B091AAA762AD5D64B0F1DBC571B9A4BF66A3D3BA52A",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-03T05:25:03Z",
+    "end_utc":  "2026-10-03T05:32:43Z",
+    "elapsed_sec":  460.2,
+    "exit_code":  0
+}

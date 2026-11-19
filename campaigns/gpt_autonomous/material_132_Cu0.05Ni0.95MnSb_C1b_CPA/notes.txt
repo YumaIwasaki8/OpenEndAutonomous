@@ -1,0 +1,5 @@
+Material132 final
+xCu0.05 gives M4.0459,P_DOS0.8969,bz45 P_sigma0.999972,rho7.67,Tc_j1025.5K and Tc_tc933.8K. It preserves the nearly single-spin channel while recovering both conductivity and exchange relative to x0.1,identifying the low-Cu knee.
+M33->M132->M130->M131 gives Tc 981.2->933.8->903.6->756.7K and rho 6.30->7.67->8.04->9.85 while all P_sigma remain above0.99995. x0.05 improves M130 by 30.1K and 0.37 microohmcm;M33 remains numerically best but lacks deliberate substitutional disorder.
+S0274-S0276 report retained C1b,stable dilute-Cu moment,rising rho and falling Tc;M4.0459,rho7.67,Tc933.8K follow those trends. S0277 supports M=Z-18 and warns SOC reduces ideal polarization;S0278 shows void/antisite defects remain untested.
+Close the distinct Cu-composition branch:x0.05 is the best deliberate-disorder compromise and x0.2 establishes the exchange boundary. M133 must diversify after a fresh full specification reload;retain Ni-on-void/Mn-Sb disorder as an internal M33/M132 validation obligation,not a new material.

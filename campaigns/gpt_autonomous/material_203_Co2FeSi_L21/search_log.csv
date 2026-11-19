@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q203_01","2026-09-30T15:28:27Z","exact","primary_full_text","Co2FeSi PRB72","all","exact","S0351","one exact study"
+"Q203_02","2026-09-30T15:28:27Z","structure","primary_full_text","Co2FeSi L21","all","ordered","S0351","sample order"
+"Q203_03","2026-09-30T15:28:27Z","lattice","primary_full_text","Co2FeSi a5.64","all","measured","S0351","fixed lattice"
+"Q203_04","2026-09-30T15:28:27Z","moment","primary_full_text","Co2FeSi M5.97","all","measured","S0351","5K"
+"Q203_05","2026-09-30T15:28:27Z","Tc","primary_full_text","Co2FeSi Tc1100","all","measured","S0351","mean-field comparator"
+"Q203_06","2026-09-30T15:28:27Z","method","primary_full_text","Co2FeSi LDA U gap","all","correlation caveat","S0351","workflow lacks U"

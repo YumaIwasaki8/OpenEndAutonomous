@@ -1,0 +1,4 @@
+list(material_id = "material_104", frozen_at_utc = "2026-09-28T06:00:39Z", 
+    formula = "CoRuMnSi", site_occupancy = "{\"4a\":{\"Si\":1},\"4b\":{\"Mn\":1},\"4c\":{\"Co\":0.5,\"Ru\":0.5},\"4d\":{\"Co\":0.5,\"Ru\":0.5}}", 
+    a_bohr = 10.9339553570847, hypothesis = "The experimental50%Co/Ru swap retains a near-Slater-Pauling4muB high-Tc state with P_DOS>=.8 and P_sigma>=.9,although Ru-derived localization may raise residual rho relative to M103.", 
+    criteria = "Support:M3.7-4.3,P_DOS>=.8,P_sigma>=.9,Tc>=700,rho<100. Partial:P_DOS or P_sigma>=.8 and Tc>=650 with correct moment. Refute:magnetic collapse,P_DOS/P_sigma<.5,Tc<500 or rho>=200. Seed excluded;P_sigma>=.95 triggers bz45.")

@@ -1,0 +1,7 @@
+MATERIAL 192 - L21 Co2(Fe0.9Cu0.1)(Al0.15Si0.85), nominal 30.15 e
+Spec reload 2026-10-06T14:35:08Z; trend_review_064 + T61.
+1. Why: smaller Si-host offset to move E_F off the edge. Rejected: Co0.50Fe0.225Cu0.025Al0.0125Si0.2375 (wrong direction), Co0.50Fe0.2375Cu0.0125Al0.0125Si0.2375 (dose confound), Mn0.50Ru0.25Ga0.25 (open interrupt).
+2. Fit 10.674; cnd 45: P_sigma 0.9879, rho 8.06; M 1.199; Tc 1113 K; sigma_dn 0.0327 (191: 0.0331); sigma_up 5.39 (191: 6.26).
+3. Not supported: H-flat minority + Al majority penalty; Si optimum near Al0.10 (191).
+4. Family closed; trend refresh and re-broaden.
+

@@ -1,0 +1,5 @@
+list(material_id = "material_221", iteration_id = "iteration_221", 
+    frozen_at_utc = "2026-10-01T00:46:01Z", formula = "CoS2", 
+    prototype = "pyrite", site_occupancy = "{\"4a_x4\":{\"Co\":1},\"8c_x8\":{\"S\":1}}", 
+    a_bohr = 10.4596340998036, u = 0.38, hypothesis = "In pyrite CoS2,octahedral low-spin Co produces an itinerant ferromagnetic metal close to half-metallicity,but finite minority-spin states and correlation/functional sensitivity may limit DOS and current polarization.", 
+    criteria = "Support:M3.2-4.2,Tc50-250K,rho<300 and either |P|>.5.Partial:moment/Tc/metallicity pass but both |P|<=.5.Refute:M<1,Tc<20 or invalid geometry.Abs(P_sigma)>=.95 triggers exactly one bz45 cnd check.")

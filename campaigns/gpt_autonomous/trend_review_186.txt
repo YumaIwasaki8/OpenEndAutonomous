@@ -1,0 +1,5 @@
+2026-10-03T01:34:17Z
+trend_review_186
+M278 closes static B2 NiTi electronic endpoint.
+Decision:stable elemental bcc Mo refractory control.
+Sources:S0527;S0528;S0529

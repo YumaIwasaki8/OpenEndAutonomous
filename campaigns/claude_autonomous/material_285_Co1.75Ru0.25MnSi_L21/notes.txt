@@ -1,0 +1,8 @@
+MATERIAL 285 - L21 Co1.75Ru0.25MnSi (X-site Ru; literature benchmark)
+Spec reload 2026-10-09T18:37:56Z; trend_review_101.
+1. Why: synthesised composition (S0212) testing the untested X sublattice of the Co2MnSi front. Rejected: Ti half dose (scales T151), Ru + Fe combined (premature), B2 Zn+Mg pair (completed).
+2. Scan 10.70/10.76/10.82 decreasing; extension 10.88 still lower (vertex about 10.91). Selected run_004 (10.88): P_sigma 0.950, rho 32.6, Tc 747 K, M 4.765. Registered check run_005 (10.76, dos+cnd): P_sigma 0.9985, rho 33.6.
+3. Not supported; H-X-costly; P_sigma lattice-sensitive, rho not.
+4. T152: X-site Ru reproduces SP moment (4.765 vs 4.75 measured) and gap shift, but rho x5, Tc -160 K; site-cost ranking X > Y-Ti > Y-Cu > Y-Co ~ Y-Fe.
+5. Trend refresh 102 next.
+

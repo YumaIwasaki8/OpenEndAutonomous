@@ -1,0 +1,5 @@
+list(material_id = "material_084", iteration_id = "iteration_084", 
+    frozen_at_utc = "2026-09-27T17:55:50Z", formula = "Co0.67Cr0.33S2", 
+    prototype = "pyrite", site_occupancy = "{\"4a_x4\":{\"Co\":0.67,\"Cr\":0.33},\"8c_x8\":{\"S\":1}}", 
+    a_bohr = 10.4964110774598, u = 0.38, hypothesis = "In pyrite Co0.67Cr0.33S2,low-spin Cr component moments oppose Co on the shared CPA metal sublattice,producing near-zero net moment while the sulfur-octahedral crystal field preserves a strongly spin-selective conducting channel despite substitutional disorder.", 
+    criteria = "Support:opposed Co/Cr component moments,|M|<.60 muB/cell,|P_DOS|>.80,|P_sigma|>.80,rho<300. Partial:opposition and small M plus either polarization bound. Refute:parallel components,|M|>2.0,both |P|<.30 or invalid geometry. Small-net branch skips j/tc;P_sigma>=.95 triggers one bz45 cnd check.")

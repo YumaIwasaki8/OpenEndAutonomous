@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q187_01","2026-09-30T08:33:27Z","exact","web_primary_publishers","Cr2MnGa inverse Heusler","all","primary theory","S0320","theory only"
+"Q187_02","2026-09-30T08:33:27Z","lattice","web_primary_publishers","Cr2MnGa lattice constant","all","S0320 a5.832A;secondary5.787A","S0320","method spread"
+"Q187_03","2026-09-30T08:33:27Z","magnetism","web_primary_publishers","Cr2MnGa magnetic moment","all","S0320 M-1.993muB","S0320","theory only"
+"Q187_04","2026-09-30T08:33:27Z","electronic","web_primary_publishers","Cr2MnGa half metal","all","near-half-metal versus conventional-metal conflict","S0320","conflicting methods"
+"Q187_05","2026-09-30T08:33:27Z","experiment","web_primary_publishers","Cr2MnGa synthesis","all","no phase-matched experiment verified","none","unverified"
+"Q187_06","2026-09-30T08:33:27Z","alternatives","web_primary_publishers","Cr2MnGa Mn2FeAl Cr2CoGe","all","three finalists checked","S0320","theory-dominated"

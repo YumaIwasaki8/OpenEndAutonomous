@@ -1,0 +1,6 @@
+MATERIAL 104 - Ni2(Mn0.75Cu0.25)Ga L21 (X Ni / Y Mn0.75Cu0.25 / Z Ga)
+Spec reload 2026-10-01T08:22:34Z; trend_review_028 (T25 opened, family change).
+1. Why: open a Tc-placement (magnetocaloric) objective after the electrode front was closed at 103; the experimental coincidence point is x of about 0.25 near 308 K (S0129/S0131). Rejected alternatives: Ni0.50Mn0.25Ga0.25 L21 (benchmark held as follow-up), Ni0.45Co0.05Mn0.25Ga0.25 L21 (no anchor), Co0.50Fe0.125Mn0.125Al0.25 B2 (closed family).
+2. The E(a) scan needed its registered extension; the minimum is about 11.04 bohr. Mn 3.54, Ni 0.28, Cu 0.00 muB; M 3.15 muB/f.u. Tc_tc 253 K (k12: 259 K), Tc_j 308 K; Mn-Ni J 4.29 meV dominates. P_sigma 0.73, rho 6.5 uOhm cm (residual).
+3. Supported against the frozen window. Method-map addition: robust-moment Ni2MnGa-type hosts give mean-field CPA Tc within about 20% of experiment.
+

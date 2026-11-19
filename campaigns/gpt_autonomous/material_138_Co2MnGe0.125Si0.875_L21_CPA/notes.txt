@@ -1,0 +1,5 @@
+Material138 final
+The Si-richer point preserves the excellent bulk transport frontier(P_DOS0.8827,P_sigma0.999937,rho6.22,M4.9953),but Tc896.1K does not cross the predeclared900K target. The gain over M128 is only 1.1K,so the bounded interpolation branch closes without further subdivision.
+Versus M128,P_DOS 0.8833->0.8827,P_sigma 0.999931->0.999937,rho 6.24->6.22,Tc 895.0->896.1K,M 4.9947->4.9953. Changes are small and M138 does not achieve the intended >=900K step.
+S0270 supports half-metallicity across the Ge/Si series but supplies no exact x=.875 Kubo value. S0271 warns that surface thermal depolarization can differ from the calculated 0K bulk P_sigma0.999937;S0273 gives conflicting endpoint electronic evidence.
+Close the Co2MnGe-Si interpolation:the x=.875 point preserves transport but fails the 900K target and adds little over M128. After a fresh full-spec reload,select a scientifically distinct mechanism/family rather than subdividing again.

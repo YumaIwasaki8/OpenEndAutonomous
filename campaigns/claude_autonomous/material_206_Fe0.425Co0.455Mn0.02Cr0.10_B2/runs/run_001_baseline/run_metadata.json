@@ -1,0 +1,1 @@
+{"depends_on":"none","hypothesis":"D206 H-Cr-for-Mn vs H-Cr-Cr-AF","purpose":"B2 Fe0.425Co0.455Mn0.02Cr0.10 a=5.4","retry_count":0,"notes":"ferromagnetic start","scf_file":"output_go.out","acceptance_and_stopping":"scan 5.36/5.40/5.44","run_id":"run_001_baseline","settings":"sc 2-site B2, go 10"}

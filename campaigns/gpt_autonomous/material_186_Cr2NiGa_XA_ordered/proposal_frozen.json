@@ -1,0 +1,7 @@
+list(material_id = "material_186", frozen_at_utc = "2026-09-30T08:10:54Z", 
+    formula = "Cr2NiGa", material_key = "Cr0.50000000Ga0.25000000Ni0.25000000|XA", 
+    a_bohr = 10.9479393304069, a_ang = 5.7934, site_occupancy = list(
+        `4a` = list(Si = 1), `4b` = list(Cr = 1), `4c` = list(
+            Ni = 1), `4d` = list(Cr = 1)), source_ids = c("S0320", 
+    "S0328"), hypothesis = "Cr2NiGa retains a finite approximately2muB ferrimagnetic branch with useful exchange and measurable spin selectivity.", 
+    criteria = "Supported:abs(M)1.4-2.4,Tc>=300,rho<=300,abs(P_sigma)>=.70. Partial:any three including M and Tc. Refute:abs(M)>4,Tc<100,rho>600 or abs(P_sigma)<0.05.")

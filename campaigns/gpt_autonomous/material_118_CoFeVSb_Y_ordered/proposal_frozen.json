@@ -1,0 +1,4 @@
+list(material_id = "material_118", frozen_at_utc = "2026-09-28T11:50:15Z", 
+    formula = "CoFeVSb", site_occupancy = "{\"4a\":{\"Co\":1},\"4b\":{\"Fe\":1},\"4c\":{\"V\":1},\"4d\":{\"Sb\":1}}", 
+    a_bohr = 11.3194594865084, hypothesis = "Removing unresolved DO3 disorder should recover the ordered 3muB half-metal-like electronic state with strong positive transport polarization,while the exchange calculation should reproduce the much lower ordered mean-field scale near308K rather than the experimental 850K scale.", 
+    criteria = "Support:M2.7-3.3,P_sigma>=.80,Tc_tc250-450K,rho<=100. Partial:ordered moment and positive P pass but Tc differs. Refute:abs(M-3)>.7 or P_sigma<.50. P_sigma>=.95 triggers exactly one bz45 validation.")

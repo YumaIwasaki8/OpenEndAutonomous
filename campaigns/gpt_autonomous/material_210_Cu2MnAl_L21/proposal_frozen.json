@@ -1,0 +1,6 @@
+list(material_id = "material_210", frozen_at_utc = "2026-09-30T18:23:32Z", 
+    formula = "Cu2MnAl", material_key = "Al0.25000000Cu0.50000000Mn0.25000000|L21", 
+    a_bohr = 11.2419807153987, a_ang = 5.949, site_occupancy = list(
+        `8c` = list(Cu = 1), `4a` = list(Al = 1), `4b` = list(
+            Mn = 1)), source_ids = "S0362", hypothesis = "Experimental-lattice ordered Cu2MnAl reproduces its localized-Mn moment near4muB and high ferromagnetic scale near600K, while Kubo polarization determines whether the classic Heusler is useful beyond magnetism.", 
+    criteria = "Supported:M3.5-4.5,Tc450-750,rho<=200,absP>=.20.Partial:any three including M.Refute:M<2.5,Tc<300,rho>600 or absP<.05.")

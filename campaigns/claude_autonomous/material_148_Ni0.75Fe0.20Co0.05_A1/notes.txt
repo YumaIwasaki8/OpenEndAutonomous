@@ -1,0 +1,6 @@
+MATERIAL 148 - Ni0.75Fe0.20Co0.05 A1 (disordered counterpart of 147)
+Spec reload 2026-10-04T20:01:10Z; trend_review_047.
+1. Why: isolate the L12 order effect at fixed composition. Rejected: Co0.50Fe0.45Ni0.05 partial-order B2 (internal run of 145), Co0.50Fe0.45Ni0.025Al0.025 B2 (interpolation), leaving T40 (order effect unresolved).
+2. Fit 6.712; rho 4.26; P_sigma 0.884 (sigma_dn 0.59); M 1.090; Tc_tc 826 K; L12 lower by about 4.4 mRy/atom.
+3. Not supported on thresholds (only P_sigma), but all directions confirmed: order in fcc Ni-rich lowers spin asymmetry. T40 closed.
+

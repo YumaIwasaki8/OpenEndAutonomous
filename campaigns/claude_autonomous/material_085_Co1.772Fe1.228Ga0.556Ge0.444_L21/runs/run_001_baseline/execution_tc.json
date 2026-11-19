@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "F441B984113C66DA17E47A9663E72FD1E57A6DE0F9A508EB79A397D94A3E569A",
+    "output_sha256":  "F706ADC0225F9FCB272ECD5AC36CE120CFCDEB47D469764BE1ACD436A2137353",
+    "potential_file":  "dat/CFGG_offstoich_L21.info",
+    "potential_sha256_after":  "5062480CF332E5472198CE83D2D924A3739F74955D75C3D64083905A491E77AC",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-30T14:49:03Z",
+    "end_utc":  "2026-09-30T14:51:18Z",
+    "elapsed_sec":  134.6,
+    "exit_code":  0
+}

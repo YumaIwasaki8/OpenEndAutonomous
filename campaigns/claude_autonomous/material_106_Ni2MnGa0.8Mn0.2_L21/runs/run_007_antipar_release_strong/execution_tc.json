@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "A8869FB54736033746F13295423078EC38537E75BF4ECAEBA994C6D8B0915EB5",
+    "output_sha256":  "0F6215FE2A3E9EE0760878E180CF5BC05907573A112DCD28ABFF99B5600457FC",
+    "potential_file":  "dat/NMGM_L21b.info",
+    "potential_sha256_after":  "556AF3C931CEB555D6FC5431CB9042B6ED38C94C02AA922F9D7FA357BD2E78A3",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-01T11:54:16Z",
+    "end_utc":  "2026-10-01T11:55:37Z",
+    "elapsed_sec":  81.1,
+    "exit_code":  0
+}

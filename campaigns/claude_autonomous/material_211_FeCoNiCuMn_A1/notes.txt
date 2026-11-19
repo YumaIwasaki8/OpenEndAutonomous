@@ -1,0 +1,7 @@
+MATERIAL 211 - A1 FeCoNiCuMn
+Spec reload 2026-10-07T02:02:15Z; trend_review_074.
+1. Why: test Mn as an alternative Tc reducer to Cr (208 analogue), with literature anchor about 300 K. Rejected: Cr retune (on-line), V (no anchor), close family (premature).
+2. Scan not strictly bracketed (fit 6.844; props at 6.86); M 1.611; Mn +3.05 parallel; Tc_tc 794 K; rho 15.0; P_sigma +0.76.
+3. Partially supported; but Mn exchange field -54 meV indicates an unstable FM reference. T78: J0 check needed for Mn.
+4. Next: explicit antiparallel-Mn model or close family with trend refresh.
+

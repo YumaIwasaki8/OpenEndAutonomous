@@ -1,0 +1,7 @@
+MATERIAL 169 - Fe1.25Co1.75Si0.875Al0.125 (4a Fe / 4c Fe0.25Co0.75 / 4b Si0.875Al0.125 / 4d Co)
+Spec reload 2026-10-05T12:57:35Z; trend_review_054 (ten-material refresh).
+1. Why: E_F pinning at the 168 Pareto composition to restore positive P_DOS (T46). Rejected: Fe0.25Co0.50Si0.25 (Co2FeSi end), Fe0.28125Co0.46875Si0.25 (x = 0.125), Fe0.3125Co0.4375Si0.21875Ga0.03125 (Ga), Fe0.375Co0.375Si0.21875Al0.03125 (x = 0.5 + Al).
+2. Fit 10.671; P_DOS +0.025; sigma_up 4.55, sigma_dn 0.063; P_sigma 0.9725; rho 9.42; M 1.313; Tc_tc 1216 K.
+3. Not supported: the edge follows E_F; Z-site Al costs majority conduction (wrong sublattice).
+4. Commit note: the first commit attempt was refused (duplicate DOI, S0002 exists; why_selected formula quoting), fixed before commit.
+

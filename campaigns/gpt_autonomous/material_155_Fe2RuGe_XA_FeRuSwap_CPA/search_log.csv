@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q155_01","2026-09-29T08:41:08Z","exact","web_primary_publishers","Fe2RuGe PRB","all","exact full text","S0298","single comprehensive study"
+"Q155_02","2026-09-29T08:41:08Z","disorder","web_primary_publishers","Fe2RuGe Fe Ru 4c 4d disorder","all","50:50 swap fixed","S0298","single-site CPA omits pair correlations"
+"Q155_03","2026-09-29T08:41:08Z","magnetism","web_primary_publishers","Fe2RuGe moment Curie","all","M4.92,Tc860","S0298","mean-field comparability"
+"Q155_04","2026-09-29T08:41:08Z","transport","web_primary_publishers","Fe2RuGe resistivity metallic","all","metallic two-spin state","S0298","exact rho0 not frozen"
+"Q155_05","2026-09-29T08:41:08Z","alternatives","web_primary_publishers","inverse Fe2 Heusler alternatives","all","five candidates compared","S0298","bounded family"

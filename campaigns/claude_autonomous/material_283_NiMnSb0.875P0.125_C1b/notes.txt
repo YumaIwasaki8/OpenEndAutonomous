@@ -1,0 +1,7 @@
+MATERIAL 283 - C1b NiMnSb0.875P0.125 (dilute P, dose response)
+Spec reload 2026-10-09T16:50:41Z; trend_review_101.
+1. Why: second local follow-up of the 281 interrupt; dose response and fixed-lattice separation of P chemistry vs compression. Rejected: P0.5 (Tc/stability risk), Ni-site Co in P host (repeats T149), leaving C1b (interrupt obligation).
+2. run_001 (11.02): P_sigma 0.99998, rho 7.80, Tc 986 K, window -0.011..+0.015 (0.35 eV). run_002 (11.155): 0.999955 / 8.22 / 968 K, window -0.003..+0.021 (0.33 eV, = 132 width, shifted +0.004).
+3. Supported (lattice-conditional (b)); margin linear; width lattice-only; small chemical position shift.
+4. T150: margin linear in P, rho sublinear; width purely lattice; P line closed, interrupt closed.
+

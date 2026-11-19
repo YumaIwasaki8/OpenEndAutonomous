@@ -1,0 +1,6 @@
+MATERIAL 133 - Co2MnSi L21 (benchmark)
+Spec reload 2026-10-04T08:45:47Z; trend_review_042 (calibration programme).
+1. Why: no stoichiometric L21 reference for the Co2MnSi-family front; complete the two-family calibration after 132. Rejected: Co0.50Fe0.25Si0.25 (mixed with PBE Co2Fe bias), Ni0.3333Mn0.30Cr0.0333Sb0.3333 and Co0.50Mn0.125Cr0.125Al0.25 (discovery before calibration).
+2. Fit 10.702 (5.663 A, +0.3%). M 4.995; Mn 3.12, Co 1.00; minority DOS 0.99 at E_F (upper part of gap); Mn-Co J 14.5 meV; Tc_tc 908 K (Tc_j 910) vs about 985 K: f(L21) = 0.92.
+3. Partially supported (Tc slightly below window). Calibrated: L21 front about 1015-1195 K; C1b about 650-925 K.
+

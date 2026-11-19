@@ -1,0 +1,5 @@
+2026-10-01T16:28:22Z
+trend_review_150
+M241 supported a theory-only high-polarization ideal parent;no family sweep.
+Decision:experimentally anchored weak-itinerant L12 Ni3Al calibration.
+Sources:S0423;S0424;S0425

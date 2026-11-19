@@ -1,0 +1,5 @@
+Material 004 final interpretation
+P_DOS=0.209501 P_sigma=0.966603 rho=13.79520 Tc_tc=1238.85 M=5.1538
+bz45 delta P_sigma=-0.000802 relative rho=+0.32%
+Hypothesis partially supported: robust rho recovery, but both rho and P_DOS thresholds narrowly missed.
+Result establishes a smooth Mn concentration trade-off and diminishing value for another fine subdivision.

@@ -1,0 +1,5 @@
+Material220 final
+Interstitial-CPA NiAs Mn1.1Sb gives M6.5490muB per two formula units,Tc538.2K,P_DOS-0.2873,P_sigma0.3498 and rho51.70.The moment and metallic transport are credible,but Tc is an ideal hexagonal exchange scale rather than the experimental first-order transition temperature.
+Versus M219 stoichiometric MnSb,M6.8539->6.5490,Tc724.9->538.2K,P_sigma0.7672->0.3498 and rho9.05->51.70.Mn1.1Sb has comparable clean metallic transport but a phase-transition-limited experimental Curie scale.
+S0378 reports Mn-excess decreases moment and Tc while changing spin orientation;M219 provides the stoichiometric baseline.Calculated M6.5490 agrees within-0.3049muB,whereas Tc538.2K exceeds experiment by-186.7K.S0378 explains the strong volume/distortion sensitivity that invalidates a direct fixed-cell Tc comparison.
+Close the Mn1.1Sb local follow-up after one deterministic retry.Do not treat Tc as a prediction of the first-order transition and do not launch small substitutions immediately;after full reload choose a distinct exact material.

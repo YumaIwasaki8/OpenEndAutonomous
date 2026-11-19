@@ -1,0 +1,6 @@
+"stage","status","reason","source_file","source_line"
+"go","converged","valid","LOCAL_HOME/.claude/claudeWork/20260928OpenEndAutonomousCloude5.5middle/material_052_Mn3Al0.75Ga0.25_D03/runs/run_003_ferri_release/output_go.out",9
+"dos","calculated","fixed_potential:explicit_SCF_dependency","LOCAL_HOME/.claude/claudeWork/20260928OpenEndAutonomousCloude5.5middle/material_052_Mn3Al0.75Ga0.25_D03/runs/run_003_ferri_release/output_dos.out",9
+"j","not_calculated","small_net_moment_policy",NA,NA
+"tc","not_calculated","small_net_moment_policy",NA,NA
+"cnd","calculated","fixed_potential:explicit_SCF_dependency","LOCAL_HOME/.claude/claudeWork/20260928OpenEndAutonomousCloude5.5middle/material_052_Mn3Al0.75Ga0.25_D03/runs/run_003_ferri_release/output_cnd.out",9

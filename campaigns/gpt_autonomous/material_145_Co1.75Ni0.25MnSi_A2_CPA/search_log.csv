@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q145_01","2026-09-29T04:09:43Z","exact","web_primary_publishers","Co1.75Ni0.25MnSi","all","exact synthesis found","S0290","abstract only"
+"Q145_02","2026-09-29T04:09:43Z","structure","web_primary_publishers","Co1.75Ni0.25MnSi A2 disorder","all","fully disordered A2 and ferromagnetic","S0290","no transport values"
+"Q145_03","2026-09-29T04:09:43Z","mechanism","web_primary_publishers","Co2-xNixMnSi spin polarization","all","no stronger exact transport report","S0002;S0271","ordered parent"
+"Q145_04","2026-09-29T04:09:43Z","recent","web_primary_publishers","2025 Co Ni Mn Si Heusler","2024-2026","S0290 is direct recent evidence","S0290","abstract"
+"Q145_05","2026-09-29T04:09:43Z","alternative","web_primary_publishers","Co2-xRuxMnSi","all","Ru series already mapped","S0054","different dopant"

@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "B70F1CAF2642801BDE5090F9012632E035C6E6A90F3702253320ED7742325825",
+    "output_sha256":  "758034E7727CDD80A9103ECEEF04F3AC776F1C81FCEFB023CC50C09BDAD2AE71",
+    "potential_file":  "dat/Mn2VAlGa_L21.info",
+    "potential_sha256_after":  "346693F9E159E4A3B3A281A1ED77B9E0BFDA59E375F5ACBD587447074CFFD330",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-01T04:36:27Z",
+    "end_utc":  "2026-10-01T04:37:52Z",
+    "elapsed_sec":  84.7,
+    "exit_code":  0
+}

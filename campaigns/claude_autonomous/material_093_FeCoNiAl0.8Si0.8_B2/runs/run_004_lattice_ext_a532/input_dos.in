@@ -1,0 +1,23 @@
+c---------------------- dos ----------------------
+     dos   dat/FeCoNiAlSi_B2
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     sc     5.3200 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.200      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      13        300    0.005ch
+c    ntyp
+      2
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    A       3       0      0.000     3   26    0.434800
+                                            27    0.434800
+                                            28    0.130400
+    B       3       0      0.000     3   28    0.304400
+                                            13    0.347800
+                                            14    0.347800
+c   natm
+     2
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     A
+      0.500000    0.500000    0.500000     B
+c------------------------------------------------------------

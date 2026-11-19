@@ -1,0 +1,6 @@
+MATERIAL 136 - NiCrMnSi Y-type (Co-free)
+Spec reload 2026-10-04T11:49:50Z; trend_review_044 (T38).
+1. Why: Co-free Heusler predicted at Tc about 1200 K (S0216), metastable (S0217); calibrated front is 50% Co. Rejected: Co0.25Cr0.25Mn0.25Si0.25 (Co, low-Tc history), Fe0.50Co0.25Al0.25 (near 039), Ni0.3226Mn0.3548Sb0.3226 (repeats 048).
+2. Type I lowest (II +6.7, III +17.3 mRy). Ferrimagnetic (Cr antiparallel), unique zero-field state. Fit 10.87. Ordered (10.90): M 1.62, P_DOS -0.43, Tc_tc 1011 K, Mn-Cr 33 meV. 10% Ni/Cr antisite (selected): M 1.89, P_sigma -0.37, rho 109, Tc_tc 815 K.
+3. Not supported; T38 closed.
+

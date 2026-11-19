@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "932B001B5B5645E32A3A917AC0A5AA656934BA9A04B2507EC267F1623EAE2673",
+    "output_sha256":  "970E685FCD5D6307FDE14F981248524F1E2125DA7F14188D6728A45D557A5E4D",
+    "potential_file":  "dat/CFGG_offstoich_L21.info",
+    "potential_sha256_after":  "20117E6D57ACFFACAEE8FB8F4C701A3E4C06B38C92813A86B331C3A589F7191E",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-30T14:44:48Z",
+    "end_utc":  "2026-09-30T14:46:12Z",
+    "elapsed_sec":  84.2,
+    "exit_code":  0
+}

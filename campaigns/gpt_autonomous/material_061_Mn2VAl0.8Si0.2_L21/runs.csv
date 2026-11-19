@@ -1,0 +1,5 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_opposite_seed","complete_diagnostic_excluded",0,"2026-09-27T07:58:17Z","2026-09-27T08:01:11Z","material_061_Mn2VAl0.8Si0.2_L21/runs/run_001_seed","Opposite-field seed only;excluded from claims"
+"run_002","production_zero_field","complete_valid_zero_field_dos_limited_triggered",0,"2026-09-27T08:02:00Z","2026-09-27T08:13:01Z","material_061_Mn2VAl0.8Si0.2_L21/runs/run_002_zero_field","All fields zero;complete eligible property chain except invalid DOS"
+"run_003","dos_retry_ewidth2_bz16","complete_invalid_dos_retry_exhausted",1,"2026-09-27T08:13:51Z","2026-09-27T08:15:50Z","material_061_Mn2VAl0.8Si0.2_L21/runs/run_003_dos_retry","Widened ewidth still invalid;bounded retry exhausted"
+"run_004","cnd_dense_bz45_validation","complete_valid_trigger_validation",0,"2026-09-27T08:13:51Z","2026-09-27T08:27:53Z","material_061_Mn2VAl0.8Si0.2_L21/runs/run_004_cnd_dense_validation","bz45 confirms negative P_sigma and comparable rho"

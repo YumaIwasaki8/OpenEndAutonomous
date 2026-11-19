@@ -1,0 +1,5 @@
+Material 009 final interpretation
+P_DOS=0.155310 P_sigma_bz45=0.950767 rho_bz45=9.37397 Tc_tc=1212.550 M_cell=5.2307
+Mesh sensitivity: delta P_sigma=-0.001283 relative rho=+1.26%
+Hypothesis supported: Ga enrichment recovers P_DOS while all transport/exchange targets remain satisfied.
+This is a balanced bulk-screen point, not a demonstrated half-metal or device.

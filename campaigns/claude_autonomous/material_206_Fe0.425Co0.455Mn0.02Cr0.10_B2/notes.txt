@@ -1,0 +1,7 @@
+MATERIAL 206 - B2 Fe0.425Co0.455Mn0.02Cr0.10 (A Co0.91Fe0.09 / B Fe0.76Mn0.04Cr0.20)
+Spec reload 2026-10-06T23:54:13Z; trend_review_073.
+1. Why: one-variable Mn->Cr step from 205 at fixed 12% solute to test whether Cr (parallel in B2) raises rho without losing M. Rejected: Fe0.425Co0.455Cr0.12 B2 (Cr-Cr AF risk), 205 site-preference internal run, Fe0.47Co0.47Mo0.02Cr0.04 (no anchor).
+2. Fit 5.400; M 2.144; Cr +1.59; Mn +3.06; rho 57.3; Tc 1541 K; P_sigma -0.004.
+3. Supported; T73: Cr is the more efficient resistive solute in B2 (Co-rich shell), cost is Tc. 090 still dominates.
+4. Leave the Fe-Co soft-magnet thread; trend refresh with family change.
+

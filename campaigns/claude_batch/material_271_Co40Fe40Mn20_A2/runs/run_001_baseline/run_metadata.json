@@ -1,0 +1,20 @@
+{
+ "material_id": "material_271",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "Mn couples ferromagnetically and moment per atom >= 1.8 muB.",
+ "planned_comparators": "material_270; literature: No verified quantitative comparator was identified in the inspected sources",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 10,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T15:44:13Z"
+}

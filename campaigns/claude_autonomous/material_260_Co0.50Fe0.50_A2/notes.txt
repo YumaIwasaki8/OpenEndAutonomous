@@ -1,0 +1,8 @@
+MATERIAL 260 - A2 Co50Fe50 (binary baseline; trend_review_098 benchmark)
+Spec reload 2026-10-08T22:01:43Z; trend_review_098 (ten-material refresh 250-259).
+1. Why: no undoped Co50 binary existed; measured beta peaks at Co50Fe50 (S0233); needed to size the Ni effect (144/258). Rejected now: Co0.50Fe0.50 B2 (deferred), Co0.40Fe0.50Ni0.10 A2 (two variables), Co0.50Fe0.40Ni0.05Cu0.05 A2 (judged non-additive at decision time).
+2. Scan min 5.38 (vertex 5.382). P 0.897, rho 3.99, Tc 1806 K; sigma_up 10.35, sigma_dn 0.560; P_DOS -0.57.
+3. Supported (3/3); H-max; binary curve 0.732 / 0.897 / 0.839 (Co28/50/70) reproduces the measured maximum (S0233), P within 0.04 of S0042 and bracketing S0331 beta 0.88. T127: Ni +0.022/+0.030 from baseline, channel-resolved.
+Correction note (post-calculation): the frozen why_selected text says Cu 'loses its minority selectivity in A2'; measured from this new baseline Cu5 still lowers sigma_dn x0.64 (it loses selectivity only relative to B2, where sigma_dn is 0.054). The ALT4 rejection reason is therefore weaker than stated; the decision record is preserved.
+4. Next: A2 Ni+Cu (channel-complementary levers) vs the deferred B2 Co50Fe50 reference.
+

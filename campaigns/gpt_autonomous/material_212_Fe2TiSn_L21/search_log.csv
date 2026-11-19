@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q212_01","2026-09-30T18:57:52Z","exact","primary_full_text","Fe2TiSn experiment","all","two exact primary studies","S0365;S0366","disorder-sensitive samples"
+"Q212_02","2026-09-30T18:57:52Z","structure","primary_full_text","Fe2TiSn L21","all","L21","S0365","small disorder"
+"Q212_03","2026-09-30T18:57:52Z","lattice","primary_full_text","Fe2TiSn lattice 6.065","all","a=6.065(3)A","S0365","finite-temperature XRD"
+"Q212_04","2026-09-30T18:57:52Z","magnetism","primary_full_text","Fe2TiSn nonmagnetic","all","ideal nonmagnetic","S0365;S0366","theory/experiment distinction"
+"Q212_05","2026-09-30T18:57:52Z","disorder/transport","primary_full_text","Fe2TiSn antisite weak ferromagnetism","all","about5% antisites induce clusters","S0365;S0366","single-site ideal model"
+"Q212_06","2026-09-30T18:57:52Z","alternatives","primary_full_text","Fe2TiSi Ni2TiSn alternatives","all","bounded alternatives","S0365","not fully opened"

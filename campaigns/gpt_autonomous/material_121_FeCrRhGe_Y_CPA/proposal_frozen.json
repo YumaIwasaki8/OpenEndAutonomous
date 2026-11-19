@@ -1,0 +1,4 @@
+list(material_id = "material_121", frozen_at_utc = "2026-09-28T12:48:18Z", 
+    formula = "FeCrRhGe", site_occupancy = "{\"4a\":{\"Ge\":1},\"4b\":{\"Cr\":1},\"4c\":{\"Fe\":0.5,\"Rh\":0.5},\"4d\":{\"Fe\":0.5,\"Rh\":0.5}}", 
+    a_bohr = 10.9415142615832, hypothesis = "Cr-Fe exchange in the 27-electron FeCrRhGe lattice will retain a moment near3muB/f.u. and Tc above450K,while the spin-semimetal band asymmetry survives Fe/Rh CPA strongly enough for positive P_sigma;the main expected penalty is high alloy-scattering rho.", 
+    criteria = "Support:M2.5-3.5,Tc_tc>=450K,P_sigma>=.70,rho<=200. Partial:any three including positive P_sigma. Refute:P_sigma<=0 or Tc<300 or rho>300. P_sigma>=.95 triggers exactly one bz45 validation.")

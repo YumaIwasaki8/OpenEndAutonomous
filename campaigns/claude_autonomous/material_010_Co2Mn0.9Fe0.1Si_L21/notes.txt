@@ -1,0 +1,13 @@
+MATERIAL 010 - Co2Mn0.9Fe0.1Si L21 (dilute Fe, no Al, 29.1 e)
+Spec reload 2026-09-28T14:30:05Z.
+1. Why: isolate Al contribution to rho in material_009; map +0.1 e cost; lightly Fe-doped CMFS is record TMR family (S0023). Rejected: Ge co-doping (two variables), Co2MnSi0.9Al0.1 (loses Fe), Fe on Co sites (collapse risk).
+2. Results: M 5.083 (SP 5.1); Mn 3.13, Fe 3.01, Co 1.04, Si -0.09 muB. DOS up 15.30 / dn 1.63 -> P_DOS 0.807. sigma up 5.960 / dn 0.00051 -> P_sigma 0.99983; rho 7.29. Tc_tc 959 K; Co-Mn 15.0, Co-Fe 20.6 meV.
+3. Partially supported (rho between thresholds); Al attribution confirmed (-3.1 uOhm cm).
+4. Dilute Fe is a non-negligible scatterer (more than 50% Ge); Tc rises with e count and Si lattice.
+5. Application: best-balanced MTJ/CPP-GMR electrode candidate, supported_bulk_screen.
+6. Next: trend_review_003 and exploration (soft magnets / PMA), Co antisite validation later.
+
+
+VALIDATION ADDENDUM [2026-09-29T15:02:17Z] (reason: trend_review_017 Q2). E(a): 10.575 -8494.016693, 10.6818 -8494.019116, 10.788 -8494.017903 Ry/cell -> parabolic minimum ~10.699 bohr (+0.17%). The 010 claim (P_sigma 0.9998, rho 7.3, Tc 959 K) is lattice-consistent within PBE; no property rerun (registered stopping rule).
+
+ADDENDUM 2026-09-30T04:08:23Z - robustness run_004_antisite_CoMn5 (reopened for final ranking; selected ideal-order properties unchanged): 5% Co/Mn antisite exchange keeps P_sigma high (0.9998 -> 0.9966) and Tc (959 -> 945 K), but the residual rho rises from 7.3 to 27.9 uOhm cm (x3.8), because Mn on Co sites orders antiparallel (-0.53 muB) and scatters strongly. RANKING CAVEAT: the low rho of 010 requires high L21 order; polarization is robust to 5% Co/Mn antisites.

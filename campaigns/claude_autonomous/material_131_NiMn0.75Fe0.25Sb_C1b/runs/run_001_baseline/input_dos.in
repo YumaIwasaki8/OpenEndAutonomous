@@ -1,0 +1,24 @@
+c---------------------- dos ----------------------
+     dos   dat/NMFS_C1b
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     fcc     11.1500 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.200      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      12        300    0.005ch
+c    ntyp
+      4
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    Mn      2       0      0.000     3   25    0.750000
+                                            26    0.250000
+    Ni      1       0      0.000     3   28    1.000000
+    Z       1       0      0.000     3   51    1.000000
+    Vc      1       0      0.000     0   0    1.000000
+c   natm
+     4
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     Mn
+      0.250000    0.250000    0.250000     Ni
+      0.500000    0.500000    0.500000     Z
+      0.750000    0.750000    0.750000     Vc
+c------------------------------------------------------------

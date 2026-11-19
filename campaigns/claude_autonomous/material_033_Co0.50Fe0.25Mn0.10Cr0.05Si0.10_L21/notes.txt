@@ -1,0 +1,7 @@
+MATERIAL 033 - Co0.50Fe0.25Mn0.10Cr0.05Si0.10 L21 (X: Co | Y: Fe0.40Mn0.40Cr0.20 | Z: Fe0.60Si0.40)
+Spec reload 2026-09-28T22:22:43Z; trend_review_009.
+1. Why: order-robust rho lever via Cr majority resonance on Y. Rejected: V on Y (asymmetry risk), Al+Si on Z (order-sensitive), more Mn (no rho).
+2. Results: M 1.824 (Co 1.45, Fe_Y 2.88, Mn 3.11, Cr 1.89, Fe_Z 2.91, Si -0.10). sigma up 0.5695 / dn 0.0054 -> P_sigma 0.981; rho 75.63. Tc_tc 1300 K, Tc_j 1310 K. DOS unparsed (artifact); diagnostic near-EF up ~18.4 / dn ~8.2 per cell.
+3. Supported: new Pareto point (P_sigma x rho 74).
+4. Next: Cr series, Mn-free control, Cr magnetic configuration check.
+

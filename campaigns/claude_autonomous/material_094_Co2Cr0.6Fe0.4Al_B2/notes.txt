@@ -1,0 +1,6 @@
+MATERIAL 094 - Co2Cr0.6Fe0.4Al B2 (A Co / B Cr0.3Fe0.2Al0.5)
+Spec reload 2026-09-30T20:15:31Z; trend_review_026.
+1. Why: device CCFA films are B2/A2 (S0119); KKR-CPA says Cr-Al disorder tolerable (S0118); campaign had only L21 electrodes. Rejected: Co0.50Cr0.15Fe0.10Al0.25 L21, Co0.50Mn0.225Fe0.025Si0.25 B2, Al0.25Co0.25Fe0.25Ni0.25 B2.
+2. Minimum 5.39 bohr. M 0.932 (3.73/f.u.); P_DOS 0.77 (dn pseudogap); P_sigma 0.988; rho 124; Tc_tc 586 K (Co-Cr J 4.2 meV).
+3. Partially supported: P_sigma survives B2 disorder, but Tc and rho fail.
+

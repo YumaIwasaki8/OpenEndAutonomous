@@ -1,0 +1,7 @@
+MATERIAL 176 - Co2Fe(Ga0.25Ge0.75) L21 with 10% DO3-type Co/Fe exchange (29.75 e)
+Spec reload 2026-10-05T23:42:11Z; trend_review_059 (T51).
+1. Why: locate the electron-count crossover of the antisite effect between 30 e (170/173 benefit) and 29 e (150 harm) on the device-relevant Ga/Ge line. Rejected: Co0.50Fe0.25Ga0.125Ge0.125 (reopening of 042), Co0.50Fe0.25Si0.1875Al0.0625 (Z-Al majority scattering), Co0.45Fe0.5125Al0.0375 (reopening of 161).
+2. Fit 10.872; swap: P_sigma 0.9803 (cnd 45 same), rho 9.49, Tc 1107 K, P_DOS -0.30; control: 0.9790 / 8.43 / 1163 K / P_DOS -0.10; swap +7.4 mRy/cell; Co(4a) resonance 54 states/Ry/atom at E_F.
+3. Not supported: benefit vanishes at 29.75 e; crossover lies between 29.75 and 30 e.
+4. Heusler antisite line is closed below 30 e; next consider finite-T robustness of the front or 30-e Y-site tuning; refresh due by 184.
+

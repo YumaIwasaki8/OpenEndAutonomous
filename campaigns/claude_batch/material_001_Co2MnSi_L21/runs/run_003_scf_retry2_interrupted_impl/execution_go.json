@@ -1,0 +1,10 @@
+{
+ "stage": "go",
+ "input": "input_go.in",
+ "input_sha256": "ce47d8a01b05a756dabe152a24d21b70bdebb8d11262c2667868bf8a195638a2",
+ "output": "output_go.out",
+ "started_utc": "2026-10-08T09:26:28Z",
+ "binary": "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+ "cwd": "material_001_Co2MnSi_L21/runs/run_003_scf_retry2",
+ "pid": 690
+}

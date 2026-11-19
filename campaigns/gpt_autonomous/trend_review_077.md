@@ -1,0 +1,5 @@
+# Trend review 077 — lighter-Z inverse-Heusler test after the Mn2CoSn wrong branch
+
+Material 168 showed that ideal ordered XA Mn2CoSn can be an excellent high-Tc polarized metal while converging to an all-positive, excessive-moment branch. Mn2CoSi is the most informative lighter-Z continuation: established first-principles work places the ordered inverse phase near a = 5.70 Å with an integer-like 3 muB moment and substantial exchange, while a disorder study shows that the magnetic moment and half-metallicity are strongly site-order dependent. A 2024 film reports Tc about 812 K and spin-gapless-like transport, but its measured structure is hexagonal D0_19, so it is retained only as polymorph-limited experimental context rather than proof of cubic XA behavior.
+
+Material 169 therefore freezes ordered cubic XA Mn2CoSi at a = 5.70 Å. Mn2CoGe and Mn2CoSb remain chemistry alternatives; a disorder-resolved Mn2CoSi CPA model is deferred until the ordered reference is known; Mn2CoAl is already resolved in material 032; and Mn2CoSn is the just-resolved wrong-branch comparator.

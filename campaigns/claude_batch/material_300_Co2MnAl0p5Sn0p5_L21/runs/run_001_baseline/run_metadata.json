@@ -1,0 +1,20 @@
+{
+ "material_id": "material_300",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "Moment follows Zt-24=4.50 muB; P_DOS>=0.9 when Zt is between 27.5 and 30.",
+ "planned_comparators": "material_299; literature: S016/S017 related Co2YZ compounds",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 6,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T16:23:42Z"
+}

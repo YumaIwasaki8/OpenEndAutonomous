@@ -1,0 +1,15 @@
+Material281 frozen
+M280 completed a one-atom fcc Al simple-metal calibration. M281 expands to a three-atom hexagonal diboride with boron honeycomb bands,testing whether normal-state MgB2 remains spin-balanced and metallic while explicitly excluding electron-phonon superconductivity and anisotropic transport from the AkaiKKR screen.
+Ideal MgB2 releases below0.05muB/atom and is a spin-balanced metal;rho is only an averaged normal-state baseline and no superconducting claim is allowed.
+Support if release is sub-threshold and metallic.Partial if transport invalid.Refute if robust FM;never infer superconducting Tc or anisotropic tensor transport.
+Fixed-cell PBE/SRA normal state,no electron-phonon coupling,superconductivity,anisotropic tensor transport,temperature,defects,grain boundaries or fields;fixed broadening controls rho.
+Material281 final
+Ideal AlB2-type MgB2 released to M=0,so mandatory j/tc skipping applies.P_DOS and P_sigma are zero,and bz35 fixed-broadening scalar resistivity is 8.34 micro-ohm-cm.The trigger was false,so exactly zero bz45 runs were made.This is strictly a normal-state result.
+MgB2 is spin-balanced like M280 fcc Al but changes from a one-atom fcc s-p metal to a three-atom layered diboride;its scalar rho 8.34 versus Al 2.23 micro-ohm-cm is model-specific.
+S0533 supports the adopted P6/mmm lattice.S0534 identifies metallic boron bands and electron-phonon coupling,consistent with a metallic normal state but outside this scalar calculation.S0535 establishes strongly anisotropic single-crystal transport,so calculated rho 8.34 is not a tensor or superconducting-state prediction.
+Retain MgB2 as a strict normal-state limitation audit.After full reload select a distinct exact material and do not infer superconductivity from normal-state DOS or rho.
+Material281 final
+Ideal AlB2-type MgB2 released to M=0,so mandatory j/tc skipping applies.P_DOS and P_sigma are zero,and bz35 fixed-broadening scalar resistivity is 8.34 micro-ohm-cm.The trigger was false,so exactly zero bz45 runs were made.This is strictly a normal-state result.
+MgB2 is spin-balanced like M280 fcc Al but changes from a one-atom fcc s-p metal to a three-atom layered diboride;its scalar rho 8.34 versus Al 2.23 micro-ohm-cm is model-specific.
+S0533 supports the adopted P6/mmm lattice.S0534 identifies metallic boron bands and electron-phonon coupling,consistent with a metallic normal state but outside this scalar calculation.S0535 establishes strongly anisotropic single-crystal transport,so calculated rho 8.34 is not a tensor or superconducting-state prediction.
+Retain MgB2 as a strict normal-state limitation audit.After full reload select a distinct exact material and do not infer superconductivity from normal-state DOS or rho.

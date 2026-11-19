@@ -1,0 +1,2 @@
+﻿run_id,status,stage,started_utc,ended_utc,notes
+run_001_baseline,converged,"go,dos,j,tc,cnd",2026-10-08T16:39:06Z,2026-10-08T16:45:07Z,go=converged:valid;dos=calculated:fixed_potential:explicit_SCF_dependency;j=calculated:fixed_potential:explicit_SCF_dependency;tc=calculated:fixed_potential:explicit_SCF_dependency;cnd=calculated:fixed_potential:explicit_SCF_dependency

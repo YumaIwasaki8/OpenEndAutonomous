@@ -1,0 +1,8 @@
+MATERIAL 284 - L21 Co2(Mn0.9Ti0.1)Si (Y-site hybridisation lever test)
+Spec reload 2026-10-09T17:45:31Z; trend_review_101.
+1. Why: transfer T148 (gap set by hybridisation/lattice) to the Co2MnSi front's conduction side using an early TM on Y. Rejected: Cr on Y (characterised, S0373), Ti0.05 (below resolution), NiMnSb strain (internal run).
+2. Scan 10.63/10.69/10.75 min at end point -> extension 10.81; vertex 10.726; properties at 10.75. P_sigma 0.9996, rho 29.2, Tc 846 K, M 1.172.
+3. Not supported; H-scatter (edge closer: 8.5/23.4 at +0.01/+0.02 Ry).
+4. T151: Ti antiparallel (-0.27), strong majority scatterer, weak exchange; no Y-site gap lever in Co2MnSi.
+5. cnd 45 formally triggered by P_sigma but not run (outcome-insensitive).
+

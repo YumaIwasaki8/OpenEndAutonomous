@@ -1,0 +1,20 @@
+Material: material_176 — Al0.225Fe0.75Ga0.025 (D03)
+
+1. Frozen proposal rationale
+Al0.225Fe0.75Ga0.025 is the D03_Fe3Al_Ga_q1 contrast point. D03 Fe3(Al,Ga) at q=0.10 tests how sp/d substitution changes Fe-sublattice exchange, DOS and residual-disorder transport.
+Comparator(s): material_177;SRC010. Original hypothesis: D03 Fe3(Al,Ga) at q=0.10 tests how sp/d substitution changes Fe-sublattice exchange, DOS and residual-disorder transport. The hypothesis is supported only if validated AkaiKKR observables improve against within_group:D03_Fe3Al_Ga without an offsetting collapse in magnetic order or transport.
+
+2. Result meaning
+Valid SCF gives M=1.54377 muB/atom, tc-mode Tc=1094.68 K, P_DOS=-0.517391, P_sigma=0.763766, and rho=8.51086 micro-ohm cm. Against the frozen thresholds, the hypothesis is supported; missing values remain inconclusive and no source value was transferred to the candidate.
+Site moments and stage provenance are retained in result sidecars. A small net moment would not by itself establish a paramagnet; here the branch was selected from the parser-normalized real-atom moment.
+
+3. Frozen-candidate and literature comparison
+Frozen comparator material_177 resolved: M=1.5438 vs 1.5605 muB/atom (delta -0.016725); Tc=1094.7 vs 1092.8 K (delta 1.926); |P_DOS|=0.51739 vs 0.4379 (delta 0.079489); |P_sigma|=0.76377 vs 0.77523 (delta -0.011466); rho=8.5109 vs 8.8204 micro-ohm cm (delta -0.30957). No verified quantitative comparator was identified in the inspected sources for this exact composition/prototype/settings. Family context is limited to SRC010; comparisons are qualitative because experiment, disorder, temperature, and normalization differ.
+4. Device/component assessment
+Design intent: high-temperature soft-magnetic core or spin-polarized electrode screen. The present result is a bulk-screening proxy only. Interface tunneling, anisotropy, damping, switching, thermal stability and fabrication compatibility are missing, so no working-device claim is made.
+
+5. Synthesis plausibility
+Unknown for this exact composition. B2/A2 disorder and competing phases are plausible; mean-field Tc and an ideal D03 cell may overstate ordered-material performance. The estimated lattice is not an equilibrium calculation and competing phases/order must be checked experimentally or with a separately authorized stability workflow.
+
+6. Future work (not authorized in this campaign)
+After this fixed campaign, consider formation-energy/phonon/order studies and direct interface/finite-temperature experiments only if the validated bulk trade-off remains competitive. No additional composition is added here.

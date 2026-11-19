@@ -1,0 +1,7 @@
+MATERIAL 240 - L21 Co2FeAl0.4Sn0.6 (test of the S0342 finite-temperature prediction)
+Spec reload 2026-10-08T07:49:46Z; trend_review_092 (ten-material refresh).
+1. Why: S0342 predicts Co2FeAl0.4Sn0.6 as room-temperature high-P; campaign end members 150 (E_F valence side) and 227 (conduction edge) bracket it. Rejected: Co2MnGa0.2As0.8 (As toxicity, T105), Co-rich Co2Fe(Al,Si) (171/172 antisite cost), Co2FeAl0.5Sn0.5 (follow-up only).
+2. Scan min 11.26 (extension 11.34 brackets; vertex 11.23). M 5.41 (below SP 5.6); minority DOS 9.75; P_sigma 0.968; rho 10.8; Tc 1189 K.
+3. Not supported; T107: no PBE minority gap in Co2FeAl1-ySny; Al/Sn mixing cuts majority conduction.
+4. Next: close Fe-host Al/Sn line; weigh leaving L21 for C1b/B2 or a finite-T protocol.
+

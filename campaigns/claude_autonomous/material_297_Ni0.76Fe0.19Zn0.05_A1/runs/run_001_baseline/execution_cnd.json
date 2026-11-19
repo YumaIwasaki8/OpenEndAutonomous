@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "cnd",
+    "tag":  "",
+    "input":  "input_cnd.in",
+    "output":  "output_cnd.out",
+    "input_sha256":  "328DD5BA5CC0AD99C7912A98928EF539C8FC984CB32BD813E4EC07A4998388C9",
+    "output_sha256":  "7B96A06A0808D194E7EE93DF713261E1D421C440112D845CB4101A4043B409B5",
+    "potential_file":  "dat/NFZ_A1.info",
+    "potential_sha256_after":  "D83B4075419EA34203C090A8AE7BBBA74288E089D666F410B6128DA1039ED7ED",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-10T05:11:54Z",
+    "end_utc":  "2026-10-10T05:13:57Z",
+    "elapsed_sec":  123.1,
+    "exit_code":  0
+}

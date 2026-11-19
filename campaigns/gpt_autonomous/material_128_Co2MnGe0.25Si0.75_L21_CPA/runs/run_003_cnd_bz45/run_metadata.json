@@ -1,0 +1,4 @@
+list(material_id = "material_128", run_id = "run_003", frozen_at_utc = "2026-09-28T15:52:13Z", 
+    uncertainty = "bz35 transport mesh after P trigger", comparator = "run002 cnd bz35", 
+    acceptance = "same sign;P>=.995;rho delta<=20percent", stopping_condition = "exactly one bz45 cnd", 
+    scf_dependency = "../run_002_zero_field/output_go.out")

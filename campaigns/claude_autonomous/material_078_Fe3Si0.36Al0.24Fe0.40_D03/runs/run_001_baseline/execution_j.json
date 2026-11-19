@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "j",
+    "tag":  "",
+    "input":  "input_j.in",
+    "output":  "output_j.out",
+    "input_sha256":  "C841B0AA99358AAC36506C02ECA919DED34897B9C3DA7CED2A222129C50358DA",
+    "output_sha256":  "582F5077B3AC00A3F98DC2DED2F979F35C8051C6045AA5AE92C0589D02B13FEF",
+    "potential_file":  "dat/Fe85SiAl_D03.info",
+    "potential_sha256_after":  "766B7E1370133F38985DA98DD070A80EFADA06262E52A3DF1EB3D3D6A9C2FDCC",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-30T09:54:33Z",
+    "end_utc":  "2026-09-30T09:57:23Z",
+    "elapsed_sec":  169.5,
+    "exit_code":  0
+}

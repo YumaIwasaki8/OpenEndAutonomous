@@ -1,0 +1,5 @@
+list(material_id = "material_055", iteration_id = "iteration_055", 
+    frozen_at_utc = "2026-09-27T05:27:51Z", formula = "Fe2P", 
+    prototype = "HCP_C22", a_bohr = 11.0879680362417, c_over_a = 0.589365146996165, 
+    x3g = 0.25683, x3f = 0.59461, hypothesis = "Stoichiometric C22 Fe2P has strongly asymmetric Fe-site moments but a moderate total moment of 2.2-3.8 muB/f.u.;fixed-lattice mean-field exchange yields 250-500 K while metallic bands retain rho below 150 micro-ohm cm and non-negligible longitudinal current polarization.", 
+    criteria = "Supported if M=2.2-3.8 muB/f.u.,Tc_tc=250-500 K,rho<150 and |P_sigma|>.1;partially supported if M=1.5-4.5,Tc_tc=150-650,rho<400 and either |P_sigma|>.05 or |P_DOS|>.1;refuted if M<0.5,Tc<75 or rho>1000. Validate if |P_sigma|>=.95,new Pareto point,or mechanistic surprise including an unexpected DOS/current-polarization sign reversal.")

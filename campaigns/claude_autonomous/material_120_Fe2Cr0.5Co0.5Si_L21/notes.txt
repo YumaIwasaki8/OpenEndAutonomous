@@ -1,0 +1,6 @@
+MATERIAL 120 - Fe2(Cr0.5Co0.5)Si (Heusler family; key L21)
+Spec reload 2026-10-03T14:43:40Z; trend_review_034 (ten-material refresh).
+1. Why: test the X-sublattice lever for Tc (Fe on both tetrahedral sites) in a low-damping half-metal window (S0168, S0170). Rejected: Fe2(Cr0.25Co0.75)Si (M 4.25), CoFe(Cr,V)(Al,Si) Y (Fe(4d) still quenched), leaving T30.
+2. Nominal L21 (Co on 4b): M 2.26, minimum 10.568. Co-tetrahedral ordering (run_004): -0.23 eV/f.u., M 3.34, Fe(4b) 2.82 muB, Tc_tc 583 K, P_sigma 0.565, P_DOS 0.77, rho 151.
+3. Not supported: TM-site mixing destroys the half-metallic gap; T30 closed.
+

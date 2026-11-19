@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q173_01","2026-09-29T18:31:11Z","exact","web_primary_publishers","Mn2CoP exact","all","primary theory opened","S0319;S0320","theory-only"
+"Q173_02","2026-09-29T18:31:11Z","lattice","web_primary_publishers","Mn2CoP a5.581","all","lattice verified","S0319;S0320","optimized"
+"Q173_03","2026-09-29T18:31:11Z","stability","web_primary_publishers","Mn2CoP dynamic stability","all","stable","S0319;S0320","phonon theory"
+"Q173_04","2026-09-29T18:31:11Z","magnetism","web_primary_publishers","Mn2CoP M4 halfmetal","all","M4 verified","S0319;S0320","no Tc experiment"
+"Q173_05","2026-09-29T18:31:11Z","alternatives","web_primary_publishers","Mn2CoAs FeP FeAs Cr2CoP","all","four alternatives compared","S0319;S0320","mixed evidence"

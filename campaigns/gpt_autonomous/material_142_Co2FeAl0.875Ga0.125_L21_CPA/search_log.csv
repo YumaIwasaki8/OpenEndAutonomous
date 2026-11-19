@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q142_01","2026-09-29T02:28:50Z","exact","web_primary_publishers","Co2FeAl1-xGax Heusler","all","no exact Al/Ga series report located","S0288","bounded web search"
+"Q142_02","2026-09-29T02:28:50Z","endpoint","web_primary_publishers","Co2FeGa lattice Curie spin polarization","all","Co2FeGa L21 endpoint and high-Tc evidence","S0288","endpoint not alloy"
+"Q142_03","2026-09-29T02:28:50Z","mechanism","web_primary_publishers","Co2FeZ Al Ga electronic structure","all","endpoint comparison supports order-sensitive mechanism","S0288","review not exact CPA"
+"Q142_04","2026-09-29T02:28:50Z","recent","web_primary_publishers","2025 Co2FeAl substitution disorder","2024-2026","no exact ratio located","S0069","review/device scope"
+"Q142_05","2026-09-29T02:28:50Z","alternatives","web_primary_publishers","Co2-xFeTixAl;Co2FeGa1-xGex","all","Ti option synthesis-supported but conflicts with campaign stop;GaGe grid already mapped","S0059;S0019;S0029","different sites/families"

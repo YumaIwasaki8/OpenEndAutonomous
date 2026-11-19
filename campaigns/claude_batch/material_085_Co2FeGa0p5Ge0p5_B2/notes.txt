@@ -1,0 +1,34 @@
+MATERIAL material_085 - Co2FeGa0.5Ge0.5 (B2) - queue 85 - key Co0.50000000Fe0.25000000Ga0.12500000Ge0.12500000|B2
+Updated 2026-10-08T17:08:34Z (final cross-material pass)
+
+14.1 Why proposed (frozen Phase A rationale, unchanged)
+Isocompositional B2 (Y/Z-sublattice disordered) model of Co2Fe(Ga0.5Ge0.5), the most common partial order in sputtered films. Paired with the L21 member of the same composition to quantify how Y-Z swap disorder alone changes moment, P_DOS, P_sigma and resistivity.
+Hypothesis: Y-Z disorder preserves the Co-Co minority gap to first order, so the B2 moment stays within 0.3 muB of the L21 value and P_DOS decreases by <0.2 relative to L21 (Co2Fe(Ga0.5Ge0.5)).
+Test criteria: supported if |M_B2-M_L21|<=0.3 muB and P_DOS(B2)>=P_DOS(L21)-0.2; partially_supported if only one holds; not_supported if neither; inconclusive if either partner fails
+Planned comparators: material_049;material_084;material_086;material_003; literature: no verified quantitative comparator for B2 CPA of this exact composition in inspected sources
+Evidence status at freeze: limited (S003: Slater-Pauling behavior of the half-ferromagnetic full-Heusler alloys (I. Galanakis, P. H. Dederichs, N. Papanikolaou, 2002) doi:10.1103/PhysRevB.66.174429 [abstract_only] | S017: Co2MnZ (Z = Al, Si, Ga, Ge, Sn) Heusler alloys as candidate materials for spintronic and microelectronic applications: electronic structure, transport, and magnetism (V. V. Marchenkov et al., 2026) doi:10.1016/j.solidstatesciences.2025.108155 [abstract_only] | S016: Regularities and features in the behavior of electrical and magnetic properties of Co2FeZ (Z = Al, Si, Ga, Ge, Sn, Sb) half-metallic ferromagnetic Heusler alloys (Yu. A. Perevozchikova, V. Yu. Irkhin, A. A. Semiannikova, V. V. Marchenkov, 2024) doi:10.1134/S0031918X24602695 [abstract_only])
+
+14.2 What the results mean
+Calculation: converged; attempts: baseline: status=converged valid=valid err=-6.026
+Stages: go=converged(valid); dos=calculated(fixed_potential:explicit_SCF_dependency); j=calculated(fixed_potential:explicit_SCF_dependency); tc=calculated(fixed_potential:explicit_SCF_dependency); cnd=calculated(fixed_potential:explicit_SCF_dependency)
+Converged SCF (runs/run_001_baseline, 0 retries). M_cell=2.615 muB (1.308 muB/real atom; Zt=14.75, VEC=7.375). DOS(EF) up/down=6.19/5.00 states/Ry/cell -> P_DOS=0.106; Kubo-Greenwood P_sigma=0.994, rho=37.92 muOhm cm; mean-field Tc(tc)=1091 K (Tc(j,1.5a)=1009 K); J1 status multiple_inequivalent_nearest_bonds:see_nearest_exchange_pairs. Site moments: A:Co x=1.000 m=+1.227; B:Fe x=0.500 m=+2.933; B:Ga x=0.250 m=-0.068; B:Ge x=0.250 m=-0.049. Hypothesis test: B2 moment per f.u. 5.230 vs L21 5.284 muB (tol 0.3); P_DOS B2 0.106 vs L21 0.085 (allowed drop 0.2). Small induced antiparallel sp moments (Ga-0.07, Ge-0.05) are ordinary hybridization-induced polarization. Mean-field Tc is an upper-bound-type estimate (S002, S006, S011). Parser validation: valid; issues: none.
+Hypothesis outcome: supported
+
+14.3 Comparison with frozen candidates and literature
+Cross-material (complete): L21 partner material_049 (Co2FeGa0.5Ge0.5 L21): M_cell=5.284 muB, mu_atom=1.321, P_DOS=0.085, P_sigma=0.964, rho=9.52 muOhm cm, Tc(tc)=1218 K | planned comparator material_049 (Co2FeGa0.5Ge0.5 L21): M_cell=5.284 muB, mu_atom=1.321, P_DOS=0.085, P_sigma=0.964, rho=9.52 muOhm cm, Tc(tc)=1218 K | planned comparator material_084 (Co2Fe0.4Cr0.6Al B2): M_cell=1.879 muB, mu_atom=0.939, P_DOS=0.793, P_sigma=0.991, rho=122.75 muOhm cm, Tc(tc)=579 K | planned comparator material_086 (Co2Fe0.5Mn0.5Al B2): M_cell=2.264 muB, mu_atom=1.132, P_DOS=0.600, P_sigma=0.969, rho=75.93 muOhm cm, Tc(tc)=708 K | planned comparator material_003 (Co2FeAl B2): M_cell=2.435 muB, mu_atom=1.217, P_DOS=0.346, P_sigma=0.997, rho=26.26 muOhm cm, Tc(tc)=1053 K
+Literature: No verified quantitative comparator was identified in the inspected sources.
+(Spin-polarization convention: (up-down)/(up+down) with AkaiKKR spin 1 = up; P_DOS and P_sigma are not PCAR or TMR values.)
+
+14.4 Possible use
+Weak electrode candidate only as design intent: P_DOS=0.106, P_sigma=0.994, Tc(tc)=1091 K [application_confidence=hypothesis_only]
+Rationale: Screening targets (P_DOS>=0.9 and Tc(tc)>=800 K) not both met; any electrode role is a hypothesis
+Missing evidence: tunneling spin polarization/TMR at interfaces, Gilbert damping, magnetocrystalline anisotropy (no SOC), finite-temperature polarization, thin-film ordering
+
+14.5 Synthesis plausibility
+B2 order is the common partially ordered state of Heusler films and of FeCo; formation energy and order-disorder temperature were not computed. Raw total energies of different compositions were not used for stability claims.
+Recommended next validation: Total-energy/lattice relaxation and a k-mesh/broadening check of P_DOS/P_sigma; DLM or finite-temperature treatment for Tc; for electrodes, interface/tunneling calculations
+
+14.6 Future work (recommendation only; not executed in this campaign)
+Future (not authorized here): lattice relaxation and antisite-disorder internal study; interface TMR modelling
+
+Limitations: Estimated (unrelaxed) lattice; collinear scalar-relativistic PBE single-site CPA; no SRO/SOC; fixed-potential property stages; mesh/broadening sensitivity not tested (no internal sensitivity runs planned). 

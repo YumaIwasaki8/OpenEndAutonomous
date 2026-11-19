@@ -1,0 +1,5 @@
+list(material_id = "material_069", run_id = "run_003", frozen_at_utc = "2026-09-27T12:02:11Z", 
+    dependency = "material_069_Mn2.2V0.6Al1.2_L21/runs/run_002_zero_field/output_go.out", 
+    uncertainty = "P_DOS=-.7839 agrees with exact-paper DOS but baseline P_sigma=-.1912 is weak and contradicts the frozen transport hypothesis", 
+    comparator = "run_002 cnd bz35", acceptance_tolerance = "P_sigma sign stable and absolute difference <=.08;rho relative difference <=20%", 
+    stopping_condition = "one bz45 transport rerun")

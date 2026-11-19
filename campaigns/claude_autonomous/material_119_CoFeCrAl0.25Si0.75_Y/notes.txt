@@ -1,0 +1,6 @@
+MATERIAL 119 - CoFeCr(Al0.25Si0.75) Y-type (type I)
+Spec reload 2026-10-03T13:58:35Z; trend_review_033 (T30, exploitation step after the 118 interrupt).
+1. Why: test whether the Si-induced gap widening (S0162) outpaces the E_F rise (S0166) and whether lower Z disorder lowers rho. Rejected: CoFe(Cr0.75Mn0.25)(Al0.5Si0.5) Y (Tc lever uncertain), CoFeCr(Al0.75Si0.25) Y (narrower gap), leaving T30 (interrupt).
+2. Minimum 10.689. M 2.74 muB/f.u.; P_sigma 0.999; P_DOS 0.938; minority DOS at E_F 1.16, +0.01 Ry 5.1; rho 71.2 (up from 60); Tc_tc 497 K; Fe(4d) about 0 muB.
+3. Partially supported: gap margin kept (H1), rho not Z-controlled (H2 refuted).
+

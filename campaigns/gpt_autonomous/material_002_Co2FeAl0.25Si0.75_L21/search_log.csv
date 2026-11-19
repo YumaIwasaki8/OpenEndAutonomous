@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q002_01","2026-09-26T04:00:54Z","exact_prior_art","web_search","Co2FeAl0.25Si0.75 L21 spin polarization Curie temperature","all","Exact composition included in S0009 and S0012-like series study","S0009","Publisher abstract"
+"Q002_02","2026-09-26T04:00:54Z","mechanism_substitution","web_search","Co2FeAl1-xSix disorder CPA Fermi level x=0.75","all","S0009 reports Si shifts EF into gap and stabilizes L21","S0009;S0010","Publisher abstract"
+"Q002_03","2026-09-26T04:00:54Z","recent_device_need","web_search","2024 Co2FeAlxSi1-x thin film TMR sensor","2024-09-26_to_2026-09-26","S0011 gives recent thin-film free-layer motivation near Al=0.33","S0011","Publisher abstract/open metadata"
+"Q002_04","2026-09-26T04:00:54Z","finalist_exact","web_search","Co2Fe0.75Mn0.25Si disorder spin polarization","all","S0002/S0351 bracket the Y-site series","S0002;S0351","No exact five-element match verified"
+"Q002_05","2026-09-26T04:00:54Z","finalist_mechanism","web_search","Co2FexMn1-xSi Co-Fe disorder","all","Candidate-specific CFMS disorder evidence found","S0002","Closest series differs in Z-site occupancy"
+"Q002_06","2026-09-26T04:00:54Z","finalist_exact","web_search","Co2Fe0.75Ti0.25Si spin polarization","all","Related Ti substitution evidence found but not exact candidate","S0007","Exact five-element match not verified"
+"Q002_07","2026-09-26T04:00:54Z","recent_context","web_search","2025 Co2FeSi Ag GMR read sensor","2024-09-26_to_2026-09-26","Recent CFS/Ag sensor study confirms conductivity-polarization need","S0351","Device study is Co2FeSi rather than selected composition"

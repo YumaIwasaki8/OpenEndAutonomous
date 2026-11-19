@@ -1,0 +1,6 @@
+MATERIAL 140 - Co44.3Fe30.7Ga13.9Ge11.1 (Fe-rich CFGG) in B2 (sc 2-site)
+Spec reload 2026-10-04T16:00:26Z; trend_review_046.
+1. Why: test whether the 139 B2 gain in P_sigma also holds for the experimental film composition (S0095), with same-composition L21 comparator 085. Rejected: Co0.525Fe0.225Ga0.125Ge0.125 L21 (deferred Co_Fe test), Co0.394Fe0.293Ga0.134Ge0.179 L21 (unknown excess-Z sites), Co0.50Fe0.25Al0.125Si0.125 B2 (repeats 139).
+2. Scan bracketed at 5.465 (fit 5.451); B2-L21 +3.8 mRy/f.u. P_sigma 0.945 (sigma_dn 0.032), rho 37.6, Tc_tc 1027 K, P_DOS -0.085, E_F 0.01 Ry below the minority valley.
+3. Partially supported (Tc, rho) but central P_sigma prediction failed: E_F placement dominates; PBE gap too narrow for Fe-rich tuning.
+

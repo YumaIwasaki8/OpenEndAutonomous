@@ -1,0 +1,20 @@
+{
+ "material_id": "material_204",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "B2 Fe50Co46Ti4 has moment per atom >= the A2 Fe49Co49Ti2 partner and lower resistivity than the A2 Fe47Co47Ti6 partner (ordering reduces scattering).",
+ "planned_comparators": "material_203; literature: S018 (CPA, order effects in Fe-Co)",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 8,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T14:37:03Z"
+}

@@ -1,0 +1,13 @@
+{
+  "campaign_id": "akaikkr_web300_20261008",
+  "candidate_set_id": "web300_fixed_v1",
+  "material_id": "material_045",
+  "run_id": "run_001_baseline",
+  "attempt": 1,
+  "retry_of": "material_045_Co0225Fe03Ge025Ni0225_A1\\runs\\run_001_baseline\\attempt_00",
+  "ewidth_Ry": 1.1,
+  "pmix": "0.015ch",
+  "trigger": "previous SCF status=not_converged validation=invalid",
+  "prepared_utc": "2026-10-08T09:31:41Z",
+  "status": "prepared"
+}

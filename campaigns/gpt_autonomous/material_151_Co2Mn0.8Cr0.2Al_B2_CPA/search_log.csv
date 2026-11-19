@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q151_01","2026-09-29T07:04:40Z","exact","web_primary_publishers","Co2Mn0.8Cr0.2Al","2022-2026","exact endpoint verified","S0295","abstract-level"
+"Q151_02","2026-09-29T07:04:40Z","structure","web_primary_publishers","Co2Mn1-xCrxAl B2","2022-2026","all compositions B2","S0295","no exact order fraction"
+"Q151_03","2026-09-29T07:04:40Z","transport","web_primary_publishers","Co2MnCrAl resistivity localization","2022-2026","localization trend verified","S0295","no exact rho values"
+"Q151_04","2026-09-29T07:04:40Z","local","web_primary_publishers","Co2MnCrAl XANES antisite","2022-2026","equal Mn-Al antisite verified","S0295","CPA approximates local order"
+"Q151_05","2026-09-29T07:04:40Z","alternatives","web_primary_publishers","Co2MnAl Cr x .05 .1 .2","2022-2026","four exact doses compared","S0295","bounded series"

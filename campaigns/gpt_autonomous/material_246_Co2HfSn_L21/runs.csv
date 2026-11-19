@@ -1,0 +1,5 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_seed","not_converged_seed_attempt0",0,"2026-10-01T18:59:25Z","2026-10-01T19:08:28Z","material_246_Co2HfSn_L21/runs/run_001_seed","ewidth1.4 oscillatory charge after800 iterations;preserved"
+"run_002","production_zero_field","complete_valid_no_bz45_trigger",0,"2026-10-01T19:18:52Z","2026-10-01T19:32:02Z","material_246_Co2HfSn_L21/runs/run_002_zero_field","mandatory release"
+"run_001_retry_1","diagnostic_seed_retry_1","not_converged_seed_retry1",1,"2026-10-01T19:08:28Z","2026-10-01T19:17:12Z","material_246_Co2HfSn_L21/runs/run_001_retry_1","fresh rational retry matching converged Co2ZrSn settings:ewidth1.0 and positive Hf seed"
+"run_001_retry_2","diagnostic_seed_retry_2","complete_seed_retry_excluded",2,"2026-10-01T19:17:12Z","2026-10-01T19:18:52Z","material_246_Co2HfSn_L21/runs/run_001_retry_2","fresh bounded retry ewidth0.8 pmix0.010ch following successful difficult-SCF precedent"

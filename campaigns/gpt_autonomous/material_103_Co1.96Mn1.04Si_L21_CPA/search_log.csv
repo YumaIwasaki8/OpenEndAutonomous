@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q103_01","2026-09-28T05:23:37Z","exact","verified_campaign_primary_records","Co1.96Mn1.04Si","all","lies inside S0226 continuous composition spread;no isolated exact scalar","S0226","exact2% not isolated"
+"Q103_02","2026-09-28T05:23:37Z","mechanism","verified_campaign_primary_records","Co2MnSi Mn_Co antisite half metallicity","all","S0230 says Mn_Co retains half-metallicity","S0230","defect supercell versus CPA"
+"Q103_03","2026-09-28T05:23:37Z","transport","verified_campaign_primary_records","off stoichiometric Co2MnSi PCAR transport","all","S0231 reports about54% PCAR weak stoichiometry dependence","S0231","film PCAR versus bulk Kubo"
+"Q103_04","2026-09-28T05:23:37Z","endpoint","verified_campaign_primary_records","Co2MnSi ordered moment","all","S0229/S0231 endpoint","S0229;S0231","historical"
+"Q103_05","2026-09-28T05:23:37Z","dose","verified_campaign_primary_records","Mn rich Co Mn Si composition spread","all","S0226/S0228 support Mn-rich accessible region","S0226;S0228","not exact composition"
+"Q103_06","2026-09-28T05:23:37Z","recent","verified_campaign_primary_records","recent Co Mn Si defect spin polarization","2024-2026","S0226 remains current family-specific evidence","S0226","no newer exact2% primary scalar located"

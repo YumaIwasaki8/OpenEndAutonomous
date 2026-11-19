@@ -1,0 +1,4 @@
+list(material_id = "material_133", frozen_at_utc = "2026-09-28T17:53:55Z", 
+    formula = "Co2FeAl0.5Si0.5", prototype = "B2", site_occupancy = "{\"1a\":{\"Co\":1},\"1b\":{\"Fe\":0.50,\"Al\":0.25,\"Si\":0.25}};two-site cell multiplied by2 gives Co2FeAl0.5Si0.5", 
+    a_bohr = 5.35737356331406, hypothesis = "Adding 50% Si on the main-group fraction of Co2FeAl while retaining B2 Fe/(Al,Si) mixing will reduce the scattering penalty relative to M110 and preserve P_sigma>=.95 and Tc>=1050K;relative to M001 L21 CFAS,the B2 state may lower DOS polarization and raise rho but should retain a useful spin-selective current through Co-sublattice order.", 
+    criteria = "Supported if P_sigma>=.95,rho<=20,Tc_tc>=1050K and M_f.u.5.0-5.7;partially supported if P_sigma>=.90,Tc>=900 and rho<=35;refuted if P_sigma<.75,Tc<800 or rho>80. A sign reversal or P_DOS/current mismatch is mechanistically informative. P_sigma>=.95 triggers exactly one bz45 cnd validation.")

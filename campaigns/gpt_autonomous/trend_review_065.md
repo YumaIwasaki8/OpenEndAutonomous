@@ -1,0 +1,3 @@
+# Trend review 065 — lower-cost ordered Fe2CoGe
+
+Fe2RhSi retains excellent moment, exchange, conductivity, and current polarization but follows the plain-GGA metallic branch, closing correlation-dependent half-metal exploitation. The exact Fe2CoGe study (S0300) identifies a predominantly ordered inverse-XA ground state with only small antisite disorder, a 5.76 Å lattice after 1173 K annealing, and experimental/calculated moments near 5.0–5.4 μB/f.u.; it also explicitly reports a non-half-metallic DOS. M157 therefore changes to a lower-cost all-3d metallic-magnet objective, asking whether strong Fe-Co exchange and positive Kubo current asymmetry can reproduce the high-moment inverse-Heusler frontier without Ru or Rh.

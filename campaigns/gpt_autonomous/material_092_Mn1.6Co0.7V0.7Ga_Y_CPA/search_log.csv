@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q092_01","2026-09-27T22:38:52Z","exact","web_and_local_full_text","Mn1.6Co0.7V0.7Ga","all","S0213 exact","S0213","same primary series"
+"Q092_02","2026-09-27T22:38:52Z","structure","web_and_local_full_text","Mn-Co-V-Ga site occupancy x=.2","all","S0213 endpoint model;order unresolved","S0213;S0214","no neutron refinement x=.2"
+"Q092_03","2026-09-27T22:38:52Z","magnetism","web_and_local_full_text","Mn1.6Co0.7V0.7Ga Tc compensation","all","S0213 Tc544K,Tcomp130K","S0213","finite-field finite-T"
+"Q092_04","2026-09-27T22:38:52Z","mechanism","web_and_local_full_text","Mn2Co1-xVxGa XA L21 disorder","all","S0214 order sensitivity","S0214","related parent"
+"Q092_05","2026-09-27T22:38:52Z","parent","web_and_local_full_text","Mn2V0.5Co0.5Ga compensated ribbons","all","S0188-S0189","S0188;S0189","processing-sensitive"
+"Q092_06","2026-09-27T22:38:52Z","alternative","web_and_local_full_text","Co0.5Mn1.5Al disorder","all","canonical M077","S0193","already resolved"
+"Q092_07","2026-09-27T22:38:52Z","device","web_and_local_full_text","recent compensated Heusler spin transport","all","S0186 and recent film evidence","S0186;S0215","no interface comparator"

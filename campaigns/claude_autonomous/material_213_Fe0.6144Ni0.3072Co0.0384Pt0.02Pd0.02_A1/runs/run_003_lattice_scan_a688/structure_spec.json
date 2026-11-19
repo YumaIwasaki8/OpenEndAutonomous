@@ -1,0 +1,1 @@
+{"sdftyp":"pbe","c_over_a":1,"reltyp":"sra","a":6.88,"stage":{"go":{"bzqlty":12},"dos":{"bzqlty":16},"j":{"bzqlty":12},"tc":{"bzqlty":12},"cnd":{"bzqlty":40}},"types":[{"comps":[[26,0.6144],[28,0.3072],[27,0.0384],[78,0.02],[46,0.02]],"name":"INV"}],"magtyp":"mag","atoms":[[0,0,0,"INV"]],"brvtyp":"fcc","potential_name":"FeNiCoPtPd_Invar_mag"}

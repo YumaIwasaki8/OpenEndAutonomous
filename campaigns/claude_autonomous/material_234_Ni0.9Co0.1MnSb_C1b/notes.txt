@@ -1,0 +1,9 @@
+MATERIAL 234 - C1b Ni0.9Co0.1MnSb (X-site vs Z-site hole doping at 0.1 h/f.u.)
+Spec reload 2026-10-08T03:44:41Z; trend_review_086.
+1. Why: 228 Si0.1 (Z site) 0.99996/1053/10.64; 063 Co0.25 (X site) widened the gap but overshot; compare sites at equal hole count. Rejected: Co+Cu (confounded), Cu+Si (isoelectronic), 180 validation (internal).
+2. Anchored 11.149. M 3.90 (SP); gap 0.33 eV, E_F inside; P_sigma 0.99995; Tc 1028 K; rho 10.69.
+3. Not supported by frozen rule (Tc 2 K short; rho inconclusive band); T101: rho and Tc set by hole count, not site/species.
+4. Next: leave C1b (saturated).
+
+
+CORRECTION 2026-10-08T04:16:48Z: T101 mechanism narrowed - isoelectronic 062 shows additive dopant rho (6.06+2.34+4.65 = 13.1 vs 13.18), so equal rho for Co/Si/Sn at 0.1 reflects similar per-dopant scattering, not band filling alone; Tc remains electron-count controlled. See trend_review_086 CORRECTION.

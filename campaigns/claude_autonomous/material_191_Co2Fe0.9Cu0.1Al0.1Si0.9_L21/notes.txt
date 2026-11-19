@@ -1,0 +1,7 @@
+MATERIAL 191 - L21 Co2(Fe0.9Cu0.1)(Al0.1Si0.9), nominal 30.2 e
+Spec reload 2026-10-06T13:24:18Z; trend_review_064 + T61.
+1. Why: test T61 generality in the higher-Tc Co2FeSi host. Rejected: Co0.50Fe0.2375Cu0.0125Ga0.0125Ge0.2375 (dose refinement), Co0.50Fe0.225Cu0.025Si0.25 (edge risk), Mn0.50Ru0.25Ga0.25 (open interrupt).
+2. Fit 10.667; cnd 45: P_sigma 0.9895, rho 6.90; M 1.202; Tc 1102 K; Cu minority DOS 0.66; minority DOS +0.01 Ry 64.5 (190: 40.6).
+3. Partially supported ((a) missed by 0.0005); T61 general, offset host-dependent.
+4. One more bounded step: Si-host smaller offset (Al0.15), then close and re-broaden.
+

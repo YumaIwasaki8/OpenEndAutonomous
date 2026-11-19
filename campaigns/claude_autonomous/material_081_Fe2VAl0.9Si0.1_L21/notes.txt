@@ -1,0 +1,6 @@
+MATERIAL 081 - Fe2V(Al0.9Si0.1) L21 (benchmark, new family T20)
+Spec reload 2026-09-30T11:04:35Z; trend_review_022. First commit attempt rejected by validator (why_selected lacked exact proposed_formula strings of ALT2/ALT3); identifiers added before commit, no content change.
+1. Why: calibrate PBE-CPA pseudogap at documented n-type optimum. Rejected: Fe0.50V0.225Ti0.025Al0.225Si0.025 (needs calibration first), Fe0.50V0.20Mn0.05Al0.25 (Mn moment ambiguity), Fe0.40Co0.50Al0.10 B2 (family closed).
+2. a 10.80 bracketed (~10.79); nonmagnetic; N(E_F) 7.97/cell, minimum 5.7 at -0.01 Ry, 63.9 at +0.02; rho 165; j/tc skipped.
+3. Partially supported: pseudogap and electron-doping shift reproduced; N(E_F) above 5.
+

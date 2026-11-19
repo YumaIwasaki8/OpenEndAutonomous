@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q146_01","2026-09-29T04:18:12Z","exact","web_primary_publishers","Co2MnAl0.25Si0.75","all","exact theory point in S0023","S0023","theory not experiment"
+"Q146_02","2026-09-29T04:18:12Z","series","web_primary_publishers","Co2MnAl1-xSix x=.75","all","Si-driven tuning","S0023","no Kubo"
+"Q146_03","2026-09-29T04:18:12Z","mechanism","web_primary_publishers","Co2MnAl Si Curie half-metal","all","ordered-parent mechanism","S0023;S0002","method difference"
+"Q146_04","2026-09-29T04:18:12Z","recent","web_primary_publishers","2025 Co2MnAl1-xSix","2024-2026","direct 2025 evidence","S0023","abstract"
+"Q146_05","2026-09-29T04:18:12Z","alternative","web_primary_publishers","Co2MnGe0.75Ga0.25","all","alternative experimental family","S0032","different chemistry"

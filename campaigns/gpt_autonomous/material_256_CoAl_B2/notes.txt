@@ -1,0 +1,10 @@
+Material256 frozen
+M255 reproduced the hcp>fcc Co exchange trend but found weak fcc current polarization. M256 moves to ordered equiatomic B2 CoAl,a compact two-site composition-bearing null-control whose literature shows magnetism turns on through Co antisites,off-stoichiometry,disorder or surfaces.
+Ideal stoichiometric ordered B2 CoAl at a2.8615A releases to M<0.05muB/atom and remains metallic;therefore j/tc are skipped and any strong ferromagnetism would refute the defect-driven literature interpretation.
+Support if M<0.05/atom and metallic,with mandatory j/tc skip.Partial if weak M0.05-0.3.Refute if robust M>0.3 in ideal ordered bulk.
+Ideal stoichiometric order,fixed lattice,PBE/SRA,no antisites,vacancies,off-stoichiometry,surfaces,SOC,phonons or finite-temperature disorder;zero-T Kubo.
+Material256 final
+Ordered stoichiometric B2 CoAl collapses exactly to M=0 in the mandatory zero-field release.DOS and bz35 Kubo stages are valid with P_DOS=0,P_sigma=0 and rho 9.89 micro-ohm-cm.J and Tc were not calculated under the required small-net-moment policy.This clean null supports the literature distinction between nonmagnetic ideal bulk and magnetism induced by Co antisites,off-stoichiometry,disorder or surfaces.
+Against M255 fcc Co,CoAl changes M 1.5941->0,P_sigma 0.1588->0 and rho 2.26->9.89 while eliminating exchange stages.Against M227 B2 FeAl,which retained a static-PBE M0.7617/Tc106.8K false-positive branch,CoAl provides the cleaner ordered-aluminide null calibration.
+S0458 attributes CoAl magnetism to Co antisites/point defects;the ideal ordered calculation gives exactly zero moment as expected.S0459 observes enhanced ferromagnetism with Co excess/disorder in films,and S0460 confines strong CoAl moments to surfaces with rapid decay toward bulk-like layers;both are excluded from the ideal bulk cell.
+Retain CoAl as an ordered nonmagnetic metallic baseline.Do not run j/tc or bz45;next choose a compact composition-bearing candidate expected to carry intrinsic bulk magnetism rather than defect-induced magnetism.

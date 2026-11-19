@@ -1,0 +1,10 @@
+Material278 frozen
+M277 showed that a primitive forced-FM CrN cell is a weak constrained branch and cannot represent the AFM ground state. M278 deliberately changes from magnetic nitride physics to ordered B2 NiTi,testing whether its high-temperature austenite is a spin-balanced metal while pre-registering the decisive zero-K phonon/martensite limitation.
+Ideal ordered B2 NiTi releases below0.05muB/atom and is metallic;static electronic outputs describe only the high-temperature average phase,not shape-memory transformation thermodynamics.
+Support static electronic branch if release is sub-threshold and metallic.Partial if weak moment.Refute if robust FM or invalid transport;never infer martensitic stability/function.
+Static ideal B2 PBE/SRA bulk,no phonons,entropy,martensitic variants,stress,defects,hysteresis,finite-temperature scattering or surfaces;fixed broadening controls Kubo rho.
+Material278 final
+Ideal B2 NiTi released exactly to M=0,so mandatory j/tc skipping applies.P_DOS and P_sigma are exactly zero,and bz35 ideal-bulk resistivity is 4.87 micro-ohm-cm.The trigger was false,so exactly zero bz45 runs were made.This validates only a spin-balanced metallic static B2 electronic branch.
+Unlike constrained-FM M277 CrN,M278 NiTi releases exactly nonmagnetic and has lower ideal rho 4.87 micro-ohm-cm;its dominant limitation is lattice dynamics rather than missing magnetic order.
+S0524 reports B2 NiTi a=3.005A and metallic electronic structure,consistent with the finite conductivity here.S0525 proves B2 is not a zero-K local minimum,and S0526 maps competing martensitic phases,so rho 4.87 is only a static high-temperature-parent baseline.
+Retain NiTi as a spin-balanced static B2 endpoint,but do not infer shape-memory performance or zero-K stability.After full reload choose a distinct exact material.

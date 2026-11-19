@@ -1,0 +1,8 @@
+MATERIAL 289 - B2 Co45Fe50Zn5, site-preference test of the Zn filter
+Spec reload 2026-10-09T21:52:20Z; trend_review_102.
+1. Why: every B2 front filter assumed solutes on the Fe sublattice; at Co45Fe50Zn5 both arrangements are possible at one composition (alpha: Zn on B with Fe_A; beta: Zn on A). Rejected: Co0.50Fe0.45Zn0.025Ga0.025 (predicted by T154), Co0.50Mn0.25Ga0.25 L21 (needs SOC), A2 triple filter (predicted loss, 202).
+2. Alpha scan bracketed (vertex 5.394). E_beta - E_alpha = +1.55 mRy/cell. Alpha: P_sigma 0.9914 (cnd 60), rho 6.36, Tc 1758 K, M 2.081. Beta: P_sigma 0.932, sigma_dn x9, rho 5.55, Tc 1785 K.
+3. Supported (margin 0.0014); H-site-specific.
+4. T156: sp-solute filter sublattice-specific; CPA favours the working site by about 0.2 eV per exchanged pair; Co-poor Zn window mapped.
+5. Launch issues (absolute log path; cnd 60 inputs regenerated with the correct R build) logged; no effect on results.
+

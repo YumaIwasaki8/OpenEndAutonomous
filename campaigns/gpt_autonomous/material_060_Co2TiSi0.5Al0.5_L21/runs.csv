@@ -1,0 +1,4 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","baseline","complete_valid_baseline_dos_limited_triggered",0,"2026-09-27T07:30:00Z","2026-09-27T07:41:52Z","material_060_Co2TiSi0.5Al0.5_L21/runs/run_001_baseline","SCF,j,tc,cnd valid;DOS globally invalid"
+"run_002","dos_window_retry","complete_invalid_dos_retry_exhausted",0,"2026-09-27T07:42:57Z","2026-09-27T07:44:05Z","material_060_Co2TiSi0.5Al0.5_L21/runs/run_002_dos_window_retry","ewidth2.0 brackets zero but one negative DOS point/spin remains;stop"
+"run_003","tc_bz12_validation","complete_valid_trigger_validation",0,"2026-09-27T07:45:29Z","2026-09-27T07:50:44Z","material_060_Co2TiSi0.5Al0.5_L21/runs/run_003_tc_bz12_validation","bz12 confirms Tc near80 K;branch stop"

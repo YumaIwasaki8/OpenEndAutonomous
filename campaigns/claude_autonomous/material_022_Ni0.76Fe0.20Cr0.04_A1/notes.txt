@@ -1,0 +1,7 @@
+MATERIAL 022 - Ni0.76Fe0.20Cr0.04 A1 (exploration: complementary rule in fcc permalloy)
+Spec reload 2026-09-28T18:03:40Z; trend_review_006 written (family/application change).
+1. Why: transfer Cr majority-blocker concept to permalloy with device need. Rejected: Si control (later), Mo benchmark (later), MTJ antisite (internal run), FeCo-V refinement (incremental).
+2. Results: M 0.841 (Ni 0.58, Fe 2.59, Cr -2.17). DOS up 3.38 / dn 14.27 -> P_DOS -0.62. sigma up 1.286 / dn 0.603 -> P_sigma 0.36; rho 23.01 (23.00 at bzqlty 55). Tc_tc 661 K; J Fe-Cr +27.0, Cr-Cr -29.4 meV.
+3. Supported; Tc/moment penalty of Cr is larger in Ni host.
+4. Next: Mo-permalloy analogue.
+

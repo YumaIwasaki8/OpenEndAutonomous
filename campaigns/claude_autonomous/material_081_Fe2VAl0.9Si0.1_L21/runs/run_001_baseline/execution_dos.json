@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "703EB220EE1454C38A29F5239508E06574795312D16B3A6001F9E089570EA1EF",
+    "output_sha256":  "37D460E5510B5EBE656706EEA3615A82B18D2845C4C8C96F092596BF49CE5C9C",
+    "potential_file":  "dat/Fe2VAlSi_L21.info",
+    "potential_sha256_after":  "A79F53B1F7DBA8A2382C50AF207C71237779F79F1FC7A7DF3317A8705854BF48",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-30T11:31:10Z",
+    "end_utc":  "2026-09-30T11:32:24Z",
+    "elapsed_sec":  74.2,
+    "exit_code":  0
+}

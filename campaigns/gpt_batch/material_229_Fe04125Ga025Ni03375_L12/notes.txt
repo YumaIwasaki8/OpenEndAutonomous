@@ -1,0 +1,20 @@
+Material: material_229 — Fe0.4125Ga0.25Ni0.3375 (L12)
+
+1. Frozen proposal rationale
+Fe0.4125Ga0.25Ni0.3375 is the L12_NiFe3Ga_q4 contrast point. The L12 face-sublattice mixture Ni/Fe=0.45/0.55 probes moment retention versus chemical-disorder resistivity around an ordered Ga corner.
+Comparator(s): material_226;SRC005. Original hypothesis: The L12 face-sublattice mixture Ni/Fe=0.45/0.55 probes moment retention versus chemical-disorder resistivity around an ordered Ga corner. The hypothesis is supported only if validated AkaiKKR observables improve against within_group:L12_NiFe3Ga without an offsetting collapse in magnetic order or transport.
+
+2. Result meaning
+Valid SCF gives M=1.0724 muB/atom, tc-mode Tc=1048.78 K, P_DOS=-0.791918, P_sigma=0.810545, and rho=18.6452 micro-ohm cm. Against the frozen thresholds, the hypothesis is supported; missing values remain inconclusive and no source value was transferred to the candidate.
+Site moments and stage provenance are retained in result sidecars. A small net moment would not by itself establish a paramagnet; here the branch was selected from the parser-normalized real-atom moment.
+
+3. Frozen-candidate and literature comparison
+Frozen comparator material_226 resolved: M=1.0724 vs 0.34697 muB/atom (delta 0.72542); Tc=1048.8 vs 342.14 K (delta 706.64); |P_DOS|=0.79192 vs 0.59857 (delta 0.19335); |P_sigma|=0.81054 vs 0.75791 (delta 0.052634); rho=18.645 vs 14.033 micro-ohm cm (delta 4.6121). No verified quantitative comparator was identified in the inspected sources for this exact composition/prototype/settings. Family context is limited to SRC005; comparisons are qualitative because experiment, disorder, temperature, and normalization differ.
+4. Device/component assessment
+Design intent: high-frequency soft-magnetic precipitate chemistry or sensor-layer proxy. The present result is a bulk-screening proxy only. Interface tunneling, anisotropy, damping, switching, thermal stability and fabrication compatibility are missing, so no working-device claim is made.
+
+5. Synthesis plausibility
+Unknown for this exact composition. L12 may occur only as precipitates in an FCC matrix; the isolated bulk proxy omits coherency strain, interfaces and processing history. The estimated lattice is not an equilibrium calculation and competing phases/order must be checked experimentally or with a separately authorized stability workflow.
+
+6. Future work (not authorized in this campaign)
+After this fixed campaign, consider formation-energy/phonon/order studies and direct interface/finite-temperature experiments only if the validated bulk trade-off remains competitive. No additional composition is added here.

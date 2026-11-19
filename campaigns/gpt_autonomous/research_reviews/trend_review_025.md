@@ -1,0 +1,8 @@
+# Trend review 025 — ordered-site recovery after the random MCVA endpoint
+
+Material 093 showed that the fully random A2-like Mn1.77Co0.44V0.83Al0.96 endpoint is a poor compensated conductor: the released state has 2.2543 μB per four-atom cell, P_sigma=0.3171, rho=143.91 micro-ohm cm, and Tc_tc=286.2 K. Together with the contrasting compensated four-sublattice models in materials 091–092, this identifies sublattice order—not nominal electron count alone—as the decisive unresolved variable.
+
+Fresh exact-composition research found the arc-melted Mn2+zCo0.5V0.5-zAl series (S0216). The study uses the lower-energy inverse Hg2CuTi model, reports Mn1.96Co0.5V0.54Al as the closest member to full ferrimagnetic compensation, and explicitly relates the magnetic response to Mn occupation of distinct crystallographic sites. The earlier parent study (S0217) also reports an ordered inverse model with (Co,V) sharing one sublattice and separate Mn sublattices, while warning that preferential V occupation strongly changes the moment. These sources provide a materially better constrained order hypothesis than the A2 proxy, although the exact refined site fractions and exact lattice constant for the selected composition were not available in verified access.
+
+Decision: calculate Mn1.96Co0.5V0.54Al as an inverse-Hg2CuTi/Y four-sublattice CPA limit: (Co0.5V0.5) at 4a, (Mn0.96V0.04) at 4b, Mn at 4c, and Al at 4d. Use the 5.850 Å nearby parent interpolation only as a declared lattice proxy. Compare against Mn2.02Co0.48V0.5Al, the theoretical Mn1.92Co0.5V0.58Al compensation point, Mn2.07Co0.43V0.5Al, and the already-resolved random film endpoint. This is one bounded order-recovery test, not an open-ended MCVA composition sweep.
+

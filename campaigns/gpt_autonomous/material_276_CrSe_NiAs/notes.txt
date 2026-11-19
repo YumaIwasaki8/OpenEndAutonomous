@@ -1,0 +1,4 @@
+Material276 final
+The forced-collinear FM reference converged at M7.4772muB/four-atom cell with Cr local spin 3.3396muB,P_DOS 0.2643,P_sigma 0.8345,rho 9.54 micro-ohm-cm and a formal mean-field Tc 1160.6K.These are properties of a metastable constrained branch,not predictions of CrSe's experimental ground state.
+S0518 reports umbrella noncollinear AFM CrSe with 2.90muB transverse Cr moment;the calculated collinear Cr local moment 3.3396muB is only a rough local-moment comparator.S0519 independently finds noncollinear order with relativistic KKR,so calculated Tc 1160.6K must not be compared to TN.S0520 shows vacancy-sensitive AFM/weak-FM transport.
+Close CrSe as a successful model-limit audit.After full specification reload choose a distinct exact material;do not exploit its formal FM Tc or launch immediate CrSe substitutions.

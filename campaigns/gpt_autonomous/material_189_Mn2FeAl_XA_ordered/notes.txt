@@ -1,0 +1,5 @@
+Material189 final
+Ideal ordered inverse-XA Mn2FeAl stabilizes the predicted approximately1muB branch(absM=1.0343) with Tc 517.036K,P_DOS 0.9472,P_sigma 0.825102 and rho 33.22.All targets pass;the result is an ideal-order ceiling,not a claim about disordered films or beta-Mn bulk.
+Versus supported M188 Cr2CoGe,absM 1.0546->1.0343 remains near one muB,Tc 1199.330->517.036K decreases but stays above room temperature,absP 0.7511->0.8251 improves,and rho 24.78->33.22 rises modestly.
+S0320 predicts ideal inverse-XA Mn2FeAl at a=5.75A with M=1.0009muB and near-half-metallicity;S0336/S0337 show B2/L21B films where disorder destroys the gap and positive AMR indicates non-half-metallicity.AkaiKKR matches the ideal moment at -1.0343muB and yields P_sigma 0.825102,quantifying the performance lost when XA order is not realized.
+Retain Mn2FeAl as an ideal-order benchmark,not an immediate device recommendation.After full reload,prioritize an explicit disorder-tolerance calculation or a distinct experimentally ordered compound.

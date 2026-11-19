@@ -1,0 +1,328 @@
+ 29-Sep-2026
+    10:35:31
+    meshr   mse    ng   mxl
+      400     1    27     4
+
+
+
+   data read in
+   go=cnd  file=dat/Co2Fe05Mn05Al0625Si0375_L21_release                         
+   brvtyp=fcc     a= 10.77000  c/a= 1.00000  b/a= 0.00000
+   alpha=  0.0  beta=  0.0  gamma=  0.0
+   edelt= 1.0E-03  ewidth=  0.000  reltyp=sra    sdftyp=pbe      
+   magtyp=mag     record=2nd   outtyp=quit    bzqlty=45      
+   maxitr=  1  pmix= 0.00500  mixtyp=tchebyshev
+   ntyp=  3  natm=  4  ncmpx=  5
+
+
+   complex energy mesh
+   1(  0.000000, 0.001000) 
+
+   file to be accessed=dat/Co2Fe05Mn05Al0625Si0375_L21_release                                                                                                                                                                                                                         
+
+   lattice constant
+   bravais=fcc   a= 10.77000   c/a= 1.0000   b/a= 1.0000
+   alpha=  90.00   beta=  90.00   gamma=  90.00
+   unit cell volume=   312.31088(a.u.)
+   volume filling=  69.6%
+
+   temperature =    0K
+
+   primitive translation vectors (in units of a)
+   a=(  0.00000  0.50000  0.50000)
+   b=(  0.50000  0.00000  0.50000)
+   c=(  0.50000  0.50000  0.00000)
+
+   reciprocal lattice vectors (in units of 2*pi/a)
+   ga=( -1.00000  1.00000  1.00000)
+   gb=(  1.00000 -1.00000  1.00000)
+   gc=(  1.00000  1.00000 -1.00000)
+
+   type of site
+   type=Co        rmt= 0.19728 field=  0.000   lmxtyp=  3
+                  cmpnt  1  dsp= 0.0000 0.0000 0.0000  anclr=  27.00  x= 1.0000
+   type=FM        rmt= 0.23573 field=  0.000   lmxtyp=  3
+                  cmpnt  1  dsp= 0.0000 0.0000 0.0000  anclr=  26.00  x= 0.5000
+                  cmpnt  2  dsp= 0.0000 0.0000 0.0000  anclr=  25.00  x= 0.5000
+   type=AS        rmt= 0.23573 field=  0.000   lmxtyp=  3
+                  cmpnt  1  dsp= 0.0000 0.0000 0.0000  anclr=  13.00  x= 0.6250
+                  cmpnt  2  dsp= 0.0000 0.0000 0.0000  anclr=  14.00  x= 0.3750
+
+   atoms in the unit cell
+   position=   0.25000000   0.25000000   0.25000000  type=Co
+   position=   0.75000000   0.75000000   0.75000000  type=Co
+   position=   0.00000000   0.00000000   0.00000000  type=FM
+   position=   0.50000000   0.50000000   0.50000000  type=AS
+
+ ***msg in spmain...new ew, ez generated
+   ew=   0.78376  ez=   0.70362
+
+   preta= 0.44780  eta= 0.44780
+
+   symop   E  C4*3   C2*3  C4^3*3   C3*4    C3^2*4      C2'*6
+     g     1  1 1 1  1 1 1  1 1 1  1 1 1 1  1 1 1 1  1 1 1 1 1 1
+     u     1  1 1 1  1 1 1  1 1 1  1 1 1 1  1 1 1 1  1 1 1 1 1 1
+
+   last=  964   np=  59   ngpt= 331   nrpt= 347   nk=  16767   nd=    7
+
+   core configuration for Z= 27
+   state  1s 2s 2p 3s 3p 3d 4s 4p 4d 5s 5p 4f 5d 6s 6p 5f 6d 7s
+    up     1  1  3  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0
+   down    1  1  3  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0
+
+   core configuration for Z= 26
+   state  1s 2s 2p 3s 3p 3d 4s 4p 4d 5s 5p 4f 5d 6s 6p 5f 6d 7s
+    up     1  1  3  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0
+   down    1  1  3  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0
+
+   core configuration for Z= 25
+   state  1s 2s 2p 3s 3p 3d 4s 4p 4d 5s 5p 4f 5d 6s 6p 5f 6d 7s
+    up     1  1  3  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0
+   down    1  1  3  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0
+
+   core configuration for Z= 13
+   state  1s 2s 2p 3s 3p 3d 4s 4p 4d 5s 5p 4f 5d 6s 6p 5f 6d 7s
+    up     1  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+   down    1  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+
+   core configuration for Z= 14
+   state  1s 2s 2p 3s 3p 3d 4s 4p 4d 5s 5p 4f 5d 6s 6p 5f 6d 7s
+    up     1  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+   down    1  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+
+   ***** self-consistent iteration starts *****
+       Co_2 FM AS
+   cpa convergence=yy
+   eorg=   0.0000000
+
+   preta= 0.44780  eta= 0.44780
+
+   symop   E  C4*3   C2*3  C4^3*3   C3*4    C3^2*4      C2'*6
+     g     1  0 0 1  1 1 1  0 0 1  0 0 0 0  0 0 0 0  1 1 0 0 0 0
+     u     1  0 0 1  1 1 1  0 0 1  0 0 0 0  0 0 0 0  1 1 0 0 0 0
+
+
+ non-zero current matrix element table
+ ntyp=  1
+ x
+   # J1 J2   coefficient
+ ------------------------
+   1  1  4     0.57735
+   2  2  5     0.44721
+   3  3  8     0.44721
+   4  4  7    -0.25820
+   5  4  9     0.44721
+   6  5 10     0.46291
+   7  5 12    -0.11952
+   8  6 11     0.37796
+   9  7 14     0.41404
+  10  8 13    -0.29277
+  11  8 15     0.37796
+  12  9 14    -0.11952
+  13  9 16     0.46291
+
+ y
+   # J1 J2   coefficient
+ ------------------------
+   1  1  2     0.57735
+   2  2  7    -0.25820
+   3  2  9    -0.44721
+   4  3  6     0.44721
+   5  4  5     0.44721
+   6  5 14    -0.11952
+   7  5 16    -0.46291
+   8  6 13    -0.29277
+   9  6 15    -0.37796
+  10  7 12     0.41404
+  11  8 11     0.37796
+  12  9 10     0.46291
+  13  9 12     0.11952
+
+ z
+   # J1 J2   coefficient
+ ------------------------
+   1  1  3     0.57735
+   2  2  6     0.44721
+   3  3  7     0.51640
+   4  4  8     0.44721
+   5  5 11     0.37796
+   6  6 12     0.47809
+   7  7 13     0.50709
+   8  8 14     0.47809
+   9  9 15     0.37796
+
+ ntyp=  2
+ x
+   # J1 J2   coefficient
+ ------------------------
+   1  1  4     0.57735
+   2  2  5     0.44721
+   3  3  8     0.44721
+   4  4  7    -0.25820
+   5  4  9     0.44721
+   6  5 10     0.46291
+   7  5 12    -0.11952
+   8  6 11     0.37796
+   9  7 14     0.41404
+  10  8 13    -0.29277
+  11  8 15     0.37796
+  12  9 14    -0.11952
+  13  9 16     0.46291
+
+ y
+   # J1 J2   coefficient
+ ------------------------
+   1  1  2     0.57735
+   2  2  7    -0.25820
+   3  2  9    -0.44721
+   4  3  6     0.44721
+   5  4  5     0.44721
+   6  5 14    -0.11952
+   7  5 16    -0.46291
+   8  6 13    -0.29277
+   9  6 15    -0.37796
+  10  7 12     0.41404
+  11  8 11     0.37796
+  12  9 10     0.46291
+  13  9 12     0.11952
+
+ z
+   # J1 J2   coefficient
+ ------------------------
+   1  1  3     0.57735
+   2  2  6     0.44721
+   3  3  7     0.51640
+   4  4  8     0.44721
+   5  5 11     0.37796
+   6  6 12     0.47809
+   7  7 13     0.50709
+   8  8 14     0.47809
+   9  9 15     0.37796
+
+ ntyp=  3
+ x
+   # J1 J2   coefficient
+ ------------------------
+   1  1  4     0.57735
+   2  2  5     0.44721
+   3  3  8     0.44721
+   4  4  7    -0.25820
+   5  4  9     0.44721
+   6  5 10     0.46291
+   7  5 12    -0.11952
+   8  6 11     0.37796
+   9  7 14     0.41404
+  10  8 13    -0.29277
+  11  8 15     0.37796
+  12  9 14    -0.11952
+  13  9 16     0.46291
+
+ y
+   # J1 J2   coefficient
+ ------------------------
+   1  1  2     0.57735
+   2  2  7    -0.25820
+   3  2  9    -0.44721
+   4  3  6     0.44721
+   5  4  5     0.44721
+   6  5 14    -0.11952
+   7  5 16    -0.46291
+   8  6 13    -0.29277
+   9  6 15    -0.37796
+  10  7 12     0.41404
+  11  8 11     0.37796
+  12  9 10     0.46291
+  13  9 12     0.11952
+
+ z
+   # J1 J2   coefficient
+ ------------------------
+   1  1  3     0.57735
+   2  2  6     0.44721
+   3  3  7     0.51640
+   4  4  8     0.44721
+   5  5 11     0.37796
+   6  6 12     0.47809
+   7  7 13     0.50709
+   8  8 14     0.47809
+   9  9 15     0.37796
+
+   last=  964   np=  59   nt= 331   nrpt= 347   nk=  48162
+
++++++++++++++++++++++++++++++++++++++++++++++++++++   ################################################
+ *** vertex correction made
+  1  1  4.35225E+00  5.38287E+00  1.37006E+02 -2.07762E+00
+  1  2  4.35225E+00  5.38287E+00  1.37006E+02 -2.07762E+00
+  1  3  6.04033E+00  9.84996E+00  1.66024E+02 -3.66797E+00
+  1  4  8.11437E-01  7.91339E-02  6.88343E+01 -3.83019E-01
+
+ DOS of component 1
+     energy      sdosup      pdosup      ddosup      fdosup
+       0.0000      0.1842      0.2179      4.3325      0.0086
+
+ DOS of component 2
+     energy      sdosup      pdosup      ddosup      fdosup
+       0.0000      0.1037      0.4742      1.5036      0.0114
+
+ DOS of component 3
+     energy      sdosup      pdosup      ddosup      fdosup
+       0.0000      0.0967      0.4391      4.7174      0.0126
+
+ DOS of component 4
+     energy      sdosup      pdosup      ddosup      fdosup
+       0.0000      0.5153      0.7540      0.1704      0.0232
+
+ DOS of component 5
+     energy      sdosup      pdosup      ddosup      fdosup
+       0.0000      0.1389      1.1416      0.2043      0.0238
+
+ conductivity component=  3
+      energy      cndup
+   0.000000E+00  2.138000E+00
+
+ cnd1               2.13800 (a.u.)
++++++++++++++++++++++++++++++++++++++++++++++++++++   ################################################
+ *** vertex correction made
+  1  1  3.71079E-02  4.49379E-01  4.08670E-01 -5.48333E-01
+  1  2  3.71079E-02  4.49379E-01  4.08670E-01 -5.48333E-01
+  1  3  1.03121E-01  1.41386E+00  2.06415E+00  1.61938E+00
+  1  4  9.07602E-03  1.12272E-01  8.79689E-01 -5.35726E-03
+
+ DOS of component 1
+     energy      sdosdn      pdosdn      ddosdn      fdosdn
+       0.0000      0.0042      0.0150      0.6611      0.0052
+
+ DOS of component 2
+     energy      sdosdn      pdosdn      ddosdn      fdosdn
+       0.0000      0.0031      0.0169      3.3311      0.0042
+
+ DOS of component 3
+     energy      sdosdn      pdosdn      ddosdn      fdosdn
+       0.0000      0.0028      0.0147      0.5591      0.0046
+
+ DOS of component 4
+     energy      sdosdn      pdosdn      ddosdn      fdosdn
+       0.0000      0.8138      0.0250      0.0693      0.0047
+
+ DOS of component 5
+     energy      sdosdn      pdosdn      ddosdn      fdosdn
+       0.0000      0.0081      0.0323      0.0811      0.0053
+
+ conductivity component=  3
+      energy      cnddown
+   0.000000E+00  1.609368E-02
+
+ cnd2               0.01609 (a.u.)
+
+ *** summary ***
+ conductivity       2.15409 (a.u.)
+ resistivity       20.18468 (micro ohm cm)
+ temperature   0K  thermal conductivity      0.00000 (W/(m.K))
+
+ elapsed time       709.14 sec ( 24 threads)
+
+
+ OS: CYGWIN_NT-10.0-2
+ Host: DESKTOP-0ONHO2N
+ Machine: x86_64
+ numcor: 24

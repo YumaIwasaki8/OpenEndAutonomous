@@ -1,0 +1,5 @@
+2026-10-02T22:11:16Z
+trend_review_177
+M268 closes spin-balanced B20 CoSi semimetal endpoint.
+Decision:B2 FeTi compact pseudogap control.
+Sources:S0497;S0498;S0499

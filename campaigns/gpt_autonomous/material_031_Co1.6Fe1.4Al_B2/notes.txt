@@ -1,0 +1,4 @@
+Material 031 final interpretation
+M_cell=2.3246 M4=4.6492 P_DOS=-0.057970 Tc_j=839.807 Tc_tc=935.574 P_sigma=0.908018 rho=61.17071
+Frozen primary thresholds supported, but all ranked metrics degrade from M030.
+No mesh validation trigger; one-neighbor branch complete and stopped.

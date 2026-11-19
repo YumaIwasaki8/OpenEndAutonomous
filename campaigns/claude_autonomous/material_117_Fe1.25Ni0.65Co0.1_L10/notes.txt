@@ -1,0 +1,6 @@
+MATERIAL 117 - Fe(Ni0.65Fe0.25Co0.10) L1_0 (st, a = 4.80, c/a 1.4193)
+Spec reload 2026-10-03T12:02:22Z; trend_review_032 (T29, final material).
+1. Why: bound the Fe-on-Ni-layer Ms lever (115 -> 116: +5.4% M at -3% Tc) at 32.5 at% Ni, inside the meteoritic low-spin window (S0161). Rejected: Fe0.55Ni0.35Co0.10 L10 (mixed levers, Co window), Fe0.50Ni0.45Co0.05 A1 (order robustness known), leaving T29 (trend unbounded).
+2. Minimum 4.801. Fe(A) 2.68, Fe(B) 2.46, Ni 0.69, Co 1.58 muB; M 1.911 muB/atom; Tc_tc 1002 K, Tc_j 1100 K; Fe(A)-Fe(A) 11.5, Fe(B)-Fe(B) 21.9 meV (softening); P_DOS -0.68. No low-spin branch at 4.75 from a high-spin start.
+3. Supported (H-cont) with Tc at the 1000 K threshold; T29 closed with mapped Ms-Tc frontier.
+

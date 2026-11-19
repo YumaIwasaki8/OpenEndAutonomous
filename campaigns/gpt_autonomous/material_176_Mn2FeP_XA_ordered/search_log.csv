@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q176_01","2026-09-30T00:12:23Z","exact","web_primary_publishers","Mn2FeP inverse Heusler half metal DOI","all","primary survey located","S0320","single exact primary survey"
+"Q176_02","2026-09-30T00:12:23Z","lattice","web_primary_publishers","Mn2FeP a=5.558","all","a=5.558A verified","S0320","calculated"
+"Q176_03","2026-09-30T00:12:23Z","magnetism","web_primary_publishers","Mn2FeP magnetic moment gap","all","M3 and near-half-metal evidence","S0320","theory only"
+"Q176_04","2026-09-30T00:12:23Z","experiment","web_primary_publishers","Mn2FeP experimental synthesis Curie temperature","all","no phase-matched experiment found","S0320","negative search cannot prove absence"
+"Q176_05","2026-09-30T00:12:23Z","alternatives","web_primary_publishers","Cr2CoP Cr2CoAs Mn2FeSi Mn2FeAl","all","four alternatives compared","S0320","mixed evidence"

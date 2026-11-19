@@ -1,0 +1,5 @@
+2026-10-02T19:37:42Z
+trend_review_173
+M264 closes the elemental Cu conductivity endpoint.
+Decision:B1 TiN ordered refractory conductor.
+Sources:S0485;S0486;S0487

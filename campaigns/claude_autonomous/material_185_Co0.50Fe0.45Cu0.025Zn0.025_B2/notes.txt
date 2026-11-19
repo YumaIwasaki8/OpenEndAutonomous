@@ -1,0 +1,7 @@
+MATERIAL 185 - B2 Co50Fe45Cu2.5Zn2.5 (A Co / B Fe0.9Cu0.05Zn0.05)
+Spec reload 2026-10-06T07:31:43Z; trend_review_063 + T56 addendum.
+1. Why: combine Cu's clean majority channel with Zn's clean minority channel; Cu+Zn is also the CuZn-spacer interdiffusion pair (S0276, S0269). Rejected: Co0.50Fe0.475Zn0.025 (dose dilution), Co0.50Fe0.45Zn0.05 A2 (order requirement anticipated), Co0.50Fe0.225Zn0.025Ge0.25 (electron-count confound).
+2. Fit 5.388; P_sigma 0.9964 (cnd 60 0.9962); rho 4.83 (cnd 60 5.13); M 2.072; Tc 1754 K; sigma_up 8.99 (Matthiessen-like); sigma_dn 0.0160 (below both parents: super-additive).
+3. Partially supported: (b) fails at cnd 60 (5.13 vs 4.84). P_sigma synergy (T57), rho about linear. New P_sigma maximum; dominates 184.
+4. Next: Cu-richer Cu/Zn ratio or lower total dose.
+

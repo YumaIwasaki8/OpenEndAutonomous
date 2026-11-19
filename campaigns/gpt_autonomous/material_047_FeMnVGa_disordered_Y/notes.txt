@@ -1,0 +1,4 @@
+Material 047 final interpretation
+Disordered: M=0.9605 P_DOS=-0.853815 Tc_j=244.830 Tc_tc=334.720 P_sigma=0.095840205 rho=132.79393
+Ordered control: M=0.9688 P_DOS=-0.899536 Tc_j=247.091 Tc_tc=255.178 P_sigma=-0.684395887 rho=41.16363
+Frozen positive current-polarization hypothesis refuted; matched control shows order-sensitive velocity-weighted transport; branch stopped.

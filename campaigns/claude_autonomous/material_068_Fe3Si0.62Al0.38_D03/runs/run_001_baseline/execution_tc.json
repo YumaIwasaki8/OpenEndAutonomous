@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "FFA8C68D646222BF9595AA686FED380C2615CDFE956F625737CE794323A8F59B",
+    "output_sha256":  "70E9D0A51A19908026A38C95003A9FA9274EEE855FFEC7E4B975D747062573F6",
+    "potential_file":  "dat/Fe3SiAl_D03.info",
+    "potential_sha256_after":  "86C30DF8A405BE4BE96DB1A202BA89005DD5BF4CDC21C0133DEA5949EEACD453",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-29T23:11:56Z",
+    "end_utc":  "2026-09-29T23:13:17Z",
+    "elapsed_sec":  81.6,
+    "exit_code":  0
+}

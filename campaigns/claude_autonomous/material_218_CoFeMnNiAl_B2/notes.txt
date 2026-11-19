@@ -1,0 +1,7 @@
+MATERIAL 218 - B2 equiatomic CoFeMnNiAl (Cu-free design step from 217)
+Spec reload 2026-10-07T06:02:35Z; trend_review_077.
+1. Why: 217 showed Cu inert and B-site Mn frustrated; experiment (S0307, U0167) reports high Ms for CoFeMnNiAl and an Al-suppresses-Mn-AF mechanism. Rejected: Mn-free (FeCoNiCu)75Al25 (no anchor), Cu-free at 25% Al (no anchor), Fe/Co-enriched (near 149).
+2. Fit 5.438; M 1.367 (exp 1.35, unverified); Tc_tc 832 K; rho 48.4; P_sigma 0.57; A-Mn +11.6, B-Mn -8.2 meV.
+3. Partially supported (a, c met; b failed); T85: Cu removal raises M/Tc without transport cost; B-site Mn frustration persists and is controlled by Mn fraction on A and weak Fe-Mn coupling.
+4. Next: Mn-reduced/Co-enriched high-entropy B2, or Mn-on-A occupancy internal run.
+

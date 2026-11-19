@@ -1,0 +1,5 @@
+2026-10-03T03:18:52Z
+trend_review_192
+M284 closes MgO insulating null.
+Decision:diamond Si covalent semiconductor audit.
+Sources:S0544;S0545;S0546

@@ -1,0 +1,7 @@
+MATERIAL 261 - A2 Co50Fe40Ni5Cu5 (additivity test of the channel-resolved A2 levers; disordered partner of B2 225)
+Spec reload 2026-10-08T22:18:37Z; trend_review_098.
+1. Why: 260 baseline gave Ni5 (sigma_up x1.06, sigma_dn x0.83) and Cu5 (x0.87, x0.64); multiplicative estimate P 0.94. Rejected: Co0.50Fe0.50 B2 (benchmark), Co0.55Fe0.45 A2 (refinement), Co0.50Fe0.425Ni0.05Cu0.025 A2 (interpolated factor).
+2. Scan min 5.38 (vertex 5.376). P 0.9287, rho 4.44, Tc 1631 K; sigma_up 9.45 (est. 9.55), sigma_dn 0.349 (est. 0.297).
+3. Partially supported (2/3); intermediate; T128: majority factors multiply, minority factors saturate; dominated by 258; A2 route closed at about 0.93. A2/B2 pair with 225: order +0.044 P.
+4. Next: intermediate-order behaviour of B2 leaders or a different front.
+

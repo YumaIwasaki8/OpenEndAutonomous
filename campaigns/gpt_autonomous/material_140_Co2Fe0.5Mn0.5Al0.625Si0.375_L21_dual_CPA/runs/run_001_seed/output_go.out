@@ -1,0 +1,602 @@
+ 29-Sep-2026
+     6:34:01
+    meshr   mse    ng   mxl
+      400    35    27     4
+
+
+
+   data read in
+   go=go   file=dat/Co2Fe05Mn05Al0625Si0375_L21_seed                            
+   brvtyp=fcc     a= 10.77000  c/a= 1.00000  b/a= 0.00000
+   alpha=  0.0  beta=  0.0  gamma=  0.0
+   edelt= 1.0E-03  ewidth=  1.000  reltyp=sra    sdftyp=pbe      
+   magtyp=mag     record=2nd   outtyp=update  bzqlty=8       
+   maxitr=800  pmix= 0.00500  mixtyp=tchebyshev
+   ntyp=  3  natm=  4  ncmpx=  5
+
+
+   complex energy mesh
+   1( -1.000000, 0.000000)   2( -0.999815, 0.002717)   3( -0.999033, 0.006215) 
+   4( -0.997138, 0.010685)   5( -0.993284, 0.016335)   6( -0.986154, 0.023370) 
+   7( -0.973798, 0.031947)   8( -0.953532, 0.042099)   9( -0.922017, 0.053629) 
+  10( -0.875689, 0.065987)  11( -0.811687, 0.078192)  12( -0.729192, 0.088875) 
+  13( -0.630698, 0.096523)  14( -0.522384, 0.099900)  15( -0.412995, 0.098474) 
+  16( -0.311475, 0.092619)  17( -0.224533, 0.083455)  18( -0.155329, 0.072444) 
+  19( -0.103660, 0.060964)  20( -0.067115, 0.050044)  21( -0.042389, 0.040295) 
+  22( -0.026247, 0.031974)  23( -0.015999, 0.025094)  24( -0.009634, 0.019536) 
+  25( -0.005747, 0.015118)  26( -0.003403, 0.011648)  27( -0.002004, 0.008945) 
+  28( -0.001175, 0.006853)  29( -0.000687, 0.005240)  30( -0.000401, 0.004002) 
+  31( -0.000233, 0.003053)  32( -0.000135, 0.002328)  33( -0.000079, 0.001774) 
+  34( -0.000046, 0.001351)  35( -0.000026, 0.001028) 
+
+   file to be accessed=dat/Co2Fe05Mn05Al0625Si0375_L21_seed                                                                                                                                                                                                                            
+   created
+
+   lattice constant
+   bravais=fcc   a= 10.77000   c/a= 1.0000   b/a= 1.0000
+   alpha=  90.00   beta=  90.00   gamma=  90.00
+   unit cell volume=   312.31088(a.u.)
+   volume filling=  69.6%
+
+   temperature =    0K
+
+   primitive translation vectors (in units of a)
+   a=(  0.00000  0.50000  0.50000)
+   b=(  0.50000  0.00000  0.50000)
+   c=(  0.50000  0.50000  0.00000)
+
+   reciprocal lattice vectors (in units of 2*pi/a)
+   ga=( -1.00000  1.00000  1.00000)
+   gb=(  1.00000 -1.00000  1.00000)
+   gc=(  1.00000  1.00000 -1.00000)
+
+   type of site
+   type=Co        rmt= 0.19728 field=  0.020   lmxtyp=  3
+                  cmpnt  1  dsp= 0.0000 0.0000 0.0000  anclr=  27.00  x= 1.0000
+   type=FM        rmt= 0.23573 field=  0.020   lmxtyp=  3
+                  cmpnt  1  dsp= 0.0000 0.0000 0.0000  anclr=  26.00  x= 0.5000
+                  cmpnt  2  dsp= 0.0000 0.0000 0.0000  anclr=  25.00  x= 0.5000
+   type=AS        rmt= 0.23573 field=  0.000   lmxtyp=  3
+                  cmpnt  1  dsp= 0.0000 0.0000 0.0000  anclr=  13.00  x= 0.6250
+                  cmpnt  2  dsp= 0.0000 0.0000 0.0000  anclr=  14.00  x= 0.3750
+
+   atoms in the unit cell
+   position=   0.25000000   0.25000000   0.25000000  type=Co
+   position=   0.75000000   0.75000000   0.75000000  type=Co
+   position=   0.00000000   0.00000000   0.00000000  type=FM
+   position=   0.50000000   0.50000000   0.50000000  type=AS
+
+ ***wrn in spmain...eof detected; data generated
+ ***msg in spmain...new ew, ez generated
+   ew=   0.19997  ez=   1.25000
+
+   preta= 0.44780  eta= 0.44780
+
+   symop   E  C4*3   C2*3  C4^3*3   C3*4    C3^2*4      C2'*6
+     g     1  1 1 1  1 1 1  1 1 1  1 1 1 1  1 1 1 1  1 1 1 1 1 1
+     u     1  1 1 1  1 1 1  1 1 1  1 1 1 1  1 1 1 1  1 1 1 1 1 1
+
+   last=  964   np=  59   ngpt= 331   nrpt= 347   nk=    145   nd=    7
+
+   atomic potential generated
+
+   itr=  1      rms error =  0.349
+   itr=  2      rms error = -0.311
+   itr=  3      rms error = -0.837
+   itr=  4      rms error = -1.209
+   itr=  5      rms error = -1.908
+   itr=  6      rms error = -1.811
+   itr=  7      rms error = -2.564
+   itr=  8      rms error = -2.928
+   itr=  9      rms error = -3.419
+   itr= 10      rms error = -3.792
+   itr= 11      rms error = -4.624
+   itr= 12      rms error = -4.397
+   itr= 13      rms error = -5.275
+   itr= 14      rms error = -5.497
+   itr= 15      rms error = -6.001
+   interval= 15     cpu time=      0.00 sec
+   nuclear charge=27.00
+
+         nl      cnf         energy
+    -----------------------------------
+         1s     2.000       -551.3042
+         2s     2.000        -64.8388
+         2p     6.000        -56.3829
+         3s     2.000         -7.3868
+         3p     6.000         -4.8595
+         3d     7.000         -0.7261
+         4s     2.000         -0.5094
+
+
+
+   itr=  1      rms error =  0.245
+   itr=  2      rms error = -0.412
+   itr=  3      rms error = -0.968
+   itr=  4      rms error = -1.457
+   itr=  5      rms error = -2.013
+   itr=  6      rms error = -1.939
+   itr=  7      rms error = -2.969
+   itr=  8      rms error = -2.905
+   itr=  9      rms error = -3.629
+   itr= 10      rms error = -4.314
+   itr= 11      rms error = -4.424
+   itr= 12      rms error = -4.622
+   itr= 13      rms error = -5.397
+   itr= 14      rms error = -5.756
+   itr= 15      rms error = -6.237
+   interval= 15     cpu time=      0.00 sec
+   nuclear charge=26.00
+
+         nl      cnf         energy
+    -----------------------------------
+         1s     2.000       -508.5203
+         2s     2.000        -59.2074
+         2p     6.000        -51.1807
+         3s     2.000         -6.8027
+         3p     6.000         -4.4563
+         3d     6.000         -0.6696
+         4s     2.000         -0.4930
+
+
+
+   itr=  1      rms error =  0.109
+   itr=  2      rms error = -0.516
+   itr=  3      rms error = -1.119
+   itr=  4      rms error = -1.737
+   itr=  5      rms error = -2.068
+   itr=  6      rms error = -2.111
+   itr=  7      rms error = -3.005
+   itr=  8      rms error = -2.985
+   itr=  9      rms error = -3.760
+   itr= 10      rms error = -4.271
+   itr= 11      rms error = -4.683
+   itr= 12      rms error = -5.119
+   itr= 13      rms error = -5.250
+   itr= 14      rms error = -6.175
+   interval= 14     cpu time=      0.00 sec
+   nuclear charge=25.00
+
+         nl      cnf         energy
+    -----------------------------------
+         1s     2.000       -467.4616
+         2s     2.000        -53.8096
+         2p     6.000        -46.2083
+         3s     2.000         -6.2330
+         3p     6.000         -4.0624
+         3d     5.000         -0.6106
+         4s     2.000         -0.4758
+
+
+
+   itr=  1      rms error = -0.051
+   itr=  2      rms error = -0.698
+   itr=  3      rms error = -1.256
+   itr=  4      rms error = -1.489
+   itr=  5      rms error = -2.307
+   itr=  6      rms error = -2.241
+   itr=  7      rms error = -2.737
+   itr=  8      rms error = -3.493
+   itr=  9      rms error = -3.501
+   itr= 10      rms error = -4.216
+   itr= 11      rms error = -4.548
+   itr= 12      rms error = -4.873
+   itr= 13      rms error = -6.010
+   interval= 13     cpu time=      0.00 sec
+   nuclear charge=13.00
+
+         nl      cnf         energy
+    -----------------------------------
+         1s     2.000       -110.4081
+         2s     2.000         -7.9682
+         2p     6.000         -5.2268
+         3s     2.000         -0.6553
+         3p     1.000         -0.3120
+
+
+
+   itr=  1      rms error = -0.135
+   itr=  2      rms error = -0.827
+   itr=  3      rms error = -1.153
+   itr=  4      rms error = -1.602
+   itr=  5      rms error = -2.020
+   itr=  6      rms error = -2.185
+   itr=  7      rms error = -3.067
+   itr=  8      rms error = -3.179
+   itr=  9      rms error = -3.654
+   itr= 10      rms error = -4.456
+   itr= 11      rms error = -4.475
+   itr= 12      rms error = -5.394
+   itr= 13      rms error = -5.401
+   itr= 14      rms error = -5.964
+   itr= 15      rms error = -6.359
+   interval= 15     cpu time=      0.00 sec
+   nuclear charge=14.00
+
+         nl      cnf         energy
+    -----------------------------------
+         1s     2.000       -130.4744
+         2s     2.000        -10.2569
+         2p     6.000         -7.1371
+         3s     2.000         -0.8791
+         3p     2.000         -0.4047
+
+
+
+   record 1 will be overlaied by input and
+   record 2 will be replaced by new output.
+
+   core configuration for Z= 27
+   state  1s 2s 2p 3s 3p 3d 4s 4p 4d 5s 5p 4f 5d 6s 6p 5f 6d 7s
+    up     1  1  3  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0
+   down    1  1  3  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0
+
+   core configuration for Z= 26
+   state  1s 2s 2p 3s 3p 3d 4s 4p 4d 5s 5p 4f 5d 6s 6p 5f 6d 7s
+    up     1  1  3  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0
+   down    1  1  3  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0
+
+   core configuration for Z= 25
+   state  1s 2s 2p 3s 3p 3d 4s 4p 4d 5s 5p 4f 5d 6s 6p 5f 6d 7s
+    up     1  1  3  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0
+   down    1  1  3  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0
+
+   core configuration for Z= 13
+   state  1s 2s 2p 3s 3p 3d 4s 4p 4d 5s 5p 4f 5d 6s 6p 5f 6d 7s
+    up     1  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+   down    1  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+
+   core configuration for Z= 14
+   state  1s 2s 2p 3s 3p 3d 4s 4p 4d 5s 5p 4f 5d 6s 6p 5f 6d 7s
+    up     1  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+   down    1  1  3  0  0  0  0  0  0  0  0  0  0  0  0  0  0  0
+
+   ***** self-consistent iteration starts *****
+       Co_2 FM AS
+   itr=  1 neu=   -6.4742  moment= 11.3926  te=  -8527.80070069  err=  0.756
+   itr=  2 neu=   -2.1430  moment=  4.4346  te=  -8525.22275172  err=  0.720
+   itr=  3 neu=   -1.2041  moment=  4.8016  te=  -8525.59959047  err=  0.509
+   itr=  4 neu=   -0.6755  moment=  4.9894  te=  -8525.86316104  err=  0.321
+   itr=  5 neu=   -0.4394  moment=  5.1628  te=  -8526.06144825  err=  0.056
+   itr=  6 neu=   -0.3392  moment=  5.2442  te=  -8526.17060803  err= -0.045
+   itr=  7 neu=   -0.3047  moment=  5.3052  te=  -8526.22070960  err= -0.060
+   itr=  8 neu=   -0.2894  moment=  5.3459  te=  -8526.24149557  err= -0.078
+   itr=  9 neu=   -0.2738  moment=  5.3656  te=  -8526.25206861  err= -0.086
+   itr= 10 neu=   -0.2499  moment=  5.3698  te=  -8526.26047974  err= -0.077
+   itr= 11 neu=   -0.2188  moment=  5.3718  te=  -8526.26889778  err= -0.091
+   itr= 12 neu=   -0.1861  moment=  5.3767  te=  -8526.27678960  err= -0.119
+   itr= 13 neu=   -0.1543  moment=  5.3775  te=  -8526.28349340  err= -0.163
+   itr= 14 neu=   -0.1251  moment=  5.3765  te=  -8526.28897584  err= -0.210
+   itr= 15 neu=   -0.1011  moment=  5.3765  te=  -8526.29321015  err= -0.233
+   itr= 16 neu=   -0.0834  moment=  5.3783  te=  -8526.29644871  err= -0.255
+   itr= 17 neu=   -0.0715  moment=  5.3815  te=  -8526.29893836  err= -0.277
+   itr= 18 neu=   -0.0639  moment=  5.3856  te=  -8526.30087263  err= -0.298
+   itr= 19 neu=   -0.0586  moment=  5.3903  te=  -8526.30240306  err= -0.319
+   itr= 20 neu=   -0.0543  moment=  5.3953  te=  -8526.30363470  err= -0.340
+   itr= 21 neu=   -0.0500  moment=  5.4005  te=  -8526.30463802  err= -0.360
+   itr= 22 neu=   -0.0453  moment=  5.4065  te=  -8526.30558110  err= -0.382
+   itr= 23 neu=   -0.0397  moment=  5.4130  te=  -8526.30641981  err= -0.407
+   itr= 24 neu=   -0.0331  moment=  5.4196  te=  -8526.30713908  err= -0.433
+   itr= 25 neu=   -0.0257  moment=  5.4261  te=  -8526.30774361  err= -0.460
+   itr= 26 neu=   -0.0177  moment=  5.4323  te=  -8526.30824821  err= -0.487
+   itr= 27 neu=   -0.0099  moment=  5.4379  te=  -8526.30867201  err= -0.515
+   itr= 28 neu=   -0.0028  moment=  5.4430  te=  -8526.30903341  err= -0.543
+   itr= 29 neu=    0.0032  moment=  5.4475  te=  -8526.30934733  err= -0.571
+   itr= 30 neu=    0.0078  moment=  5.4514  te=  -8526.30962472  err= -0.599
+   itr= 31 neu=    0.0110  moment=  5.4548  te=  -8526.30987330  err= -0.627
+   itr= 32 neu=    0.0128  moment=  5.4577  te=  -8526.31009871  err= -0.655
+   itr= 33 neu=    0.0136  moment=  5.4602  te=  -8526.31030504  err= -0.682
+   itr= 34 neu=    0.0135  moment=  5.4623  te=  -8526.31049530  err= -0.709
+   itr= 35 neu=    0.0130  moment=  5.4640  te=  -8526.31067235  err= -0.735
+   itr= 36 neu=    0.0123  moment=  5.4655  te=  -8526.31083777  err= -0.760
+   itr= 37 neu=    0.0115  moment=  5.4667  te=  -8526.31099249  err= -0.786
+   itr= 38 neu=    0.0109  moment=  5.4677  te=  -8526.31113704  err= -0.810
+   itr= 39 neu=    0.0104  moment=  5.4685  te=  -8526.31127179  err= -0.834
+   itr= 40 neu=    0.0100  moment=  5.4692  te=  -8526.31139701  err= -0.857
+   itr= 41 neu=    0.0097  moment=  5.4697  te=  -8526.31151293  err= -0.880
+   itr= 42 neu=    0.0094  moment=  5.4702  te=  -8526.31162740  err= -0.904
+   itr= 43 neu=    0.0092  moment=  5.4707  te=  -8526.31173745  err= -0.929
+   itr= 44 neu=    0.0088  moment=  5.4711  te=  -8526.31184162  err= -0.955
+   itr= 45 neu=    0.0084  moment=  5.4715  te=  -8526.31193866  err= -0.981
+   itr= 46 neu=    0.0078  moment=  5.4718  te=  -8526.31202780  err= -1.008
+   itr= 47 neu=    0.0071  moment=  5.4722  te=  -8526.31210892  err= -1.035
+   itr= 48 neu=    0.0064  moment=  5.4725  te=  -8526.31218215  err= -1.063
+   itr= 49 neu=    0.0056  moment=  5.4728  te=  -8526.31224783  err= -1.092
+   itr= 50 neu=    0.0049  moment=  5.4731  te=  -8526.31230646  err= -1.120
+   itr= 51 neu=    0.0043  moment=  5.4734  te=  -8526.31235816  err= -1.149
+   itr= 52 neu=    0.0038  moment=  5.4738  te=  -8526.31240391  err= -1.177
+   itr= 53 neu=    0.0034  moment=  5.4741  te=  -8526.31244404  err= -1.206
+   itr= 54 neu=    0.0031  moment=  5.4744  te=  -8526.31247902  err= -1.235
+   itr= 55 neu=    0.0029  moment=  5.4747  te=  -8526.31250942  err= -1.265
+   itr= 56 neu=    0.0027  moment=  5.4750  te=  -8526.31253568  err= -1.294
+   itr= 57 neu=    0.0026  moment=  5.4753  te=  -8526.31255817  err= -1.324
+   itr= 58 neu=    0.0025  moment=  5.4756  te=  -8526.31257745  err= -1.353
+   itr= 59 neu=    0.0024  moment=  5.4759  te=  -8526.31259384  err= -1.383
+   itr= 60 neu=    0.0022  moment=  5.4762  te=  -8526.31260773  err= -1.413
+   itr= 61 neu=    0.0021  moment=  5.4764  te=  -8526.31261946  err= -1.443
+   itr= 62 neu=    0.0020  moment=  5.4767  te=  -8526.31262958  err= -1.473
+   itr= 63 neu=    0.0018  moment=  5.4770  te=  -8526.31263822  err= -1.505
+   itr= 64 neu=    0.0017  moment=  5.4772  te=  -8526.31264551  err= -1.538
+   itr= 65 neu=    0.0016  moment=  5.4774  te=  -8526.31265246  err= -1.570
+   itr= 66 neu=    0.0015  moment=  5.4776  te=  -8526.31265749  err= -1.604
+   itr= 67 neu=    0.0014  moment=  5.4778  te=  -8526.31266158  err= -1.638
+   itr= 68 neu=    0.0013  moment=  5.4780  te=  -8526.31266487  err= -1.673
+   itr= 69 neu=    0.0012  moment=  5.4782  te=  -8526.31266745  err= -1.709
+   itr= 70 neu=    0.0011  moment=  5.4783  te=  -8526.31266942  err= -1.745
+   itr= 71 neu=    0.0011  moment=  5.4785  te=  -8526.31267088  err= -1.781
+   itr= 72 neu=    0.0010  moment=  5.4786  te=  -8526.31267190  err= -1.817
+   itr= 73 neu=    0.0009  moment=  5.4787  te=  -8526.31267255  err= -1.854
+   itr= 74 neu=    0.0008  moment=  5.4788  te=  -8526.31267290  err= -1.891
+   itr= 75 neu=    0.0007  moment=  5.4789  te=  -8526.31267298  err= -1.927
+   itr= 76 neu=    0.0007  moment=  5.4790  te=  -8526.31267286  err= -1.964
+   itr= 77 neu=    0.0006  moment=  5.4791  te=  -8526.31267258  err= -2.001
+   itr= 78 neu=    0.0005  moment=  5.4792  te=  -8526.31267216  err= -2.037
+   itr= 79 neu=    0.0005  moment=  5.4792  te=  -8526.31267164  err= -2.074
+   itr= 80 neu=    0.0004  moment=  5.4793  te=  -8526.31267104  err= -2.110
+   itr= 81 neu=    0.0004  moment=  5.4793  te=  -8526.31267039  err= -2.146
+   itr= 82 neu=    0.0003  moment=  5.4794  te=  -8526.31266969  err= -2.182
+   itr= 83 neu=    0.0003  moment=  5.4795  te=  -8526.31266897  err= -2.217
+   itr= 84 neu=    0.0003  moment=  5.4795  te=  -8526.31266824  err= -2.253
+   itr= 85 neu=    0.0002  moment=  5.4795  te=  -8526.31266750  err= -2.288
+   itr= 86 neu=    0.0002  moment=  5.4796  te=  -8526.31266679  err= -2.323
+   itr= 87 neu=    0.0002  moment=  5.4796  te=  -8526.31266607  err= -2.357
+   itr= 88 neu=    0.0002  moment=  5.4797  te=  -8526.31266536  err= -2.391
+   itr= 89 neu=    0.0001  moment=  5.4797  te=  -8526.31266467  err= -2.425
+   itr= 90 neu=    0.0001  moment=  5.4797  te=  -8526.31266400  err= -2.458
+   itr= 91 neu=    0.0001  moment=  5.4798  te=  -8526.31266337  err= -2.486
+   itr= 92 neu=    0.0001  moment=  5.4798  te=  -8526.31266277  err= -2.512
+   itr= 93 neu=    0.0001  moment=  5.4798  te=  -8526.31266221  err= -2.538
+   itr= 94 neu=    0.0001  moment=  5.4798  te=  -8526.31266169  err= -2.564
+   itr= 95 neu=    0.0001  moment=  5.4799  te=  -8526.31266120  err= -2.590
+   itr= 96 neu=    0.0001  moment=  5.4799  te=  -8526.31266075  err= -2.616
+   itr= 97 neu=    0.0000  moment=  5.4799  te=  -8526.31266036  err= -2.642
+   itr= 98 neu=    0.0000  moment=  5.4799  te=  -8526.31265997  err= -2.668
+   itr= 99 neu=    0.0000  moment=  5.4799  te=  -8526.31265965  err= -2.694
+   itr=100 neu=    0.0000  moment=  5.4799  te=  -8526.31265932  err= -2.720
+   itr=101 neu=    0.0000  moment=  5.4800  te=  -8526.31265902  err= -2.745
+   itr=102 neu=    0.0000  moment=  5.4800  te=  -8526.31265874  err= -2.772
+   itr=103 neu=    0.0000  moment=  5.4800  te=  -8526.31265848  err= -2.799
+   itr=104 neu=    0.0000  moment=  5.4800  te=  -8526.31265824  err= -2.827
+   itr=105 neu=    0.0000  moment=  5.4800  te=  -8526.31265813  err= -2.855
+   itr=106 neu=    0.0000  moment=  5.4800  te=  -8526.31265791  err= -2.883
+   itr=107 neu=    0.0000  moment=  5.4800  te=  -8526.31265771  err= -2.912
+   itr=108 neu=    0.0000  moment=  5.4800  te=  -8526.31265752  err= -2.941
+   itr=109 neu=    0.0000  moment=  5.4800  te=  -8526.31265735  err= -2.970
+   itr=110 neu=   -0.0000  moment=  5.4800  te=  -8526.31265719  err= -3.000
+   itr=111 neu=   -0.0000  moment=  5.4801  te=  -8526.31265704  err= -3.031
+   itr=112 neu=   -0.0000  moment=  5.4801  te=  -8526.31265691  err= -3.061
+   itr=113 neu=   -0.0000  moment=  5.4801  te=  -8526.31265679  err= -3.092
+   itr=114 neu=   -0.0000  moment=  5.4801  te=  -8526.31265668  err= -3.123
+   itr=115 neu=   -0.0000  moment=  5.4801  te=  -8526.31265659  err= -3.154
+   itr=116 neu=   -0.0000  moment=  5.4801  te=  -8526.31265651  err= -3.186
+   itr=117 neu=   -0.0000  moment=  5.4801  te=  -8526.31265639  err= -3.217
+   itr=118 neu=   -0.0000  moment=  5.4801  te=  -8526.31265633  err= -3.249
+   itr=119 neu=   -0.0000  moment=  5.4801  te=  -8526.31265627  err= -3.282
+   itr=120 neu=   -0.0000  moment=  5.4801  te=  -8526.31265622  err= -3.314
+   itr=121 neu=   -0.0000  moment=  5.4801  te=  -8526.31265616  err= -3.347
+   itr=122 neu=   -0.0000  moment=  5.4801  te=  -8526.31265613  err= -3.380
+   itr=123 neu=   -0.0000  moment=  5.4801  te=  -8526.31265609  err= -3.413
+   itr=124 neu=   -0.0000  moment=  5.4801  te=  -8526.31265613  err= -3.447
+   itr=125 neu=   -0.0000  moment=  5.4801  te=  -8526.31265608  err= -3.481
+   itr=126 neu=   -0.0000  moment=  5.4801  te=  -8526.31265607  err= -3.515
+   itr=127 neu=   -0.0000  moment=  5.4801  te=  -8526.31265601  err= -3.550
+   itr=128 neu=   -0.0000  moment=  5.4801  te=  -8526.31265599  err= -3.585
+   itr=129 neu=   -0.0000  moment=  5.4801  te=  -8526.31265597  err= -3.621
+   itr=130 neu=   -0.0000  moment=  5.4801  te=  -8526.31265586  err= -3.656
+   itr=131 neu=   -0.0000  moment=  5.4801  te=  -8526.31265591  err= -3.692
+   itr=132 neu=   -0.0000  moment=  5.4801  te=  -8526.31265594  err= -3.729
+   itr=133 neu=   -0.0000  moment=  5.4801  te=  -8526.31265597  err= -3.766
+   itr=134 neu=   -0.0000  moment=  5.4801  te=  -8526.31265599  err= -3.802
+   itr=135 neu=   -0.0000  moment=  5.4801  te=  -8526.31265596  err= -3.840
+   itr=136 neu=   -0.0000  moment=  5.4801  te=  -8526.31265589  err= -3.877
+   itr=137 neu=   -0.0000  moment=  5.4801  te=  -8526.31265589  err= -3.915
+   itr=138 neu=   -0.0000  moment=  5.4801  te=  -8526.31265589  err= -3.953
+   itr=139 neu=   -0.0000  moment=  5.4801  te=  -8526.31265588  err= -3.991
+   itr=140 neu=   -0.0000  moment=  5.4801  te=  -8526.31265588  err= -4.030
+   itr=141 neu=   -0.0000  moment=  5.4801  te=  -8526.31265587  err= -4.069
+   itr=142 neu=   -0.0000  moment=  5.4801  te=  -8526.31265587  err= -4.108
+   itr=143 neu=   -0.0000  moment=  5.4801  te=  -8526.31265587  err= -4.147
+   itr=144 neu=   -0.0000  moment=  5.4801  te=  -8526.31265587  err= -4.187
+   itr=145 neu=   -0.0000  moment=  5.4801  te=  -8526.31265587  err= -4.227
+   itr=146 neu=   -0.0000  moment=  5.4801  te=  -8526.31265587  err= -4.267
+   itr=147 neu=   -0.0000  moment=  5.4801  te=  -8526.31265587  err= -4.307
+   itr=148 neu=   -0.0000  moment=  5.4801  te=  -8526.31265587  err= -4.348
+   itr=149 neu=   -0.0000  moment=  5.4801  te=  -8526.31265587  err= -4.389
+   itr=150 neu=   -0.0000  moment=  5.4801  te=  -8526.31265587  err= -4.430
+   itr=151 neu=   -0.0000  moment=  5.4801  te=  -8526.31265587  err= -4.471
+   itr=152 neu=   -0.0000  moment=  5.4801  te=  -8526.31265594  err= -4.513
+   itr=153 neu=   -0.0000  moment=  5.4801  te=  -8526.31265604  err= -4.554
+   itr=154 neu=   -0.0000  moment=  5.4801  te=  -8526.31265611  err= -4.596
+   itr=155 neu=   -0.0000  moment=  5.4801  te=  -8526.31265605  err= -4.638
+   itr=156 neu=   -0.0000  moment=  5.4801  te=  -8526.31265595  err= -4.681
+   itr=157 neu=   -0.0000  moment=  5.4801  te=  -8526.31265596  err= -4.723
+   itr=158 neu=    0.0000  moment=  5.4801  te=  -8526.31265601  err= -4.766
+   itr=159 neu=    0.0000  moment=  5.4801  te=  -8526.31265592  err= -4.809
+   itr=160 neu=    0.0000  moment=  5.4801  te=  -8526.31265595  err= -4.852
+   itr=161 neu=    0.0000  moment=  5.4801  te=  -8526.31265596  err= -4.896
+   itr=162 neu=    0.0000  moment=  5.4801  te=  -8526.31265591  err= -4.939
+   itr=163 neu=    0.0000  moment=  5.4801  te=  -8526.31265594  err= -4.983
+   itr=164 neu=    0.0000  moment=  5.4801  te=  -8526.31265589  err= -5.027
+   itr=165 neu=    0.0000  moment=  5.4801  te=  -8526.31265593  err= -5.071
+   itr=166 neu=    0.0000  moment=  5.4801  te=  -8526.31265589  err= -5.115
+   itr=167 neu=    0.0000  moment=  5.4801  te=  -8526.31265592  err= -5.160
+   itr=168 neu=    0.0000  moment=  5.4801  te=  -8526.31265593  err= -5.205
+   itr=169 neu=    0.0000  moment=  5.4801  te=  -8526.31265591  err= -5.249
+   itr=170 neu=    0.0000  moment=  5.4801  te=  -8526.31265590  err= -5.294
+   itr=171 neu=    0.0000  moment=  5.4801  te=  -8526.31265594  err= -5.340
+   itr=172 neu=    0.0000  moment=  5.4801  te=  -8526.31265587  err= -5.385
+   itr=173 neu=    0.0000  moment=  5.4801  te=  -8526.31265587  err= -5.430
+   itr=174 neu=    0.0000  moment=  5.4801  te=  -8526.31265586  err= -5.476
+   itr=175 neu=    0.0000  moment=  5.4801  te=  -8526.31265585  err= -5.522
+   itr=176 neu=    0.0000  moment=  5.4801  te=  -8526.31265579  err= -5.568
+   itr=177 neu=    0.0000  moment=  5.4801  te=  -8526.31265578  err= -5.614
+   itr=178 neu=    0.0000  moment=  5.4801  te=  -8526.31265577  err= -5.661
+   itr=179 neu=    0.0000  moment=  5.4801  te=  -8526.31265575  err= -5.707
+   itr=180 neu=    0.0000  moment=  5.4801  te=  -8526.31265573  err= -5.754
+   itr=181 neu=    0.0000  moment=  5.4801  te=  -8526.31265577  err= -5.801
+   itr=182 neu=    0.0000  moment=  5.4801  te=  -8526.31265576  err= -5.848
+   itr=183 neu=    0.0000  moment=  5.4801  te=  -8526.31265579  err= -5.895
+   itr=184 neu=    0.0000  moment=  5.4801  te=  -8526.31265581  err= -5.943
+   itr=185 neu=    0.0000  moment=  5.4801  te=  -8526.31265578  err= -5.991
+   itr=186 neu=    0.0000  moment=  5.4801  te=  -8526.31265580  err= -6.038
+   interval=186     cpu time=    176.27 sec
+   sdftyp=pbe     reltyp=sra     dmpc= 0.00500
+       Co_2 FM AS
+   itr=186  neu  0.0000  chr,spn  28.8750   5.4801  intc,ints  3.8490 -0.1290
+   rms err= -6.680 -6.155 -6.040 -6.125 -6.388 -6.679
+            -6.154 -6.038 -6.124 -6.388
+   eorgou   0.7768327
+   ef=   0.7918327   0.7726113  def=    11.6011144    29.1576900
+   band energy             16.492218300
+   kinetic energy        8642.903565600
+   potential energy    -13528.857680272
+   interaction energy  -17169.216221397
+   total energy         -8526.312655797
+   magnetization    1.3800 T
+
+
+
+
+
+
+
+                             *** type-Co     Co (z= 27.0) ***
+   core charge in the muffin-tin sphere =17.9756281
+   valence charge in the cell (spin up  ) =     0.15184(s)   0.15036(p)   4.19920(d)   0.00648(f)
+   valence charge in the cell (spin down) =     0.14777(s)   0.15757(p)   2.85356(d)   0.00468(f)
+   total charge=  25.64708   valence charge (up/down)=   4.50788   3.16357
+   spin moment=   1.34431  orbital moment=   0.00000
+   orbital current (up/down)=   0.00000   0.00000
+
+   core level  (spin up  )
+      -556.6320237 Ry(1s)       -64.7526022 Ry(2s)       -55.2561167 Ry(2p) 
+        -6.2579256 Ry(3s)        -3.5597062 Ry(3p) 
+   core level  (spin down)
+      -556.6114670 Ry(1s)       -64.6754052 Ry(2s)       -55.1927804 Ry(2p) 
+        -6.1187429 Ry(3s)        -3.4236831 Ry(3p) 
+
+   hyperfine field of Co
+     -106.636 kG (core=  -156.963 kG  valence=    50.327 kG  orbital=     0.000 kG )
+   core contribution
+       -2.760 kG(1s)     -370.647 kG(2s)      216.443 kG(3s)
+
+   charge density at the nucleus
+       17224.4417 (core=    17217.4258  valence=        6.8500 )
+   core contribution
+       15526.5329(1s)        1476.3696(2s)         214.5232(3s)
+
+
+
+                             *** type-FM     Fe (z= 26.0) ***
+   core charge in the muffin-tin sphere =17.9923044
+   valence charge in the cell (spin up  ) =     0.28009(s)   0.32290(p)   4.64508(d)   0.03185(f)
+   valence charge in the cell (spin down) =     0.26300(s)   0.32733(p)   1.65447(d)   0.03248(f)
+   total charge=  25.54952   valence charge (up/down)=   5.27993   2.27728
+   spin moment=   3.00265  orbital moment=   0.00000
+   orbital current (up/down)=   0.00000   0.00000
+
+   core level  (spin up  )
+      -513.0415483 Ry(1s)       -59.0311609 Ry(2s)       -50.1000890 Ry(2p) 
+        -5.7779672 Ry(3s)        -3.2815816 Ry(3p) 
+   core level  (spin down)
+      -513.0213085 Ry(1s)       -58.8981760 Ry(2s)       -49.9943331 Ry(2p) 
+        -5.5038824 Ry(3s)        -3.0134836 Ry(3p) 
+
+   hyperfine field of Fe
+     -200.716 kG (core=  -354.338 kG  valence=   153.622 kG  orbital=     0.000 kG )
+   core contribution
+       -6.033 kG(1s)     -720.417 kG(2s)      372.112 kG(3s)
+
+   charge density at the nucleus
+       15090.7209 (core=    15083.8034  valence=        6.7783 )
+   core contribution
+       13621.2127(1s)        1278.1420(2s)         184.4487(3s)
+
+
+
+                             *** type-FM     Mn (z= 25.0) ***
+   core charge in the muffin-tin sphere =17.9864459
+   valence charge in the cell (spin up  ) =     0.25981(s)   0.30191(p)   4.24365(d)   0.03266(f)
+   valence charge in the cell (spin down) =     0.23820(s)   0.29768(p)   1.12091(d)   0.03270(f)
+   total charge=  24.51398   valence charge (up/down)=   4.83803   1.68950
+   spin moment=   3.14854  orbital moment=   0.00000
+   orbital current (up/down)=   0.00000   0.00000
+
+   core level  (spin up  )
+      -471.1582782 Ry(1s)       -53.4083075 Ry(2s)       -45.0314162 Ry(2p) 
+        -5.1363204 Ry(3s)        -2.8404182 Ry(3p) 
+   core level  (spin down)
+      -471.1382583 Ry(1s)       -53.2851023 Ry(2s)       -44.9327793 Ry(2p) 
+        -4.8652000 Ry(3s)        -2.5744984 Ry(3p) 
+
+   hyperfine field of Mn
+     -191.813 kG (core=  -365.813 kG  valence=   174.000 kG  orbital=     0.000 kG )
+   core contribution
+       -3.385 kG(1s)     -643.689 kG(2s)      281.261 kG(3s)
+
+   charge density at the nucleus
+       13162.8421 (core=    13156.5306  valence=        6.1978 )
+   core contribution
+       11898.6992(1s)        1100.8837(2s)         156.9477(3s)
+
+
+
+                             *** type-AS     Al (z= 13.0) ***
+   core charge in the muffin-tin sphere = 9.9985361
+   valence charge in the cell (spin up  ) =     0.39358(s)   0.51536(p)   0.14384(d)   0.03216(f)
+   valence charge in the cell (spin down) =     0.42616(s)   0.61401(p)   0.17173(d)   0.03102(f)
+   total charge=  12.32638   valence charge (up/down)=   1.08493   1.24291
+   spin moment=  -0.15799  orbital moment=   0.00000
+   orbital current (up/down)=   0.00000   0.00000
+
+   core level  (spin up  )
+      -109.8206397 Ry(1s)        -6.7280618 Ry(2s)        -3.8952587 Ry(2p) 
+   core level  (spin down)
+      -109.8413361 Ry(1s)        -6.7493335 Ry(2s)        -3.9169228 Ry(2p) 
+
+   hyperfine field of Al
+      -88.336 kG (core=     0.541 kG  valence=   -88.877 kG  orbital=     0.000 kG )
+   core contribution
+        2.624 kG(1s)       -2.083 kG(2s)
+
+   charge density at the nucleus
+        1500.4536 (core=     1496.5851  valence=        3.8658 )
+   core contribution
+        1401.8639(1s)          94.7212(2s)
+
+
+
+                             *** type-AS     Si (z= 14.0) ***
+   core charge in the muffin-tin sphere = 9.9997533
+   valence charge in the cell (spin up  ) =     0.57080(s)   0.80970(p)   0.16902(d)   0.03361(f)
+   valence charge in the cell (spin down) =     0.58503(s)   0.91769(p)   0.20484(d)   0.03246(f)
+   total charge=  13.32291   valence charge (up/down)=   1.58313   1.74003
+   spin moment=  -0.15690  orbital moment=   0.00000
+   orbital current (up/down)=   0.00000   0.00000
+
+   core level  (spin up  )
+      -130.0915232 Ry(1s)        -9.0904581 Ry(2s)        -5.8598880 Ry(2p) 
+   core level  (spin down)
+      -130.1120346 Ry(1s)        -9.1113369 Ry(2s)        -5.8811554 Ry(2p) 
+
+   hyperfine field of Si
+      -39.750 kG (core=     1.643 kG  valence=   -41.393 kG  orbital=     0.000 kG )
+   core contribution
+        3.863 kG(1s)       -2.220 kG(2s)
+
+   charge density at the nucleus
+        1906.9892 (core=     1899.9809  valence=        7.0041 )
+   core contribution
+        1774.3476(1s)         125.6333(2s)
+
+
+
+
+
+ elapsed time       176.73 sec ( 24 threads)
+
+
+ OS: CYGWIN_NT-10.0-2
+ Host: DESKTOP-0ONHO2N
+ Machine: x86_64
+ numcor: 24

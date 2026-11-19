@@ -1,0 +1,7 @@
+MATERIAL 026 - Co0.80Fe0.15Al0.05 A1 (CPP-GMR layer exploration)
+Spec reload 2026-09-28T18:52:54Z; trend_review_007 written (application change).
+1. Why: apply sp minority-scatterer rule for high spin asymmetry. Rejected: Ge (lower P expected), Cr (negative control), Mn, more Al.
+2. Results: M 1.634 (Co 1.63, Fe 2.49, Al -0.12). DOS up 2.78 / dn 13.72 -> P_DOS -0.66. sigma up 4.279 / dn 0.993 -> P_sigma 0.62; rho 8.25. Tc_tc 1342 K.
+3. Partially supported: minority channel too conductive in Co-rich host.
+4. Next: bcc Fe-rich CoFe+Al.
+

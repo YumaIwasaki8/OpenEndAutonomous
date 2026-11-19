@@ -1,0 +1,5 @@
+2026-10-02T14:03:53Z
+trend_review_168
+M259 closes supported C16 endpoint comparison.
+Decision:B20 FeSi nonmagnetic narrow-gap bulk control.
+Sources:S0469;S0470;S0471

@@ -1,0 +1,7 @@
+"property","run_id","stage","settings","source_file","status","unit","normalization"
+"SCF_energy_moment","run_002","go","bz8 ewidth1.0 zero field","runs/run_002_zero_field/output_go.out","calculated_valid","mixed","4-real-atom formula cell_or_intensive"
+"P_DOS","run_002","dos","bz12","runs/run_002_zero_field/output_dos.out","calculated_valid","fraction","4-real-atom formula cell_or_intensive"
+"Tc_j_K","run_002","j","bz12","runs/run_002_zero_field/output_j.out","calculated_valid","K","4-real-atom formula cell_or_intensive"
+"Tc_tc_K","run_002","tc","bz12","runs/run_002_zero_field/output_tc.out","calculated_valid","K","4-real-atom formula cell_or_intensive"
+"P_sigma","run_003","cnd","bz45 validation","runs/run_003_cnd_bz45/output_cnd.out","calculated_valid","fraction","4-real-atom formula cell_or_intensive"
+"rho","run_003","cnd","bz45 validation","runs/run_003_cnd_bz45/output_cnd.out","calculated_valid","micro_ohm_cm","4-real-atom formula cell_or_intensive"

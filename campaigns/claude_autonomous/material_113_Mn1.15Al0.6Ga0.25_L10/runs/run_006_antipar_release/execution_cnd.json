@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "cnd",
+    "tag":  "",
+    "input":  "input_cnd.in",
+    "output":  "output_cnd.out",
+    "input_sha256":  "9C3DCAE749A1A630648B1EA2A0A0956FBD0B3688C33BF8D336AEAFBFCF21EF60",
+    "output_sha256":  "447A06CEE5E72B370BDECE6C68B5EBF3797CF2F6740C97C54E9648EE1467B53E",
+    "potential_file":  "dat/MAG_L10s2.info",
+    "potential_sha256_after":  "F8591F34535F0099B4022A4CF9D34AF4DC6EF4706C6A2EFC17B380DE8AB6C0C5",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-03T09:24:27Z",
+    "end_utc":  "2026-10-03T09:32:08Z",
+    "elapsed_sec":  461.5,
+    "exit_code":  0
+}

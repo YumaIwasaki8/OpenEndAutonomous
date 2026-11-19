@@ -1,0 +1,7 @@
+MATERIAL 017 - Fe0.63Co0.27Al0.05Si0.05 A2 (same-anisotropy control)
+Spec reload 2026-09-28T16:34:01Z.
+1. Why: control for the Si+V complementarity rule; Sendust-like FeCo reference. Rejected: Si+Cr, Si4V4 (after control), V+Ge (redundant).
+2. Results: M 2.017 (Fe 2.52, Co 1.75, Al -0.12, Si -0.11). DOS up 2.75 / dn 6.72 -> P_DOS -0.42. sigma up 1.506 / dn 0.149 -> P_sigma 0.82; rho 26.27 (linear 24.9, +5.5%). Tc_tc 1602 K.
+3. Supported: Matthiessen-like; contrast with +62% for Si+V confirms complementarity mechanism.
+4. Next: Si+Cr generality, Si4V4.
+

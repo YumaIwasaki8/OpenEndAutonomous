@@ -1,0 +1,6 @@
+MATERIAL 090 - Fe0.48Co0.48Mo0.04 B2 (A Fe0.92Mo0.08 / B Co0.96Fe0.04)
+Spec reload 2026-09-30T17:49:24Z; trend_review_024.
+1. Why: Mo concentration scaling after the 089 Pareto signal; can Fe-Co-Mo dominate 077? Rejected: Fe0.49Co0.49W0.02 (less informative), Fe0.49Co0.49Nb0.02 (V-like), Fe0.26Co0.26Ni0.26Al0.11Si0.11 (HEA, deferred).
+2. Scan monotonic -> extension 5.52; minimum 5.47. M 2.221; Mo +0.24; rho 57.2 (cnd 56: 56.8); P_sigma 0.23; N(E_F) 8.77; Tc 1696 K.
+3. Supported: dominates 077 and 072; Fe-Co-Mo line stops here per stopping rule.
+

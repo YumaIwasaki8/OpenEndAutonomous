@@ -1,0 +1,7 @@
+MATERIAL 170 - Co2FeSi with 10% DO3-type Fe/Co exchange (4a Fe0.8Co0.2 / 4c,4d Co0.9Fe0.1 / 4b Si)
+Spec reload 2026-10-05T13:41:10Z; trend_review_054.
+1. Why: separate disorder vs composition as the origin of high P_sigma in Fe1+xCo2-xSi (166-168), at x = 0. Rejected: Co0.50Fe0.25Si0.25 ordered (internal control run_004), Fe0.28125Co0.46875Si0.25 (x = 0.125), Co0.50Fe0.20Mn0.05Si0.25 (Mn), Co0.4375Fe0.3125Si0.25 B2-type (Z disorder).
+2. Fit 10.640; selected run_006 at 10.64: P_sigma 0.9924, rho 6.55, Tc 1114 K, M 1.250, P_DOS -0.22, sigma_dn 0.025. Mesh 45 and lattice stable.
+3. Ordered control: P_sigma 0.950, sigma_dn 0.236. DO3 swap reduces sigma_dn by 90%. Disorder-essential mechanism.
+4. New Pareto point (P_sigma 0.992, rho 6.55); M/Tc below 161.
+

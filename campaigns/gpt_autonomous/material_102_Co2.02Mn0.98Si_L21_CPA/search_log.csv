@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q102_01","2026-09-28T04:48:40Z","exact","web_primary_records","Co2.02Mn0.98Si","all","within S0226 continuous spread;no exact singled-out benchmark","S0226","interpolated composition not isolated"
+"Q102_02","2026-09-28T04:48:40Z","mechanism","web_primary_records","Co2MnSi Co_Mn antisite half metallicity","all","S0230 Co_Mn minority defect states","S0230","abstract/repository"
+"Q102_03","2026-09-28T04:48:40Z","transport","web_primary_records","off stoichiometric Co2MnSi PCAR transport","all","S0231 about54% PCAR insensitive","S0231","abstract only"
+"Q102_04","2026-09-28T04:48:40Z","endpoint","web_primary_records","Co2MnSi ordered moment","all","S0229/S0231 endpoint","S0229;S0231","historical"
+"Q102_05","2026-09-28T04:48:40Z","dose","web_primary_records","Co2.1Mn0.9Si disorder","all","reported off-stoichiometric feasibility","S0226","not exact2%"
+"Q102_06","2026-09-28T04:48:40Z","recent","web_primary_records","2025 Co-Mn-Si composition HAXPES","2024-2026","S0226 composition optimum context","S0226","film evidence"

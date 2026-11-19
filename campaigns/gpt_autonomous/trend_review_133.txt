@@ -1,0 +1,5 @@
+2026-10-01T05:47:26Z
+trend_review_133
+M224 established eligible ordered Ni3Fe as low-rho moderate-P soft magnetic parent.
+Decision:pivot to exact tau-L10 MnAl rare-earth-free hard-magnet parent.
+Sources:S0387;S0388

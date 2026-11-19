@@ -1,0 +1,5 @@
+list(material_id = "material_027", run_id = "run_001", frozen_at_utc = "2026-09-26T13:59:00Z", 
+    hypothesis = "Fe on Mn raises moment/exchange while Sb on Sn shifts EF toward a minority gap; these mechanisms should retain a highly spin-selective sp current channel despite dual CPA, giving P_sigma>0.90,rho<40 and Tc_tc>800 K with M near 5.5 muB.", 
+    criteria = "Supported if M=5.2-5.8,P_DOS>0.30,P_sigma>0.90,rho<40,Tc_tc>800 K; partially supported if P_sigma>0.80,rho<80,Tc_tc>650 with M in range; refuted if P_sigma<0.75,rho>100,or Tc_tc<600; inconclusive on invalid stages.", 
+    settings = list(a_bohr = 11.33836, X = c(Co = 1), Y = c(Mn = 0.8, 
+    Fe = 0.2), Z = c(Sn = 0.6, Sb = 0.4)))

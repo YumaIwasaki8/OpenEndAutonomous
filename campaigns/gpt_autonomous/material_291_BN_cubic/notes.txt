@@ -1,0 +1,9 @@
+Material291 frozen
+M290 completed the GaP indirect III-V comparator but again showed model-limited fixed-broadening conductivity. M291 moves to ultra-wide-gap cubic BN,where intrinsic insulation and dopant-dependent experimental transport provide a sharper null test.
+Ideal cubic BN releases below0.05muB/atom and is spin balanced;intrinsic cnd should be invalid or purely model-limited,distinct from carbon-doped Hall transport.
+Fixed-cell PBE/SRA,no quantitative indirect gap,phonons,carbon doping,carrier activation,temperature,defects or interfaces;fixed broadening controls cnd.
+Material291 final
+The initial diagnostic seed oscillated and was safely retried with ewidth2.0Ry and pmix0.001ch;the seed remains excluded.Mandatory zero-field c-BN then converged at M=0 with DOS(EF)=0.02273 states/Ry-cell and P_DOS=0.J/Tc were skipped;the bz35 conductivity was missing/invalid,so no rho/P_sigma claim is made and exactly zero bz45 runs were performed.
+Like M284 MgO and M288 3C-SiC,c-BN returns no valid conductivity after a spin-balanced release;this qualitative null is more consistent with an intrinsic ultra-wide-gap state than the finite model cnd values of GaAs/InP/GaP.
+S0558 establishes c-BN lattice dynamics and phase stability.S0559 supports an indirect wide-gap band structure.S0560 shows that measurable Hall transport depends on carbon doping and temperature.The intrinsic zero-field null does not reproduce that doped transport.
+Retain c-BN as an intrinsic ultra-wide-gap transport-null control.Do not retry bz45 without valid baseline P_sigma;after full reload select a distinct exact material.

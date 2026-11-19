@@ -1,0 +1,7 @@
+MATERIAL 264 - B2 Co50Fe45Ga5 (bcc-soluble d10 sp3 solute in place of Zn/Cu on the Co50 line)
+Spec reload 2026-10-09T00:25:40Z; trend_review_098.
+1. Why: Cu and Zn are metastable in bcc Fe (S0356, S0355); Ga forms bcc phases with Fe (S0357); Ga never tested alone at Co50. Rejected: Co0.50Fe0.475Ga0.025 (dose too low), Co0.50Fe0.45Ge0.05 (worse sp count), Co0.50Fe0.45Cu0.05 at S = 0.8 (internal run).
+2. Scan min 5.40 (vertex 5.403). P 0.969, rho 10.08, Tc 1730 K; sigma_up 4.25 (Zn: 7.46), sigma_dn 0.067 (Zn: 0.0176); E_F on the minority peak flank.
+3. Not supported (1/3); H-Ga-majority-cost plus a minority penalty; T131: solute sp-electron count controls the B2 filter (Cu, Zn work; Ga overshoots).
+4. Next: B2 solute question closed; refresh due at 270.
+

@@ -1,0 +1,7 @@
+MATERIAL 257 - fcc (NiCoFe)95Zn5 (Zn filter applied to the equiatomic NiCoFe host)
+Spec reload 2026-10-08T20:35:16Z; trend_review_097.
+1. Why: T123 says the host minority DOS caps the fcc Zn filter; NiCoFe (141) has P 0.874 undoped with low minority conduction. Rejected: Zn on Co-rich 143 host (too much minority conduction), Zn on permalloy-type 148 host (low Tc), Co70Fe25Zn5 (fcc/bcc boundary).
+2. Scan min 6.74 (vertex 6.755). P 0.857 (141: 0.874), rho 6.49, Tc 1160 K; sigma_up 6.22 (8.86), sigma_dn 0.477 (0.596).
+3. Partially supported (2/3); H-host-saturated; T124: the Zn filter is host-selective; fcc filter line closed.
+4. Next: different front (order sensitivity of L21/C1b fronts); refresh at 260.
+

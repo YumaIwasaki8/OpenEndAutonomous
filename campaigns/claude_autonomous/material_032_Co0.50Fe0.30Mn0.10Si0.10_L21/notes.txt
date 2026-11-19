@@ -1,0 +1,9 @@
+MATERIAL 032 - Co0.50Fe0.30Mn0.10Si0.10 L21 (X: Co | Y: Fe0.60Mn0.40 | Z: Fe0.60Si0.40)
+Spec reload 2026-09-28T21:51:48Z; trend_review_009.
+1. Why: order-robust rho lever on Y (Fe/Mn) + pure Co X. Rejected: Al+Si on Z, Ge on Z, D03 internal variant of 031.
+2. Results: M 1.898 (Co 1.51, Fe_Y 2.86, Mn 3.11, Fe_Z 2.93, Si -0.10). sigma up 1.781 / dn 0.0073 -> P_sigma 0.992; rho 24.31. Tc_tc 1457 K. DOS unparsed (artifact at -0.589 Ry); diagnostic near-EF up ~11.5 / dn ~10.3 per cell.
+3. Partially supported: asymmetry lever, weak rho lever.
+4. Next: Y-site Cr/V as order-robust rho lever, or exploration.
+
+
+VALIDATION ADDENDUM [2026-09-29T12:41:12Z] (reason: 047 lattice correction). E(a): 10.65 -9787.410922, 10.76 -9787.412743, 10.87 -9787.410830 Ry/cell -> parabolic minimum ~10.759 bohr (= baseline). The 032 claim (Tc 1457 K, P_sigma 0.992, rho 24.3) is lattice-consistent within PBE; no property rerun (registered stopping rule).

@@ -1,0 +1,5 @@
+Material217 final
+Exact-average-cell NiAs MnAs gives M6.5138muB per two formula units,Tc764.2K,P_DOS-0.2122,P_sigma0.7533 and rho8.93.The moment and metallic transport are credible,but Tc is an ideal hexagonal exchange scale rather than the experimental first-order transition temperature.
+Versus M052 MnBi NiAs,M7.2880->6.5138,Tc774.1->764.2K,P_sigma0.8171->0.7533 and rho10.80->8.93.MnAs has comparable clean metallic transport but a phase-transition-limited experimental magnetic scale.
+S0373 reports 3.4muB/Mn(two-Mn cell6.8muB),Tc318K,a3.72132A,c5.70548A.Calculated M6.5138 agrees within-0.2862muB,whereas Tc764.2K exceeds experiment by446.2K.S0374 explains the strong volume/distortion sensitivity that invalidates a direct fixed-cell Tc comparison.
+Close MnAs as a partial magnetostructural benchmark.Do not treat Tc as a prediction of the first-order transition and do not launch small substitutions immediately;after full reload choose a distinct exact material.

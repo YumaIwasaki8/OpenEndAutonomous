@@ -1,0 +1,5 @@
+Material162 final
+The experimental x=.25 Co dose lowers ideal-parent M by0.2417 to5.8148 and strongly increases current polarization to0.8371,with Tc1156.9K/rho5.09. The strict moment ceiling is missed by only.0148,but frozen criteria require classification as not supported; P_DOS-0.6601 remains negative.
+Versus L21 parent M161,M 6.0565->5.8148,Tc 1166.5->1156.9K,rho 4.29->5.09,P_sigma 0.5508->0.8371,P_DOS -0.7290->-0.6601. The dose corrects moment and greatly improves current selectivity,at small exchange/rho penalties.
+S0304 reports x=.25 as PF optimum and Co-dose trends of lower M/higher Tc/lower rho. Calculated M decreases as observed,but Tc/rho change slightly oppositely;nominal site CPA and lattice proxy limit attribution. P_sigma0.8371 is a new favorable spin-transport prediction,not a PF calculation.
+Retain x=.25 as a high-information near-miss and strong current-polarization comparator. The exact frozen moment failure blocks automatic dose escalation;after full reload select a distinct exact composition or a literature-refined occupancy rather than tune the threshold.

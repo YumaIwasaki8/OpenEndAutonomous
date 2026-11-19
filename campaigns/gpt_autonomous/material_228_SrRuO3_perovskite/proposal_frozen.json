@@ -1,0 +1,4 @@
+list(material_id = "material_228", frozen_at_utc = "2026-10-01T08:04:40Z", 
+    formula = "SrRuO3", material_key = "O0.60000000Ru0.20000000Sr0.20000000|PEROVSKITE", 
+    a_bohr = 7.4133955869069, source_ids = c("S0393", "S0394"
+    ))

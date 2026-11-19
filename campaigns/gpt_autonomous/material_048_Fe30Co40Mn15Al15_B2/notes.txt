@@ -1,0 +1,4 @@
+Material 048 final interpretation
+B2: M=3.7046 (1.8523/atom) P_DOS=-0.490476 Tc=1433.836 P_sigma=0.839427058 rho=30.05712
+A2: M=1.7860/atom P_DOS=-0.392566 Tc=1271.224 P_sigma=0.781100530 rho=37.47124
+Partial support; intrinsic high-M/high-Tc/high-P confirmed,but experimental rho is predominantly beyond single-site chemical disorder;branch stopped.

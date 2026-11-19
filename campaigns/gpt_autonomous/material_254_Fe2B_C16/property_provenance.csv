@@ -1,0 +1,7 @@
+"property","run_id","stage","settings","source_file","status","unit","normalization"
+"SCF_energy_moment","run_004","go","mandatory zero-field symmetry-restored release","runs/run_004_symmetry_zero_field/output_go.out","calculated_valid","mixed","six-atom primitive cell equals two Fe2B formula units"
+"P_DOS","run_004","dos","bz12; hard 8-thread memory limit","runs/run_004_symmetry_zero_field/output_dos.out","calculated_valid","fraction","intensive"
+"Tc_j_K","run_004","j","bz12 finite range","runs/run_004_symmetry_zero_field/output_j.out","calculated_valid","K","intensive"
+"Tc_tc_K","run_004","tc","bz12 tc mode","runs/run_004_symmetry_zero_field/output_tc.out","calculated_valid","K","intensive"
+"P_sigma_baseline","run_004","cnd","bz35 trigger baseline; hard 8-thread memory limit","runs/run_004_symmetry_zero_field/output_cnd.out","calculated_valid","fraction","intensive"
+"rho_baseline","run_004","cnd","bz35 trigger baseline; hard 8-thread memory limit","runs/run_004_symmetry_zero_field/output_cnd.out","calculated_valid","micro_ohm_cm","intensive"

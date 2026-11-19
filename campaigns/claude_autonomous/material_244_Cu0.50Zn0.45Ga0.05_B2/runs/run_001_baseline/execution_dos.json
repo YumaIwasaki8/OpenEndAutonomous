@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "099FA4F8E136A011FFFFB1ECBF97D9377117DB9F2DC6429447194A397F345845",
+    "output_sha256":  "1258CDE9B1F24A6EB58D902826E2F06A69184001B985F12C58A0021F05358AF8",
+    "potential_file":  "dat/CuZnGa_B2.info",
+    "potential_sha256_after":  "C9A2787D2A2CF99471967F5DA0058C7E5E166A79E9B8C9D18605644E4F2B7021",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-08T11:22:32Z",
+    "end_utc":  "2026-10-08T11:23:01Z",
+    "elapsed_sec":  29.1,
+    "exit_code":  0
+}

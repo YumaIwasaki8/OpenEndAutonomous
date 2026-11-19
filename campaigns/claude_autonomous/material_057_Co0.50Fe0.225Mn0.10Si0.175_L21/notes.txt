@@ -1,0 +1,7 @@
+MATERIAL 057 - Co2(Fe0.6Mn0.4)(Fe0.3Si0.7) L21 (per atom Co0.50 Fe0.225 Mn0.10 Si0.175)
+Spec reload 2026-09-29T13:10:31Z; trend_review_015.
+1. Why: interpolate the Z-site Fe axis between 001 (x=0) and 032 (x=0.6) seeking a balanced point. Rejected: Co0.50Fe0.30Mn0.10Si0.075Al0.025 (confounded), antisite internal runs (ALT3/ALT4, deferred).
+2. E(a): min 10.718 bohr. Tc_tc 1275 K, P_sigma 0.9934, rho 23.3; DOS unparsed (NA).
+3. Partially supported. rho ~ x(1-x) (0.21 vs 0.24); Tc linear. Hypothesis rho estimate was an arithmetic error.
+Procedural: commit initially failed on wording; scan runs 002/003 executed before commit (logged).
+

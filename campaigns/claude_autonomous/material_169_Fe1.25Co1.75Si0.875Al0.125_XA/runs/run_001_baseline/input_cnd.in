@@ -1,0 +1,25 @@
+c---------------------- cnd ----------------------
+     cnd   dat/Fe125Co175SiAl_XA
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     fcc     10.6700 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      35        300    0.005ch
+c    ntyp
+      4
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    FeA     1       0      0.000     3   26    1.000000
+    C       2       0      0.000     3   26    0.250000
+                                            27    0.750000
+    Z       2       0      0.000     3   14    0.875000
+                                            13    0.125000
+    CoD     1       0      0.000     3   27    1.000000
+c   natm
+     4
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     FeA
+      0.250000    0.250000    0.250000     C
+      0.500000    0.500000    0.500000     Z
+      0.750000    0.750000    0.750000     CoD
+c------------------------------------------------------------

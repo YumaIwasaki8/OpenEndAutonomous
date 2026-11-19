@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "DCEB3FDC1D367912FF054CE5A3AECD3931A1DD5C12C84552F56FBE3D649A810B",
+    "output_sha256":  "D3021301FB250338B345273A2A079DC40CCCEAF674825469CA323ADCD9CD5D3D",
+    "potential_file":  "dat/CFCuAS_swap.info",
+    "potential_sha256_after":  "4AFE1DCA7DF6814CDF89DF44D469FE408C09458E9FD1FB1F553C80DE3AB5CB77",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-09T03:37:44Z",
+    "end_utc":  "2026-10-09T03:39:09Z",
+    "elapsed_sec":  84.6,
+    "exit_code":  0
+}

@@ -1,0 +1,9 @@
+Material295 frozen
+M294 cubic BAs was spin balanced and gave finite but explicitly model-limited scalar cnd despite direct high-mobility and thermal benchmarks. M295 selects lighter cubic BP to compare the boron-pnictide trend against measured high thermal conductivity and dopability/mobility evidence,without conflating scalar cnd with carrier or phonon transport.
+Ideal zincblende ZnSe releases below0.05muB/atom and is spin balanced;fixed-broadening cnd cannot quantitatively reproduce measured Hall mobility or phonon/optical response.
+Fixed-cell PBE/SRA,no quantitative direct gap,GW/BSE,optical response,phonons,doping,carrier populations,electron-phonon/impurity scattering,temperature or interfaces;fixed broadening controls cnd.
+Material292 final
+Mandatory zero-field zincblende ZnSe converged at M=0 with DOS(EF)=0.13364 states/Ry-cell and P_DOS=0.J/Tc were correctly skipped;the bz35 conductivity was missing/invalid,so no rho or P_sigma claim is made and exactly zero bz45 runs were performed.The result is a spin-balanced wide-gap screen,not a quantitative gap or carrier-transport calculation.
+ZnSe joins ZnS,c-BN and3C-SiC in returning invalid scalar conductivity after spin-balanced release,whereas AlAs produced a finite but model-limited cnd value;these outcomes cannot rank mobility.
+S0575 provides DFT/GW/BSE electronic,optical,phonon and response benchmarks.S0576 measures room-temperature Hall mobility510cm2/Vs in pure and340 in P-doped ZnSe.S0577 supplies lattice,dielectric,Born-charge and phonon benchmarks.The present M0 and invalid cnd support only a qualitative spin-balanced semiconductor screen.
+Retain ZnSe as a spin-balanced direct-gap II-VI control.Do not retry bz45 without valid baseline P_sigma;after full reload select a distinct exact material.

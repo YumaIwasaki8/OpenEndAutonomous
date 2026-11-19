@@ -1,0 +1,5 @@
+list(material_id = "material_021", run_id = "run_001", frozen_at_utc = "2026-09-26T11:44:51Z", 
+    hypothesis = "Fe/Mn mixing on Y will shift the CFGG Fermi-level spin asymmetry toward M011-like P_DOS without destroying the Ga/Ge parent's high exchange and conductive spin polarization; the alternative is non-additive CPA broadening.", 
+    criteria = "Supported if M=5.0-5.6,P_DOS>0.45,Tc_tc>950 and, after eligibility, P_sigma>0.97,rho<25; partially supported if P_DOS=0.25-0.45 while Tc and transport pass, or if P_DOS passes but one exchange/transport target misses; refuted if Tc_tc<800 or P_sigma<0.85; inconclusive on invalid stages.", 
+    settings = list(a_bohr = 10.81, occupancy = list(Y = c(Fe = 0.5, 
+    Mn = 0.5), X = c(Co = 1), Z = c(Ga = 0.5, Ge = 0.5))))

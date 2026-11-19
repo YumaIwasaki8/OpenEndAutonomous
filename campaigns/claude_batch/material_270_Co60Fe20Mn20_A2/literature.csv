@@ -1,0 +1,2 @@
+source_id,source_locator,claim,relation,candidate_relevance,limitations,url,doi,evidence_access,accessed_at_utc,recorded_phase
+S018,abstract,CPA Fe-Co: minority-channel disorder broadening reduces MAE vs VCA,supports family mechanism / context,family-level for Co60Fe20Mn20 A2,not candidate-specific; Abstract only; CPA vs VCA MAE; minority-channel disorder broadening; MAE not computed here.,https://arxiv.org/abs/1210.1028,10.1103/PhysRevB.86.174430,abstract_only,2026-10-08T09:06:50Z,A

@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q156_01","2026-09-29T09:02:24Z","exact","web_primary_publishers","Fe2RhSi PRB094402","all","exact study","S0299","one exact study"
+"Q156_02","2026-09-29T09:02:24Z","structure","web_primary_publishers","Fe2RhSi 50% Fe Rh disorder","all","measured swap","S0299","CPA omits correlations"
+"Q156_03","2026-09-29T09:02:24Z","magnetism","web_primary_publishers","Fe2RhSi moment Curie","all","M5,Tc925","S0299","mean-field differs"
+"Q156_04","2026-09-29T09:02:24Z","electronic","web_primary_publishers","Fe2RhSi half metal GGA U","all","method-sensitive HM","S0299","U/SOC sensitivity"
+"Q156_05","2026-09-29T09:02:24Z","alternatives","web_primary_publishers","Fe2CoGe inverse alternatives","all","five compared","S0299","bounded family"

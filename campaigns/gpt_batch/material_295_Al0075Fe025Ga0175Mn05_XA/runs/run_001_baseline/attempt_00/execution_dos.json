@@ -1,0 +1,14 @@
+{
+  "material_id": "material_295",
+  "run_id": "run_001_baseline",
+  "stage": "dos",
+  "input_path": "material_295_Al0075Fe025Ga0175Mn05_XA\\runs\\run_001_baseline\\attempt_00\\input_dos.in",
+  "output_path": "material_295_Al0075Fe025Ga0175Mn05_XA\\runs\\run_001_baseline\\attempt_00\\output_dos.out",
+  "input_sha256": "48e061daea9d79cc99b500d23c2624eb6d9026d612ab174c949e7c4d305b5519",
+  "potential_dependency": "dat/potential",
+  "started_utc": "2026-10-09T12:54:03Z",
+  "ended_utc": "2026-10-09T12:54:44Z",
+  "process_id": 8148,
+  "exit_code": 0,
+  "output_sha256": "7c7256ec41f8e79588883633f5b899dc76c6654c918726c0a0953a88be015db9"
+}

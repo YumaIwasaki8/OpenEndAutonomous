@@ -1,0 +1,7 @@
+MATERIAL 034 - Co0.50Fe0.35Cr0.05Si0.10 L21 (X: Co | Y: Fe0.80Cr0.20 | Z: Fe0.60Si0.40)
+Spec reload 2026-09-28T22:54:55Z; trend_review_010 (written after 033).
+1. Why: Mn-free control of 033. Rejected: Cr 7.5%/2.5% with Mn (entangled), V on Y (risk).
+2. Results: M 1.857 (Co 1.54, Fe_Y 2.88, Cr 2.08, Fe_Z 2.93, Si -0.08). sigma up 0.6258 / dn 0.0164 -> P_sigma 0.949; rho 67.71. Tc_tc 1423 K.
+3. Partially supported: Cr = rho lever, Mn = minority lever.
+4. Next: optimize Mn/Cr; antisite robustness.
+

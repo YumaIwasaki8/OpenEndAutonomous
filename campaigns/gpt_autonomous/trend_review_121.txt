@@ -1,0 +1,5 @@
+2026-09-30T19:14:14Z
+trend_review_121
+M208-M212 review: Fe2VAl and Fe2TiSn closed as nonmagnetic/high-rho controls;Ni2MnGa,Cu2MnAl,Rh2MnSn restored varied ferromagnetism but not simultaneously high polarization and ideal benchmark agreement.
+Decision: choose exact PtMnSb C1b as a chemically distinct 5d vacancy-ordered SOC stress test,not a local optimization.
+Sources:S0367;S0368

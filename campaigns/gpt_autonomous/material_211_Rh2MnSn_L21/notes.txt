@@ -1,0 +1,5 @@
+Material211 final
+Ordered Rh2MnSn gives M4.6300muB,Tc231.8K,P_DOS0.1815,P_sigma0.635184 and rho7.89.The ideal 4d compound is a low-resistivity moderately spin-polarized metal,but moment is high and exchange is weak relative to experiment.
+Versus M210 Cu2MnAl,M3.5701->4.6300,Tc872.4->231.8K,P_sigma.8267->0.6352 and rho4.19->7.89.Rh hybridization lowers exchange/current asymmetry while raising total moment.
+S0363/S0364 report L21 a6.2512A,M3.1muB and Tc431K.Calculated M4.6300 overshoots and Tc231.8K undershoots,while P_sigma0.6352 and rho7.89 define an ideal-order transport prediction.SOC omission is especially relevant for Rh/Sn.
+Close Rh2MnSn as a partial 4d benchmark.Do not extend Rh2MnZ immediately;after full reload choose a distinct experimentally anchored chemistry or topology.

@@ -1,0 +1,5 @@
+Material 174 final
+Ordered inverse-XA Mn2CoAs recovers the predicted ferrimagnetic branch (absM=3.9692) with Tc 562.014 K and P_DOS 0.9235. Transport is mesh-stable from P_sigma 0.997133 and rho 34.82 at bz35 to 0.997120 and 34.79 at bz45; all targets pass.
+Versus M173 Mn2CoP, absM 3.9302->3.9692 remains near four muB, Tc 564.681->562.014 K is nearly unchanged, while absP 0.9435->0.9971 strengthens and rho 37.43->34.79 improves despite the smaller literature spin-flip gap.
+S0319 predicts stable inverse-XA Mn2CoAs with M=4 muB and a smaller 0.113 eV spin-flip gap than Mn2CoP; S0321 independently reports a=5.68 A, M=4 muB and a 0.48 eV minority gap. AkaiKKR gives absM 3.9692 and P_sigma45 0.997120, matching the predicted branch and retaining excellent transport polarization.
+Retain Mn2CoAs as a supported theoretical endpoint. After a full specification reload, select a distinct composition from the deferred transition-metal/pnictogen alternatives.

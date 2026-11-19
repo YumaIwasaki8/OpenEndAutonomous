@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "076ACAD2DD61AEC4563E9D5ADBCE9277A140E6132B9062C77D84B51E96536A39",
+    "output_sha256":  "49E44336B067E7C353AA321C639CFC7A7E6F6978E59B20A05F629D1AF01434F0",
+    "potential_file":  "dat/CMAS_L21.info",
+    "potential_sha256_after":  "9C9D04BE898D833C028B040F37468B63E1F25FCAEC0DD67121D37AD2290977FD",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-05T00:36:13Z",
+    "end_utc":  "2026-10-05T00:37:34Z",
+    "elapsed_sec":  81.9,
+    "exit_code":  0
+}

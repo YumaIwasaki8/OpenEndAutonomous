@@ -1,0 +1,4 @@
+list(material_id = "material_113", frozen_at_utc = "2026-09-28T09:48:18Z", 
+    formula = "Fe2CoSi", site_occupancy = "{\"4a\":{\"Fe\":1},\"4c\":{\"Fe\":1},\"4b\":{\"Co\":1},\"4d\":{\"Si\":1}}", 
+    a_bohr = 10.6580553428893, hypothesis = "The ordered XA Fe sublattices and Co produce strong exchange near the reported1038K scale,while the majority-metal/minority-near-gap electronic structure yields high Kubo current polarization but may show finite-broadening leakage.", 
+    criteria = "Support:M4.5-5.3,P_sigma>=.95,Tc>=800,rho<=60. Partial:P_sigma>=.8 and Tc>=700. Refute:P_sigma<.5 or Tc<500. P_sigma>=.95 triggers one bz45 run;strong result requires one B/Cr local alternative within three decisions.")

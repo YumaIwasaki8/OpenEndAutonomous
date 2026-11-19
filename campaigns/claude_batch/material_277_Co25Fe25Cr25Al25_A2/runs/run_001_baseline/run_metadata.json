@@ -1,0 +1,20 @@
+{
+ "material_id": "material_277",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "B2 ordering increases moment per atom relative to the A2 model of the same composition and lowers resistivity.",
+ "planned_comparators": "material_125;material_276;material_278; literature: S020 (Al-driven fcc-bcc, SRO)",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 10,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T15:48:41Z"
+}

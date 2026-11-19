@@ -1,0 +1,6 @@
+MATERIAL 144 - Co0.50Fe0.45Ni0.05 A2 (T40 front-point test)
+Spec reload 2026-10-04T17:41:25Z; trend_review_047.
+1. Why: test the T40 front condition at the measured beta-maximum composition (S0233). Rejected: Co0.55Ni0.07Fe0.38 A2 (interpolation), Co0.70Ni0.05Fe0.25 A2 (bcc limit), an unrelated family (front test reserved).
+2. Fit 5.377; M 2.103; P_sigma 0.919 (cnd 60: 0.903); rho 3.80 (cnd 60: 4.50); Tc_tc 1718 K; P_DOS -0.59.
+3. CPA-monotonic hypothesis refuted; front point reached at both meshes. Next: B2 order at this composition.
+

@@ -1,0 +1,7 @@
+MATERIAL 217 - B2 (MnFeCoNiCu)75Al25 (high-entropy B2 benchmark)
+Spec reload 2026-10-07T05:21:07Z; trend_review_077 (family change).
+1. Why: calibrate a new class with an experimental anchor (S0306). Rejected: Mn-free design (needs calibration), Co2(Mn,Fe)Si L21 (saturated), CoFeNiAl MEA (covered).
+2. Fit 5.466; M 0.939; Tc_tc 608 K; rho 47.9; P_sigma 0.58; A-site Mn stable, B-site Mn frustrated.
+3. Supported; T84: B2 class well calibrated (+83 K, +17%); Mn-Mn AF the frustration.
+4. Next: Mn-free / Fe-Co-enriched high-entropy B2 design.
+

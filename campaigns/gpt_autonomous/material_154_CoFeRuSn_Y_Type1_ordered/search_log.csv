@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q154_01","2026-09-29T08:22:24Z","exact experiment","web_primary_publishers","CoFeRuSn experimental lattice moment","all","S0298 exact synthesis","S0227","preprint primary report"
+"Q154_02","2026-09-29T08:22:24Z","structure","web_primary_publishers","CoFeRuSn Type1 Wyckoff","all","S0299 freezes Type1","S0227;S0234","ideal order vs small DO3"
+"Q154_03","2026-09-29T08:22:24Z","magnetism","web_primary_publishers","CoFeRuSn Curie temperature","all","S0299 Tc779K","S0234","computed benchmark"
+"Q154_04","2026-09-29T08:22:24Z","electronic method","web_primary_publishers","CoFeRuSn half metal GGA mBJ","all","mBJ HM but GGA metallic","S0234","functional sensitivity"
+"Q154_05","2026-09-29T08:22:24Z","alternatives","web_primary_publishers","quaternary Heusler high Tc alternatives","all","five candidates compared","S0227;S0234","bounded exact-family search"

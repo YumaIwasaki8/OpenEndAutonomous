@@ -1,0 +1,45 @@
+{
+ "material_id": "material_009",
+ "attempts": [
+  {
+   "run_dir": "runs/run_001_baseline",
+   "label": "baseline",
+   "ewidth": 1.0,
+   "pmix": "0.005ch",
+   "parse_rc": 0,
+   "status": "converged",
+   "validation": "valid",
+   "eligible": "TRUE",
+   "moment_atom": "0.6921",
+   "last_err": "-6.021",
+   "issues": ""
+  }
+ ],
+ "retry_count": 0,
+ "selected_run": "runs/run_001_baseline",
+ "stages": {
+  "dos": {
+   "status": "complete",
+   "exit_code": 0
+  },
+  "j": {
+   "status": "complete",
+   "exit_code": 0
+  },
+  "tc": {
+   "status": "complete",
+   "exit_code": 0
+  },
+  "cnd": {
+   "status": "complete",
+   "exit_code": 0
+  }
+ },
+ "calc_closed": true,
+ "calculation_status": "converged",
+ "magnetic_branch_driver": "finite_net_moment",
+ "parse_rc": 0,
+ "parse_message": "",
+ "solver_invocations_this_process": 5,
+ "closed_utc": "2026-10-08T10:18:31Z"
+}

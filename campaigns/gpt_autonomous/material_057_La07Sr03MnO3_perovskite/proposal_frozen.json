@@ -1,0 +1,4 @@
+list(material_id = "material_057", iteration_id = "iteration_057", 
+    frozen_at_utc = "2026-09-27T06:37:59Z", formula = "La0.7Sr0.3MnO3", 
+    prototype = "PEROVSKITE", a_bohr = 7.31890928067561, hypothesis = "The ideal pseudocubic La0.7Sr0.3MnO3 CPA proxy retains 3.3-4.1 muB/f.u. and 250-650 K exchange,while minority states at EF make |P_DOS| incomplete but velocity weighting yields |P_sigma|>.7 and larger than |P_DOS|,with metallic rho below300 micro-ohm cm.", 
+    criteria = "Supported if M=3.3-4.1,Tc=250-650,|P_sigma|>.7,|P_sigma|>|P_DOS| and rho<300;partially supported if M=2.8-4.4,Tc=150-900,|P_sigma|>.4 and rho<600;refuted if M<1,Tc<75,|P_sigma|<.2 or rho>1500. Validate if |P_sigma|>=.95,new Pareto point,or mechanistic surprise including DOS/current sign reversal.")

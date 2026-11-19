@@ -1,0 +1,1 @@
+{"run_id":"run_001_baseline","purpose":"B2 Fe35Co35Mn21Al9 a=5.41","hypothesis":"D220 H-threshold-1.4 vs H-Mn-Mn-strengthens","depends_on":"none","settings":"sc 2-site B2, go 10, dos 13, j/tc 10, cnd 44","acceptance_and_stopping":"scan 5.37/5.41/5.45; single extension if minimum at end point","retry_count":0,"notes":"ferromagnetic start","scf_file":"output_go.out"}

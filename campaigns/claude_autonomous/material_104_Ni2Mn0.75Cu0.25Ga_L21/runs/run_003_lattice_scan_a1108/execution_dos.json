@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "20FA4662D6AC82842B43C1D8D16662DAE774D71D46DF5CD468A0EF9089779D2B",
+    "output_sha256":  "FD99E3FB2E8C3194D4D8F9E44EBDD0A2099B93D27ACA4C7FA821D885C9515425",
+    "potential_file":  "dat/NMCG_L21.info",
+    "potential_sha256_after":  "29D06EB70B56E62C3805B2B09D44774479631CAEC1CE3C8D09DECBFA83BB40B9",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-01T09:17:57Z",
+    "end_utc":  "2026-10-01T09:19:10Z",
+    "elapsed_sec":  73,
+    "exit_code":  0
+}

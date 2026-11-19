@@ -1,0 +1,34 @@
+MATERIAL material_208 - Fe50Co40Ni10 (B2) - queue 208 - key Co0.40000000Fe0.50000000Ni0.10000000|B2
+Updated 2026-10-08T17:09:02Z (final cross-material pass)
+
+14.1 Why proposed (frozen Phase A rationale, unchanged)
+B2 Fe50Co40Ni10 (Ni on Co sublattice): ordered partner of A2 Fe50Co40Ni10.
+Hypothesis: B2 ordering raises moment and lowers resistivity relative to the A2 partner.
+Test criteria: supported if the converged moment per atom and mean-field Tc(tc) satisfy the stated direction/threshold relative to the planned comparator; partially_supported if only moment or Tc criterion holds; not_supported if both fail; inconclusive if SCF/tc missing
+Planned comparators: material_191; literature: No verified quantitative comparator was identified in the inspected sources
+Evidence status at freeze: theory_only (S018: Magnetic anisotropy energy of disordered tetragonal Fe-Co systems from ab initio alloy theory (I. Turek, J. Kudrnovsky, K. Carva, 2012) doi:10.1103/PhysRevB.86.174430 [abstract_only])
+
+14.2 What the results mean
+Calculation: converged; attempts: baseline: status=converged valid=valid err=-6.001
+Stages: go=converged(valid); dos=calculated(fixed_potential:explicit_SCF_dependency); j=calculated(fixed_potential:explicit_SCF_dependency); tc=calculated(fixed_potential:explicit_SCF_dependency); cnd=calculated(fixed_potential:explicit_SCF_dependency)
+Converged SCF (runs/run_001_baseline, 0 retries). M_cell=4.305 muB (2.153 muB/real atom; Zt=17.20, VEC=8.600). DOS(EF) up/down=4.55/25.13 states/Ry/cell -> P_DOS=-0.693; Kubo-Greenwood P_sigma=0.922, rho=4.07 muOhm cm; mean-field Tc(tc)=1688 K (Tc(j,1.5a)=1647 K); J1 status multiple_inequivalent_nearest_bonds:see_nearest_exchange_pairs. Site moments: A:Fe x=1.000 m=+2.808; B:Co x=0.800 m=+1.764; B:Ni x=0.200 m=+0.735. Hypothesis test: mu 2.153 vs 2.070; rho 4.07 vs 4.51. Mean-field Tc is an upper-bound-type estimate (S002, S006, S011). Parser validation: valid; issues: none.
+Hypothesis outcome: supported
+
+14.3 Comparison with frozen candidates and literature
+Cross-material (complete): A2 partner material_191 (Fe50Co40Ni10 A2): M_cell=2.070 muB, mu_atom=2.070, P_DOS=-0.735, P_sigma=0.910, rho=4.51 muOhm cm, Tc(tc)=1665 K | planned comparator material_191 (Fe50Co40Ni10 A2): M_cell=2.070 muB, mu_atom=2.070, P_DOS=-0.735, P_sigma=0.910, rho=4.51 muOhm cm, Tc(tc)=1665 K
+Literature: No verified quantitative comparator was identified in the inspected sources.
+(Spin-polarization convention: (up-down)/(up+down) with AkaiKKR spin 1 = up; P_DOS and P_sigma are not PCAR or TMR values.)
+
+14.4 Possible use
+High-saturation soft-magnetic core / write-pole material (bulk screen): mu_atom=2.153 muB, Tc(tc)=1688 K, rho=4.07 muOhm cm [application_confidence=supported_bulk_screen]
+Rationale: mu_atom>=2.0 muB and Tc(tc)>=1000 K meet the high-Bs screen
+Missing evidence: magnetocrystalline anisotropy and magnetostriction (not computed), coercivity, permeability spectrum, finite-temperature magnetization, mechanical properties
+
+14.5 Synthesis plausibility
+B2 order is the common partially ordered state of Heusler films and of FeCo; formation energy and order-disorder temperature were not computed. Raw total energies of different compositions were not used for stability claims.
+Recommended next validation: Total-energy/lattice relaxation and a k-mesh/broadening check of P_DOS/P_sigma; DLM or finite-temperature treatment for Tc; for electrodes, interface/tunneling calculations
+
+14.6 Future work (recommendation only; not executed in this campaign)
+Future (not authorized here): MAE/magnetostriction with SOC; SRO/ordering energetics
+
+Limitations: Estimated (unrelaxed) lattice; collinear scalar-relativistic PBE single-site CPA; no SRO/SOC; fixed-potential property stages; mesh/broadening sensitivity not tested (no internal sensitivity runs planned). 

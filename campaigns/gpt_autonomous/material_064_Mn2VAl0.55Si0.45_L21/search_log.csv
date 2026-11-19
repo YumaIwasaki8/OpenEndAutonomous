@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q064_01","2026-09-27T09:41:21Z","exact_x045","web_search","Mn2VAl0.55Si0.45 Heusler","all","no exact verified record","S0176-S0181","endpoint/series evidence only"
+"Q064_02","2026-09-27T09:41:21Z","exact_x040","web_search","Mn2VAl0.6Si0.4 Heusler","all","no exact verified record","S0176-S0181","endpoint/series evidence only"
+"Q064_03","2026-09-27T09:41:21Z","exact_x055","web_search","Mn2VAl0.45Si0.55 Heusler","all","no exact verified record","S0176-S0181","endpoint/series evidence only"
+"Q064_04","2026-09-27T09:41:21Z","series","web_search","Mn2VAl1-xSix series","all","S0181 experimental series","S0176-S0181","reported optimum x=.04 not x=.45"
+"Q064_05","2026-09-27T09:41:21Z","experiment","web_search","Mn2VAl Si antisite thermoelectric 2024","2023-2026","S0181 verified","S0176-S0181","antisites differ from model"
+"Q064_06","2026-09-27T09:41:21Z","mechanism","web_search","Mn2VAl half metallic lattice","all","S0177","S0177","ideal theory"
+"Q064_07","2026-09-27T09:41:21Z","analogue","web_search","Mn2VGa Ge","all","qualified","S0176-S0177","chemical confound"

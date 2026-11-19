@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q117_01","2026-09-28T11:27:45Z","exact","web_primary_publishers","CoRuFeSi exact","all","exact evidence verified","S0250","single newest sample"
+"Q117_02","2026-09-28T11:27:45Z","mechanism","web_primary_publishers","CoRuFeSi Co-Ru antisite disorder","all","50% occupancy verified","S0252","supercell differs from CPA"
+"Q117_03","2026-09-28T11:27:45Z","recent","web_primary_publishers","2026 CoRuFeSi Hall","2024-2026","current primary full text verified","S0250","AHC outside solver"
+"Q117_04","2026-09-28T11:27:45Z","synthesis","web_primary_publishers","CoRuFeSi lattice Tc synthesis","all","a/Tc/arc-melt verified","S0251","bulk conditions differ"
+"Q117_05","2026-09-28T11:27:45Z","alternative","web_primary_publishers","CoFeVSb high Tc","2020-2026","high-Tc alternative verified","S0254","different property emphasis"
+"Q117_06","2026-09-28T11:27:45Z","alternative","web_primary_publishers","CoMnCrGa polarization","2020-2026","alternative verified","S0255","Tc less constrained"
+"Q117_07","2026-09-28T11:27:45Z","device","web_primary_publishers","CoRuFeSi Hall spintronics","2024-2026","AHC/device context verified","S0250","bulk screen only"

@@ -1,0 +1,3 @@
+Material 078 final
+M 0.0544 muB/cell (0.0136/real atom);P_DOS -0.791065;P_sigma -0.915412;rho 305.966;J/Tc NA by small-net policy.
+Partial support:component compensation and current polarization pass,but DOS polarization and resistivity miss the frozen targets. The common-field FM seed and ordered antiparallel initializer are excluded diagnostics;only exact zero-field CPA properties are selected.

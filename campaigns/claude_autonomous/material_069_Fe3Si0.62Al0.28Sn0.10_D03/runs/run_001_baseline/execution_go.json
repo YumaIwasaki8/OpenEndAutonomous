@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "A1B03F1C7A942009122A03DC2279EB87561DE5369896F8981012648E595829D5",
+    "output_sha256":  "F7205D9F67FDF4D14115E906413A10109EA596987D24222C8784A943D357C0F4",
+    "potential_file":  "dat/Fe3SiAlSn_D03.info",
+    "potential_sha256_after":  "A58E083E5B2952FBC2F6DFFBECD337AFC059EF56C260F5F3F58BA6A7074EE5D8",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-29T23:30:33Z",
+    "end_utc":  "2026-09-29T23:38:12Z",
+    "elapsed_sec":  459.4,
+    "exit_code":  0
+}

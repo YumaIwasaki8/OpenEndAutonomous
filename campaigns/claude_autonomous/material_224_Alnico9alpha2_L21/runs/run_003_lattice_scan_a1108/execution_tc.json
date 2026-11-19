@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "26165FB290BDEB90CB2B83BA047122C515A6A761271F258BFC5F844A29526B9B",
+    "output_sha256":  "A5800304E8C6E20F42483F1A94F80C1D1B0519D101D10D642AF4331BB8DB964D",
+    "potential_file":  "dat/L21_alnico9_alpha2.info",
+    "potential_sha256_after":  "84E192D00AAD8C25BAF8AD17297309CFFA3EA671BC3C0A479C71AEFC7054B799",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-07T10:37:50Z",
+    "end_utc":  "2026-10-07T10:40:04Z",
+    "elapsed_sec":  134.4,
+    "exit_code":  0
+}

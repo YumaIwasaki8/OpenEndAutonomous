@@ -1,0 +1,10 @@
+Material282 frozen
+M281 established MgB2 as a spin-balanced normal-state AlB2-type metal while excluding superconducting claims. M282 exploits the same crystallographic scaffold but changes to a 4d refractory nodal-line compound,testing whether the scalar no-SOC screen remains spin balanced while explicitly excluding topology and magnetoresistance from its claims.
+Ideal ZrB2 releases below0.05muB/atom and is a spin-balanced metal;scalar rho is not a magnetoresistance or topology prediction.
+Support if release is sub-threshold and metallic;never infer nodal topology,magnetoresistance or carrier compensation from scalar outputs.
+Fixed-cell scalar PBE/SRA,no SOC topology,surface states,magnetic field,carrier compensation,phonons,temperature or defects;fixed broadening controls rho.
+Material282 final
+Ideal AlB2-type ZrB2 released to M=0,so mandatory j/tc skipping applies.P_DOS and P_sigma are zero,and bz35 fixed-broadening scalar resistivity is 31.54 micro-ohm-cm.The trigger was false,so exactly zero bz45 runs were made.No topology or field-transport inference is permitted.
+ZrB2 remains spin-balanced like M281 MgB2 but its scalar rho 31.54 exceeds MgB2 8.34 micro-ohm-cm under identical broadening;the chemistry shifts to a 4d refractory nodal-line material.
+S0537 supports P6/mmm ZrB2 and a=3.169A while experimentally resolving nodal lines and surface states.S0536 establishes compensated field-dependent transport and large magnetoresistance.S0538 covers phonon/Eliashberg transport.The calculated 31.54 scalar zero-field no-SOC value is therefore only a normal-state baseline.
+Retain ZrB2 as a topology/field-transport limitation audit.After full reload move to a distinct exact material rather than infer topology from scalar outputs.

@@ -1,0 +1,9 @@
+MATERIAL 006 - Co1.8Mn0.7Fe0.5Si0.5Ge0.5 L21 (Mn_Co antisite hole doping, 29.1 e)
+Spec reload 2026-09-28T11:51:57Z.
+1. Why: separate Tc (Fe chemistry) from P_DOS (e count) using gap-preserving Mn_Co holes (S0017, S0018). Rejected: Fe interpolation (predictable), Mn-CFGG (valence contrast), 004 antisite validation (deferred).
+2. Results: M 4.964 (SP 5.1); Y-Mn 3.10, Y-Fe 2.91, X-Co 1.13, X-Mn +0.16 muB. DOS up 17.32 / dn 6.60 -> P_DOS 0.448; minority min 4.8 at -0.01 Ry. sigma up 0.627 / dn 0.016 -> P_sigma 0.950; rho 67.6 uOhm cm. Tc_tc 995 K. J: YMn-XCo 15.8, YFe-XCo 20.2, YMn-XMn -1.50, YFe-XMn +2.33 meV.
+3. Inconclusive: predicted antiparallel Mn_Co state not reached; in the converged state P_DOS and rho criteria fail.
+4. Weakly polarized Mn on Co sites = strongest majority scatterer so far.
+5. No device recommendation.
+6. Next: consider exploration outside Co2(Mn,Fe)Z; family Pareto front = 004, 005, 002.
+

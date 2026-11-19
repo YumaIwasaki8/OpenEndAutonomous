@@ -1,0 +1,5 @@
+Material165 final
+Neutron-constrained L21b Mn2CoGa reproduces the desired compensated moment(abs(M)=1.9287) and acceptable rho120.61 while raising Tc to491.248K,but it remains below the650K objective and its current polarization abs(P_sigma)=0.1717 misses0.30. P_DOS0.5588 shows stronger DOS than current polarization,consistent with disorder-sensitive velocities.
+Versus M164,abs(M) 2.0171->1.9287 stays in-window,Tc 41.589->491.248K rises by449.7K,rho 41.88->120.61 worsens but passes,and abs(P_sigma) 0.6587->0.1717 falls below target. Quantified disorder repairs much,but not all,of the exchange discrepancy.
+S0306 reports M2.06 and Tc741K for neutron-preferred L21b Mn2CoGa;calculation gives abs(M)=1.9287(close) and Tc491.248K(-249.8K low). S0307 reports a5.871A,Tc728K and room-temperature rho~250;calculated zero-T rho120.61 is not directly equivalent.
+Retain L21b Mn2CoGa as an exchange-improved,correct-moment comparator but close it under the frozen Tc and polarization criteria. After full reload select a distinct exact composition or experimentally quantified occupancy;do not tune Mn/Co fractions without evidence.

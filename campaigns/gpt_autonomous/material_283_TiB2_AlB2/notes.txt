@@ -1,0 +1,9 @@
+Material283 frozen
+M282 established spin-balanced scalar ZrB2 while explicitly excluding topology and magnetoresistance. M283 selects isostructural TiB2 as a lighter 3d refractory control with direct lattice,phonon and metallic-resistivity evidence;the scalar fixed-broadening result remains distinct from temperature-dependent electron-phonon transport.
+Ideal TiB2 releases below0.05muB/atom and is a spin-balanced metal;scalar rho excludes phonon temperature dependence.
+Fixed-cell scalar PBE/SRA,no phonons,temperature,anisotropic transport,defects or surfaces;fixed broadening controls rho.
+Material283 final
+Ideal AlB2-type TiB2 released to M=0,so mandatory j/tc skipping applies.P_DOS and P_sigma are zero,and bz35 fixed-broadening scalar resistivity is 101.31 micro-ohm-cm.The trigger was false,so exactly zero bz45 runs were made.No phonon-temperature transport inference is permitted.
+TiB2 remains spin-balanced like M282 ZrB2 but scalar rho 101.31 versus 31.54 micro-ohm-cm is strongly different under identical broadening,highlighting electronic-structure sensitivity rather than measured temperature resistivity.
+S0540 supports P6/mmm TiB2 and the adopted a/c.S0539 establishes metallic resistivity in single and polycrystals.S0538 includes electron-phonon transport.The calculated 101.31 fixed-broadening scalar value is therefore a qualitative electronic baseline only.
+Retain TiB2 as a phonon-transport limitation control.After full reload diversify beyond the immediate diboride family.

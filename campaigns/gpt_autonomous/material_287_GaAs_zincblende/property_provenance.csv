@@ -1,0 +1,7 @@
+"property","run_id","stage","settings","source_file","status","unit","normalization"
+"SCF_energy_moment","run_002","go","mandatory zero-field release","runs/run_002_zero_field/output_go.out","calculated_valid","mixed","one GaAs formula unit in zincblende primitive cell"
+"P_DOS","run_002","dos","bz12","runs/run_002_zero_field/output_dos.out","calculated_valid","fraction","intensive"
+"Tc_j_K","run_002","j","mandatory small-moment skip",NA,"not_calculated_small_moment","K","intensive"
+"Tc_tc_K","run_002","tc","mandatory small-moment skip",NA,"not_calculated_small_moment","K","intensive"
+"P_sigma_baseline","run_002","cnd","bz35 trigger baseline","runs/run_002_zero_field/output_cnd.out","calculated_valid_model_limited","fraction","intensive"
+"rho_baseline","run_002","cnd","bz35 trigger baseline","runs/run_002_zero_field/output_cnd.out","calculated_valid_model_limited","micro_ohm_cm","intensive"

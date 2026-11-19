@@ -1,0 +1,9 @@
+MATERIAL 008 - Co2Mn0.75Fe0.25Si0.5Ge0.25Ga0.25 L21 (Ga repair of material_005)
+Spec reload 2026-09-28T12:57:38Z.
+1. Why: restore 29.0 e with minimal valence contrast while keeping octahedral Fe (007 showed tetrahedral Fe collapses). Rejected: Al variant, CoFeMnSi ordering run, Fe interpolation.
+2. Results: M 4.995; Mn 3.13, Fe 2.97, Co 1.02 muB. DOS up 16.59 / dn 2.56 -> P_DOS 0.733. sigma up 3.159 / dn 0.0205 -> P_sigma 0.987; rho 13.67. Tc_tc 929 K; Co-Mn 13.4, Co-Fe 20.0 meV.
+3. Not supported narrowly (rho met; P_DOS and Tc just below).
+4. Tc depends on e count and Fe; hole dopants add scattering -> smooth trade-off surface.
+5. Application: CPP-GMR/MTJ compromise, supported_bulk_screen.
+6. Next: seek Tc lever independent of e count, or broaden exploration at the trend refresh.
+

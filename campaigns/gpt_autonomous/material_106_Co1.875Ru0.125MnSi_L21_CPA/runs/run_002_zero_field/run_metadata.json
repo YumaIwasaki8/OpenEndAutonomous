@@ -1,0 +1,2 @@
+list(material_id = "material_106", run_id = "run_002", frozen_at_utc = "2026-09-28T07:04:22Z", 
+    dependency = "exact converged ewidth1.6 seed potential")

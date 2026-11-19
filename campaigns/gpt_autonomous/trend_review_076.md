@@ -1,0 +1,5 @@
+# Trend review 076 — leaving tetragonal branch instability for cubic Mn2CoSn
+
+Materials 166 and 167 both showed that compensated D0₂₂ seeds can relax to high-moment, low-exchange collinear branches after mandatory zero-field release. The next test therefore returns to a cubic inverse-Heusler that the solver represents directly. Exact Mn2CoSn has been prepared as mostly single-phase bulk and single-phase melt-spun ribbons in F-43m with a = 6.083 Å, experimental moment about 2.76–3 μB/f.u., and Tc about 602–610 K. Its room-temperature resistivity is near 300 μΩ cm and its temperature dependence argues against a simple ideal half-metal, making transport polarization a decisive calculation rather than an assumed property.
+
+Material 168 freezes ordered Hg2CuTi-type Mn2CoSn at the measured lattice with opposed Mn sublattice seeds. Mn2CoGe and Mn2CoSb are rejected because pure target phases are harder to stabilize, Mn2FeSi is rejected for experimentally low ordering temperatures, and Mn2NiAl is retained only as a theory-led tetragonal alternative.

@@ -1,0 +1,6 @@
+MATERIAL 110 - Mn2(V0.8Mn0.2)Ga L21 (X Mn / Y V0.8Mn0.2 / Z Ga)
+Spec reload 2026-10-03T04:43:39Z; trend_review_030 (T27 opened).
+1. Why: test the experimental Mn-excess lever (S0144) on the 101 negative-polarization point. Rejected: Mn0.50V0.25Ga0.25 L21 (ordered), Mn0.50V0.25Al0.125Ga0.0625Si0.0625 L21 (no anchor), Mn0.50V0.25Al0.25 B2 (P loss).
+2. Default start: Mn(Y) parallel (M 2.41). Seed-release at 11.00: Mn(Y) -3.15 antiparallel, 28.6 meV/atom lower; minimum about 11.03. M 1.58/f.u.; P_DOS -0.90; P_sigma -0.57; rho 49.1; Tc 558 K.
+3. Partially supported; Mn-on-V costs transport polarization (TM-site disorder rule). Experimental benefit must come from V_Mn antisite suppression.
+

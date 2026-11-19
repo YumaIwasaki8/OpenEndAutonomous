@@ -1,0 +1,6 @@
+MATERIAL 091 - FeCoNi(AlSi)0.2 A1 (Fe0.2941Co0.2941Ni0.2941Al0.0588Si0.0589)
+Spec reload 2026-09-30T18:41:38Z; trend_review_025.
+1. Why: HEA soft-magnet benchmark vs S0025. Rejected: Fe0.2941Co0.2941Ni0.2941Al0.0588Si0.0589 A2, Fe0.3333Co0.3333Ni0.3334 A1, Fe0.49Co0.49W0.02 B2.
+2. Minimum 6.76 bohr. M 1.300 (Fe 2.45, Co 1.54, Ni 0.57); rho 23.2; P_sigma 0.61; Tc_tc 942 K.
+3. Partially supported: M +15.1% vs RT Ms (thermal), residual rho is 1/3 of RT 69.5.
+

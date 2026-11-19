@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "cnd",
+    "tag":  "",
+    "input":  "input_cnd.in",
+    "output":  "output_cnd.out",
+    "input_sha256":  "018CD5CDCF50B7C3B70FE26CA4085027831FF3597088E7D55E7445EB948F15CB",
+    "output_sha256":  "46498C4A7BE1D84C677C303DADF6D5404C0F81B78F568C1B6FA1C958360EE434",
+    "potential_file":  "dat/CFGG2575_swap.info",
+    "potential_sha256_after":  "B5ECA597283D4442F91C4749B7A2F3ED1B21876623D37126EC810A279CC9F0F2",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-06T00:20:44Z",
+    "end_utc":  "2026-10-06T00:33:14Z",
+    "elapsed_sec":  750.4,
+    "exit_code":  0
+}

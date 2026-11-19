@@ -1,0 +1,4 @@
+list(material_id = "material_122", frozen_at_utc = "2026-09-28T13:09:08Z", 
+    formula = "Co1.3Fe0.7CrGa", site_occupancy = "{\"4a\":{\"Ga\":1},\"4b\":{\"Co\":1},\"4c\":{\"Fe\":0.7,\"Co\":0.3},\"4d\":{\"Cr\":1}}", 
+    a_bohr = 10.922617000337, hypothesis = "Adding0.3 Co on the Fe sublattice raises the electron count and Co-mediated exchange while preserving a minority pseudogap;restoring distinct Ga/Co/(Fe,Co)/Cr sublattices relative to full B2 should reduce non-spin-selective scattering,so Tc and rho improve without losing positive P_sigma.", 
+    criteria = "Support:M2.0-2.6,Tc_tc>=500K,P_sigma>=.80,rho<=150. Partial:any three including positive P_sigma and Tc improvement over M116. Refute:P_sigma<.40 or Tc<=M116(240.81K) or rho>250. P_sigma>=.95 triggers exactly one bz45 validation.")

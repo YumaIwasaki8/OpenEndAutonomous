@@ -1,0 +1,4 @@
+list(material_id = "material_036", iteration_id = "iteration_036", 
+    frozen_at_utc = "2026-09-27T00:55:52Z", formula = "FeCo", 
+    prototype = "B2", a_bohr = 5.38571945518345, hypothesis = "Perfect B2 Fe-Co ordering maximizes the binary 3d moment and exchange while preserving a low-resistance metallic channel with moderate positive spin polarization.", 
+    criteria = "Supported if M=4.3-4.8,Tc_tc>1100,P_sigma>.3,P_DOS>0 and rho<40; partially supported if M/rho pass,Tc>900 and either polarization positive; refuted if Tc<500,rho>150 or both polarizations<0. Validate if P_sigma>=.95 or new Pareto point.")

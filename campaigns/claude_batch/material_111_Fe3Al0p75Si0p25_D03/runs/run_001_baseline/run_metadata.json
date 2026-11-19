@@ -1,0 +1,20 @@
+{
+ "material_id": "material_111",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "Moment increases slightly and P_DOS becomes more negative as Al replaces Si (EF lowered); resistivity rises from sp-site CPA scattering.",
+ "planned_comparators": "material_110; literature: S006 (Fe3Si endpoint)",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 6,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T13:05:14Z"
+}

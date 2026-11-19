@@ -1,0 +1,6 @@
+MATERIAL 058 - Fe0.10Co0.60Mn0.30 A2
+Spec reload 2026-09-29T14:00:25Z; trend_review_016 (new application: high-moment soft magnets).
+1. Why: test FM Mn / moment beyond Slater-Pauling reported for films (S0071). Rejected: Fe0.30Co0.50Mn0.20 (ambiguous), Fe0.65Co0.30Mn0.05 (effect too small), Fe0.10Co0.60Mn0.30 (B2) (ordering unsupported).
+2. E(a): min ~5.408 bohr. M 2.17 muB/atom (Fe 2.62, Co 1.84, Mn 2.72, all parallel); Tc_tc 1286 K; P_sigma 0.278; rho 29.2.
+3. Partially supported: FM Mn yes, M > 2.45 no. e/a 8.3 = binary SP peak; film enhancement likely extrinsic.
+

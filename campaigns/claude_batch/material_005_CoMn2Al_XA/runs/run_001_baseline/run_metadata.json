@@ -1,0 +1,20 @@
+{
+ "material_id": "material_005",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "Ferrimagnetic Mn-Mn coupling (S022) with total moment |Zt-24|=2.00 muB and high |P_DOS| (>=0.8) persists.",
+ "planned_comparators": "material_112; literature: S005/S024 (Mn2CoAl a=5.798 A, 2 muB, Tc 720 K)",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 6,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T10:12:33Z"
+}

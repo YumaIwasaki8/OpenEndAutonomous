@@ -1,0 +1,1 @@
+{"run_id":"run_002_ferri_release","purpose":"field-free continuation of run_001 seed; selected zero-field state","hypothesis":"SP M ~0.25 muB/f.u.; |P_sigma| >= 0.90","settings":"as run_001, zero field, restart from run_001 dat; dos 12, j/tc 8, cnd 35 if |M| >= 0.05/atom","scf_file":"output_go.out","retry_count":0,"depends_on":"run_001_ferri_seed (dat copied)","notes":""}

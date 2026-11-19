@@ -1,0 +1,4 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","baseline","complete_valid_baseline_triggered",0,"2026-09-27T06:37:59Z","2026-09-27T06:45:17Z","material_057_La07Sr03MnO3_perovskite/runs/run_001_baseline","all stages valid;P_sigma=1 trigger"
+"run_002","cnd_bz40_validation","complete_valid_trigger_validation",0,"2026-09-27T06:45:53Z","2026-09-27T06:52:11Z","material_057_La07Sr03MnO3_perovskite/runs/run_002_cnd_bz40_validation","P remains1;rho mesh sensitive but criterion satisfied;branch stop"
+"run_003","audit_cnd_bz45","complete_valid_exactly_one_bz45",0,NA,"2026-10-03T08:52:35Z","material_057_La07Sr03MnO3_perovskite/runs/run_003_audit_cnd_bz45","Final audit closes v4.2 bz45 evidence: P 1.0000000->1.0000000;rho 20.4346->27.9913"

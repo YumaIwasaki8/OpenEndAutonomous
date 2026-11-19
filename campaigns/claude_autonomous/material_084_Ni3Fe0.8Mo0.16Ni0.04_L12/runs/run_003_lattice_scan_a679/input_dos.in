@@ -1,0 +1,23 @@
+c---------------------- dos ----------------------
+     dos   dat/NiFeMo_L12
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     sc     6.7900 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.200      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      12        300    0.005ch
+c    ntyp
+      2
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    C       3       0      0.000     3   26    0.800000
+                                            42    0.160000
+                                            28    0.040000
+    F       1       0      0.000     3   28    1.000000
+c   natm
+     4
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     C
+      0.000000    0.500000    0.500000     F
+      0.500000    0.000000    0.500000     F
+      0.500000    0.500000    0.000000     F
+c------------------------------------------------------------

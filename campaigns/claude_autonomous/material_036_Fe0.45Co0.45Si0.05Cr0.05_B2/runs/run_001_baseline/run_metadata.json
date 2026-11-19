@@ -1,0 +1,1 @@
+{"run_id":"run_001_baseline","purpose":"baseline SCF + properties for frozen proposal (Cr on A in B2 Co|Fe,Si)","hypothesis":"see proposal_frozen.json","settings":"PBE SRA mxl3 sc 2-atom B2 a=5.4000 bohr; go/j/tc 10, dos 13, cnd 44 (validated in 028 run_002); pmix 0.005ch; ewidth 1.0","scf_file":"output_go.out","retry_count":0,"depends_on":"none","notes":""}

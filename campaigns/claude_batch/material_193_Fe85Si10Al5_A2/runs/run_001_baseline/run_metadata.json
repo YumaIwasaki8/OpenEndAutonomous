@@ -1,0 +1,20 @@
+{
+ "material_id": "material_193",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "Resistivity exceeds 30 muOhm cm while the moment stays >= 1.8 muB/atom.",
+ "planned_comparators": "material_194;material_008; literature: No verified quantitative comparator was identified in the inspected sources",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 10,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T14:34:10Z"
+}

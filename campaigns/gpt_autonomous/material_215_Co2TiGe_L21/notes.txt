@@ -1,0 +1,5 @@
+Material207 final
+Measured-lattice ideal Co2TiGe gives M1.3140muB,Tc156.6K,P_DOS-0.1569,P_sigma0.045954 and rho18.11.The zero-field release is substantially less magnetic and far less current-polarized than the experimental benchmark.
+Co2TiGe is a distinct family pivot from M207 Co2VGa.Moment 1.8428->1.3140,Tc 178.6->156.6K,P_sigma 0.469397->0.045954 and rho 24.52->18.11.
+S0358 reports L21 Co2TiGe M2.0muB/f.u.,Tc371K and point-contact P0.64.Calculated M1.3140,Tc156.6K and P_sigma0.0460 are all lower;the ideal PBE/SRA Kubo result does not support robust half-metallicity.
+Close the exact Co2TiGe benchmark after this failed discriminator.After full reload,do not interpolate Co2TiGe immediately;select a distinct experimentally anchored topology or chemistry.

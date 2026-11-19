@@ -1,0 +1,6 @@
+Material 003 final interpretation
+Validated P_DOS=0.322020, P_sigma=0.972131, rho=15.82704 micro-ohm cm, Tc_tc=1196.06 K, Tc_j=1086.91 K, M=5.0950 muB/cell.
+Mesh check: delta P_sigma=+0.000143, relative delta rho=-0.49%; frozen tolerance passed.
+Hypothesis partially supported: DOS and transport responses are separable and high P_sigma/Tc survive, but resistivity misses the target and worsens strongly.
+S0012/S0014 make this a useful Fe-rich mechanism probe, not evidence of an optimal CFMS device composition.
+Application remains a qualified bulk screen; exact-quinary order, interfaces, finite temperature, SOC/MAE and damping are unresolved.

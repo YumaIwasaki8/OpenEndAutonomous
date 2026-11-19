@@ -1,0 +1,1 @@
+{"potential_name":"CoFeCu_A2","brvtyp":"bcc","a":5.385,"c_over_a":1.0,"sdftyp":"pbe","magtyp":"mag","reltyp":"sra","types":[{"name":"CFC","comps":[[27,0.50],[26,0.45],[29,0.05]]}],"atoms":[[0,0,0,"CFC"]],"stage":{"go":{"bzqlty":12},"dos":{"bzqlty":16},"j":{"bzqlty":12},"tc":{"bzqlty":12},"cnd":{"bzqlty":40}}}

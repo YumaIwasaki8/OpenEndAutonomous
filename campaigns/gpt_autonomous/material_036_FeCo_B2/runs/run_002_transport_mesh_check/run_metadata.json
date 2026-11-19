@@ -1,0 +1,4 @@
+list(material_id = "material_036", run_id = "run_002", frozen_at_utc = "2026-09-27T00:59:17Z", 
+    uncertainty = "Baseline creates new Tc/rho/P_sigma Pareto trade-off; verify bz45", 
+    settings = list(stage = "cnd", bzqlty = 45, potential_copy = "exact local copy"), 
+    acceptance_tolerance = "abs(delta P_sigma)<=0.03 and abs(relative delta rho)<=20%")

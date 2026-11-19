@@ -1,0 +1,34 @@
+MATERIAL material_277 - Co25Fe25Cr25Al25 (A2) - queue 277 - key Al0.25000000Co0.25000000Cr0.25000000Fe0.25000000|A2
+Updated 2026-10-08T17:09:17Z (final cross-material pass)
+
+14.1 Why proposed (frozen Phase A rationale, unchanged)
+FeCoCrAl A2: Al-rich bcc/B2 high-entropy alloy (S020: Al drives fcc->bcc). Paired A2/B2 models isolate the effect of Al-Ni(Co) B2 ordering on magnetism and transport.
+Hypothesis: B2 ordering increases moment per atom relative to the A2 model of the same composition and lowers resistivity.
+Test criteria: supported if the converged moment per atom and mean-field Tc(tc) satisfy the stated direction/threshold relative to the planned comparator; partially_supported if only moment or Tc criterion holds; not_supported if both fail; inconclusive if SCF/tc missing
+Planned comparators: material_125;material_276;material_278; literature: S020 (Al-driven fcc-bcc, SRO)
+Evidence status at freeze: limited (S020: Tuning phase-stability and short-range order through Al-doping in (CoCrFeMn)100-xAlx high entropy alloys (P. Singh, A. Marshal, A. V. Smirnov, A. Sharma, G. Balasubramanian, K. G. Pradeep, D. D. Johnson, 2019) doi:10.1103/PhysRevMaterials.3.075002 [abstract_only])
+
+14.2 What the results mean
+Calculation: converged; attempts: baseline: status=converged valid=valid err=-6.008
+Stages: go=converged(valid); dos=calculated(fixed_potential:explicit_SCF_dependency); j=calculated(fixed_potential:explicit_SCF_dependency); tc=calculated(fixed_potential:explicit_SCF_dependency); cnd=calculated(fixed_potential:explicit_SCF_dependency)
+Converged SCF (runs/run_001_baseline, 0 retries). M_cell=0.872 muB (0.872 muB/real atom; Zt=6.50, VEC=6.500). DOS(EF) up/down=6.72/8.32 states/Ry/cell -> P_DOS=-0.107; Kubo-Greenwood P_sigma=0.244, rho=131.30 muOhm cm; mean-field Tc(tc)=741 K (Tc(j,1.5a)=719 K); J1 status multiple_inequivalent_nearest_bonds:see_nearest_exchange_pairs. Site moments: XX:Al x=0.250 m=-0.045; XX:Co x=0.250 m=+1.417; XX:Cr x=0.250 m=-0.011; XX:Fe x=0.250 m=+2.202. Hypothesis test: no A2/B2 partner of the same composition was planned; the B2-vs-A2 hypothesis is not testable for this entry. Small induced antiparallel sp moments (Al-0.05) are ordinary hybridization-induced polarization. Mean-field Tc is an upper-bound-type estimate (S002, S006, S011). Parser validation: valid; issues: none.
+Hypothesis outcome: inconclusive
+
+14.3 Comparison with frozen candidates and literature
+Cross-material (complete): planned comparator material_125 (CoFeCrAl Y): M_cell=1.958 muB, mu_atom=0.489, P_DOS=0.479, P_sigma=-0.502, rho=250.74 muOhm cm, Tc(tc)=399 K | planned comparator material_276 (Co20Ni20Fe20Cr20Al20 B2): M_cell=2.557 muB, mu_atom=1.278, P_DOS=-0.319, P_sigma=-0.061, rho=77.07 muOhm cm, Tc(tc)=611 K | planned comparator material_278 (Co25Fe25Mn25Al25 A2): M_cell=1.530 muB, mu_atom=1.530, P_DOS=-0.163, P_sigma=0.665, rho=68.39 muOhm cm, Tc(tc)=918 K
+Literature: No verified quantitative comparator was identified in the inspected sources.
+(Spin-polarization convention: (up-down)/(up+down) with AkaiKKR spin 1 = up; P_DOS and P_sigma are not PCAR or TMR values.)
+
+14.4 Possible use
+No strong bulk-screen device case: mu_atom=0.872 muB, Tc(tc)=741 K, rho=131.30 muOhm cm; design intent: soft magnetic structural-functional alloy (design intent) [application_confidence=hypothesis_only]
+Rationale: high-Bs screen not met or not applicable
+Missing evidence: magnetocrystalline anisotropy and magnetostriction (not computed), coercivity, permeability spectrum, finite-temperature magnetization, mechanical properties
+
+14.5 Synthesis plausibility
+Random bcc solid solution; real alloys may order (B2/D03) or decompose; phase stability not computed. Raw total energies of different compositions were not used for stability claims.
+Recommended next validation: Total-energy/lattice relaxation and a k-mesh/broadening check of P_DOS/P_sigma; DLM or finite-temperature treatment for Tc; for electrodes, interface/tunneling calculations
+
+14.6 Future work (recommendation only; not executed in this campaign)
+Future (not authorized here): MAE/magnetostriction with SOC; SRO/ordering energetics
+
+Limitations: Estimated (unrelaxed) lattice; collinear scalar-relativistic PBE single-site CPA; no SRO/SOC; fixed-potential property stages; mesh/broadening sensitivity not tested (no internal sensitivity runs planned). 

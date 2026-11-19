@@ -1,0 +1,4 @@
+"property","stage","source_file","source_line","block","units","normalization","bzqlty","edelt_Ry"
+"SCF_energy_moment_and_sites","go","campaigns/gpt_autonomous/material_090_Cr2MnSb_L21/runs/run_002_zero_field/output_go.out",9,1,"Ry;muB;per_real_atom","actual_cell_or_intensive",8,0.001
+"dos","dos","campaigns/gpt_autonomous/material_090_Cr2MnSb_L21/runs/run_002_zero_field/output_dos.out",9,1,"states/Ry/cell;fraction","actual_cell_or_intensive",12,0.001
+"cnd","cnd","campaigns/gpt_autonomous/material_090_Cr2MnSb_L21/runs/run_002_zero_field/output_cnd.out",9,1,"a.u.;micro-ohm cm;fraction","actual_cell_or_intensive",35,0.001

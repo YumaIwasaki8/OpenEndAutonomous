@@ -1,0 +1,5 @@
+Material153 final
+Random50% Co/Ru CPA reproduces M4.1168 and gives rho59.92,but current polarization collapses to-0.0700 and Tc is451.9K. The measured swap state's reported supercell robustness is not reproduced by uncorrelated single-site CPA.
+Versus ordered CoRhMnGe M152,P_DOS 0.8005->0.7428,P_sigma 0.9775->-0.0700,rho 6.59->59.92,Tc 746.9->451.9K,M 4.9849->4.1168. Substituting Rh by randomly swapped Ru preserves the expected4muB moment but destroys the balanced transport frontier.
+S0297 reports M4.10,Tc560K,Ptheory91% and swap robustness. AkaiKKR gives M4.1168(close),Tc451.9K(low),P_DOS0.7428 but P_sigma-0.0700(refuted),showing a strong correlated-supercell versus random-CPA discrepancy.
+Close random50% Co/Ru CPA as a spin-transport route. Do not reinterpret the negative result as disproving correlated experimental swaps;after full reload choose a distinct exact family or an explicitly ordered supercell-compatible identity rather than another random swap fraction.

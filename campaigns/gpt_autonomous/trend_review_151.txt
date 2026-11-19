@@ -1,0 +1,5 @@
+2026-10-01T16:57:52Z
+trend_review_151
+M242 PBE moment exceeded experiment2.53x;single controlled exploitation justified.
+Decision:experimental-paramagnet L12 Ni3Ga static-false-positive audit.
+Sources:S0424;S0426;S0427

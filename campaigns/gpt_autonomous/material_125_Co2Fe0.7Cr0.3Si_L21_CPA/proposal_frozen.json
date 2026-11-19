@@ -1,0 +1,4 @@
+list(material_id = "material_125", frozen_at_utc = "2026-09-28T14:21:51Z", 
+    formula = "Co2Fe0.7Cr0.3Si", site_occupancy = "{\"4a\":{\"Fe\":0.7,\"Cr\":0.3},\"4b\":{\"Si\":1},\"4c\":{\"Co\":1},\"4d\":{\"Co\":1}}", 
+    a_bohr = 10.6958498653819, hypothesis = "Reducing Cr occupancy from0.5 to0.3 decreases transition-metal CPA scattering and raises the Fe-weighted exchange scale,while retaining enough electron deficiency to keep positive P_sigma at or above0.95;movement of EF back toward Co2FeSi's minority edge is the counter-risk.", 
+    criteria = "Support:P_sigma>=.95,Tc_tc>890.21K,rho<70.42,M5.1-5.7. Partial:any three including P_sigma>=.90. Refute:P_sigma<.80 or Tc<=800 or rho>=100. P_sigma>=.95 triggers exactly one bz45 validation.")

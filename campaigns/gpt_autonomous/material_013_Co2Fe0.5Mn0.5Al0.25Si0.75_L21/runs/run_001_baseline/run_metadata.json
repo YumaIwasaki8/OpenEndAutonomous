@@ -1,0 +1,6 @@
+list(material_id = "material_013", run_id = "run_001", frozen_at_utc = "2026-09-26T09:02:00Z", 
+    hypothesis = "A 25% Al Z-site fraction will recover P_DOS above 0.40 while retaining P_sigma above 0.98 and rho below 14; failure of monotonic interpolation will end this local Z-ratio route.", 
+    criteria = "Supported if all four targets P_DOS>0.40,P_sigma>0.98,rho<14,Tc>1050 are met; partially supported if two improve with bounded trade-off; refuted if dominated by either endpoint; inconclusive if stages fail.", 
+    settings = list(a_bohr = 10.77, occupancy = list(X = c(Co = 1), 
+        Y = c(Fe = 0.5, Mn = 0.5), Z = c(Al = 0.25, Si = 0.75
+        ))))

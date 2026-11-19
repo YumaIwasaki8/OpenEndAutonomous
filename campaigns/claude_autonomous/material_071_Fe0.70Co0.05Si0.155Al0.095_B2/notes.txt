@@ -1,0 +1,7 @@
+MATERIAL 071 - Fe0.70Co0.05Si0.155Al0.095 B2
+Spec reload 2026-09-30T01:17:18Z; trend_review_020.
+Commit first refused (duplicate DOI -> reuse S0044); corrected before calculation.
+1. Why: recover 070's Ms loss with Co on the pure-Fe A site. Rejected: Fe0.80Si0.12Al0.08 (removes scatterers), Fe0.72Cr0.03Si0.155Al0.095 (Ms loss), Fe0.75Si0.155Al0.095 A2 (diminishing returns).
+2. M 1.320 (-2.7%; Co 0.89, Fe(A) 1.47); rho 67.3 (+5%); Tc 964 K.
+3. Not supported. Ms limited by A-site sp coordination; partial order (068 S=0.5) is the better trade-off.
+

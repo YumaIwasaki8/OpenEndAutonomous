@@ -1,0 +1,34 @@
+MATERIAL material_190 - Fe60Co30Ni10 (A2) - queue 190 - key Co0.30000000Fe0.60000000Ni0.10000000|A2
+Updated 2026-10-08T17:08:58Z (final cross-material pass)
+
+14.1 Why proposed (frozen Phase A rationale, unchanged)
+bcc Fe0.6Co0.3Ni0.1: Ni-containing bcc FeCo (soft magnet with lower magnetostriction expected, unverified) as the bcc counterpart of the fcc FeCoNi family.
+Hypothesis: Moment per atom stays >= 2.0 muB and resistivity remains below 15 muOhm cm (weak Ni scattering in the majority channel).
+Test criteria: supported if the converged moment per atom and mean-field Tc(tc) satisfy the stated direction/threshold relative to the planned comparator; partially_supported if only moment or Tc criterion holds; not_supported if both fail; inconclusive if SCF/tc missing
+Planned comparators: material_191;material_008; literature: No verified quantitative comparator was identified in the inspected sources
+Evidence status at freeze: theory_only (S012: Lattice constant (table of elemental lattice constants) (Wikipedia contributors, accessed 2026-10-08) https://en.wikipedia.org/wiki/Lattice_constant [database_record])
+
+14.2 What the results mean
+Calculation: converged; attempts: baseline: status=converged valid=valid err=-6.004
+Stages: go=converged(valid); dos=calculated(fixed_potential:explicit_SCF_dependency); j=calculated(fixed_potential:explicit_SCF_dependency); tc=calculated(fixed_potential:explicit_SCF_dependency); cnd=calculated(fixed_potential:explicit_SCF_dependency)
+Converged SCF (runs/run_001_baseline, 0 retries). M_cell=2.156 muB (2.156 muB/real atom; Zt=8.50, VEC=8.500). DOS(EF) up/down=0.88/10.56 states/Ry/cell -> P_DOS=-0.847; Kubo-Greenwood P_sigma=0.918, rho=4.15 muOhm cm; mean-field Tc(tc)=1713 K (Tc(j,1.5a)=1710 K); J1 status multiple_inequivalent_nearest_bonds:see_nearest_exchange_pairs. Site moments: XX:Fe x=0.600 m=+2.601; XX:Co x=0.300 m=+1.820; XX:Ni x=0.100 m=+0.782. Hypothesis test: mu_atom=2.156 (>=2.0), rho=4.15 (<15). Mean-field Tc is an upper-bound-type estimate (S002, S006, S011). Parser validation: valid; issues: none.
+Hypothesis outcome: supported
+
+14.3 Comparison with frozen candidates and literature
+Cross-material (complete): planned comparator material_191 (Fe50Co40Ni10 A2): M_cell=2.070 muB, mu_atom=2.070, P_DOS=-0.735, P_sigma=0.910, rho=4.51 muOhm cm, Tc(tc)=1665 K | planned comparator material_008 (Co49Fe49V2 A2): M_cell=2.101 muB, mu_atom=2.101, P_DOS=-0.636, P_sigma=0.451, rho=20.02 muOhm cm, Tc(tc)=1707 K
+Literature: No verified quantitative comparator was identified in the inspected sources.
+(Spin-polarization convention: (up-down)/(up+down) with AkaiKKR spin 1 = up; P_DOS and P_sigma are not PCAR or TMR values.)
+
+14.4 Possible use
+High-saturation soft-magnetic core / write-pole material (bulk screen): mu_atom=2.156 muB, Tc(tc)=1713 K, rho=4.15 muOhm cm [application_confidence=supported_bulk_screen]
+Rationale: mu_atom>=2.0 muB and Tc(tc)>=1000 K meet the high-Bs screen
+Missing evidence: magnetocrystalline anisotropy and magnetostriction (not computed), coercivity, permeability spectrum, finite-temperature magnetization, mechanical properties
+
+14.5 Synthesis plausibility
+Random bcc solid solution; real alloys may order (B2/D03) or decompose; phase stability not computed. Raw total energies of different compositions were not used for stability claims.
+Recommended next validation: Total-energy/lattice relaxation and a k-mesh/broadening check of P_DOS/P_sigma; DLM or finite-temperature treatment for Tc; for electrodes, interface/tunneling calculations
+
+14.6 Future work (recommendation only; not executed in this campaign)
+Future (not authorized here): MAE/magnetostriction with SOC; SRO/ordering energetics
+
+Limitations: Estimated (unrelaxed) lattice; collinear scalar-relativistic PBE single-site CPA; no SRO/SOC; fixed-potential property stages; mesh/broadening sensitivity not tested (no internal sensitivity runs planned). 

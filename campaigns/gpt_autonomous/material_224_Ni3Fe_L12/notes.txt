@@ -1,0 +1,5 @@
+Material224 final
+Ordered L12 Ni3Fe gives M4.7549muB,Tc720.6K,P_DOS-0.6021,P_sigma0.6513 and rho3.32.The magnetic and low-rho targets pass,and the moderate polarization is consistent with an ordinary multiband soft magnet rather than a half-metal.
+Versus M064 disordered A1 FeNi,MNA->4.7549,TcNA->720.6K,P_sigmaNA->0.6513 and rhoNA->3.32;composition and stoichiometry differ,so this is an order-family rather than one-variable comparison.
+S0385 finds first-order A1-L12 ordering and an ordered-phase Tc about80K above disordered Ni3Fe;calculated Tc720.6K provides a plausible mean-field ordered scale.S0386 independently establishes stoichiometric Ni3Fe ordering kinetics and hysteresis.
+Retain ordered Ni3Fe as an eligible low-rho soft-magnet comparator,but do not claim enhanced permeability from the ordered phase.Select a distinct material after reload.

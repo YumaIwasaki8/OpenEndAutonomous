@@ -1,0 +1,9 @@
+Material290 frozen
+M289 InP was spin balanced but its very large fixed-broadening rho was explicitly nonphysical as carrier transport. M290 selects indirect-gap zincblende GaP to compare group-III mass and band ordering while retaining strict carrier-,defect-,pressure- and temperature-transport exclusions.
+Ideal zincblende GaP releases below0.05muB/atom and is spin balanced;fixed-broadening cnd cannot reproduce pressure-,defect- or phonon-controlled transport.
+Fixed-cell ambient PBE/SRA,no quantitative gap,SOC,phonons,carrier populations,defects,pressure,temperature or interfaces;fixed broadening controls cnd.
+Material290 final
+Ideal zincblende GaP released to M=0;mandatory j/tc skipping applies.P_sigma=0 and P_DOS is numerical zero.The bz35 fixed-broadening scalar rho 4390.00 micro-ohm-cm is not ambient,pressurized or doped GaP transport because carrier populations,defects,temperature,pressure and scattering are absent.The trigger was false,so exactly zero bz45 runs were made.
+GaP fixed-broadening rho 4390.00 lies below InP 4768.64 but above GaAs 1488.13 under the same scalar model;this ordering is not a mobility ranking.
+S0554 supports zincblende GaP band/mass context.S0555 establishes many-body band-alignment sensitivity.S0557 finds pressure- and grain-boundary-dependent transport and metallization.The calculated 4390.00 value omits those mechanisms.
+Retain GaP as an indirect-gap zincblende fixed-broadening control.After full reload select a distinct exact material;do not infer Hall mobility,pressure metallization or device resistivity from cnd.

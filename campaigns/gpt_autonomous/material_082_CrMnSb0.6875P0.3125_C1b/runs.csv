@@ -1,0 +1,4 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_seed","complete_diagnostic_excluded",0,"2026-09-27T16:52:49Z","2026-09-27T17:11:08Z","material_082_CrMnSb0.6875P0.3125_C1b/runs/run_001_seed","excluded diagnostic"
+"run_002","production_zero_field","complete_valid_small_net",0,"2026-09-27T16:55:05Z","2026-09-27T17:11:08Z","material_082_CrMnSb0.6875P0.3125_C1b/runs/run_002_zero_field","production"
+"run_003","cnd_mesh_validation_bz45","complete_valid_property_validation",0,"2026-09-27T17:01:51Z","2026-09-27T17:11:08Z","material_082_CrMnSb0.6875P0.3125_C1b/runs/run_003_cnd_bz45","explicit run_002 SCF dependency"

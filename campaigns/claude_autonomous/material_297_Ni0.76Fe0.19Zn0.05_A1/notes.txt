@@ -1,0 +1,7 @@
+MATERIAL 297 - A1 Ni76Fe19Zn5 (permalloy with Zn)
+Spec reload 2026-10-10T04:59:42Z; trend_review_103.
+1. Why: test the sp-solute filter in the remaining device host (permalloy sensor alloy). Rejected: Ni0.76Fe0.19Cu0.05 (Cu resonance, known alloy), Co0.50Fe0.25Si0.2375Zn0.0125 (site-ambiguous), Co0.85Fe0.075Zn0.075 (saturated).
+2. Scan bracketed (vertex 6.729). P_sigma 0.852, rho 5.81, Tc 689 K, M 0.939; sigma_up -28%, sigma_dn -6% vs 148.
+3. Not supported; H-host-selective.
+4. T164: host map of the sp-solute filter closed; permalloy improved by order/Co, not sp solutes.
+

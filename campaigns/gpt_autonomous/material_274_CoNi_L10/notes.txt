@@ -1,0 +1,10 @@
+Material274 frozen
+M273 successfully calibrated robust L21 Ni2MnSn against direct moment and Tc evidence. M274 changes both chemistry and prototype to two-site rare-earth-free L10 CoNi,testing a predicted high-Tc tetragonal magnet while explicitly separating ideal chemical order from experimentally common disordered fcc Co-Ni films.
+Ideal L10 CoNi at a3.49A,c/a1.0315 retains a strong zero-field moment and high exchange Tc with metallic transport.
+Support if released moment is robust and Tc high with metallic transport.Partial if Tc differs.Refute if moment collapses;MAE is outside SRA scope.
+Ideal chemically ordered L10 bulk,PBE/SRA,no SOC MAE,finite-temperature order,domains,phonons,interfaces or disorder;mean-field Tc and fixed-broadening rho are screening values.
+Material274 final
+Ideal L10 CoNi retained 2.9228muB/fu(1.4614/atom) after mandatory zero-field release.Sequential exchange stages yielded Tc_j 526.0K and Tc_tc 470.1K.The metal has strongly negative DOS polarization -0.908 but positive current polarization 0.536 and ideal rho 5.30 micro-ohm-cm.This sign inversion illustrates velocity weighting.The current trigger was below0.95,so exactly zero bz45 runs were made.
+CoNi is more moment-dense than Ni2MnSn(M273):1.461 versus 1.017muB/atom,but its calculated Tc470.1-526.0K is below ideal-theory S0397 and above Ni2MnSn's310.8-378.1K.It remains a low-rho 3d metal similar in role to ordered Ni3Fe(M224).
+S0397 predicts L10 CoNi site moments totaling about2.43muB/fu and MC Tc1130K.The AkaiKKR moment2.923 is larger while Tc470.1-526.0K is far lower,so the high-Tc magnitude is not quantitatively reproduced.S0513 supports L10 candidate synthesis workflows.S0514 shows real epitaxial CoNi commonly remains disordered fcc and quantifies damping,therefore ideal-order results must not be assigned to ordinary films.
+Retain CoNi as a strong ideal-order magnet but mark Tc disagreement and synthesis/order limitation.Do not run bz45 because abs(P35)=0.536.Next diversify away from L10/L21 and prioritize a compact experimentally stable binary magnet.

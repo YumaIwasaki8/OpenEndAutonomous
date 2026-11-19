@@ -1,0 +1,5 @@
+list(material_id = "material_072", iteration_id = "iteration_072", 
+    frozen_at_utc = "2026-09-27T13:15:28Z", formula = "Mn2.1V0.9Al", 
+    prototype = "L21", site_occupancy = "{\"4a\":{\"V\":0.9,\"Mn\":0.1},\"8c\":{\"Mn\":1},\"4b\":{\"Al\":1}}", 
+    a_bohr = 11.1446598199805, hypothesis = "Mn2.1V0.9Al will interpolate the ordered and 20% Mn_V limits nonlinearly but favorably:retain P_DOS and P_sigma below-.85 while recovering Tc to650-730 K and rho below75 relative to M071;this would show that modest Mn_V is a useful negative-current-polarization tuning coordinate rather than a singular 20% effect.", 
+    criteria = "Supported if Mn_Y opposes Mn_X,M1.6-2.1,Tc650-730,P_DOS<-.85,P_sigma<-.85,rho<75;partial if opposition,Tc580-780,P_DOS<-.70,P_sigma<-.70,rho<120;refuted if P_sigma>-.70,Tc<500,rho>250 or Mn_Y becomes parallel. Validate |P_sigma|>=.95 or new Pareto behavior.")

@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q143_01","2026-09-29T03:04:01Z","exact","web_primary_publishers","Co2Fe0.125Mn0.875Si","all","no exact x=.125 report located","S0012","bounded"
+"Q143_02","2026-09-29T03:04:01Z","series","web_primary_publishers","Co2FexMn1-xSi spin polarization","all","ordered series predicts high polarization;antisites harmful","S0012;S0288","GGA+U and discrete grid"
+"Q143_03","2026-09-29T03:04:01Z","device","web_primary_publishers","Co2(Fe,Mn)Si CPP-GMR","all","device relevance established","S0014","different composition/device"
+"Q143_04","2026-09-29T03:04:01Z","recent","web_primary_publishers","2024 2025 Co2FeMnSi","2024-2026","interface/thermal caveats retained","S0069;S0271","not exact candidate"
+"Q143_05","2026-09-29T03:04:01Z","alternative","web_primary_publishers","Co2Fe0.4Mn0.6Si damping","all","x=.4 film evidence but close to M012","S0022","not x=.125"

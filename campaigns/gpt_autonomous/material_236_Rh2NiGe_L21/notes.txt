@@ -1,0 +1,5 @@
+Material236 final
+Ideal ordered L21 Rh2NiGe releases from seed to M0.8469muB/f.u. (Ni0.5230,Rh0.1905 each),Tc77.9K,P_DOS-0.6599,P_sigma0.3041 and rho9.30.The calculation captures a low-moment low-Tc metal but overestimates the 4.2K moment and underestimates Tc,consistent with missing longitudinal spin fluctuations and lattice sensitivity.
+Versus M235 Ni2MnAl,M4.1015->0.8469,Tc395.1->77.9K,P_sigma0.5331->0.3041 and rho3.66->9.30.The switch from localized Mn-dominated exchange to Rh-Ni weak itinerancy sharply suppresses moment and Tc while preserving metallicity.
+S0407 reports M0.57muB/f.u. and Tc113K;AkaiKKR gives M0.8469 and Tc77.9K,offsets +0.2769muB and -35.1K.S0408 reports negative pressure derivatives,reinforcing that the fixed-lattice result is not a pressure-transfer model.
+Retain Rh2NiGe as a qualified weak-itinerant success/control:static KKR gets the regime but not quantitative moment/Tc.No immediate Rh2NiGe family optimization;select a different mechanism next.

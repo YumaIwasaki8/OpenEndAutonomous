@@ -1,0 +1,5 @@
+2026-10-02T18:48:42Z
+trend_review_171
+M262 closed with valid magnetic baseline but failed sole bz45.
+Decision:compact bcc V Pauli-paramagnetic metal control.
+Sources:S0478;S0479;S0480;S0481

@@ -1,0 +1,7 @@
+MATERIAL 292 - B2 Co45Fe52.5Cu2.5, window and site test of the 291 Pareto point
+Spec reload 2026-10-10T00:48:42Z; trend_review_103.
+1. Why: exploitation interrupt from 291 (P_sigma 0.9951 / 4.11 / 1823 K, site-uncertain). Rejected: Co0.475Fe0.4875Cu0.0375 (confounded), Co0.475Fe0.50Cu0.0125Zn0.0125 (ambiguous site test), Co0.475Fe0.50Al0.025 (off-target).
+2. Alpha scan bracketed (vertex 5.390). dE(beta-alpha) -0.60 mRy/cell (Cu prefers Co sublattice). Alpha cnd 60: P_sigma 0.9822, rho 4.64, Tc 1826 K, M 2.195; Cu minority DOS 5.76 (tail). Beta: 0.957 / 3.85.
+3. Not supported; H-window refuted; H-bond-weakening supported.
+4. T159: narrow Co-poor optimum of the Cu-only filter; site-fragile; interrupt closed; Zn filters remain the robust B2 recommendation.
+

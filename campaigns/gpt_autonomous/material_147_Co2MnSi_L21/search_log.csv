@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q147_01","2026-09-29T04:51:25Z","exact","web_primary_publishers","Co2MnSi polarization Curie lattice","all","ordered benchmark verified","S0002;S0288","different measurements"
+"Q147_02","2026-09-29T04:51:25Z","transport","web_primary_publishers","Co2MnSi KKR conductivity","all","no directly matched Kubo number","S0002","bounded search"
+"Q147_03","2026-09-29T04:51:25Z","recent","web_primary_publishers","2025 Co2MnSi depolarization","2024-2026","surface thermal depolarization verified","S0271","surface not bulk"
+"Q147_04","2026-09-29T04:51:25Z","disorder","web_primary_publishers","Co2MnSi antisite disorder","all","antisite sensitivity established","S0230","different defect state"
+"Q147_05","2026-09-29T04:51:25Z","alternative","web_primary_publishers","Co2MnGe0.75Ga0.25","all","nonlocal alternative","S0032","different chemistry"

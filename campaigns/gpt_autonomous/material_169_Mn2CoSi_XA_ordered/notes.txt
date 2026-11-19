@@ -1,0 +1,5 @@
+Material169 final
+Ordered XA Mn2CoSi recovers the ferrimagnetic branch(absM=2.9730;Mn moments +2.917/-0.739) with Tc533.958K,P_DOS0.9392 and validation-stable transport P_sigma 0.992453 at bz35 to 0.992649 at bz45,rho 62.86 to 61.23. All frozen screen targets pass.
+Versus M168 Mn2CoSn,absM 7.6445->2.9730 corrects the wrong branch while Tc 1650.2->534.0K decreases to the predicted moderate-exchange regime;absP 0.8942->0.9926 strengthens and rho 5.06->61.23 remains low.
+S0316 ordered-XA theory is consistent with the recovered approximately3muB ferrimagnetic branch. S0315 warns that disorder can alter moment/half-metallicity. S0314 reports Tc812K only for D019 film,so the calculated cubic Tc534.0K is not a direct discrepancy test.
+Retain ordered Mn2CoSi as a supported theory-level high-polarization frontier. After full reload use the literature-specified A2b disorder topology as a distinct CPA material to test robustness,without treating D019 film data as cubic validation.

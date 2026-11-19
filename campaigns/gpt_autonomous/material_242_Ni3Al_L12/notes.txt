@@ -1,0 +1,5 @@
+Material242 final
+Zero-field L12 Ni3Al gives M0.5830muB/cell (Ni0.2250 each),Tc_j46.9K,Tc_tc53.9K,P_DOS-0.4219,P_sigma-0.0684 and rho6.17.The weak-ferromagnetic metal direction and Tc scale are recovered,but static PBE overestimates the experimental ordered moment,exactly as expected when critical spin fluctuations are omitted.
+M241 Co2CrGe was a theory-only strong-spin-selective parent M4.0025,Tc367.7K,P_sigma0.9553;M242 Ni3Al is an experimentally established weak itinerant metal M0.5830,Tc53.9K,P_sigma-0.0684.The contrast calibrates the campaign away from high-polarization Heuslers.
+S0424 reports a3.568A,Tc41.5K and M0.23muB/cell;calculated Tc53.9K is+12.4K and M0.5830 is+0.3530muB/cell.S0423 gives LDA0.15muB/Ni versus calculated0.2250/Ni.S0425 confirms critical fluctuations omitted by the present method.
+Retain Ni3Al as a weak-itinerant method-calibration benchmark,not a high-polarization candidate.The result validates error direction;do not exploit Ni3Al doping unless a separate fluctuation-aware question is justified.

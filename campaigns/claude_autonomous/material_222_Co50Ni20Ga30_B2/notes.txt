@@ -1,0 +1,7 @@
+MATERIAL 222 - B2 Co50Ni20Ga30 (FSMA, T88 transfer test with verified Tc)
+Spec reload 2026-10-07T08:29:33Z; trend_review_078.
+1. Why: test T88 against verified Tc (about 300 K, S0316); Al->Ga and Co enrichment. Rejected: Co40Ni31Al29, Co37Ni34Ga29, Co46Ni27Ga27 (no verified Tc).
+2. Scan minimum at 5.46 end point; extension 5.50 bracketed; fit 5.442. M 0.659; Tc_tc 537 K; J Co-Co 14.3 meV; Co_B 1.84 / Co_A 1.02; rho 22.6; P_sigma 0.78.
+3. Frozen criteria met; preferred mechanism (Ga weakens J) refuted; T89: J transfers, Tc overestimated about 1.8x in the FSMA class.
+4. Next: leave FSMA family (or occupancy internal run).
+

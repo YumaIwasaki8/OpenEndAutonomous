@@ -1,0 +1,7 @@
+"property","run_id","stage","settings","source_file","status","unit","normalization"
+"orthorhombic_geometry","run_001b","go","so a/b/c verified","runs/run_001b_seed_retry/output_go.out","geometry_valid_solver_mapping_error","mixed","four MnB formula units in oP8 cell"
+"SCF","run_001d","go","two-type numerical symmetry retry","runs/run_001d_seed_retry3/output_go.out","error_cparot_mapping",NA,"four MnB formula units in oP8 cell"
+"DOS","not_run","dos","blocked by go error",NA,"not_calculated",NA,"four MnB formula units in oP8 cell"
+"exchange_Tc","not_run","j/tc","blocked by go error",NA,"not_calculated",NA,"four MnB formula units in oP8 cell"
+"transport_bz35","not_run","cnd","blocked by go error",NA,"not_calculated",NA,"four MnB formula units in oP8 cell"
+"transport_bz45","not_run","cnd","trigger never evaluated",NA,"not_calculated",NA,"four MnB formula units in oP8 cell"

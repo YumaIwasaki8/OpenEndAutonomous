@@ -1,0 +1,11 @@
+MATERIAL 028 - Fe0.50Co0.45Al0.05 B2 (A: Fe0.90Al0.10 | B: Co0.90Fe0.10)
+Spec reload 2026-09-28T19:16:57Z; trend_review_007.
+1. Why: test annealing-induced B2 order on the 027 Pareto point. Rejected: Fe0.50Co0.40Al0.10 A2, Al+Si A2, Ge A2.
+2. Results run_001: M 2.100 (Fe_A 2.84, Al -0.12, Co_B 1.67, Fe_B 2.32); DOS up 4.49 / dn 5.56 -> P_DOS -0.11; sigma up 4.398 / dn 0.0192 -> P_sigma 0.991; rho 9.84; Tc_tc 1748 K, Tc_j 1655 K.
+   run_002 cnd 44: P_sigma 0.9904, rho 10.14 (+3%).
+   run_003 partial order: P_sigma 0.969, rho 10.35, sigma_dn 0.065.
+3. Partially supported: P_sigma exceeded prediction; rho did not drop. Mechanism revised: order closes the minority channel; rho set by majority.
+4. Next: exploit B2 Co|Fe,sp - raise rho while keeping P_sigma > 0.95.
+
+
+VALIDATION ADDENDUM [2026-09-29T12:51:03Z] (reason: 047 lattice correction). E(a): 5.355 -5102.332311, 5.41 -5102.332729, 5.465 -5102.331340 Ry/cell -> parabolic minimum ~5.395 bohr (-0.27% vs baseline, within 0.5% tolerance). The 028 claim (P_sigma 0.991, Tc 1748 K, rho 9.84) is lattice-consistent within PBE; no property rerun (registered stopping rule).

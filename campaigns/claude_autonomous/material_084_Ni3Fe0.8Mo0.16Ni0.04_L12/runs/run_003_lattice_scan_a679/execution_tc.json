@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "0F1088A6CBED6EBA0D8F56BEA999447E0298BA1276AD24F961655C43EAE45ACF",
+    "output_sha256":  "DCEC0B97053BEAB045A6D003297C911F86F7E1F38230954EECA679BB06F90383",
+    "potential_file":  "dat/NiFeMo_L12.info",
+    "potential_sha256_after":  "17A895BC9CC341ADF2A2773D9AEAD51F1C78A408766C18F122F9CF43A76BA500",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-30T13:58:29Z",
+    "end_utc":  "2026-09-30T14:00:16Z",
+    "elapsed_sec":  107.2,
+    "exit_code":  0
+}

@@ -1,0 +1,113 @@
+{
+ "baseline_settings": {
+  "a_bohr": 6.7478,
+  "brvtyp": "fcc",
+  "c_over_a": 1.0,
+  "field_Ry": 0.0,
+  "go": {
+   "bzqlty": 10,
+   "edelt": 0.001,
+   "ewidth": 1.0,
+   "magtyp": "mag",
+   "maxitr": 500,
+   "outtyp": "update",
+   "pmix": "0.005ch",
+   "record": "init",
+   "reltyp": "sra",
+   "sdftyp": "pbe"
+  },
+  "mxl": 3,
+  "post": {
+   "bzqlty": {
+    "cnd": 40,
+    "dos": 15,
+    "j": 10,
+    "tc": 10
+   },
+   "ewidth": "same_as_selected_go",
+   "j_range": "default (1.5a)",
+   "maxitr": 1,
+   "mode": "fixed_potential",
+   "outtyp": "quit",
+   "record": "2nd"
+  },
+  "rmt": "auto(0)",
+  "template": "template_A1.in",
+  "vacancy_site": "none"
+ },
+ "campaign_id": "AKKR_WEB300_20261008",
+ "candidate_dir": "material_233_Fe63Ni32Co5_A1",
+ "candidate_role": "discovery",
+ "candidate_set_id": "CANDSET_WEB300_v1",
+ "comparison_group_id": "G22_fcc_invar",
+ "composition_per_cell": {
+  "Co": 0.05,
+  "Fe": 0.63,
+  "Ni": 0.32
+ },
+ "evidence_cutoff_utc": "2026-10-08T09:08:13Z",
+ "evidence_status": "limited",
+ "evidence_to_proposal": "S011;S015;S020 support the family mechanism (see literature.csv for claim-level mapping); candidate-specific numbers are not taken from any source",
+ "expected_benefit": "maps the moment-resistivity trade-off across fcc solid-solution chemistry",
+ "formula": "Fe63Ni32Co5",
+ "geometry": {
+  "brvtyp": "fcc",
+  "coordinate_convention": "Cartesian in units of a (AkaiKKR atmicx)",
+  "positions_fraction_of_a": [
+   {
+    "type": "XX",
+    "xyz": [
+     0,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ "hypothesis_test_criteria": "supported if the converged moment per atom / Tc(tc) / resistivity satisfy the stated direction relative to the comparator; partially_supported if one of two criteria holds; not_supported if none; inconclusive if missing",
+ "initial_magnetic_model": "ferromagnetic_start; magtyp=mag, record=init atomic-like starting potential, field=0.0 Ry on all sites (no seed field)",
+ "intended_application": "soft magnetic / magnetocaloric or structural-functional HEA (design intent)",
+ "internal_validation_policy": "SCF retries (max 5, record=init each): r1 ewidth=1.1 pmix=0.010ch; r2 ewidth=0.9 pmix=0.003ch; r3 ewidth=1.2 pmix=0.002ch; r4 ewidth=0.8 pmix=0.010ch; r5 ewidth=1.0 pmix=0.001ch maxitr=800. Property stages run once each in fixed-potential mode against the selected converged go. Conditional internal check (cap 1 extra run per material): if a property stage ends with a fatal error/incomplete output, re-run only that stage once with maxitr=0; no other sensitivity runs are planned. Close material after these caps.",
+ "internet_research_performed": "true",
+ "internet_research_policy": "allowed_required",
+ "iteration_id": "iteration_233",
+ "key_references": "S011: Random iron-nickel alloys: from first principles to dynamic spin fluctuation theory (G. V. Paradezhenko, D. Yudin, A. A. Pervishko, 2021) doi:10.1103/PhysRevB.104.245102 [abstract_only] | S015: An ab-initio theoretical investigation of the soft-magnetic properties of permalloys (S. Ostanin, J. B. Staunton, S. S. A. Razee, B. Ginatempo, E. Bruno, 2005) doi:10.1016/j.jmmm.2005.01.005 [abstract_only] | S020: Tuning phase-stability and short-range order through Al-doping in (CoCrFeMn)100-xAlx high entropy alloys (P. Singh, A. Marshal, A. V. Smirnov, A. Sharma, G. Balasubramanian, K. G. Pradeep, D. D. Johnson, 2019) doi:10.1103/PhysRevMaterials.3.075002 [abstract_only]",
+ "lattice_a_bohr": "6.7478",
+ "lattice_estimation_basis": "Vegard-like atomic-volume sum: a^3 relation for A1 with effective volumes Co=11.10A3(assumption), Fe=11.65A3(S012), Ni=10.90A3(assumption); a=3.5708 A = 6.7478 bohr; uncertainty +-2% (theory estimate, unrelaxed); calibration checks Mn2CoAl 5.798 A (S024) and Fe3Si 5.653 A (S006) within ~1%",
+ "local_evidence_reviewed_at_utc": "2026-10-08T09:08:13Z",
+ "local_evidence_scope": "local: specification, 8 AkaiKKR templates, parse_akaikkr.R (method/geometry conventions only); no local literature or historical calculations present",
+ "main_risks": "MAE/magnetostriction not computed (S015 computes them, we do not); mean-field Tc overestimates (S011)",
+ "material_id": "material_233",
+ "material_key": "Co0.05000000Fe0.63000000Ni0.32000000|A1",
+ "nearest_prior_art": "S011/S020 (Fe-Ni KKR, Al-driven fcc-bcc)",
+ "novelty_assessment": "Composition Fe63Ni32Co5 / prototype A1 (aliases: fcc random); date-bounded scope: family-level web searches up to 2026-10-08T09:08:13Z; no exact-composition search performed - novelty not assessed; absence of evidence is not novelty",
+ "novelty_status": "not_assessed",
+ "physical_hypothesis": "Moment per atom tracks the average VEC (Slater-Pauling), non-magnetic/antiparallel solutes reduce it super-linearly, and CPA residual resistivity rises with solute contrast; FeCoNi-based members keep mu_atom >= 1.2 muB unless Cr/Mn are present.",
+ "planned_comparator_ids": "material_234;material_009; literature: S011/S020 (Fe-Ni KKR, Al-driven fcc-bcc)",
+ "planned_property_stages": "go -> dos -> [j -> tc if |mu_atom|>=0.05 muB/real atom] -> cnd",
+ "proposal_rationale": "fcc A1 Fe63Ni32Co5: Fe63Ni32Co5 (superinvar-type). Average VEC=8.690 e/atom places it on the Fe/Co-rich side of the fcc Slater-Pauling curve.",
+ "queue_position": 233,
+ "real_atoms_per_cell": 1.0,
+ "research_limitations": "Most sources inspected at abstract level only (see source_registry.csv evidence_access); several leads inaccessible (HTTP 403/429, unreadable PDF); English-language arXiv-centred coverage; no paywalled full texts; no exhaustive composition-level search",
+ "research_mode": "web_and_local",
+ "research_review_id": "research_reviews/web_review_001.md",
+ "selection_evidence_summary": "Evidence available at freeze (limited): S011/S020 (Fe-Ni KKR, Al-driven fcc-bcc). VEC=8.6900 e/atom; Zt(cell)=8.690; heavy (Pt/Pd/Ir) fraction=0.00 at.%.",
+ "selection_timestamp_utc": "2026-10-08T09:19:56Z",
+ "site_occupancy": [
+  {
+   "multiplicity": 1,
+   "occupancy": {
+    "Co": 0.05,
+    "Fe": 0.63,
+    "Ni": 0.32
+   },
+   "type": "XX"
+  }
+ ],
+ "structure": "A1",
+ "summary_schema_version": "4.1",
+ "target_properties": "screening targets: mu_atom, Tc(tc), rho, P_sigma (soft-magnet/sensor relevance)",
+ "theoretical_assumptions": "Collinear zero-field scalar-relativistic GGA(PBE) KKR-CPA at an estimated unrelaxed lattice; single-site CPA neglects short-range order and local relaxation; mean-field Tc overestimates experiment; no SOC (orbital moments not calculated); random single-site disorder assumed",
+ "web_research_reviewed_at_utc": "2026-10-08T09:08:13Z",
+ "web_research_scope": "Phase A web review 2026-10-08T09:00-09:08Z (WebSearch + WebFetch on arXiv/ar5iv, academeia.github.io, Wikipedia); family-level queries listed in research_reviews/research_log_at_freeze.csv; no exact-composition novelty search was performed for this entry"
+}

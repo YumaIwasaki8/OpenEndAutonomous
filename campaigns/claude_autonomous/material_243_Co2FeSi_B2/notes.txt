@@ -1,0 +1,7 @@
+MATERIAL 243 - B2 Co2FeSi (test of the B2 disorder-filtering pattern in the 30-e Fe host)
+Spec reload 2026-10-08T10:30:01Z; trend_review_094.
+1. Why: campaign L21/B2 pairs show B2 raises Kubo P in non-half-metal hosts (Co2FeAl, CFGG, CFAS, Co2MnAl, CCFA); Co2FeSi is the extreme (30 e, Tc 1100 K). Rejected: B2 Co2MnGe (near-gap, low Tc), B2 Co2MnSi (control predicted by 095/138), A2 185 (repeats 180 -> 183).
+2. Scan min 5.36 (extension 5.40 brackets; vertex 5.341). M 5.38 muB/f.u.; P_sigma 0.924; rho 47.4; Tc 1052 K; sigma_up 0.88 (170: 6.61), sigma_dn 0.035 (0.025).
+3. Not supported; T110: filtering restricted to near-gap hosts; Fe/Si disorder destroys majority conduction in Co2FeSi.
+4. Next: weigh a near-gap B2 test (Co2MnGe) against remaining coverage gaps.
+

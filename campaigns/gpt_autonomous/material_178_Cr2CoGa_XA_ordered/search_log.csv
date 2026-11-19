@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q177_01","2026-09-30T00:45:26Z","exact","web_primary_publishers","Cr2CoGa inverse Heusler","all","primary experiment","S0198;S0324","phase mixture risk"
+"Q177_02","2026-09-30T00:45:26Z","lattice","web_primary_publishers","Cr2CoGa lattice5.80","all","experimental lattice","S0198;S0324","ordered fraction"
+"Q177_03","2026-09-30T00:45:26Z","Tc","web_primary_publishers","Cr2CoGa Tc750K","all","high-Tc report","S0198;S0324","route-sensitive"
+"Q177_04","2026-09-30T00:45:26Z","disorder","web_primary_publishers","Cr2CoGa B2 disorder20.5K","all","conflict retained","S0198;S0324","different sample order"
+"Q177_05","2026-09-30T00:45:26Z","alternatives","web_primary_publishers","Cr2CoP As Ga In","all","four alternatives","S0198;S0324","mixed"

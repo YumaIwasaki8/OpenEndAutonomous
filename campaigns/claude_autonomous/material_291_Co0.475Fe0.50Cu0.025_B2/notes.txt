@@ -1,0 +1,7 @@
+MATERIAL 291 - B2 Co47.5Fe50Cu2.5, Cu site-preference test
+Spec reload 2026-10-09T23:48:10Z; trend_review_102 (decision); trend_review_103 written after the result.
+1. Why: after T156 (Zn site-specific, Fe-site preferred), test Cu, which is in the top point 185. Rejected: Co0.475Fe0.50Al0.025 (lower ranking impact), 185 site swap (internal, confounded by Co_B), A2 Co0.50Fe0.45Cu0.025Zn0.025 (predicted loss).
+2. Alpha scan bracketed (vertex 5.389). dE(beta-alpha) -0.33 mRy/cell (indistinguishable). Alpha: P_sigma 0.9951 (cnd 60), rho 4.11 (cnd 60; 4.67 cnd 44), Tc 1823 K, M 2.186. Beta: 0.943 / 4.02 / 1819 K, sigma_dn x12.
+3. Inconclusive (ground-state arrangement undetermined); alpha passes all, beta fails (a).
+4. T158: Cu site-specific but no energetic preference for its working site; alpha is a new Pareto point conditional on site order; rho mesh-sensitive (-12%). Exploitation interrupt.
+

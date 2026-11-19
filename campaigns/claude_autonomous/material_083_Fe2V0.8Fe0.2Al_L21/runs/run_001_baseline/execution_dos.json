@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "589AF17A8C0288D1765B1A792FFCC237034C887B1E15C333051707F5CFFA6AAF",
+    "output_sha256":  "C84488F8B273F12B1151AC5BD8F853A94EC59CBB5CBAAF29C23F7E210F25C96D",
+    "potential_file":  "dat/Fe22V08Al_L21.info",
+    "potential_sha256_after":  "231CCACF14B6759C162B39F912789652A1D3DFE9C57F1AD45BB1C8DC826AC71C",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-30T12:56:01Z",
+    "end_utc":  "2026-09-30T12:57:15Z",
+    "elapsed_sec":  74.1,
+    "exit_code":  0
+}

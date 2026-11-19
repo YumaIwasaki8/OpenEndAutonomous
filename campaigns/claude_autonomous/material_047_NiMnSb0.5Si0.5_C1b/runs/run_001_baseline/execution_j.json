@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "j",
+    "tag":  "",
+    "input":  "input_j.in",
+    "output":  "output_j.out",
+    "input_sha256":  "33A11AF509020043C47B5CF8B01C8E0A61945BC158126A74A495B97159CBB010",
+    "output_sha256":  "CEBB82F87EF2B3BC80C5C4BD0B7F38AD1B0AC125BBA639157A45CECC2161DF5A",
+    "potential_file":  "dat/NiMnSb5Si5_C1b.info",
+    "potential_sha256_after":  "570AA89513A1FF4EDDBB6671DCF767FE5653882F844236685ECD0361E3F73149",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-29T06:00:43Z",
+    "end_utc":  "2026-09-29T06:01:57Z",
+    "elapsed_sec":  73.8,
+    "exit_code":  0
+}

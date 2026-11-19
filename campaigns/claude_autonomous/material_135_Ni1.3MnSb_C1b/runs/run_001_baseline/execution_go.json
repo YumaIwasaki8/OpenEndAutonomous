@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "8A80C65CD2AEC3AD3D889B88ABCF90ECA932ADBD7524F15B622EF2A90B467970",
+    "output_sha256":  "60F8951581EA90E67DF60CC49374EFE4A1ABFBD5948D73BC085A05B9A0EDFD8B",
+    "potential_file":  "dat/N13MS_C1b.info",
+    "potential_sha256_after":  "836555D582D7499D1810240A3D79CE173E25249D77E149163A7917A51B9A89E8",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-04T10:13:26Z",
+    "end_utc":  "2026-10-04T10:39:51Z",
+    "elapsed_sec":  1584.8,
+    "exit_code":  0
+}

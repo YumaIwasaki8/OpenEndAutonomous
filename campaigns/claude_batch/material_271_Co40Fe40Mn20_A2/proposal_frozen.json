@@ -1,0 +1,113 @@
+{
+ "baseline_settings": {
+  "a_bohr": 5.3804,
+  "brvtyp": "bcc",
+  "c_over_a": 1.0,
+  "field_Ry": 0.0,
+  "go": {
+   "bzqlty": 10,
+   "edelt": 0.001,
+   "ewidth": 1.0,
+   "magtyp": "mag",
+   "maxitr": 500,
+   "outtyp": "update",
+   "pmix": "0.005ch",
+   "record": "init",
+   "reltyp": "sra",
+   "sdftyp": "pbe"
+  },
+  "mxl": 3,
+  "post": {
+   "bzqlty": {
+    "cnd": 40,
+    "dos": 10,
+    "j": 10,
+    "tc": 10
+   },
+   "ewidth": "same_as_selected_go",
+   "j_range": "default (1.5a)",
+   "maxitr": 1,
+   "mode": "fixed_potential",
+   "outtyp": "quit",
+   "record": "2nd"
+  },
+  "rmt": "auto(0)",
+  "template": "template_A2.in",
+  "vacancy_site": "none"
+ },
+ "campaign_id": "AKKR_WEB300_20261008",
+ "candidate_dir": "material_271_Co40Fe40Mn20_A2",
+ "candidate_role": "discovery",
+ "candidate_set_id": "CANDSET_WEB300_v1",
+ "comparison_group_id": "G25_bcc_CoMnFe",
+ "composition_per_cell": {
+  "Co": 0.4,
+  "Fe": 0.4,
+  "Mn": 0.2
+ },
+ "evidence_cutoff_utc": "2026-10-08T09:08:13Z",
+ "evidence_status": "theory_only",
+ "evidence_to_proposal": "S018 support the family mechanism (see literature.csv for claim-level mapping); candidate-specific numbers are not taken from any source",
+ "expected_benefit": "bcc-matched MTJ electrode chemistry with Co-Mn-Fe moment",
+ "formula": "Co40Fe40Mn20",
+ "geometry": {
+  "brvtyp": "bcc",
+  "coordinate_convention": "Cartesian in units of a (AkaiKKR atmicx)",
+  "positions_fraction_of_a": [
+   {
+    "type": "XX",
+    "xyz": [
+     0,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ "hypothesis_test_criteria": "supported if the converged moment per atom and mean-field Tc(tc) satisfy the stated direction/threshold relative to the planned comparator; partially_supported if only moment or Tc criterion holds; not_supported if both fail; inconclusive if SCF/tc missing",
+ "initial_magnetic_model": "ferromagnetic_start; magtyp=mag, record=init atomic-like starting potential, field=0.0 Ry on all sites (no seed field)",
+ "intended_application": "bcc electrode for MgO-barrier MTJs (design intent only)",
+ "internal_validation_policy": "SCF retries (max 5, record=init each): r1 ewidth=1.1 pmix=0.010ch; r2 ewidth=0.9 pmix=0.003ch; r3 ewidth=1.2 pmix=0.002ch; r4 ewidth=0.8 pmix=0.010ch; r5 ewidth=1.0 pmix=0.001ch maxitr=800. Property stages run once each in fixed-potential mode against the selected converged go. Conditional internal check (cap 1 extra run per material): if a property stage ends with a fatal error/incomplete output, re-run only that stage once with maxitr=0; no other sensitivity runs are planned. Close material after these caps.",
+ "internet_research_performed": "true",
+ "internet_research_policy": "allowed_required",
+ "iteration_id": "iteration_271",
+ "key_references": "S018: Magnetic anisotropy energy of disordered tetragonal Fe-Co systems from ab initio alloy theory (I. Turek, J. Kudrnovsky, K. Carva, 2012) doi:10.1103/PhysRevB.86.174430 [abstract_only]",
+ "lattice_a_bohr": "5.3804",
+ "lattice_estimation_basis": "Vegard-like atomic-volume sum: a^3 relation for A2 with effective volumes Co=11.10A3(assumption), Fe=11.65A3(S012), Mn=12.20A3(assumption); a=2.8472 A = 5.3804 bohr; uncertainty +-2% (theory estimate, unrelaxed); calibration checks Mn2CoAl 5.798 A (S024) and Fe3Si 5.653 A (S006) within ~1%",
+ "local_evidence_reviewed_at_utc": "2026-10-08T09:08:13Z",
+ "local_evidence_scope": "local: specification, 8 AkaiKKR templates, parse_akaikkr.R (method/geometry conventions only); no local literature or historical calculations present",
+ "main_risks": "bcc metastability; Mn moment orientation may be antiparallel; A2 random model",
+ "material_id": "material_271",
+ "material_key": "Co0.40000000Fe0.40000000Mn0.20000000|A2",
+ "nearest_prior_art": "No verified quantitative comparator was identified in the inspected sources",
+ "novelty_assessment": "Composition Co40Fe40Mn20 / prototype A2 (aliases: bcc random); date-bounded scope: family-level web searches up to 2026-10-08T09:08:13Z; no exact-composition search performed - novelty not assessed; absence of evidence is not novelty",
+ "novelty_status": "not_assessed",
+ "physical_hypothesis": "Mn couples ferromagnetically and moment per atom >= 1.8 muB.",
+ "planned_comparator_ids": "material_270; literature: No verified quantitative comparator was identified in the inspected sources",
+ "planned_property_stages": "go -> dos -> [j -> tc if |mu_atom|>=0.05 muB/real atom] -> cnd",
+ "proposal_rationale": "Metastable bcc Co40Fe40Mn20: bcc Co-Mn-based alloys are a search lead for high-TMR electrodes (unverified); tests whether Fe stabilizes a high bcc moment with Mn parallel.",
+ "queue_position": 271,
+ "real_atoms_per_cell": 1.0,
+ "research_limitations": "Most sources inspected at abstract level only (see source_registry.csv evidence_access); several leads inaccessible (HTTP 403/429, unreadable PDF); English-language arXiv-centred coverage; no paywalled full texts; no exhaustive composition-level search",
+ "research_mode": "web_and_local",
+ "research_review_id": "research_reviews/web_review_001.md",
+ "selection_evidence_summary": "Evidence available at freeze (theory_only): No verified quantitative comparator was identified in the inspected sources. VEC=8.2000 e/atom; Zt(cell)=8.200; heavy (Pt/Pd/Ir) fraction=0.00 at.%.",
+ "selection_timestamp_utc": "2026-10-08T09:19:56Z",
+ "site_occupancy": [
+  {
+   "multiplicity": 1,
+   "occupancy": {
+    "Co": 0.4,
+    "Fe": 0.4,
+    "Mn": 0.2
+   },
+   "type": "XX"
+  }
+ ],
+ "structure": "A2",
+ "summary_schema_version": "4.1",
+ "target_properties": "screening targets: mu_atom >= 1.8 muB, P_sigma, Tc(tc) > 800 K",
+ "theoretical_assumptions": "Collinear zero-field scalar-relativistic GGA(PBE) KKR-CPA at an estimated unrelaxed lattice; single-site CPA neglects short-range order and local relaxation; mean-field Tc overestimates experiment; no SOC (orbital moments not calculated); random single-site disorder assumed",
+ "web_research_reviewed_at_utc": "2026-10-08T09:08:13Z",
+ "web_research_scope": "Phase A web review 2026-10-08T09:00-09:08Z (WebSearch + WebFetch on arXiv/ar5iv, academeia.github.io, Wikipedia); family-level queries listed in research_reviews/research_log_at_freeze.csv; no exact-composition novelty search was performed for this entry"
+}

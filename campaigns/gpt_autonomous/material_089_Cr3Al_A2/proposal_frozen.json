@@ -1,0 +1,4 @@
+list(material_id = "material_089", iteration_id = "iteration_089", 
+    frozen_at_utc = "2026-09-27T21:36:28Z", formula = "Cr3Al", 
+    prototype = "A2", a_bohr = 11.1304868740458, hypothesis = "After alternating diagnostic fields are removed,the four chemically identical Cr0.75Al0.25 CPA sites retain Cr1/Cr3 moments opposed to Cr2/Cr4,nearly cancel the cell moment,and produce strong spin-selective DOS/current consistent with disorder-enabled compensation reported by S0212.", 
+    criteria = "Support:valid fcc four-site geometry,alternating Cr signs,|M|<.05/atom,|P_DOS|>.70,|P_sigma|>.70,rho<1000. Partial:alternating signs and compensation with either polarization below target. Refute:parallel Cr sites,|M|>.20/atom,both |P|<.30 or rho>5000. Seed is excluded;small-net default skips j/tc;P_sigma>=.95 triggers bz45 check.")

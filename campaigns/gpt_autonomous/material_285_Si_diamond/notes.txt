@@ -1,0 +1,9 @@
+Material285 frozen
+M284 established MgO as an insulating B1 transport-null with invalid cnd. M285 diversifies to elemental diamond-cubic silicon,testing a canonical covalent indirect-gap semiconductor under the same mandatory zero-field and transport-validity rules while predeclaring that fixed-broadening PBE cannot model intrinsic carrier activation.
+Ideal diamond Si releases below0.05muB/atom and is an indirect-gap semiconductor;zero-temperature cnd may be invalid and must not be promoted.
+Fixed-cell PBE/SRA,no quantitative gap correction,phonons,doping,carrier activation,temperature,defects or surfaces;fixed broadening may invalidate cnd.
+Material285 final
+Ideal diamond Si released to M=0,so mandatory j/tc skipping applies.P_DOS and P_sigma are zero;the bz35 fixed-broadening scalar rho is 85.59 micro-ohm-cm and must not be interpreted as intrinsic semiconductor resistivity because carrier activation and the quantitative gap are absent.The trigger was false,so exactly zero bz45 runs were made.
+M284 MgO produced invalid cnd as an ionic wide-gap null,whereas Si yields a finite 85.59 fixed-broadening value despite being a semiconductor.This contrast demonstrates that solver cnd validity is not equivalent to physical dc conductivity.
+S0544 fixes a=5.430941A.S0545 establishes diamond-Si bands and effective masses.S0546 reports about1.12eV gap and thermally/dopant activated electrical behavior.The calculated 85.59 value lacks those carrier populations and is not directly comparable.
+Retain Si as a warning that valid cnd output for semiconductors is not intrinsic dc transport.After full reload select a distinct exact material and preserve this interpretation rule.

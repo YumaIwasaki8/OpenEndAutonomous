@@ -1,0 +1,4 @@
+list(material_id = "material_116", frozen_at_utc = "2026-09-28T10:43:04Z", 
+    formula = "CoFeCrGa", site_occupancy = "{\"4a\":{\"Co\":0.5,\"Fe\":0.5},\"4b\":{\"Co\":0.5,\"Fe\":0.5},\"4c\":{\"Cr\":0.5,\"Ga\":0.5},\"4d\":{\"Cr\":0.5,\"Ga\":0.5}}", 
+    a_bohr = 10.811123158984, hypothesis = "Randomizing Co/Fe over one site pair and Cr/Ga over the other preserves the ferrimagnetic ~2muB electron count and Tc above400K but introduces enough spin-dependent scattering to yield finite resistivity;useful P_sigma would show that the disorder-driven electronic reconstruction does not destroy bulk current selectivity.", 
+    criteria = "Support:M1.5-2.3,Tc_tc>=400K,P_sigma>=.80,rho<=150. Partial:any three,including finite magnetism/Tc and P_sigma>=.60. Refute:M<.5 or P_sigma<.40 or rho>300. P_sigma>=.95 triggers exactly one bz45 cnd validation;otherwise close after baseline.")

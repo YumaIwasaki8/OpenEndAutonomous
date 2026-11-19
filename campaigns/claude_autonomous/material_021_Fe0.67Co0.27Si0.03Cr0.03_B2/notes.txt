@@ -1,0 +1,9 @@
+MATERIAL 021 - Fe0.67Co0.27Si0.03Cr0.03 B2 (ordered-state design curve)
+Spec reload 2026-09-28T17:44:58Z; trend_review_005 used.
+1. Why: map ordered-state design curve after 020. Rejected: site-swap (internal run), A2 counterpart (less relevant), Ni-Fe exploration (deferred to next).
+2. Occupancy: A Fe0.94Cr0.06, B Co0.54Fe0.40Si0.06.
+3. Results: M 2.132 (A Fe 2.67, Cr -1.81; B Co 1.77, Fe 2.45, Si -0.11). sigma up 0.751 / dn 0.150 -> P_sigma 0.67; rho 48.24. Tc_tc 1709 K. DOS/cell up 6.33 dn 11.81.
+4. Supported (narrow on rho). Ordered-state rho controlled mainly by Cr content.
+5. Procedural: props chained after go in one background script; go verified converged before props began. An attempt to stop/relaunch the chained job was denied by the permission system; outcome unaffected.
+6. Next: exploration (new host) per trend_review_005.
+

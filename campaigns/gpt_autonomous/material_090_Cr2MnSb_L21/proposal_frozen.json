@@ -1,0 +1,4 @@
+list(material_id = "material_090", iteration_id = "iteration_090", 
+    frozen_at_utc = "2026-09-27T21:59:55Z", formula = "Cr2MnSb", 
+    prototype = "L21", a_bohr = 11.5993279255654, hypothesis = "At the S0202 L21 lattice,zero-field Cr moments remain parallel to one another and antiparallel to Mn,producing near-zero net moment and strong DOS/current polarization rather than the nonmagnetic collapse of M089.", 
+    criteria = "Support:valid L21,Cr*Mn<0,|M|<.05/atom,|P_DOS|>.80,|P_sigma|>.80,rho<300. Partial:opposed local moments and compensation with one polarization>.50. Refute:local moments collapse,parallel Cr/Mn,|M|>.20/atom or both |P|<.30. Seed excluded;small-net skips j/tc;P_sigma>=.95 triggers bz45.")

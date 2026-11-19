@@ -1,0 +1,6 @@
+MATERIAL 157 - Co2(Mn0.625Fe0.375)Al L21 (Y-site disorder at 28.375 e)
+Spec reload 2026-10-05T00:56:20Z; trend_review_050.
+1. Why: test disorder location (Y vs Z) at fixed e and order, transferring 134. Rejected: partial order of 156 (internal), Co0.50Mn0.1875Fe0.0625Al0.1875Si0.0625 L21 (confounded), Co0.50Mn0.25Al0.125Ga0.125 L21 (wrong e), Co0.50Fe0.125Cr0.125Al0.25 L21 (poor PCAR S0248).
+2. Fit 10.819; M 4.46; E_F on minority valence edge (pseudogap minimum at +0.01 Ry); P_sigma 0.759; rho 26.0; Tc_tc 812 K.
+3. Not supported. E_F placement, not disorder location, is decisive; T42 information gain falling.
+

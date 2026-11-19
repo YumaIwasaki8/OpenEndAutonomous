@@ -1,0 +1,13 @@
+{
+  "campaign_id": "akaikkr_web300_20261008",
+  "candidate_set_id": "web300_fixed_v1",
+  "material_id": "material_248",
+  "run_id": "run_001_baseline",
+  "attempt": 0,
+  "frozen_proposal_sha256": "79a71a79a3bf581e415fc19d2ebfa56aea67b8f966da7bd785f4ac911a0049c5",
+  "hypothesis": "The ordered L21 backbone fixes Co2Fe while q=0.40 Si->Al substitution shifts valence count through the predicted minority-gap region. The hypothesis is supported only if validated AkaiKKR observables improve against within_group:L21_Co2FeSi_Al without an offsetting collapse in magnetic order or transport.",
+  "comparator": "material_246;SRC012",
+  "settings": "edelt=0.001 Ry; ewidth=1.0 Ry; sra; pbe; mag; bzqlty from prototype template; maxitr=500; pmix=0.005ch",
+  "prepared_utc": "2026-10-08T08:00:10Z",
+  "status": "prepared"
+}

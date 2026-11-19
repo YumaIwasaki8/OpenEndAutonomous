@@ -1,0 +1,5 @@
+Material228 final
+Ideal cubic-parent SrRuO3 gives M2.0335muB/f.u.,Tc 265.9K,P_DOS -0.3054,P_sigma 0.2166 and rho 20.51 micro-ohm-cm.The opposite-sign DOS/current asymmetry and |delta P|0.5221 support a velocity-weighted transport mechanism,but the absolute transport polarization remains far below the experimental ballistic magnitude0.51.
+Versus M057 La0.7Sr0.3MnO3 perovskite,M3.6788->2.0335,Tc612.9->265.9K,P_sigma1.0000->0.2166 and rho20.43->20.51.SrRuO3 is a lower-Tc 4d itinerant metal with weaker computed current polarization but much lower resistivity.
+S0393 reports distorted-perovskite Tc160K,M1.6muB,residual rho5.6-6.8 and ballistic Pt0.51+/-0.02 versus DOS P0.091-0.2.The cubic parent overestimates Tc (265.9K) and gives smaller Pt 0.2166 but reproduces a strong DOS/current distinction.S0394 independently supports itinerant FM,Tc160+/-5K,M1.4+/-0.4 and metallicity.
+Treat the DOS/current separation as supported mechanistic evidence but do not equate the cubic-parent Kubo value with ballistic PCAR.Select a distinct eligible material after reload;an orthorhombic SrRuO3 cell is a same-material structural follow-up,not a new material.

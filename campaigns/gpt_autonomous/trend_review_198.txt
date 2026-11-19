@@ -1,0 +1,5 @@
+2026-10-03T04:48:40Z
+trend_review_198
+M290 closes GaP indirect III-V control.
+Decision:c-BN ultra-wide-gap transport-null audit.
+Sources:S0558;S0559;S0560

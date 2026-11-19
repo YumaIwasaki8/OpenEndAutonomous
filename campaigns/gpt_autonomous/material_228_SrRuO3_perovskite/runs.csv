@@ -1,0 +1,4 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_seed","not_converged_seed_attempt0",0,"2026-10-01T08:04:40Z","2026-10-01T08:20:06Z","material_228_SrRuO3_perovskite/runs/run_001_seed","seed excluded;attempt0 not converged after800 iterations at ewidth1.4 pmix0.005ch;charge/moment oscillation"
+"run_002","production_zero_field","complete_valid_no_validation_trigger",0,"2026-10-01T08:30:04Z","2026-10-01T08:51:52Z","material_228_SrRuO3_perovskite/runs/run_002_zero_field","mandatory release"
+"run_001_retry_01","diagnostic_seed_retry_01","complete_seed_excluded",1,"2026-10-01T08:20:06Z","2026-10-01T08:30:04Z","material_228_SrRuO3_perovskite/runs/run_001_retry_01","allowed rational retry:ewidth1.8 pmix0.003ch;seed excluded"

@@ -1,0 +1,3 @@
+list(material_id = "material_057", run_id = "run_001", frozen_at_utc = "2026-09-27T06:37:59Z", 
+    settings = list(a_bohr = 7.31890928067561, sites = "La0.7Sr0.3@A;Mn@B;O@faces", 
+        prototype = "pseudocubic_perovskite"))

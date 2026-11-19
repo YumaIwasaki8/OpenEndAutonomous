@@ -1,0 +1,6 @@
+MATERIAL 069 - Fe3(Si0.62Al0.28Sn0.10) D03 (Sn-on-Al Sendust)
+Spec reload 2026-09-29T23:28:41Z (after a logged premature stamp); trend_review_019.
+1. Why: test whether S0083's Sn@Al resistivity gain is intrinsic, against the calibrated 068 host. Rejected: Fe0.75Si0.13Al0.095Sn0.025 (Sn@Si unfavourable), Fe0.75Si0.155Al0.07Ge0.025 (follow-up), Fe0.70Co0.05Si0.155Al0.095 (targets Ms).
+2. E(a) min ~10.83. M 1.400 (-1.3%); rho 12.29 (+4%); P_sigma 0.57; Tc_tc 1109 K.
+3. Not supported: Z-site chemistry is a weak lever; Fe-sublattice disorder controls intrinsic rho. S0083's gain likely extrinsic.
+

@@ -1,0 +1,5 @@
+2026-10-02T22:39:00Z
+trend_review_179
+M270 closes spin-balanced B1 VN endpoint.
+Decision:B1 TiC controlled anion comparator.
+Sources:S0503;S0504;S0505

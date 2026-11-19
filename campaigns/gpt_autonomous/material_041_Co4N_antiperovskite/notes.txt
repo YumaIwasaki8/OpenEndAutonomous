@@ -1,0 +1,4 @@
+Material 041 final interpretation
+M=6.3816 P_DOS=-0.860446 Tc_j=1158.103 Tc_tc=1136.447 P_sigma_bz45=-0.577682801 rho_bz45=6.94691
+Mesh passed dP=+0.010472 drho=-0.30%
+Hypothesis refuted in sign; strong magnitude retained; nitride branch stopped.

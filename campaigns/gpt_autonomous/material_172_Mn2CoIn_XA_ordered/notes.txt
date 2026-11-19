@@ -1,0 +1,5 @@
+Material172 final
+Reduced-lattice Mn2CoIn selects an all-parallel high-moment branch(absM=7.8315) rather than predicted2muB. It has enormous mean-field Tc1871.881K and mesh-stable P_sigma 0.962729 to 0.961666 with rho 5.03 to 5.16,but moment explicitly refutes the hypothesis;P_DOS-0.0421 is nearly unpolarized.
+Versus supported M171,absM NA->7.8315 jumps to the wrong branch,Tc NA->1871.9K and conductivity increase dramatically,while P_DOS NA->-0.0421 collapses despite high velocity-weighted P_sigma.
+S0316/S0317 predict near2muB and Tc845K for inverse Mn2CoIn while documenting instability near experimental lattice. At reduced6.04A AkaiKKR gives M7.8315 and Tc1871.9K,identifying the same magnetic-instability problem rather than confirming the intended branch.
+Close Mn2CoIn as a high-performance wrong-branch comparator. Do not tune seed fields or count alternate branches as new materials;after full reload move to a distinct composition with better structural stability.

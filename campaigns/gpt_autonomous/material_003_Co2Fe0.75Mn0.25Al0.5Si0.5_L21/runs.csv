@@ -1,0 +1,3 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","baseline","complete_valid",0,"2026-09-26T04:32:25Z","2026-09-26T04:43:29Z","material_003_Co2Fe0.75Mn0.25Al0.5Si0.5_L21/runs/run_001_baseline","Frozen Fe/Mn mechanism-test baseline"
+"run_002","transport_mesh_check","complete_valid",0,"2026-09-26T04:44:29Z","2026-09-26T04:56:35Z","material_003_Co2Fe0.75Mn0.25Al0.5Si0.5_L21/runs/run_002_transport_mesh_check","Registered because baseline P_sigma is Pareto-level and rho narrowly misses threshold"

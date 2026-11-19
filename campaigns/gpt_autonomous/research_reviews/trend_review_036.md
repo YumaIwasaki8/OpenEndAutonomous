@@ -1,0 +1,9 @@
+# Trend Review 036 — Fe-rich B2 Co–Fe–Al dynamics branch
+
+Created for material 112 after the stoichiometric Co2FeAl order ladder closed. The campaign needs one composition-level exploitation point before leaving the family.
+
+Material 111 established an ordered low-rho/high-Tc endpoint (P_sigma 0.97423, rho 5.51 μΩ cm, Tc 1288.7 K), while material 110 B2 retained higher P_sigma 0.996962 with rho 27.07 and Tc 1062.2 K. Abegail et al. 2026 (S0236) synthesized the exact Fe2−xCo1+xAl B2 nanoparticle series including Co1.8Fe1.2Al, but report that secondary phases and chemical disorder affect magnetism. Chen et al. 2019 (S0237) independently grew Co2+xFe1−xAl epitaxial films and found the minimum Gilbert damping, 0.0065, at x=−0.2—exactly Co1.8Fe1.2Al. This gives a device-relevant reason to test Fe enrichment rather than superficial novelty.
+
+The mechanism is not predetermined: adding Fe lowers valence-electron count, may change the minority DOS and exchange, and adds Co/Fe disorder on the nominal X sublattice. A two-sublattice B2 CPA model with Co0.9Fe0.1 on the X-like site and Fe0.5Al0.5 on the Y/Z-like site preserves the exact formula and separates this composition from stoichiometric B2. AkaiKKR can evaluate bulk DOS, exchange and Kubo current, but not damping, anisotropy, secondary phases, short-range order or interfaces.
+
+The identity audit found that exact Co1.8Fe1.2Al B2 is already material 030 (P_sigma 0.993272, rho 45.71 μΩ cm, Tc 990.6 K), so it must not be recommitted. Select the unique symmetric Co-rich film composition Co2.2Fe0.8Al B2 instead. This directly tests whether adding valence electrons lowers rho relative to the Fe-rich point while preserving P_sigma≥0.95 and Tc≥800 K. Leave the Co–Fe–Al family after this bounded point unless it improves at least two bulk objectives.

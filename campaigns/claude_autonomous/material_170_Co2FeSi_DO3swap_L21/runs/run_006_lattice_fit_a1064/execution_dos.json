@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "E89830D6ADE4F1226E5F031A4A59C1A55694F6051A59EF92F4A626B81C03DF8F",
+    "output_sha256":  "DBCC9EA4CA00A6886A5BC55ACB2E5BC8147835D3AE13D483D6A47D368C3662CD",
+    "potential_file":  "dat/Co2FeSi_DO3swap.info",
+    "potential_sha256_after":  "3B24CE0D5CFD23362E172DE5C4E4C4F80F78DF563301074B1FB31B5EF7A8D575",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-05T15:22:59Z",
+    "end_utc":  "2026-10-05T15:24:11Z",
+    "elapsed_sec":  72,
+    "exit_code":  0
+}

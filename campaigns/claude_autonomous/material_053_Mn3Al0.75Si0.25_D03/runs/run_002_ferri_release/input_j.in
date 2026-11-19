@@ -1,0 +1,23 @@
+c---------------------- j ----------------------
+     j   dat/Mn3Al75Si25_D03f
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     fcc     10.9240 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      8        300    0.005ch
+c    ntyp
+      3
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    MnY     1       0      0.000     3   25    1.000000
+    MnX     1       0      0.000     3   25    1.000000
+    Z       2       0      0.000     3   13    0.750000
+                                            14    0.250000
+c   natm
+     4
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     MnY
+      0.250000    0.250000    0.250000     MnX
+      0.500000    0.500000    0.500000     Z
+      0.750000    0.750000    0.750000     MnX
+c------------------------------------------------------------

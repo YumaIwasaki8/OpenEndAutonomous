@@ -1,0 +1,14 @@
+Material294 frozen
+M293 AlP was spin balanced but its enormous fixed-broadening rho could not represent mobility. M294 selects cubic BAs,where primary experiments establish exceptional ambipolar mobility and thermal conductivity,providing a stringent demonstration that scalar cnd cannot substitute for carrier/phonon physics.
+Ideal cubic BAs releases below0.05muB/atom and is spin balanced;fixed-broadening cnd will not quantitatively reproduce measured ambipolar mobility or thermal transport.
+Fixed-cell PBE/SRA,no quantitative gap,electron-phonon coupling,impurity scattering,carrier populations,temperature,hot carriers or thermal transport;fixed broadening controls cnd.
+Material294 final
+Ideal cubic BAs released to M=0, so mandatory j/tc skipping applies. P_sigma=0 and P_DOS=0. The bz35 fixed-broadening scalar rho 411.41 micro-ohm-cm is not a carrier mobility or thermal conductivity. The trigger was false, so exactly zero bz45 runs were made.
+BAs fixed-broadening rho 411.41 is far below AlP 508372.22, while c-BN lacked a valid scalar cnd result. This contrast is a solver-model response, not a mobility ranking; unlike those controls, BAs has direct experimental ambipolar-mobility benchmarks.
+S0566 reports room-temperature ambipolar mobility about1600cm2/Vs and thermal conductivity about1200W/mK;S0567 independently reports1550+-120cm2/Vs and hot-carrier diffusion;S0568 establishes cubic BAs electronic structure. The present scalar fixed-broadening cnd lacks carrier density,lifetimes,electron-phonon and impurity scattering and cannot reproduce those observables.
+Retain BAs as a spin-balanced high-mobility model-limitation benchmark. After full reload select a distinct exact material;do not infer mobility or thermal conductivity from scalar cnd.
+Material294 final
+Ideal cubic BAs released to M=0, so mandatory j/tc skipping applies. P_sigma=0 and P_DOS=0. The bz35 fixed-broadening scalar rho 411.41 micro-ohm-cm is not a carrier mobility or thermal conductivity. The trigger was false, so exactly zero bz45 runs were made.
+BAs fixed-broadening rho 411.41 is far below AlP 508372.22, while c-BN lacked a valid scalar cnd result. This contrast is a solver-model response, not a mobility ranking; unlike those controls, BAs has direct experimental ambipolar-mobility benchmarks.
+S0566 reports room-temperature ambipolar mobility about1600cm2/Vs and thermal conductivity about1200W/mK;S0567 independently reports1550+-120cm2/Vs and hot-carrier diffusion;S0568 establishes cubic BAs electronic structure. The present scalar fixed-broadening cnd lacks carrier density,lifetimes,electron-phonon and impurity scattering and cannot reproduce those observables.
+Retain BAs as a spin-balanced high-mobility model-limitation benchmark. After full reload select a distinct exact material;do not infer mobility or thermal conductivity from scalar cnd.

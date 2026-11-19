@@ -1,0 +1,7 @@
+MATERIAL 027 - Fe0.50Co0.45Al0.05 A2 (bcc CPP-GMR layer exploitation)
+Spec reload 2026-09-28T19:03:58Z; trend_review_007.
+1. Why: 026 fcc Co host minority too conductive (sigma_dn 0.99); 011 bcc gave 0.89. Rejected: fcc Co0.65Fe0.30Al0.05, B2 CoFeAl (needs baseline), Ge (duplicate of 013), fcc+Si.
+2. Results: M 2.068 (Fe 2.60, Co 1.80, Al -0.12). DOS up 2.15 / dn 10.07 -> P_DOS -0.65. sigma up 3.932 / dn 0.297 -> P_sigma 0.859; rho 10.28. Tc_tc 1683 K, Tc_j 1618 K.
+3. Supported (P_sigma marginal). Matches S0042 Fe50Co50 P_sigma 0.86.
+4. Next: exploit bcc Co-Fe-Al (higher Al, B2 order, second sp scatterer).
+

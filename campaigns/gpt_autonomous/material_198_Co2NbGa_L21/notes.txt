@@ -1,0 +1,4 @@
+Material198 final
+Ordered measured-lattice Co2NbGa gives M 1.5191muB,Tc 153.933K,P_DOS 0.0160,P_sigma 0.233633 and rho 14.04.The moment scale is plausible,but exchange and direct polarization are far below the ideal half-metal claim;no validation is triggered.
+S0344 reports M1.81muB,Tc351K at a5.9579A;S0345 predicts ideal M2muB half-metallicity.AkaiKKR gives M1.5191,Tc153.9K,P_DOS0.0160 and P_sigma0.233633:moment is qualitatively close,but Tc and both polarization observables refute the ideal electronic claim in this workflow.
+Close Co2NbGa as a half-metal/high-polarization route in this workflow.Do not tune lattice within the broad theoretical half-metal range because the measured-lattice result fails strongly.After full reload,pivot to a different experimentally anchored chemistry.

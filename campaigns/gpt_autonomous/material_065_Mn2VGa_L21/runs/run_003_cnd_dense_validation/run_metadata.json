@@ -1,0 +1,5 @@
+list(material_id = "material_065", run_id = "run_003", frozen_at_utc = "2026-09-27T10:29:52Z", 
+    dependency = "material_065_Mn2VGa_L21/runs/run_002_zero_field/output_go.out", 
+    uncertainty = "Large divergence between calculated P_DOS=-.764 and baseline P_sigma=-.214 despite ordered endpoint literature expecting negative polarization", 
+    comparator = "run_002 cnd bz35", acceptance_tolerance = "P_sigma sign stable and absolute difference <=.08;rho relative difference <=20%", 
+    stopping_condition = "one bz45 transport rerun")

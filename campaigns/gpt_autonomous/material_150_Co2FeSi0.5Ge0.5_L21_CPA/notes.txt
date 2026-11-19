@@ -1,0 +1,5 @@
+Material150 final
+Co2FeSi0.5Ge0.5 has excellent validated current transport and high Tc:P_sigma0.961923,rho5.05,Tc1065.3K. However P_DOS-0.5513 is negative and below refutation,while M5.3469 is sub-target;the order-led balanced half-metal hypothesis fails.
+Versus supported M149,rho 35.09->5.05 and Tc 819.4->1065.3K improve strongly,but P_DOS 0.9052->-0.5513 reverses sign and M 4.7936->5.3469 remains below its composition-specific target. Current-polarization alone does not justify treating M150 as a balanced frontier.
+S0294 reports the exact Ge alloy as highest-L21-order and SP-consistent at4K. The present ideal-CPA PBE screen instead gives M5.3469 and P_DOS-0.5513,highlighting a method/order discrepancy despite low rho5.05 and high Tc1065.3K.
+Close the 50% Ge order-led hypothesis for balanced DOS polarization under PBE. Do not subdivide because failure is qualitative sign reversal;after full reload select a distinct exact family or an experimentally motivated disorder model rather than another unsourced Si/Ge fraction.

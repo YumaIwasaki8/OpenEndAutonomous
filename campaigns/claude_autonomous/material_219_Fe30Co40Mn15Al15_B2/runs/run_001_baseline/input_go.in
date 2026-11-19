@@ -1,0 +1,24 @@
+c---------------------- go ----------------------
+     go   dat/B2_Fe30Co40Mn15Al15
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     sc     5.4200 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      10        500    0.005ch
+c    ntyp
+      2
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    A       3       0      0.000     3   26    0.352900
+                                            27    0.470600
+                                            25    0.176500
+    B       4       0      0.000     3   26    0.247100
+                                            27    0.329400
+                                            25    0.123500
+                                            13    0.300000
+c   natm
+     2
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     A
+      0.500000    0.500000    0.500000     B
+c------------------------------------------------------------

@@ -1,0 +1,6 @@
+MATERIAL 065 - Co2(Mn0.9Fe0.1)(Si0.9Fe0.1) L21
+Spec reload 2026-09-29T18:23:31Z; trend_review_017.
+1. Why: raise 010's Tc via Z-site Fe (057 lever). Rejected: Co0.50Mn0.20Fe0.075Si0.225, Co0.50Mn0.225Fe0.05Si0.20Al0.025, Co0.50Mn0.25Si0.20Fe0.05.
+2. E(a) min 10.712. M 5.46/f.u.; dn 3.37; P_sigma 0.9988; rho 14.7; Tc_tc 973 K.
+3. Not supported: Tc gain only +14 K; Z-Fe lever is Y-site-dependent. Co2(Mn,Fe)Si space saturated -> family change next.
+

@@ -1,0 +1,8 @@
+MATERIAL 277 - C1b Ni1.05MnSb (stoichiometric NiMnSb with 5% Ni on the vacant site)
+Spec reload 2026-10-09T11:17:11Z; trend_review_100.
+1. Why: experimentally anchored version of the 276 defect test (pure host), separating interstitial-Ni from Si-alloying effects; Ni1.3MnSb (135) had not converged. Rejected: NiMn1.05Sb (Mn interstitial, covered by 048/S0064), Ni1.1MnSb (dose; after a converged dilute point), Mn/Sb swap in 132 (internal run).
+2. Single run at the anchored 11.155. P_sigma 0.99982, sigma_dn 0.00022, rho 17.55, Tc_tc 915 K, M 1.311.
+3. Partially supported ((b) fails); discriminator: pure host more robust (sigma_dn 9x below 276).
+4. T144: Ni excess is a resistivity problem for NiMnSb (rho x2.9), not a polarization problem; Si alloying reduces the defect margin.
+5. Trend refresh due after 279.
+

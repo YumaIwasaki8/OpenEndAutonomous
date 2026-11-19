@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "j",
+    "tag":  "",
+    "input":  "input_j.in",
+    "output":  "output_j.out",
+    "input_sha256":  "59A2AA90C63E847956DBEF790B330D9A67C7CF6803FB21F716BB9D06297064E2",
+    "output_sha256":  "81547D98FBD9F5F27C441EB76B6A99330E52DC8C2BDCDBFC09A85486048FBC80",
+    "potential_file":  "dat/NCMI_B2.info",
+    "potential_sha256_after":  "7D8F6F8C3C96A613DA0FCFBC2985B07F2BBF662F76BA4CF60FB1C3EB88F48579",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-04T04:52:12Z",
+    "end_utc":  "2026-10-04T04:52:19Z",
+    "elapsed_sec":  7.4,
+    "exit_code":  0
+}

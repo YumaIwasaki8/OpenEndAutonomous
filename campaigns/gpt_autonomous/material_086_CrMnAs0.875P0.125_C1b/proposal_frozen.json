@@ -1,0 +1,4 @@
+list(material_id = "material_086", iteration_id = "iteration_086", 
+    frozen_at_utc = "2026-09-27T20:26:53Z", formula = "CrMnAs0.875P0.125", 
+    prototype = "C1b", a_bohr = 10.694267422638, hypothesis = "Relative to M085,12.5% P on the As site and modest lattice contraction preserve opposed Cr/Mn compensation and P_sigma>.90 while increasing P_DOS above0.432;CPA scattering may raise rho but it should remain below100 micro-ohm cm if the majority channel is robust.", 
+    criteria = "Support:M<.05/atom,P_sigma>.90,P_DOS>.432,rho<100. Partial:compensation and P_sigma>.80 with either DOS or rho improvement. Refute:M>.15/atom,|P_sigma|<.5 or rho>300. P_sigma>=.95 triggers bz45 check;small-net skips j/tc.")

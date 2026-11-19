@@ -1,0 +1,7 @@
+MATERIAL 251 - B2 Co1.8Fe1.2Al (Co-poor off-stoichiometric Co2FeAl; Fe antisites on the Co sublattice)
+Spec reload 2026-10-08T16:32:14Z; trend_review_096 (with re-entry addendum before 251).
+1. Why: 250 showed Co_B antisites are moderate (P 0.9922); the second A2 defect class (Fe on Co sites) was untested; S0280 (2025) predicts electron-count control, U0198/S0118 predict Co-Fe-type disorder harm. Rejected: Co1.8FeAl1.2 (Al_X, 28.0 e confound), Co2.4Fe0.6Al (linearity of T117), partial A-B exchange at 149 composition (internal run).
+2. Scan min 5.41 (vertex 5.393). M 4.76 (SP 4.8); Fe_X moment 1.41; P_sigma 0.980; rho 41.2; Tc 982 K; sigma_up 1.05 (149 1.63); sigma_dn 0.0104 (x4.5).
+3. Not supported (0/3); T118: asymmetric stoichiometry window, Fe_X far more harmful than Co_B; magnetization follows e-count, transport does not.
+4. Next: weigh one closing Al_X test against leaving the Co2FeAl defect line.
+

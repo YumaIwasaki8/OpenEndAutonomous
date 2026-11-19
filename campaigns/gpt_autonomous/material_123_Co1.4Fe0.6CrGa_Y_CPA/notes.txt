@@ -1,0 +1,5 @@
+Material123 final
+The Cr-antiparallel zero-field basin is lower by0.009638Ry/cell than the M5.99 high-spin state. The selected state has M1.0587,P_DOS-0.7008,P_sigma0.5065,rho32.52,Tc_j536.0K and Tc_tc519.0K. The last SGS-side Co increment gives a small P_sigma gain but weakens calculated exchange.
+Versus M122,M changes 1.1371->1.0587,P_sigma 0.4974->0.5065,rho 31.77->32.52,Tc_tc 575.2->519.0K. Polarization gains 0.0091 while Tc loses 56.2K,so the preregistered forward trend fails.
+S0265 reports SGS-like/nonmetallic behavior through x0.4 and rising experimental Tc with x;S0266 directly demonstrates x0.4 ANE and disorder-sensitive transport. The calculation instead gives a lower-energy M1.0587 ferrimagnet and Tc519.0K,showing that the ideal site-CPA magnetic basin is not a quantitative representation of the experimental series. P_sigma0.5065 is a separate 0K longitudinal metric.
+Leave the Co1+xFe1-xCrGa forward-substitution branch: x0.4 misses the mandatory Tc-improvement criterion. Return to exploration outside this local family;do not calculate x0.5 because primary evidence places it across the metallic crossover.

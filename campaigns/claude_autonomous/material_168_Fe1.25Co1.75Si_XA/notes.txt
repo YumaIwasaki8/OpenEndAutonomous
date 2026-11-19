@@ -1,0 +1,7 @@
+MATERIAL 168 - Fe1.25Co1.75Si (4a Fe / 4c Fe0.25Co0.75 / 4b Si / 4d Co)
+Spec reload 2026-10-05T11:50:35Z; trend_review_053.
+1. Why: bracket the transport optimum of Fe1+xCo2-xSi after 167. Rejected: Fe0.375Co0.375Si0.225Al0.025 (Z-site Al), Fe0.34375Co0.40625Si0.25 (x = 0.375), 167 L21-like (internal), Fe0.35Co0.375Si0.25Mn0.025 (Mn on 4a).
+2. Fit 10.650; P_DOS -0.088; sigma_up 6.33, sigma_dn 0.058; P_sigma 0.9818 (mesh 45: 0.9808); rho 6.81 (6.98); M 1.319; Tc_tc 1186 K.
+3. Criteria supported; mechanism revised: E_F reached the minority conduction-band edge (N_dn 15.7) but the edge states barely conduct.
+4. New low-rho Pareto point (rho 7.0 vs 161's 8.7); the TMR-optimal member (x = 0.75) and the CPP-GMR-optimal member (x <= 0.25) differ.
+

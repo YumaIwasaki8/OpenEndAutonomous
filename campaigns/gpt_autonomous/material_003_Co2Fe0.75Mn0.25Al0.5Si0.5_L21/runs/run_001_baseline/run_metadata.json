@@ -1,0 +1,6 @@
+list(material_id = "material_003", run_id = "run_001", frozen_at_utc = "2026-09-26T04:32:25Z", 
+    hypothesis = "Co2Fe0.75Mn0.25Al0.5Si0.5 will retain high transport polarization and a high Curie scale but shift P_DOS and resistivity through Y-site spin-dependent scattering; S0012 warns that disorder can even reverse DOS polarization, while S0014 shows Fe-rich CFMS is not the device optimum.", 
+    comparator = "iteration_001;iteration_002", settings = list(
+        a_bohr = 10.77, bravais = "fcc", occupancy = list(X = c(Co = 1), 
+            Y = c(Fe = 0.75, Mn = 0.25), Z = c(Al = 0.5, Si = 0.5
+            ))), stopping_condition = "Converged valid SCF; eligible properties; <=5 retries; bounded validation only if triggered.")

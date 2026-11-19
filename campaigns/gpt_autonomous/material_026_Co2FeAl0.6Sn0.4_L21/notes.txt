@@ -1,0 +1,5 @@
+Material 026 final interpretation
+M=5.2154 P_DOS=0.153013 Tc_j=1268.885 Tc_tc=1254.737 P_sigma=0.958949 rho=10.90460
+Frozen hypothesis partially supported: DOS and exchange improve, current polarization does not.
+No bz45 check: non-extreme result and no fine-ranking claim.
+M025 exploitation obligation fulfilled; Al/Sn local sequence stopped by pre-registered rule.

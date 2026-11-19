@@ -1,0 +1,8 @@
+MATERIAL 019 - Fe0.65Co0.27Si0.04Cr0.04 A2 (lower total additive)
+Spec reload 2026-09-28T17:03:06Z.
+1. Why: total additive as moment lever for Pareto leader 018; S0034 linear Cr scaling. Rejected: Cr+V blockers (saturation), Co-richer host (conflated), Si6Cr6 (worse M).
+2. Results: M 2.045 (Fe 2.55, Co 1.80, Si -0.11, Cr -1.52). DOS up 3.61 / dn 6.98 -> P_DOS -0.32. sigma up 0.557 / dn 0.257 -> P_sigma 0.37; rho 53.41. Tc_tc 1630 K.
+3. Supported. Dominates all single-additive alloys.
+4. Total additive is the efficient moment lever (~1.2 uOhm cm per 0.01 muB/atom).
+5. Next: trend_review_005 refresh; Si3Cr3 or B2-order robustness run.
+

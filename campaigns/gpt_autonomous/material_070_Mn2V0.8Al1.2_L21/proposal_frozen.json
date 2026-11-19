@@ -1,0 +1,5 @@
+list(material_id = "material_070", iteration_id = "iteration_070", 
+    frozen_at_utc = "2026-09-27T12:19:12Z", formula = "Mn2V0.8Al1.2", 
+    prototype = "L21", site_occupancy = "{\"4a\":{\"V\":0.8,\"Al\":0.2},\"8c\":{\"Mn\":1},\"4b\":{\"Al\":1}}", 
+    a_bohr = 11.1021409821764, hypothesis = "Replacing 20% of deficient V-site occupancy with nonmagnetic Al,without Mn_V,will retain P_DOS below-.70 and recover P_sigma below-.60 relative to M069 while raising Tc above600 K and keeping rho below100;this would identify Mn_V magnetic disorder as the main cause of M069 current depolarization.", 
+    criteria = "Supported if opposing Mn/V moments,M2.0-2.8,Tc>600,P_DOS<-.70,P_sigma<-.60,rho<100;partial if opposition,Tc>450,P_DOS<-.60,P_sigma<-.40,rho<200;refuted if P_sigma>=-.40,Tc<350,P_DOS>=-.40 or rho>500. Validate |P_sigma|>=.95 or a new Pareto point.")

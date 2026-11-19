@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "794A112F00322349FA37A89F3F6A6E770F51F06736652EB1643213A1206563ED",
+    "output_sha256":  "6DD8FED9D0896BABF85ABC08633FC01CFD135970CAF1874B17B639432BE52D1F",
+    "potential_file":  "dat/CoMnFeSi_ZFe_L21_a1071.info",
+    "potential_sha256_after":  "1A641458B79F5F9A250B0DD278BC9D01D1606BDB0843D6E57F39B9F550BFAB77",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-29T18:50:38Z",
+    "end_utc":  "2026-09-29T18:52:05Z",
+    "elapsed_sec":  87,
+    "exit_code":  0
+}

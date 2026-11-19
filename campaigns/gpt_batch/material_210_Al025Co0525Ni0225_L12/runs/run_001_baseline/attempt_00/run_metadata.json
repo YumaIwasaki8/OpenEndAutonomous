@@ -1,0 +1,13 @@
+{
+  "campaign_id": "akaikkr_web300_20261008",
+  "candidate_set_id": "web300_fixed_v1",
+  "material_id": "material_210",
+  "run_id": "run_001_baseline",
+  "attempt": 0,
+  "frozen_proposal_sha256": "4fcf7aab27734b8761c8d87e5f32199afaaa4015dda61817b7268371b7b97191",
+  "hypothesis": "The L12 face-sublattice mixture Ni/Co=0.30/0.70 probes moment retention versus chemical-disorder resistivity around an ordered Al corner. The hypothesis is supported only if validated AkaiKKR observables improve against within_group:L12_NiCo3Al without an offsetting collapse in magnetic order or transport.",
+  "comparator": "material_206;SRC005",
+  "settings": "edelt=0.001 Ry; ewidth=1.0 Ry; sra; pbe; mag; bzqlty from prototype template; maxitr=500; pmix=0.005ch",
+  "prepared_utc": "2026-10-08T08:00:10Z",
+  "status": "prepared"
+}

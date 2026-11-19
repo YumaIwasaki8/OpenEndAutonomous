@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q162_01","2026-09-29T10:46:01Z","exact","web_primary_publishers","Fe1.75Co1.25Ga","all","exact optimum","S0304","no exact site refinement"
+"Q162_02","2026-09-29T10:46:01Z","series","web_primary_publishers","Fe2-xCo1+xGa x=.25","all","full x0-1 series","S0304","curves not tabulated"
+"Q162_03","2026-09-29T10:46:01Z","magnetism","web_primary_publishers","Co dose Tc magnetization","all","M down Tc up","S0304","trend-level"
+"Q162_04","2026-09-29T10:46:01Z","transport","web_primary_publishers","Co dose resistivity power factor","all","rho down PF4000","S0304","exact PF but rho read from curve"
+"Q162_05","2026-09-29T10:46:01Z","manufacture","web_primary_publishers","Fe1.75Co1.25Ga casting powder","all","casting and powder routes","S0304","patent corroboration not primary paper"

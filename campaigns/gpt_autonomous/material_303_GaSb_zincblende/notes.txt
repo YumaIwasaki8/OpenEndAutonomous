@@ -1,0 +1,9 @@
+Material295 frozen
+M302 zincblende ZnTe was spin balanced with an invalid scalar cnd stage. M301 selects zincblende GaSb to close the CdS-to-GaSb and ZnSe-to-GaSb II-VI chemical trends using independent phonon,optical and thermal-expansion evidence,while preserving the scalar-transport limitation.
+Ideal zincblende GaSb releases below0.05muB/atom and is spin balanced;fixed-broadening cnd cannot quantitatively reproduce optical,phonon or thermal observables.
+Fixed-cell PBE/SRA,no quantitative gap,excitons,optical spectra,phonons,Raman/IR,nanoplatelet surfaces,temperature,thermal expansion or lattice thermal transport;fixed broadening controls cnd.
+Material295 final
+Ideal zincblende GaSb released to M=0,so mandatory j/tc skipping applies.P_sigma=0 and P_DOS=0.The bz35 fixed-broadening scalar rho 68.62 micro-ohm-cm is neither measured carrier mobility nor lattice thermal conductivity.The trigger was false,so exactly zero bz45 runs were made.
+GaSb fixed-broadening rho 68.62 is lower than CdTe 15705.78,but this solver-model ordering is not a carrier-mobility or thermal-conductivity ranking.
+S0593 gives DFT-mBJ electronic structures and effective masses for III-V zincblende compounds including GaSb at a6.0959A.S0594 treats the temperature dependence of the GaSb fundamental edge and compares with piezoreflectance.S0595 measures GaSb LO/TO Raman phonon stress shifts and splittings.The present intrinsic fixed-broadening scalar cnd omits temperature-dependent electron-phonon renormalization,Raman response,strain and carrier scattering and cannot reproduce those observables.
+Retain GaSb as a spin-balanced III-V narrow-gap model-limitation benchmark.The target count is reached;proceed to the required final campaign audit without adding materials.

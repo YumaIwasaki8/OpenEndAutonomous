@@ -1,0 +1,7 @@
+MATERIAL 231 - L21 Co2Cr0.6Fe0.4Al (order-resolved low-Ms test vs B2 094)
+Spec reload 2026-10-08T02:24:04Z; trend_review_084 (10-material refresh).
+1. Why: T97 closed Y-type Cr hosts on rho; 094 B2 CCFA rho 124 at P 0.988 - is it Y/Z swapping or Cr/Fe chemistry? Rejected: Cr2CoGa XA (semiconducting films S0329, unstable S0330), Co2Mn0.9Cr0.1Si (high Ms), Co2Cr0.4Fe0.6Al (M > 1).
+2. Scan min 10.78 (vertex 10.817). M 3.80 (SP). P_sigma 0.906, rho 115, Tc 699 K (B2: 0.988/124/586).
+3. Not supported; T98: Y-site Cr/Fe d disorder sets rho; order raises Tc, lowers P_sigma.
+4. Next: leave low-Ms Cr hosts.
+

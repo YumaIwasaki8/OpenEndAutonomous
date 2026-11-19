@@ -1,0 +1,4 @@
+﻿source_id,source_locator,supported_or_contradictory_claim,candidate_relevance,limitations
+SRC008,lines 6-23,Ordered L21 Co2FeSi was measured near 6 muB/f.u. with Curie temperature 1100+/-20 K.,family-level Phase-A rationale; no property transfer,Ordered parent compound; substituted and CPA-disordered variants need direct calculation.
+SRC009,lines 83-90,Co2MnSi-to-Co2MnAl substitution tunes measured spin polarization from about 97% to about 63% and removes the minority gap.,family-level Phase-A rationale; no property transfer,Experimental film dynamics and endpoint compositions; bulk CPA comparability is approximate.
+SRC012,lines 71-90,Site disorder in NiFeMnSn degrades predicted spin polarization; measured Curie temperature was about 405 K.,family-level Phase-A rationale; no property transfer,"Quaternary ordered-Heusler comparator, not universal evidence for all disorder modes."

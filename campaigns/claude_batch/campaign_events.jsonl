@@ -1,0 +1,1104 @@
+{"workers": 1, "queue_remaining": 300, "manifest_ok": true, "spec_hash_ok": true, "event": "driver_start", "utc": "2026-10-08T09:22:17Z"}
+{"material_id": "material_001", "queue_position": 1, "pid": 620, "event": "dispatch", "utc": "2026-10-08T09:22:17Z"}
+{"event": "implementation_defect_fixed", "utc": "2026-10-08T09:27:40Z", "material_id": "material_001", "detail": "Cygwin R lacks stats/LAPACK; parser crashed at det(); worker misread as SCF failure and launched run_002_scf_retry1 (killed, preserved as interrupted). Added tools/r_compat.R shim; parser file unchanged. See tools/R_COMPAT_NOTE.md"}
+{"workers": 1, "queue_remaining": 300, "manifest_ok": true, "spec_hash_ok": true, "event": "driver_start", "utc": "2026-10-08T09:27:40Z"}
+{"material_id": "material_001", "queue_position": 1, "pid": 781, "event": "dispatch", "utc": "2026-10-08T09:27:41Z"}
+{"material_id": "material_001", "rc": 1, "wall_s": 5.0, "event": "worker_end", "utc": "2026-10-08T09:27:46Z"}
+{"material_id": "material_001", "msg": "Traceback (most recent call last):\n  File \"campaigns/claude_batch/tools/interpret.py\", line 27, in <module>\n    calc = json.load(open(os.path.join(MDIR,\"material_calc.json\")))\nFileNotFoundError: [Errno 2] No such file or directory: 'campaigns/claude_batch/material_001_Co2MnSi_L21/material_calc.json'\n", "event": "interpret_failed", "utc": "2026-10-08T09:27:46Z"}
+{"resolved": 0, "event": "driver_exit", "utc": "2026-10-08T09:27:46Z"}
+{"event": "stale_worker_killed", "utc": "2026-10-08T09:29:04Z", "material_id": "material_001", "detail": "pre-fix worker continued (retry1 incomplete, retry2 started); both killed and preserved as run_002_scf_retry1_interrupted_impl, run_003_scf_retry2_interrupted_impl (implementation-induced, not counted as scientific retries)"}
+{"workers": 1, "queue_remaining": 300, "manifest_ok": true, "spec_hash_ok": true, "event": "driver_start", "utc": "2026-10-08T09:29:04Z"}
+{"material_id": "material_001", "queue_position": 1, "pid": 599, "event": "dispatch", "utc": "2026-10-08T09:29:05Z"}
+{"material_id": "material_001", "rc": 0, "wall_s": 771.4, "event": "worker_end", "utc": "2026-10-08T09:41:56Z"}
+{"event": "implementation_fix", "utc": "2026-10-08T10:12:30Z", "detail": "master narrative length check wrongly applied to hypothesis_outcome enum (driver crash after material_001 interpret); fixed. Added interpretation caveat: fully ordered cells have broadening-limited rho/P_sigma (edelt), excluded from resistivity ranking."}
+{"event": "concurrency_decision", "utc": "2026-10-08T10:12:30Z", "detail": "material_001 wall time: go 152 s, dos 33 s, j 61 s, tc 24 s, cnd 637 s (~15 min); sequential 300 entries > 24 h -> workers=10 per campaign_plan section 5 (solver uses ~3 cores each despite 32 threads)", "workers": 10}
+{"workers": 10, "queue_remaining": 300, "manifest_ok": true, "spec_hash_ok": true, "event": "driver_start", "utc": "2026-10-08T10:12:31Z"}
+{"material_id": "material_001", "queue_position": 1, "pid": 3740, "event": "dispatch", "utc": "2026-10-08T10:12:31Z"}
+{"material_id": "material_002", "queue_position": 2, "pid": 3741, "event": "dispatch", "utc": "2026-10-08T10:12:32Z"}
+{"material_id": "material_003", "queue_position": 3, "pid": 3745, "event": "dispatch", "utc": "2026-10-08T10:12:32Z"}
+{"material_id": "material_004", "queue_position": 4, "pid": 3756, "event": "dispatch", "utc": "2026-10-08T10:12:32Z"}
+{"material_id": "material_005", "queue_position": 5, "pid": 3766, "event": "dispatch", "utc": "2026-10-08T10:12:33Z"}
+{"material_id": "material_006", "queue_position": 6, "pid": 3776, "event": "dispatch", "utc": "2026-10-08T10:12:33Z"}
+{"material_id": "material_007", "queue_position": 7, "pid": 3785, "event": "dispatch", "utc": "2026-10-08T10:12:33Z"}
+{"material_id": "material_008", "queue_position": 8, "pid": 3798, "event": "dispatch", "utc": "2026-10-08T10:12:34Z"}
+{"material_id": "material_009", "queue_position": 9, "pid": 3812, "event": "dispatch", "utc": "2026-10-08T10:12:34Z"}
+{"material_id": "material_010", "queue_position": 10, "pid": 3818, "event": "dispatch", "utc": "2026-10-08T10:12:35Z"}
+{"material_id": "material_001", "rc": 0, "wall_s": 8.2, "event": "worker_end", "utc": "2026-10-08T10:12:40Z"}
+{"material_id": "material_001", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 1, "event": "material_resolved", "utc": "2026-10-08T10:12:40Z"}
+{"material_id": "material_011", "queue_position": 11, "pid": 3853, "event": "dispatch", "utc": "2026-10-08T10:12:41Z"}
+{"material_id": "material_008", "rc": 0, "wall_s": 318.1, "event": "worker_end", "utc": "2026-10-08T10:17:52Z"}
+{"material_id": "material_008", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 2, "event": "material_resolved", "utc": "2026-10-08T10:17:52Z"}
+{"material_id": "material_012", "queue_position": 12, "pid": 4622, "event": "dispatch", "utc": "2026-10-08T10:17:53Z"}
+{"material_id": "material_009", "rc": 0, "wall_s": 360.9, "event": "worker_end", "utc": "2026-10-08T10:18:35Z"}
+{"material_id": "material_009", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 3, "event": "material_resolved", "utc": "2026-10-08T10:18:35Z"}
+{"material_id": "material_013", "queue_position": 13, "pid": 4903, "event": "dispatch", "utc": "2026-10-08T10:18:36Z"}
+{"material_id": "material_010", "rc": 0, "wall_s": 398.6, "event": "worker_end", "utc": "2026-10-08T10:19:13Z"}
+{"material_id": "material_010", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 4, "event": "material_resolved", "utc": "2026-10-08T10:19:14Z"}
+{"material_id": "material_014", "queue_position": 14, "pid": 4963, "event": "dispatch", "utc": "2026-10-08T10:19:14Z"}
+{"material_id": "material_003", "rc": 0, "wall_s": 641.0, "event": "worker_end", "utc": "2026-10-08T10:23:13Z"}
+{"material_id": "material_003", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 5, "event": "material_resolved", "utc": "2026-10-08T10:23:14Z"}
+{"material_id": "material_015", "queue_position": 15, "pid": 5863, "event": "dispatch", "utc": "2026-10-08T10:23:14Z"}
+{"material_id": "material_007", "rc": 0, "wall_s": 855.6, "event": "worker_end", "utc": "2026-10-08T10:26:49Z"}
+{"material_id": "material_007", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 6, "event": "material_resolved", "utc": "2026-10-08T10:26:50Z"}
+{"material_id": "material_016", "queue_position": 16, "pid": 6399, "event": "dispatch", "utc": "2026-10-08T10:26:50Z"}
+{"material_id": "material_005", "rc": 0, "wall_s": 1113.4, "event": "worker_end", "utc": "2026-10-08T10:31:06Z"}
+{"material_id": "material_005", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 7, "event": "material_resolved", "utc": "2026-10-08T10:31:07Z"}
+{"material_id": "material_017", "queue_position": 17, "pid": 7032, "event": "dispatch", "utc": "2026-10-08T10:31:09Z"}
+{"material_id": "material_006", "rc": 0, "wall_s": 1120.6, "event": "worker_end", "utc": "2026-10-08T10:31:14Z"}
+{"material_id": "material_006", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 8, "event": "material_resolved", "utc": "2026-10-08T10:31:17Z"}
+{"material_id": "material_018", "queue_position": 18, "pid": 7053, "event": "dispatch", "utc": "2026-10-08T10:31:17Z"}
+{"material_id": "material_004", "rc": 0, "wall_s": 1185.3, "event": "worker_end", "utc": "2026-10-08T10:32:18Z"}
+{"material_id": "material_004", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 9, "event": "material_resolved", "utc": "2026-10-08T10:32:18Z"}
+{"material_id": "material_011", "rc": 0, "wall_s": 1177.6, "event": "worker_end", "utc": "2026-10-08T10:32:18Z"}
+{"material_id": "material_011", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 10, "event": "material_resolved", "utc": "2026-10-08T10:32:19Z"}
+{"material_id": "material_019", "queue_position": 19, "pid": 7236, "event": "dispatch", "utc": "2026-10-08T10:32:19Z"}
+{"material_id": "material_020", "queue_position": 20, "pid": 7244, "event": "dispatch", "utc": "2026-10-08T10:32:19Z"}
+{"material_id": "material_002", "rc": 0, "wall_s": 1192.6, "event": "worker_end", "utc": "2026-10-08T10:32:24Z"}
+{"material_id": "material_002", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 11, "event": "material_resolved", "utc": "2026-10-08T10:32:25Z"}
+{"material_id": "material_021", "queue_position": 21, "pid": 7268, "event": "dispatch", "utc": "2026-10-08T10:32:25Z"}
+{"material_id": "material_012", "rc": 0, "wall_s": 994.5, "event": "worker_end", "utc": "2026-10-08T10:34:27Z"}
+{"material_id": "material_012", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 12, "event": "material_resolved", "utc": "2026-10-08T10:34:28Z"}
+{"material_id": "material_022", "queue_position": 22, "pid": 7527, "event": "dispatch", "utc": "2026-10-08T10:34:28Z"}
+{"material_id": "material_014", "rc": 0, "wall_s": 1146.1, "event": "worker_end", "utc": "2026-10-08T10:38:20Z"}
+{"material_id": "material_014", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 13, "event": "material_resolved", "utc": "2026-10-08T10:38:23Z"}
+{"material_id": "material_023", "queue_position": 23, "pid": 8030, "event": "dispatch", "utc": "2026-10-08T10:38:23Z"}
+{"material_id": "material_013", "rc": 0, "wall_s": 1213.4, "event": "worker_end", "utc": "2026-10-08T10:38:49Z"}
+{"material_id": "material_013", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 14, "event": "material_resolved", "utc": "2026-10-08T10:38:51Z"}
+{"material_id": "material_024", "queue_position": 24, "pid": 8133, "event": "dispatch", "utc": "2026-10-08T10:38:51Z"}
+{"material_id": "material_015", "rc": 0, "wall_s": 1163.6, "event": "worker_end", "utc": "2026-10-08T10:42:38Z"}
+{"material_id": "material_015", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 15, "event": "material_resolved", "utc": "2026-10-08T10:42:38Z"}
+{"material_id": "material_025", "queue_position": 25, "pid": 8747, "event": "dispatch", "utc": "2026-10-08T10:42:38Z"}
+{"material_id": "material_016", "rc": 0, "wall_s": 993.7, "event": "worker_end", "utc": "2026-10-08T10:43:24Z"}
+{"material_id": "material_016", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 16, "event": "material_resolved", "utc": "2026-10-08T10:43:24Z"}
+{"material_id": "material_026", "queue_position": 26, "pid": 8891, "event": "dispatch", "utc": "2026-10-08T10:43:24Z"}
+{"material_id": "material_020", "rc": 0, "wall_s": 969.8, "event": "worker_end", "utc": "2026-10-08T10:48:29Z"}
+{"material_id": "material_020", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 17, "event": "material_resolved", "utc": "2026-10-08T10:48:29Z"}
+{"material_id": "material_027", "queue_position": 27, "pid": 9545, "event": "dispatch", "utc": "2026-10-08T10:48:30Z"}
+{"event": "operational_drain", "utc": "2026-10-08T10:49:42Z", "detail": "agent-initiated drain via STOP file to restart dispatcher with workers=14 (host load 63% at 10 workers); NOT a user stop request; no queue change"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:49:45Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:49:50Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:49:55Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:50:00Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:50:05Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:50:10Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:50:15Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:50:20Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:50:25Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:50:30Z"}
+{"material_id": "material_018", "rc": 0, "wall_s": 1157.6, "event": "worker_end", "utc": "2026-10-08T10:50:35Z"}
+{"material_id": "material_018", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 18, "event": "material_resolved", "utc": "2026-10-08T10:50:35Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:50:35Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:50:40Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:50:45Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:50:51Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:50:56Z"}
+{"material_id": "material_017", "rc": 0, "wall_s": 1191.9, "event": "worker_end", "utc": "2026-10-08T10:51:01Z"}
+{"material_id": "material_017", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 19, "event": "material_resolved", "utc": "2026-10-08T10:51:01Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:51:01Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:51:06Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:51:11Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:51:16Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:51:21Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:51:26Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:51:31Z"}
+{"material_id": "material_021", "rc": 0, "wall_s": 1151.2, "event": "worker_end", "utc": "2026-10-08T10:51:36Z"}
+{"material_id": "material_021", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 20, "event": "material_resolved", "utc": "2026-10-08T10:51:37Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:51:37Z"}
+{"material_id": "material_019", "rc": 0, "wall_s": 1162.7, "event": "worker_end", "utc": "2026-10-08T10:51:42Z"}
+{"material_id": "material_019", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 21, "event": "material_resolved", "utc": "2026-10-08T10:51:42Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:51:42Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:51:47Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:51:52Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:51:58Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:52:03Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:52:08Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:52:13Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:52:18Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:52:23Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:52:28Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:52:33Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:52:38Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:52:43Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:52:48Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:52:53Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:52:58Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:53:03Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:53:08Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:53:13Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:53:18Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:53:23Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:53:28Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:53:33Z"}
+{"material_id": "material_022", "rc": 0, "wall_s": 1149.7, "event": "worker_end", "utc": "2026-10-08T10:53:38Z"}
+{"material_id": "material_022", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 22, "event": "material_resolved", "utc": "2026-10-08T10:53:38Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:53:38Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:53:43Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:53:48Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:53:53Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:53:58Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:54:03Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:54:08Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:54:13Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:54:18Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:54:23Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:54:28Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:54:33Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:54:38Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:54:43Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:54:49Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:54:54Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:54:59Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:55:04Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:55:09Z"}
+{"material_id": "material_023", "rc": 0, "wall_s": 1010.2, "event": "worker_end", "utc": "2026-10-08T10:55:14Z"}
+{"material_id": "material_023", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 23, "event": "material_resolved", "utc": "2026-10-08T10:55:14Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:55:14Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:55:19Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:55:24Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:55:29Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:55:34Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:55:39Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:55:44Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:55:49Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:55:54Z"}
+{"material_id": "material_024", "rc": 0, "wall_s": 1027.7, "event": "worker_end", "utc": "2026-10-08T10:55:59Z"}
+{"material_id": "material_024", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 24, "event": "material_resolved", "utc": "2026-10-08T10:56:00Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:56:00Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:56:05Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:56:10Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:56:15Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:56:20Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:56:25Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:56:30Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:56:35Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:56:40Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:56:45Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:56:50Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:56:55Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:57:00Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:57:05Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:57:10Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:57:15Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:57:20Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:57:25Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:57:30Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:57:35Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:57:40Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:57:45Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:57:50Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:57:55Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:58:00Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:58:05Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:58:10Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:58:15Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:58:20Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:58:25Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:58:30Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:58:35Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:58:40Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:58:45Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:58:50Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:58:55Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:59:00Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:59:05Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:59:10Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:59:15Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:59:20Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:59:25Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:59:30Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:59:35Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:59:40Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:59:45Z"}
+{"material_id": "material_025", "rc": 0, "wall_s": 1032.0, "event": "worker_end", "utc": "2026-10-08T10:59:50Z"}
+{"material_id": "material_025", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 25, "event": "material_resolved", "utc": "2026-10-08T10:59:51Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:59:51Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T10:59:56Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:00:01Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:00:06Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:00:11Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:00:16Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:00:21Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:00:26Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:00:31Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:00:36Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:00:41Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:00:46Z"}
+{"material_id": "material_026", "rc": 0, "wall_s": 1046.8, "event": "worker_end", "utc": "2026-10-08T11:00:51Z"}
+{"material_id": "material_026", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 26, "event": "material_resolved", "utc": "2026-10-08T11:00:52Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:00:52Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:00:57Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:01:02Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:01:07Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:01:12Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:01:17Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:01:22Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:01:27Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:01:32Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:01:37Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:01:42Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:01:47Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:01:52Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:01:57Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:02:02Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:02:07Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:02:12Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:02:17Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:02:22Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:02:27Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:02:32Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:02:37Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:02:42Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:02:47Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:02:52Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:02:57Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:03:02Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:03:07Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:03:12Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:03:17Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:03:22Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:03:27Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:03:32Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:03:37Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:03:42Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:03:47Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:03:52Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:03:57Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:04:02Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:04:07Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:04:12Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:04:17Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:04:22Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:04:27Z"}
+{"event": "user_stop_seen", "utc": "2026-10-08T11:04:32Z"}
+{"material_id": "material_027", "rc": 0, "wall_s": 967.7, "event": "worker_end", "utc": "2026-10-08T11:04:37Z"}
+{"material_id": "material_027", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 27, "event": "material_resolved", "utc": "2026-10-08T11:04:38Z"}
+{"resolved": 27, "event": "driver_exit", "utc": "2026-10-08T11:04:38Z"}
+{"workers": 14, "queue_remaining": 273, "manifest_ok": true, "spec_hash_ok": true, "event": "driver_start", "utc": "2026-10-08T11:04:46Z"}
+{"material_id": "material_028", "queue_position": 28, "pid": 11637, "event": "dispatch", "utc": "2026-10-08T11:04:46Z"}
+{"material_id": "material_029", "queue_position": 29, "pid": 11641, "event": "dispatch", "utc": "2026-10-08T11:04:46Z"}
+{"material_id": "material_030", "queue_position": 30, "pid": 11650, "event": "dispatch", "utc": "2026-10-08T11:04:47Z"}
+{"material_id": "material_031", "queue_position": 31, "pid": 11661, "event": "dispatch", "utc": "2026-10-08T11:04:47Z"}
+{"material_id": "material_032", "queue_position": 32, "pid": 11674, "event": "dispatch", "utc": "2026-10-08T11:04:47Z"}
+{"material_id": "material_033", "queue_position": 33, "pid": 11686, "event": "dispatch", "utc": "2026-10-08T11:04:48Z"}
+{"material_id": "material_034", "queue_position": 34, "pid": 11696, "event": "dispatch", "utc": "2026-10-08T11:04:48Z"}
+{"material_id": "material_035", "queue_position": 35, "pid": 11702, "event": "dispatch", "utc": "2026-10-08T11:04:49Z"}
+{"material_id": "material_036", "queue_position": 36, "pid": 11713, "event": "dispatch", "utc": "2026-10-08T11:04:49Z"}
+{"material_id": "material_037", "queue_position": 37, "pid": 11721, "event": "dispatch", "utc": "2026-10-08T11:04:49Z"}
+{"material_id": "material_038", "queue_position": 38, "pid": 11735, "event": "dispatch", "utc": "2026-10-08T11:04:50Z"}
+{"material_id": "material_039", "queue_position": 39, "pid": 11748, "event": "dispatch", "utc": "2026-10-08T11:04:50Z"}
+{"material_id": "material_040", "queue_position": 40, "pid": 11761, "event": "dispatch", "utc": "2026-10-08T11:04:51Z"}
+{"material_id": "material_041", "queue_position": 41, "pid": 11771, "event": "dispatch", "utc": "2026-10-08T11:04:51Z"}
+{"material_id": "material_034", "rc": 0, "wall_s": 1506.2, "event": "worker_end", "utc": "2026-10-08T11:29:54Z"}
+{"material_id": "material_034", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 28, "event": "material_resolved", "utc": "2026-10-08T11:29:55Z"}
+{"material_id": "material_042", "queue_position": 42, "pid": 13733, "event": "dispatch", "utc": "2026-10-08T11:29:55Z"}
+{"material_id": "material_036", "rc": 0, "wall_s": 1551.4, "event": "worker_end", "utc": "2026-10-08T11:30:40Z"}
+{"material_id": "material_036", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 29, "event": "material_resolved", "utc": "2026-10-08T11:30:41Z"}
+{"material_id": "material_043", "queue_position": 43, "pid": 13810, "event": "dispatch", "utc": "2026-10-08T11:30:41Z"}
+{"material_id": "material_035", "rc": 0, "wall_s": 1562.6, "event": "worker_end", "utc": "2026-10-08T11:30:51Z"}
+{"material_id": "material_035", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 30, "event": "material_resolved", "utc": "2026-10-08T11:30:52Z"}
+{"material_id": "material_040", "rc": 0, "wall_s": 1560.7, "event": "worker_end", "utc": "2026-10-08T11:30:52Z"}
+{"material_id": "material_040", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 31, "event": "material_resolved", "utc": "2026-10-08T11:30:52Z"}
+{"material_id": "material_044", "queue_position": 44, "pid": 13866, "event": "dispatch", "utc": "2026-10-08T11:30:53Z"}
+{"material_id": "material_045", "queue_position": 45, "pid": 13872, "event": "dispatch", "utc": "2026-10-08T11:30:53Z"}
+{"material_id": "material_029", "rc": 0, "wall_s": 1576.7, "event": "worker_end", "utc": "2026-10-08T11:31:03Z"}
+{"material_id": "material_029", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 32, "event": "material_resolved", "utc": "2026-10-08T11:31:03Z"}
+{"material_id": "material_046", "queue_position": 46, "pid": 13924, "event": "dispatch", "utc": "2026-10-08T11:31:04Z"}
+{"material_id": "material_028", "rc": 0, "wall_s": 1583.0, "event": "worker_end", "utc": "2026-10-08T11:31:09Z"}
+{"material_id": "material_028", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 33, "event": "material_resolved", "utc": "2026-10-08T11:31:10Z"}
+{"material_id": "material_047", "queue_position": 47, "pid": 13937, "event": "dispatch", "utc": "2026-10-08T11:31:10Z"}
+{"material_id": "material_030", "rc": 0, "wall_s": 1588.7, "event": "worker_end", "utc": "2026-10-08T11:31:15Z"}
+{"material_id": "material_030", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 34, "event": "material_resolved", "utc": "2026-10-08T11:31:16Z"}
+{"material_id": "material_032", "rc": 0, "wall_s": 1588.5, "event": "worker_end", "utc": "2026-10-08T11:31:16Z"}
+{"material_id": "material_032", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 35, "event": "material_resolved", "utc": "2026-10-08T11:31:16Z"}
+{"material_id": "material_048", "queue_position": 48, "pid": 13953, "event": "dispatch", "utc": "2026-10-08T11:31:17Z"}
+{"material_id": "material_049", "queue_position": 49, "pid": 13958, "event": "dispatch", "utc": "2026-10-08T11:31:17Z"}
+{"material_id": "material_031", "rc": 0, "wall_s": 1640.7, "event": "worker_end", "utc": "2026-10-08T11:32:08Z"}
+{"material_id": "material_031", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 36, "event": "material_resolved", "utc": "2026-10-08T11:32:09Z"}
+{"material_id": "material_050", "queue_position": 50, "pid": 14052, "event": "dispatch", "utc": "2026-10-08T11:32:09Z"}
+{"material_id": "material_041", "rc": 0, "wall_s": 1648.0, "event": "worker_end", "utc": "2026-10-08T11:32:19Z"}
+{"material_id": "material_041", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 37, "event": "material_resolved", "utc": "2026-10-08T11:32:20Z"}
+{"material_id": "material_051", "queue_position": 51, "pid": 14086, "event": "dispatch", "utc": "2026-10-08T11:32:21Z"}
+{"material_id": "material_037", "rc": 0, "wall_s": 1656.3, "event": "worker_end", "utc": "2026-10-08T11:32:26Z"}
+{"material_id": "material_037", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 38, "event": "material_resolved", "utc": "2026-10-08T11:32:26Z"}
+{"material_id": "material_052", "queue_position": 52, "pid": 14099, "event": "dispatch", "utc": "2026-10-08T11:32:27Z"}
+{"material_id": "material_038", "rc": 0, "wall_s": 1662.2, "event": "worker_end", "utc": "2026-10-08T11:32:32Z"}
+{"material_id": "material_038", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 39, "event": "material_resolved", "utc": "2026-10-08T11:32:32Z"}
+{"material_id": "material_053", "queue_position": 53, "pid": 14131, "event": "dispatch", "utc": "2026-10-08T11:32:33Z"}
+{"material_id": "material_039", "rc": 0, "wall_s": 1677.8, "event": "worker_end", "utc": "2026-10-08T11:32:48Z"}
+{"material_id": "material_039", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 40, "event": "material_resolved", "utc": "2026-10-08T11:32:48Z"}
+{"material_id": "material_054", "queue_position": 54, "pid": 14165, "event": "dispatch", "utc": "2026-10-08T11:32:49Z"}
+{"material_id": "material_033", "rc": 0, "wall_s": 1686.5, "event": "worker_end", "utc": "2026-10-08T11:32:54Z"}
+{"material_id": "material_033", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 41, "event": "material_resolved", "utc": "2026-10-08T11:32:55Z"}
+{"material_id": "material_055", "queue_position": 55, "pid": 14180, "event": "dispatch", "utc": "2026-10-08T11:32:55Z"}
+{"material_id": "material_042", "rc": 0, "wall_s": 1438.1, "event": "worker_end", "utc": "2026-10-08T11:53:53Z"}
+{"material_id": "material_042", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 42, "event": "material_resolved", "utc": "2026-10-08T11:53:54Z"}
+{"material_id": "material_056", "queue_position": 56, "pid": 15778, "event": "dispatch", "utc": "2026-10-08T11:53:54Z"}
+{"material_id": "material_047", "rc": 0, "wall_s": 1464.5, "event": "worker_end", "utc": "2026-10-08T11:55:35Z"}
+{"material_id": "material_047", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 43, "event": "material_resolved", "utc": "2026-10-08T11:55:36Z"}
+{"material_id": "material_057", "queue_position": 57, "pid": 15845, "event": "dispatch", "utc": "2026-10-08T11:55:36Z"}
+{"material_id": "material_046", "rc": 0, "wall_s": 1537.0, "event": "worker_end", "utc": "2026-10-08T11:56:41Z"}
+{"material_id": "material_046", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 44, "event": "material_resolved", "utc": "2026-10-08T11:56:42Z"}
+{"material_id": "material_058", "queue_position": 58, "pid": 15896, "event": "dispatch", "utc": "2026-10-08T11:56:42Z"}
+{"material_id": "material_051", "rc": 0, "wall_s": 1486.7, "event": "worker_end", "utc": "2026-10-08T11:57:07Z"}
+{"material_id": "material_051", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 45, "event": "material_resolved", "utc": "2026-10-08T11:57:08Z"}
+{"material_id": "material_059", "queue_position": 59, "pid": 15953, "event": "dispatch", "utc": "2026-10-08T11:57:08Z"}
+{"material_id": "material_052", "rc": 0, "wall_s": 1486.6, "event": "worker_end", "utc": "2026-10-08T11:57:13Z"}
+{"material_id": "material_052", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 46, "event": "material_resolved", "utc": "2026-10-08T11:57:14Z"}
+{"material_id": "material_060", "queue_position": 60, "pid": 15965, "event": "dispatch", "utc": "2026-10-08T11:57:15Z"}
+{"material_id": "material_053", "rc": 0, "wall_s": 1572.4, "event": "worker_end", "utc": "2026-10-08T11:58:45Z"}
+{"material_id": "material_053", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 47, "event": "material_resolved", "utc": "2026-10-08T11:58:46Z"}
+{"material_id": "material_061", "queue_position": 61, "pid": 16044, "event": "dispatch", "utc": "2026-10-08T11:58:46Z"}
+{"material_id": "material_043", "rc": 0, "wall_s": 1690.2, "event": "worker_end", "utc": "2026-10-08T11:58:51Z"}
+{"material_id": "material_043", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 48, "event": "material_resolved", "utc": "2026-10-08T11:58:52Z"}
+{"material_id": "material_062", "queue_position": 62, "pid": 16056, "event": "dispatch", "utc": "2026-10-08T11:58:53Z"}
+{"material_id": "material_044", "rc": 0, "wall_s": 1878.2, "event": "worker_end", "utc": "2026-10-08T12:02:11Z"}
+{"material_id": "material_044", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 49, "event": "material_resolved", "utc": "2026-10-08T12:02:12Z"}
+{"material_id": "material_063", "queue_position": 63, "pid": 16217, "event": "dispatch", "utc": "2026-10-08T12:02:13Z"}
+{"material_id": "material_049", "rc": 0, "wall_s": 1865.4, "event": "worker_end", "utc": "2026-10-08T12:02:23Z"}
+{"material_id": "material_049", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 50, "event": "material_resolved", "utc": "2026-10-08T12:02:23Z"}
+{"material_id": "material_064", "queue_position": 64, "pid": 16232, "event": "dispatch", "utc": "2026-10-08T12:02:23Z"}
+{"material_id": "material_045", "rc": 0, "wall_s": 2032.4, "event": "worker_end", "utc": "2026-10-08T12:04:45Z"}
+{"material_id": "material_045", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 51, "event": "material_resolved", "utc": "2026-10-08T12:04:52Z"}
+{"material_id": "material_065", "queue_position": 65, "pid": 16490, "event": "dispatch", "utc": "2026-10-08T12:04:53Z"}
+{"material_id": "material_048", "rc": 0, "wall_s": 2044.5, "event": "worker_end", "utc": "2026-10-08T12:05:21Z"}
+{"material_id": "material_048", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 52, "event": "material_resolved", "utc": "2026-10-08T12:05:22Z"}
+{"material_id": "material_066", "queue_position": 66, "pid": 16551, "event": "dispatch", "utc": "2026-10-08T12:05:22Z"}
+{"material_id": "material_050", "rc": 0, "wall_s": 2000.0, "event": "worker_end", "utc": "2026-10-08T12:05:29Z"}
+{"material_id": "material_050", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 53, "event": "material_resolved", "utc": "2026-10-08T12:05:42Z"}
+{"material_id": "material_055", "rc": 0, "wall_s": 1967.7, "event": "worker_end", "utc": "2026-10-08T12:05:42Z"}
+{"material_id": "material_055", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 54, "event": "material_resolved", "utc": "2026-10-08T12:05:43Z"}
+{"material_id": "material_067", "queue_position": 67, "pid": 16570, "event": "dispatch", "utc": "2026-10-08T12:05:48Z"}
+{"material_id": "material_068", "queue_position": 68, "pid": 16578, "event": "dispatch", "utc": "2026-10-08T12:06:01Z"}
+{"material_id": "material_054", "rc": 0, "wall_s": 2036.3, "event": "worker_end", "utc": "2026-10-08T12:06:46Z"}
+{"material_id": "material_054", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 55, "event": "material_resolved", "utc": "2026-10-08T12:06:48Z"}
+{"material_id": "material_069", "queue_position": 69, "pid": 16660, "event": "dispatch", "utc": "2026-10-08T12:06:50Z"}
+{"material_id": "material_056", "rc": 0, "wall_s": 1356.2, "event": "worker_end", "utc": "2026-10-08T12:16:30Z"}
+{"material_id": "material_056", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 56, "event": "material_resolved", "utc": "2026-10-08T12:16:31Z"}
+{"material_id": "material_070", "queue_position": 70, "pid": 17701, "event": "dispatch", "utc": "2026-10-08T12:16:31Z"}
+{"material_id": "material_059", "rc": 0, "wall_s": 1377.6, "event": "worker_end", "utc": "2026-10-08T12:20:06Z"}
+{"material_id": "material_059", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 57, "event": "material_resolved", "utc": "2026-10-08T12:20:07Z"}
+{"material_id": "material_071", "queue_position": 71, "pid": 17877, "event": "dispatch", "utc": "2026-10-08T12:20:07Z"}
+{"material_id": "material_057", "rc": 0, "wall_s": 1597.3, "event": "worker_end", "utc": "2026-10-08T12:22:13Z"}
+{"material_id": "material_057", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 58, "event": "material_resolved", "utc": "2026-10-08T12:22:18Z"}
+{"material_id": "material_072", "queue_position": 72, "pid": 18001, "event": "dispatch", "utc": "2026-10-08T12:22:18Z"}
+{"material_id": "material_060", "rc": 0, "wall_s": 1518.2, "event": "worker_end", "utc": "2026-10-08T12:22:33Z"}
+{"material_id": "material_060", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 59, "event": "material_resolved", "utc": "2026-10-08T12:22:33Z"}
+{"material_id": "material_073", "queue_position": 73, "pid": 18038, "event": "dispatch", "utc": "2026-10-08T12:22:34Z"}
+{"material_id": "material_061", "rc": 0, "wall_s": 1452.7, "event": "worker_end", "utc": "2026-10-08T12:22:59Z"}
+{"material_id": "material_061", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 60, "event": "material_resolved", "utc": "2026-10-08T12:22:59Z"}
+{"material_id": "material_062", "rc": 0, "wall_s": 1446.5, "event": "worker_end", "utc": "2026-10-08T12:22:59Z"}
+{"material_id": "material_062", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 61, "event": "material_resolved", "utc": "2026-10-08T12:23:00Z"}
+{"material_id": "material_074", "queue_position": 74, "pid": 18098, "event": "dispatch", "utc": "2026-10-08T12:23:01Z"}
+{"material_id": "material_075", "queue_position": 75, "pid": 18103, "event": "dispatch", "utc": "2026-10-08T12:23:01Z"}
+{"material_id": "material_058", "rc": 0, "wall_s": 1609.2, "event": "worker_end", "utc": "2026-10-08T12:23:31Z"}
+{"material_id": "material_058", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 62, "event": "material_resolved", "utc": "2026-10-08T12:23:32Z"}
+{"material_id": "material_076", "queue_position": 76, "pid": 18190, "event": "dispatch", "utc": "2026-10-08T12:23:32Z"}
+{"material_id": "material_063", "rc": 0, "wall_s": 1341.0, "event": "worker_end", "utc": "2026-10-08T12:24:33Z"}
+{"material_id": "material_063", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 63, "event": "material_resolved", "utc": "2026-10-08T12:24:34Z"}
+{"material_id": "material_077", "queue_position": 77, "pid": 18274, "event": "dispatch", "utc": "2026-10-08T12:24:35Z"}
+{"material_id": "material_064", "rc": 0, "wall_s": 1351.8, "event": "worker_end", "utc": "2026-10-08T12:24:55Z"}
+{"material_id": "material_064", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 64, "event": "material_resolved", "utc": "2026-10-08T12:24:56Z"}
+{"material_id": "material_078", "queue_position": 78, "pid": 18313, "event": "dispatch", "utc": "2026-10-08T12:24:56Z"}
+{"material_id": "material_065", "rc": 0, "wall_s": 1309.6, "event": "worker_end", "utc": "2026-10-08T12:26:42Z"}
+{"material_id": "material_065", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 65, "event": "material_resolved", "utc": "2026-10-08T12:26:43Z"}
+{"material_id": "material_079", "queue_position": 79, "pid": 18467, "event": "dispatch", "utc": "2026-10-08T12:26:43Z"}
+{"material_id": "material_068", "rc": 0, "wall_s": 1249.3, "event": "worker_end", "utc": "2026-10-08T12:26:50Z"}
+{"material_id": "material_068", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 66, "event": "material_resolved", "utc": "2026-10-08T12:26:55Z"}
+{"material_id": "material_080", "queue_position": 80, "pid": 18493, "event": "dispatch", "utc": "2026-10-08T12:26:55Z"}
+{"material_id": "material_066", "rc": 0, "wall_s": 1389.5, "event": "worker_end", "utc": "2026-10-08T12:28:32Z"}
+{"material_id": "material_066", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 67, "event": "material_resolved", "utc": "2026-10-08T12:28:33Z"}
+{"material_id": "material_081", "queue_position": 81, "pid": 18690, "event": "dispatch", "utc": "2026-10-08T12:28:34Z"}
+{"material_id": "material_067", "rc": 0, "wall_s": 1446.2, "event": "worker_end", "utc": "2026-10-08T12:29:55Z"}
+{"material_id": "material_067", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 68, "event": "material_resolved", "utc": "2026-10-08T12:29:55Z"}
+{"material_id": "material_082", "queue_position": 82, "pid": 18885, "event": "dispatch", "utc": "2026-10-08T12:29:56Z"}
+{"material_id": "material_069", "rc": 0, "wall_s": 1491.2, "event": "worker_end", "utc": "2026-10-08T12:31:41Z"}
+{"material_id": "material_069", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 69, "event": "material_resolved", "utc": "2026-10-08T12:31:41Z"}
+{"material_id": "material_083", "queue_position": 83, "pid": 19206, "event": "dispatch", "utc": "2026-10-08T12:31:42Z"}
+{"material_id": "material_073", "rc": 0, "wall_s": 562.8, "event": "worker_end", "utc": "2026-10-08T12:31:57Z"}
+{"material_id": "material_073", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 70, "event": "material_resolved", "utc": "2026-10-08T12:31:58Z"}
+{"material_id": "material_084", "queue_position": 84, "pid": 19268, "event": "dispatch", "utc": "2026-10-08T12:31:59Z"}
+{"material_id": "material_074", "rc": 0, "wall_s": 569.1, "event": "worker_end", "utc": "2026-10-08T12:32:30Z"}
+{"material_id": "material_074", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 71, "event": "material_resolved", "utc": "2026-10-08T12:32:30Z"}
+{"material_id": "material_085", "queue_position": 85, "pid": 19345, "event": "dispatch", "utc": "2026-10-08T12:32:31Z"}
+{"material_id": "material_075", "rc": 0, "wall_s": 622.5, "event": "worker_end", "utc": "2026-10-08T12:33:24Z"}
+{"material_id": "material_075", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 72, "event": "material_resolved", "utc": "2026-10-08T12:33:24Z"}
+{"material_id": "material_086", "queue_position": 86, "pid": 19460, "event": "dispatch", "utc": "2026-10-08T12:33:25Z"}
+{"material_id": "material_076", "rc": 0, "wall_s": 643.3, "event": "worker_end", "utc": "2026-10-08T12:34:16Z"}
+{"material_id": "material_076", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 73, "event": "material_resolved", "utc": "2026-10-08T12:34:16Z"}
+{"material_id": "material_087", "queue_position": 87, "pid": 19589, "event": "dispatch", "utc": "2026-10-08T12:34:17Z"}
+{"material_id": "material_078", "rc": 0, "wall_s": 585.7, "event": "worker_end", "utc": "2026-10-08T12:34:42Z"}
+{"material_id": "material_078", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 74, "event": "material_resolved", "utc": "2026-10-08T12:34:42Z"}
+{"material_id": "material_088", "queue_position": 88, "pid": 19682, "event": "dispatch", "utc": "2026-10-08T12:34:43Z"}
+{"material_id": "material_077", "rc": 0, "wall_s": 613.1, "event": "worker_end", "utc": "2026-10-08T12:34:48Z"}
+{"material_id": "material_077", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 75, "event": "material_resolved", "utc": "2026-10-08T12:34:48Z"}
+{"material_id": "material_089", "queue_position": 89, "pid": 19698, "event": "dispatch", "utc": "2026-10-08T12:34:49Z"}
+{"material_id": "material_080", "rc": 0, "wall_s": 574.4, "event": "worker_end", "utc": "2026-10-08T12:36:30Z"}
+{"material_id": "material_080", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 76, "event": "material_resolved", "utc": "2026-10-08T12:36:30Z"}
+{"material_id": "material_090", "queue_position": 90, "pid": 19845, "event": "dispatch", "utc": "2026-10-08T12:36:31Z"}
+{"material_id": "material_079", "rc": 0, "wall_s": 617.8, "event": "worker_end", "utc": "2026-10-08T12:37:01Z"}
+{"material_id": "material_079", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 77, "event": "material_resolved", "utc": "2026-10-08T12:37:02Z"}
+{"material_id": "material_091", "queue_position": 91, "pid": 19951, "event": "dispatch", "utc": "2026-10-08T12:37:02Z"}
+{"material_id": "material_081", "rc": 0, "wall_s": 528.3, "event": "worker_end", "utc": "2026-10-08T12:37:22Z"}
+{"material_id": "material_081", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 78, "event": "material_resolved", "utc": "2026-10-08T12:37:23Z"}
+{"material_id": "material_092", "queue_position": 92, "pid": 20003, "event": "dispatch", "utc": "2026-10-08T12:37:23Z"}
+{"material_id": "material_070", "rc": 0, "wall_s": 1327.7, "event": "worker_end", "utc": "2026-10-08T12:38:39Z"}
+{"material_id": "material_070", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 79, "event": "material_resolved", "utc": "2026-10-08T12:38:40Z"}
+{"material_id": "material_093", "queue_position": 93, "pid": 20144, "event": "dispatch", "utc": "2026-10-08T12:38:40Z"}
+{"material_id": "material_088", "rc": 0, "wall_s": 273.0, "event": "worker_end", "utc": "2026-10-08T12:39:16Z"}
+{"material_id": "material_088", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 80, "event": "material_resolved", "utc": "2026-10-08T12:39:16Z"}
+{"material_id": "material_094", "queue_position": 94, "pid": 20328, "event": "dispatch", "utc": "2026-10-08T12:39:17Z"}
+{"material_id": "material_082", "rc": 0, "wall_s": 603.5, "event": "worker_end", "utc": "2026-10-08T12:39:59Z"}
+{"material_id": "material_082", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 81, "event": "material_resolved", "utc": "2026-10-08T12:40:01Z"}
+{"material_id": "material_095", "queue_position": 95, "pid": 20419, "event": "dispatch", "utc": "2026-10-08T12:40:03Z"}
+{"material_id": "material_071", "rc": 0, "wall_s": 1231.3, "event": "worker_end", "utc": "2026-10-08T12:40:38Z"}
+{"material_id": "material_071", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 82, "event": "material_resolved", "utc": "2026-10-08T12:40:39Z"}
+{"material_id": "material_096", "queue_position": 96, "pid": 20593, "event": "dispatch", "utc": "2026-10-08T12:40:40Z"}
+{"material_id": "material_087", "rc": 0, "wall_s": 393.6, "event": "worker_end", "utc": "2026-10-08T12:40:50Z"}
+{"material_id": "material_087", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 83, "event": "material_resolved", "utc": "2026-10-08T12:40:51Z"}
+{"material_id": "material_097", "queue_position": 97, "pid": 20647, "event": "dispatch", "utc": "2026-10-08T12:40:52Z"}
+{"material_id": "material_089", "rc": 0, "wall_s": 433.7, "event": "worker_end", "utc": "2026-10-08T12:42:03Z"}
+{"material_id": "material_089", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 84, "event": "material_resolved", "utc": "2026-10-08T12:42:04Z"}
+{"material_id": "material_098", "queue_position": 98, "pid": 20929, "event": "dispatch", "utc": "2026-10-08T12:42:04Z"}
+{"material_id": "material_083", "rc": 0, "wall_s": 751.5, "event": "worker_end", "utc": "2026-10-08T12:44:13Z"}
+{"material_id": "material_083", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 85, "event": "material_resolved", "utc": "2026-10-08T12:44:14Z"}
+{"material_id": "material_099", "queue_position": 99, "pid": 21138, "event": "dispatch", "utc": "2026-10-08T12:44:14Z"}
+{"material_id": "material_072", "rc": 0, "wall_s": 1321.4, "event": "worker_end", "utc": "2026-10-08T12:44:19Z"}
+{"material_id": "material_072", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 86, "event": "material_resolved", "utc": "2026-10-08T12:44:20Z"}
+{"material_id": "material_100", "queue_position": 100, "pid": 21153, "event": "dispatch", "utc": "2026-10-08T12:44:20Z"}
+{"material_id": "material_085", "rc": 0, "wall_s": 719.7, "event": "worker_end", "utc": "2026-10-08T12:44:30Z"}
+{"material_id": "material_085", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 87, "event": "material_resolved", "utc": "2026-10-08T12:44:31Z"}
+{"material_id": "material_101", "queue_position": 101, "pid": 21238, "event": "dispatch", "utc": "2026-10-08T12:44:31Z"}
+{"material_id": "material_090", "rc": 0, "wall_s": 489.9, "event": "worker_end", "utc": "2026-10-08T12:44:41Z"}
+{"material_id": "material_090", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 88, "event": "material_resolved", "utc": "2026-10-08T12:44:41Z"}
+{"material_id": "material_091", "rc": 0, "wall_s": 459.1, "event": "worker_end", "utc": "2026-10-08T12:44:41Z"}
+{"material_id": "material_091", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 89, "event": "material_resolved", "utc": "2026-10-08T12:44:42Z"}
+{"material_id": "material_102", "queue_position": 102, "pid": 21256, "event": "dispatch", "utc": "2026-10-08T12:44:43Z"}
+{"material_id": "material_103", "queue_position": 103, "pid": 21260, "event": "dispatch", "utc": "2026-10-08T12:44:43Z"}
+{"material_id": "material_084", "rc": 0, "wall_s": 768.8, "event": "worker_end", "utc": "2026-10-08T12:44:48Z"}
+{"material_id": "material_084", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 90, "event": "material_resolved", "utc": "2026-10-08T12:44:49Z"}
+{"material_id": "material_104", "queue_position": 104, "pid": 21279, "event": "dispatch", "utc": "2026-10-08T12:44:49Z"}
+{"material_id": "material_086", "rc": 0, "wall_s": 756.2, "event": "worker_end", "utc": "2026-10-08T12:46:01Z"}
+{"material_id": "material_086", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 91, "event": "material_resolved", "utc": "2026-10-08T12:46:02Z"}
+{"material_id": "material_105", "queue_position": 105, "pid": 21352, "event": "dispatch", "utc": "2026-10-08T12:46:02Z"}
+{"material_id": "material_092", "rc": 0, "wall_s": 1255.9, "event": "worker_end", "utc": "2026-10-08T12:58:19Z"}
+{"material_id": "material_092", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 92, "event": "material_resolved", "utc": "2026-10-08T12:58:20Z"}
+{"material_id": "material_106", "queue_position": 106, "pid": 22707, "event": "dispatch", "utc": "2026-10-08T12:58:20Z"}
+{"material_id": "material_093", "rc": 0, "wall_s": 1498.5, "event": "worker_end", "utc": "2026-10-08T13:03:39Z"}
+{"material_id": "material_093", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 93, "event": "material_resolved", "utc": "2026-10-08T13:03:39Z"}
+{"material_id": "material_107", "queue_position": 107, "pid": 22965, "event": "dispatch", "utc": "2026-10-08T13:03:39Z"}
+{"material_id": "material_095", "rc": 0, "wall_s": 1442.0, "event": "worker_end", "utc": "2026-10-08T13:04:05Z"}
+{"material_id": "material_095", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 94, "event": "material_resolved", "utc": "2026-10-08T13:04:06Z"}
+{"material_id": "material_108", "queue_position": 108, "pid": 23020, "event": "dispatch", "utc": "2026-10-08T13:04:06Z"}
+{"material_id": "material_094", "rc": 0, "wall_s": 1519.3, "event": "worker_end", "utc": "2026-10-08T13:04:36Z"}
+{"material_id": "material_094", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 95, "event": "material_resolved", "utc": "2026-10-08T13:04:36Z"}
+{"material_id": "material_096", "rc": 0, "wall_s": 1436.9, "event": "worker_end", "utc": "2026-10-08T13:04:36Z"}
+{"material_id": "material_096", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 96, "event": "material_resolved", "utc": "2026-10-08T13:04:37Z"}
+{"material_id": "material_109", "queue_position": 109, "pid": 23078, "event": "dispatch", "utc": "2026-10-08T13:04:37Z"}
+{"material_id": "material_110", "queue_position": 110, "pid": 23082, "event": "dispatch", "utc": "2026-10-08T13:04:38Z"}
+{"material_id": "material_097", "rc": 0, "wall_s": 1461.5, "event": "worker_end", "utc": "2026-10-08T13:05:13Z"}
+{"material_id": "material_097", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 97, "event": "material_resolved", "utc": "2026-10-08T13:05:14Z"}
+{"material_id": "material_111", "queue_position": 111, "pid": 23131, "event": "dispatch", "utc": "2026-10-08T13:05:14Z"}
+{"material_id": "material_101", "rc": 0, "wall_s": 1319.3, "event": "worker_end", "utc": "2026-10-08T13:06:30Z"}
+{"material_id": "material_101", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 98, "event": "material_resolved", "utc": "2026-10-08T13:06:31Z"}
+{"material_id": "material_112", "queue_position": 112, "pid": 23185, "event": "dispatch", "utc": "2026-10-08T13:06:32Z"}
+{"material_id": "material_100", "rc": 0, "wall_s": 1362.1, "event": "worker_end", "utc": "2026-10-08T13:07:02Z"}
+{"material_id": "material_100", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 99, "event": "material_resolved", "utc": "2026-10-08T13:07:03Z"}
+{"material_id": "material_113", "queue_position": 113, "pid": 23242, "event": "dispatch", "utc": "2026-10-08T13:07:04Z"}
+{"material_id": "material_098", "rc": 0, "wall_s": 1504.7, "event": "worker_end", "utc": "2026-10-08T13:07:09Z"}
+{"material_id": "material_098", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 100, "event": "material_resolved", "utc": "2026-10-08T13:07:10Z"}
+{"material_id": "material_114", "queue_position": 114, "pid": 23257, "event": "dispatch", "utc": "2026-10-08T13:07:10Z"}
+{"material_id": "material_105", "rc": 0, "wall_s": 1307.8, "event": "worker_end", "utc": "2026-10-08T13:07:50Z"}
+{"material_id": "material_105", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 101, "event": "material_resolved", "utc": "2026-10-08T13:07:51Z"}
+{"material_id": "material_115", "queue_position": 115, "pid": 23350, "event": "dispatch", "utc": "2026-10-08T13:07:52Z"}
+{"material_id": "material_103", "rc": 0, "wall_s": 1398.7, "event": "worker_end", "utc": "2026-10-08T13:08:02Z"}
+{"material_id": "material_103", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 102, "event": "material_resolved", "utc": "2026-10-08T13:08:02Z"}
+{"material_id": "material_104", "rc": 0, "wall_s": 1392.8, "event": "worker_end", "utc": "2026-10-08T13:08:02Z"}
+{"material_id": "material_104", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 103, "event": "material_resolved", "utc": "2026-10-08T13:08:03Z"}
+{"material_id": "material_116", "queue_position": 116, "pid": 23386, "event": "dispatch", "utc": "2026-10-08T13:08:03Z"}
+{"material_id": "material_117", "queue_position": 117, "pid": 23391, "event": "dispatch", "utc": "2026-10-08T13:08:04Z"}
+{"material_id": "material_102", "rc": 0, "wall_s": 1406.2, "event": "worker_end", "utc": "2026-10-08T13:08:09Z"}
+{"material_id": "material_102", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 104, "event": "material_resolved", "utc": "2026-10-08T13:08:09Z"}
+{"material_id": "material_118", "queue_position": 118, "pid": 23409, "event": "dispatch", "utc": "2026-10-08T13:08:11Z"}
+{"material_id": "material_099", "rc": 0, "wall_s": 1441.5, "event": "worker_end", "utc": "2026-10-08T13:08:16Z"}
+{"material_id": "material_099", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 105, "event": "material_resolved", "utc": "2026-10-08T13:08:17Z"}
+{"material_id": "material_119", "queue_position": 119, "pid": 23426, "event": "dispatch", "utc": "2026-10-08T13:08:17Z"}
+{"material_id": "material_106", "rc": 0, "wall_s": 1169.9, "event": "worker_end", "utc": "2026-10-08T13:17:50Z"}
+{"material_id": "material_106", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 106, "event": "material_resolved", "utc": "2026-10-08T13:17:50Z"}
+{"material_id": "material_120", "queue_position": 120, "pid": 23996, "event": "dispatch", "utc": "2026-10-08T13:17:51Z"}
+{"material_id": "material_111", "rc": 0, "wall_s": 1216.6, "event": "worker_end", "utc": "2026-10-08T13:25:31Z"}
+{"material_id": "material_111", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 107, "event": "material_resolved", "utc": "2026-10-08T13:25:34Z"}
+{"material_id": "material_121", "queue_position": 121, "pid": 24889, "event": "dispatch", "utc": "2026-10-08T13:25:34Z"}
+{"material_id": "material_113", "rc": 0, "wall_s": 1352.5, "event": "worker_end", "utc": "2026-10-08T13:29:36Z"}
+{"material_id": "material_113", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 108, "event": "material_resolved", "utc": "2026-10-08T13:29:37Z"}
+{"material_id": "material_122", "queue_position": 122, "pid": 25132, "event": "dispatch", "utc": "2026-10-08T13:29:42Z"}
+{"material_id": "material_112", "rc": 0, "wall_s": 1415.6, "event": "worker_end", "utc": "2026-10-08T13:30:07Z"}
+{"material_id": "material_112", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 109, "event": "material_resolved", "utc": "2026-10-08T13:30:10Z"}
+{"material_id": "material_123", "queue_position": 123, "pid": 25174, "event": "dispatch", "utc": "2026-10-08T13:30:10Z"}
+{"material_id": "material_109", "rc": 0, "wall_s": 1549.1, "event": "worker_end", "utc": "2026-10-08T13:30:26Z"}
+{"material_id": "material_109", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 110, "event": "material_resolved", "utc": "2026-10-08T13:30:27Z"}
+{"material_id": "material_124", "queue_position": 124, "pid": 25206, "event": "dispatch", "utc": "2026-10-08T13:30:27Z"}
+{"material_id": "material_119", "rc": 0, "wall_s": 1355.6, "event": "worker_end", "utc": "2026-10-08T13:30:52Z"}
+{"material_id": "material_119", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 111, "event": "material_resolved", "utc": "2026-10-08T13:30:53Z"}
+{"material_id": "material_125", "queue_position": 125, "pid": 25265, "event": "dispatch", "utc": "2026-10-08T13:30:54Z"}
+{"material_id": "material_110", "rc": 0, "wall_s": 1692.0, "event": "worker_end", "utc": "2026-10-08T13:32:50Z"}
+{"material_id": "material_110", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 112, "event": "material_resolved", "utc": "2026-10-08T13:32:51Z"}
+{"material_id": "material_126", "queue_position": 126, "pid": 25398, "event": "dispatch", "utc": "2026-10-08T13:32:52Z"}
+{"material_id": "material_114", "rc": 0, "wall_s": 1551.9, "event": "worker_end", "utc": "2026-10-08T13:33:02Z"}
+{"material_id": "material_114", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 113, "event": "material_resolved", "utc": "2026-10-08T13:33:03Z"}
+{"material_id": "material_127", "queue_position": 127, "pid": 25417, "event": "dispatch", "utc": "2026-10-08T13:33:03Z"}
+{"material_id": "material_107", "rc": 0, "wall_s": 1820.4, "event": "worker_end", "utc": "2026-10-08T13:34:00Z"}
+{"material_id": "material_107", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 114, "event": "material_resolved", "utc": "2026-10-08T13:34:00Z"}
+{"material_id": "material_118", "rc": 0, "wall_s": 1549.5, "event": "worker_end", "utc": "2026-10-08T13:34:00Z"}
+{"material_id": "material_118", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 115, "event": "material_resolved", "utc": "2026-10-08T13:34:01Z"}
+{"material_id": "material_128", "queue_position": 128, "pid": 25508, "event": "dispatch", "utc": "2026-10-08T13:34:02Z"}
+{"material_id": "material_129", "queue_position": 129, "pid": 25515, "event": "dispatch", "utc": "2026-10-08T13:34:02Z"}
+{"material_id": "material_117", "rc": 0, "wall_s": 1677.5, "event": "worker_end", "utc": "2026-10-08T13:36:01Z"}
+{"material_id": "material_117", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 116, "event": "material_resolved", "utc": "2026-10-08T13:36:02Z"}
+{"material_id": "material_130", "queue_position": 130, "pid": 25758, "event": "dispatch", "utc": "2026-10-08T13:36:02Z"}
+{"material_id": "material_108", "rc": 0, "wall_s": 1921.4, "event": "worker_end", "utc": "2026-10-08T13:36:07Z"}
+{"material_id": "material_108", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 117, "event": "material_resolved", "utc": "2026-10-08T13:36:08Z"}
+{"material_id": "material_131", "queue_position": 131, "pid": 25811, "event": "dispatch", "utc": "2026-10-08T13:36:08Z"}
+{"material_id": "material_116", "rc": 0, "wall_s": 1700.1, "event": "worker_end", "utc": "2026-10-08T13:36:23Z"}
+{"material_id": "material_116", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 118, "event": "material_resolved", "utc": "2026-10-08T13:36:24Z"}
+{"material_id": "material_132", "queue_position": 132, "pid": 25845, "event": "dispatch", "utc": "2026-10-08T13:36:24Z"}
+{"material_id": "material_115", "rc": 0, "wall_s": 1780.5, "event": "worker_end", "utc": "2026-10-08T13:37:32Z"}
+{"material_id": "material_115", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 119, "event": "material_resolved", "utc": "2026-10-08T13:37:33Z"}
+{"material_id": "material_133", "queue_position": 133, "pid": 26012, "event": "dispatch", "utc": "2026-10-08T13:37:33Z"}
+{"material_id": "material_120", "rc": 0, "wall_s": 1237.6, "event": "worker_end", "utc": "2026-10-08T13:38:29Z"}
+{"material_id": "material_120", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 120, "event": "material_resolved", "utc": "2026-10-08T13:38:30Z"}
+{"material_id": "material_134", "queue_position": 134, "pid": 26084, "event": "dispatch", "utc": "2026-10-08T13:38:30Z"}
+{"material_id": "material_121", "rc": 0, "wall_s": 1160.0, "event": "worker_end", "utc": "2026-10-08T13:44:54Z"}
+{"material_id": "material_121", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 121, "event": "material_resolved", "utc": "2026-10-08T13:44:56Z"}
+{"material_id": "material_135", "queue_position": 135, "pid": 26678, "event": "dispatch", "utc": "2026-10-08T13:44:58Z"}
+{"material_id": "material_122", "rc": 0, "wall_s": 1162.4, "event": "worker_end", "utc": "2026-10-08T13:49:04Z"}
+{"material_id": "material_122", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 122, "event": "material_resolved", "utc": "2026-10-08T13:49:04Z"}
+{"material_id": "material_136", "queue_position": 136, "pid": 27118, "event": "dispatch", "utc": "2026-10-08T13:49:05Z"}
+{"material_id": "material_125", "rc": 0, "wall_s": 1161.4, "event": "worker_end", "utc": "2026-10-08T13:50:15Z"}
+{"material_id": "material_125", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 123, "event": "material_resolved", "utc": "2026-10-08T13:50:16Z"}
+{"material_id": "material_137", "queue_position": 137, "pid": 27224, "event": "dispatch", "utc": "2026-10-08T13:50:16Z"}
+{"material_id": "material_123", "rc": 0, "wall_s": 1210.4, "event": "worker_end", "utc": "2026-10-08T13:50:21Z"}
+{"material_id": "material_123", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 124, "event": "material_resolved", "utc": "2026-10-08T13:50:22Z"}
+{"material_id": "material_138", "queue_position": 138, "pid": 27258, "event": "dispatch", "utc": "2026-10-08T13:50:22Z"}
+{"material_id": "material_124", "rc": 0, "wall_s": 1209.9, "event": "worker_end", "utc": "2026-10-08T13:50:37Z"}
+{"material_id": "material_124", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 125, "event": "material_resolved", "utc": "2026-10-08T13:50:38Z"}
+{"material_id": "material_139", "queue_position": 139, "pid": 27273, "event": "dispatch", "utc": "2026-10-08T13:50:38Z"}
+{"material_id": "material_126", "rc": 0, "wall_s": 1257.1, "event": "worker_end", "utc": "2026-10-08T13:53:49Z"}
+{"material_id": "material_126", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 126, "event": "material_resolved", "utc": "2026-10-08T13:53:50Z"}
+{"material_id": "material_140", "queue_position": 140, "pid": 27527, "event": "dispatch", "utc": "2026-10-08T13:53:51Z"}
+{"material_id": "material_127", "rc": 0, "wall_s": 1257.6, "event": "worker_end", "utc": "2026-10-08T13:54:01Z"}
+{"material_id": "material_127", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 127, "event": "material_resolved", "utc": "2026-10-08T13:54:02Z"}
+{"material_id": "material_141", "queue_position": 141, "pid": 27542, "event": "dispatch", "utc": "2026-10-08T13:54:02Z"}
+{"material_id": "material_128", "rc": 0, "wall_s": 1293.2, "event": "worker_end", "utc": "2026-10-08T13:55:35Z"}
+{"material_id": "material_128", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 128, "event": "material_resolved", "utc": "2026-10-08T13:55:36Z"}
+{"material_id": "material_142", "queue_position": 142, "pid": 27683, "event": "dispatch", "utc": "2026-10-08T13:55:39Z"}
+{"material_id": "material_129", "rc": 0, "wall_s": 1302.5, "event": "worker_end", "utc": "2026-10-08T13:55:44Z"}
+{"material_id": "material_129", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 129, "event": "material_resolved", "utc": "2026-10-08T13:55:45Z"}
+{"material_id": "material_143", "queue_position": 143, "pid": 27698, "event": "dispatch", "utc": "2026-10-08T13:55:46Z"}
+{"material_id": "material_130", "rc": 0, "wall_s": 1309.7, "event": "worker_end", "utc": "2026-10-08T13:57:52Z"}
+{"material_id": "material_130", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 130, "event": "material_resolved", "utc": "2026-10-08T13:57:53Z"}
+{"material_id": "material_144", "queue_position": 144, "pid": 27870, "event": "dispatch", "utc": "2026-10-08T13:57:53Z"}
+{"material_id": "material_131", "rc": 0, "wall_s": 1355.7, "event": "worker_end", "utc": "2026-10-08T13:58:44Z"}
+{"material_id": "material_131", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 131, "event": "material_resolved", "utc": "2026-10-08T13:58:45Z"}
+{"material_id": "material_145", "queue_position": 145, "pid": 27952, "event": "dispatch", "utc": "2026-10-08T13:58:45Z"}
+{"material_id": "material_132", "rc": 0, "wall_s": 1350.9, "event": "worker_end", "utc": "2026-10-08T13:58:55Z"}
+{"material_id": "material_132", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 132, "event": "material_resolved", "utc": "2026-10-08T13:58:56Z"}
+{"material_id": "material_146", "queue_position": 146, "pid": 27969, "event": "dispatch", "utc": "2026-10-08T13:58:57Z"}
+{"material_id": "material_136", "rc": 0, "wall_s": 721.0, "event": "worker_end", "utc": "2026-10-08T14:01:06Z"}
+{"material_id": "material_136", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 133, "event": "material_resolved", "utc": "2026-10-08T14:01:10Z"}
+{"material_id": "material_147", "queue_position": 147, "pid": 28145, "event": "dispatch", "utc": "2026-10-08T14:01:11Z"}
+{"material_id": "material_133", "rc": 0, "wall_s": 1447.7, "event": "worker_end", "utc": "2026-10-08T14:01:41Z"}
+{"material_id": "material_133", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 134, "event": "material_resolved", "utc": "2026-10-08T14:01:42Z"}
+{"material_id": "material_148", "queue_position": 148, "pid": 28270, "event": "dispatch", "utc": "2026-10-08T14:01:43Z"}
+{"material_id": "material_134", "rc": 0, "wall_s": 1408.4, "event": "worker_end", "utc": "2026-10-08T14:01:58Z"}
+{"material_id": "material_134", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 135, "event": "material_resolved", "utc": "2026-10-08T14:01:59Z"}
+{"material_id": "material_137", "rc": 0, "wall_s": 703.5, "event": "worker_end", "utc": "2026-10-08T14:01:59Z"}
+{"material_id": "material_137", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 136, "event": "material_resolved", "utc": "2026-10-08T14:02:01Z"}
+{"material_id": "material_149", "queue_position": 149, "pid": 28305, "event": "dispatch", "utc": "2026-10-08T14:02:01Z"}
+{"material_id": "material_150", "queue_position": 150, "pid": 28312, "event": "dispatch", "utc": "2026-10-08T14:02:02Z"}
+{"material_id": "material_135", "rc": 0, "wall_s": 1143.1, "event": "worker_end", "utc": "2026-10-08T14:04:01Z"}
+{"material_id": "material_135", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 137, "event": "material_resolved", "utc": "2026-10-08T14:04:02Z"}
+{"material_id": "material_151", "queue_position": 151, "pid": 28471, "event": "dispatch", "utc": "2026-10-08T14:04:03Z"}
+{"material_id": "material_138", "rc": 0, "wall_s": 917.9, "event": "worker_end", "utc": "2026-10-08T14:05:40Z"}
+{"material_id": "material_138", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 138, "event": "material_resolved", "utc": "2026-10-08T14:05:42Z"}
+{"material_id": "material_152", "queue_position": 152, "pid": 28630, "event": "dispatch", "utc": "2026-10-08T14:05:43Z"}
+{"material_id": "material_139", "rc": 0, "wall_s": 1115.3, "event": "worker_end", "utc": "2026-10-08T14:09:13Z"}
+{"material_id": "material_139", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 139, "event": "material_resolved", "utc": "2026-10-08T14:09:26Z"}
+{"material_id": "material_153", "queue_position": 153, "pid": 28898, "event": "dispatch", "utc": "2026-10-08T14:09:36Z"}
+{"material_id": "material_142", "rc": 0, "wall_s": 1003.3, "event": "worker_end", "utc": "2026-10-08T14:12:23Z"}
+{"material_id": "material_142", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 140, "event": "material_resolved", "utc": "2026-10-08T14:12:24Z"}
+{"material_id": "material_154", "queue_position": 154, "pid": 29174, "event": "dispatch", "utc": "2026-10-08T14:12:24Z"}
+{"material_id": "material_140", "rc": 0, "wall_s": 1135.0, "event": "worker_end", "utc": "2026-10-08T14:12:46Z"}
+{"material_id": "material_140", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 141, "event": "material_resolved", "utc": "2026-10-08T14:12:47Z"}
+{"material_id": "material_155", "queue_position": 155, "pid": 29245, "event": "dispatch", "utc": "2026-10-08T14:12:51Z"}
+{"material_id": "material_141", "rc": 0, "wall_s": 1205.8, "event": "worker_end", "utc": "2026-10-08T14:14:08Z"}
+{"material_id": "material_141", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 142, "event": "material_resolved", "utc": "2026-10-08T14:14:11Z"}
+{"material_id": "material_156", "queue_position": 156, "pid": 29330, "event": "dispatch", "utc": "2026-10-08T14:14:13Z"}
+{"material_id": "material_143", "rc": 0, "wall_s": 1261.2, "event": "worker_end", "utc": "2026-10-08T14:16:47Z"}
+{"material_id": "material_143", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 143, "event": "material_resolved", "utc": "2026-10-08T14:16:49Z"}
+{"material_id": "material_157", "queue_position": 157, "pid": 29470, "event": "dispatch", "utc": "2026-10-08T14:16:49Z"}
+{"material_id": "material_144", "rc": 0, "wall_s": 1187.3, "event": "worker_end", "utc": "2026-10-08T14:17:41Z"}
+{"material_id": "material_144", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 144, "event": "material_resolved", "utc": "2026-10-08T14:17:41Z"}
+{"material_id": "material_158", "queue_position": 158, "pid": 29574, "event": "dispatch", "utc": "2026-10-08T14:17:42Z"}
+{"material_id": "material_145", "rc": 0, "wall_s": 1173.1, "event": "worker_end", "utc": "2026-10-08T14:18:18Z"}
+{"material_id": "material_145", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 145, "event": "material_resolved", "utc": "2026-10-08T14:18:19Z"}
+{"material_id": "material_159", "queue_position": 159, "pid": 29655, "event": "dispatch", "utc": "2026-10-08T14:18:21Z"}
+{"material_id": "material_148", "rc": 0, "wall_s": 1057.1, "event": "worker_end", "utc": "2026-10-08T14:19:20Z"}
+{"material_id": "material_148", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 146, "event": "material_resolved", "utc": "2026-10-08T14:19:26Z"}
+{"material_id": "material_160", "queue_position": 160, "pid": 29800, "event": "dispatch", "utc": "2026-10-08T14:19:27Z"}
+{"material_id": "material_146", "rc": 0, "wall_s": 1332.4, "event": "worker_end", "utc": "2026-10-08T14:21:09Z"}
+{"material_id": "material_146", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 147, "event": "material_resolved", "utc": "2026-10-08T14:21:13Z"}
+{"material_id": "material_161", "queue_position": 161, "pid": 30166, "event": "dispatch", "utc": "2026-10-08T14:21:14Z"}
+{"material_id": "material_147", "rc": 0, "wall_s": 1221.0, "event": "worker_end", "utc": "2026-10-08T14:21:32Z"}
+{"material_id": "material_147", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 148, "event": "material_resolved", "utc": "2026-10-08T14:21:32Z"}
+{"material_id": "material_162", "queue_position": 162, "pid": 30256, "event": "dispatch", "utc": "2026-10-08T14:21:34Z"}
+{"material_id": "material_155", "rc": 0, "wall_s": 538.5, "event": "worker_end", "utc": "2026-10-08T14:21:50Z"}
+{"material_id": "material_155", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 149, "event": "material_resolved", "utc": "2026-10-08T14:21:51Z"}
+{"material_id": "material_163", "queue_position": 163, "pid": 30361, "event": "dispatch", "utc": "2026-10-08T14:21:54Z"}
+{"material_id": "material_158", "rc": 0, "wall_s": 302.2, "event": "worker_end", "utc": "2026-10-08T14:22:44Z"}
+{"material_id": "material_158", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 150, "event": "material_resolved", "utc": "2026-10-08T14:22:46Z"}
+{"material_id": "material_164", "queue_position": 164, "pid": 30631, "event": "dispatch", "utc": "2026-10-08T14:22:46Z"}
+{"material_id": "material_152", "rc": 0, "wall_s": 1054.7, "event": "worker_end", "utc": "2026-10-08T14:23:17Z"}
+{"material_id": "material_152", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 151, "event": "material_resolved", "utc": "2026-10-08T14:23:18Z"}
+{"material_id": "material_159", "rc": 0, "wall_s": 297.2, "event": "worker_end", "utc": "2026-10-08T14:23:18Z"}
+{"material_id": "material_159", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 152, "event": "material_resolved", "utc": "2026-10-08T14:23:19Z"}
+{"material_id": "material_165", "queue_position": 165, "pid": 30728, "event": "dispatch", "utc": "2026-10-08T14:23:19Z"}
+{"material_id": "material_166", "queue_position": 166, "pid": 30730, "event": "dispatch", "utc": "2026-10-08T14:23:19Z"}
+{"material_id": "material_156", "rc": 0, "wall_s": 602.8, "event": "worker_end", "utc": "2026-10-08T14:24:16Z"}
+{"material_id": "material_156", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 153, "event": "material_resolved", "utc": "2026-10-08T14:24:16Z"}
+{"material_id": "material_157", "rc": 0, "wall_s": 446.7, "event": "worker_end", "utc": "2026-10-08T14:24:16Z"}
+{"material_id": "material_157", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 154, "event": "material_resolved", "utc": "2026-10-08T14:24:17Z"}
+{"material_id": "material_160", "rc": 0, "wall_s": 289.9, "event": "worker_end", "utc": "2026-10-08T14:24:17Z"}
+{"material_id": "material_160", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 155, "event": "material_resolved", "utc": "2026-10-08T14:24:17Z"}
+{"material_id": "material_167", "queue_position": 167, "pid": 30878, "event": "dispatch", "utc": "2026-10-08T14:24:17Z"}
+{"material_id": "material_168", "queue_position": 168, "pid": 30883, "event": "dispatch", "utc": "2026-10-08T14:24:18Z"}
+{"material_id": "material_169", "queue_position": 169, "pid": 30893, "event": "dispatch", "utc": "2026-10-08T14:24:18Z"}
+{"material_id": "material_151", "rc": 0, "wall_s": 1230.0, "event": "worker_end", "utc": "2026-10-08T14:24:33Z"}
+{"material_id": "material_151", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 156, "event": "material_resolved", "utc": "2026-10-08T14:24:34Z"}
+{"material_id": "material_170", "queue_position": 170, "pid": 30982, "event": "dispatch", "utc": "2026-10-08T14:24:34Z"}
+{"material_id": "material_162", "rc": 0, "wall_s": 306.1, "event": "worker_end", "utc": "2026-10-08T14:26:40Z"}
+{"material_id": "material_162", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 157, "event": "material_resolved", "utc": "2026-10-08T14:26:41Z"}
+{"material_id": "material_171", "queue_position": 171, "pid": 31565, "event": "dispatch", "utc": "2026-10-08T14:26:42Z"}
+{"material_id": "material_161", "rc": 0, "wall_s": 333.0, "event": "worker_end", "utc": "2026-10-08T14:26:47Z"}
+{"material_id": "material_161", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 158, "event": "material_resolved", "utc": "2026-10-08T14:26:48Z"}
+{"material_id": "material_172", "queue_position": 172, "pid": 31626, "event": "dispatch", "utc": "2026-10-08T14:26:48Z"}
+{"material_id": "material_164", "rc": 0, "wall_s": 276.6, "event": "worker_end", "utc": "2026-10-08T14:27:23Z"}
+{"material_id": "material_164", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 159, "event": "material_resolved", "utc": "2026-10-08T14:27:23Z"}
+{"material_id": "material_173", "queue_position": 173, "pid": 31848, "event": "dispatch", "utc": "2026-10-08T14:27:24Z"}
+{"material_id": "material_165", "rc": 0, "wall_s": 280.5, "event": "worker_end", "utc": "2026-10-08T14:27:59Z"}
+{"material_id": "material_165", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 160, "event": "material_resolved", "utc": "2026-10-08T14:28:00Z"}
+{"material_id": "material_174", "queue_position": 174, "pid": 31962, "event": "dispatch", "utc": "2026-10-08T14:28:00Z"}
+{"material_id": "material_163", "rc": 0, "wall_s": 371.5, "event": "worker_end", "utc": "2026-10-08T14:28:05Z"}
+{"material_id": "material_163", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 161, "event": "material_resolved", "utc": "2026-10-08T14:28:06Z"}
+{"material_id": "material_175", "queue_position": 175, "pid": 32010, "event": "dispatch", "utc": "2026-10-08T14:28:06Z"}
+{"material_id": "material_153", "rc": 0, "wall_s": 1135.2, "event": "worker_end", "utc": "2026-10-08T14:28:32Z"}
+{"material_id": "material_153", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 162, "event": "material_resolved", "utc": "2026-10-08T14:28:32Z"}
+{"material_id": "material_176", "queue_position": 176, "pid": 32175, "event": "dispatch", "utc": "2026-10-08T14:28:32Z"}
+{"material_id": "material_169", "rc": 0, "wall_s": 264.3, "event": "worker_end", "utc": "2026-10-08T14:28:42Z"}
+{"material_id": "material_169", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 163, "event": "material_resolved", "utc": "2026-10-08T14:28:43Z"}
+{"material_id": "material_177", "queue_position": 177, "pid": 32229, "event": "dispatch", "utc": "2026-10-08T14:28:43Z"}
+{"material_id": "material_166", "rc": 0, "wall_s": 328.9, "event": "worker_end", "utc": "2026-10-08T14:28:48Z"}
+{"material_id": "material_166", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 164, "event": "material_resolved", "utc": "2026-10-08T14:28:49Z"}
+{"material_id": "material_167", "rc": 0, "wall_s": 271.4, "event": "worker_end", "utc": "2026-10-08T14:28:49Z"}
+{"material_id": "material_167", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 165, "event": "material_resolved", "utc": "2026-10-08T14:28:49Z"}
+{"material_id": "material_168", "rc": 0, "wall_s": 271.4, "event": "worker_end", "utc": "2026-10-08T14:28:49Z"}
+{"material_id": "material_168", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 166, "event": "material_resolved", "utc": "2026-10-08T14:28:50Z"}
+{"material_id": "material_178", "queue_position": 178, "pid": 32307, "event": "dispatch", "utc": "2026-10-08T14:28:50Z"}
+{"material_id": "material_179", "queue_position": 179, "pid": 32310, "event": "dispatch", "utc": "2026-10-08T14:28:50Z"}
+{"material_id": "material_180", "queue_position": 180, "pid": 32318, "event": "dispatch", "utc": "2026-10-08T14:28:51Z"}
+{"material_id": "material_170", "rc": 0, "wall_s": 266.7, "event": "worker_end", "utc": "2026-10-08T14:29:01Z"}
+{"material_id": "material_170", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 167, "event": "material_resolved", "utc": "2026-10-08T14:29:01Z"}
+{"material_id": "material_181", "queue_position": 181, "pid": 32401, "event": "dispatch", "utc": "2026-10-08T14:29:02Z"}
+{"material_id": "material_154", "rc": 0, "wall_s": 1002.5, "event": "worker_end", "utc": "2026-10-08T14:29:07Z"}
+{"material_id": "material_154", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 168, "event": "material_resolved", "utc": "2026-10-08T14:29:08Z"}
+{"material_id": "material_182", "queue_position": 182, "pid": 32443, "event": "dispatch", "utc": "2026-10-08T14:29:08Z"}
+{"material_id": "material_150", "rc": 0, "wall_s": 1666.9, "event": "worker_end", "utc": "2026-10-08T14:29:49Z"}
+{"material_id": "material_150", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 169, "event": "material_resolved", "utc": "2026-10-08T14:29:49Z"}
+{"material_id": "material_183", "queue_position": 183, "pid": 32510, "event": "dispatch", "utc": "2026-10-08T14:29:50Z"}
+{"material_id": "material_172", "rc": 0, "wall_s": 197.2, "event": "worker_end", "utc": "2026-10-08T14:30:05Z"}
+{"material_id": "material_172", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 170, "event": "material_resolved", "utc": "2026-10-08T14:30:05Z"}
+{"material_id": "material_184", "queue_position": 184, "pid": 32579, "event": "dispatch", "utc": "2026-10-08T14:30:06Z"}
+{"material_id": "material_149", "rc": 0, "wall_s": 1689.8, "event": "worker_end", "utc": "2026-10-08T14:30:11Z"}
+{"material_id": "material_149", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 171, "event": "material_resolved", "utc": "2026-10-08T14:30:11Z"}
+{"material_id": "material_185", "queue_position": 185, "pid": 32591, "event": "dispatch", "utc": "2026-10-08T14:30:12Z"}
+{"material_id": "material_171", "rc": 0, "wall_s": 214.7, "event": "worker_end", "utc": "2026-10-08T14:30:17Z"}
+{"material_id": "material_171", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 172, "event": "material_resolved", "utc": "2026-10-08T14:30:17Z"}
+{"material_id": "material_186", "queue_position": 186, "pid": 32608, "event": "dispatch", "utc": "2026-10-08T14:30:18Z"}
+{"material_id": "material_173", "rc": 0, "wall_s": 198.6, "event": "worker_end", "utc": "2026-10-08T14:30:43Z"}
+{"material_id": "material_173", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 173, "event": "material_resolved", "utc": "2026-10-08T14:30:44Z"}
+{"material_id": "material_187", "queue_position": 187, "pid": 32758, "event": "dispatch", "utc": "2026-10-08T14:30:44Z"}
+{"material_id": "material_174", "rc": 0, "wall_s": 274.1, "event": "worker_end", "utc": "2026-10-08T14:32:35Z"}
+{"material_id": "material_174", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 174, "event": "material_resolved", "utc": "2026-10-08T14:32:35Z"}
+{"material_id": "material_188", "queue_position": 188, "pid": 33497, "event": "dispatch", "utc": "2026-10-08T14:32:35Z"}
+{"material_id": "material_178", "rc": 0, "wall_s": 240.2, "event": "worker_end", "utc": "2026-10-08T14:32:50Z"}
+{"material_id": "material_178", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 175, "event": "material_resolved", "utc": "2026-10-08T14:32:51Z"}
+{"material_id": "material_179", "rc": 0, "wall_s": 240.8, "event": "worker_end", "utc": "2026-10-08T14:32:51Z"}
+{"material_id": "material_179", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 176, "event": "material_resolved", "utc": "2026-10-08T14:32:52Z"}
+{"material_id": "material_189", "queue_position": 189, "pid": 33703, "event": "dispatch", "utc": "2026-10-08T14:32:52Z"}
+{"material_id": "material_190", "queue_position": 190, "pid": 33707, "event": "dispatch", "utc": "2026-10-08T14:32:52Z"}
+{"material_id": "material_175", "rc": 0, "wall_s": 291.1, "event": "worker_end", "utc": "2026-10-08T14:32:57Z"}
+{"material_id": "material_175", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 177, "event": "material_resolved", "utc": "2026-10-08T14:32:58Z"}
+{"material_id": "material_191", "queue_position": 191, "pid": 33770, "event": "dispatch", "utc": "2026-10-08T14:32:58Z"}
+{"material_id": "material_176", "rc": 0, "wall_s": 306.3, "event": "worker_end", "utc": "2026-10-08T14:33:39Z"}
+{"material_id": "material_176", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 178, "event": "material_resolved", "utc": "2026-10-08T14:33:39Z"}
+{"material_id": "material_192", "queue_position": 192, "pid": 34008, "event": "dispatch", "utc": "2026-10-08T14:33:39Z"}
+{"material_id": "material_177", "rc": 0, "wall_s": 326.2, "event": "worker_end", "utc": "2026-10-08T14:34:10Z"}
+{"material_id": "material_177", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 179, "event": "material_resolved", "utc": "2026-10-08T14:34:10Z"}
+{"material_id": "material_193", "queue_position": 193, "pid": 34140, "event": "dispatch", "utc": "2026-10-08T14:34:10Z"}
+{"material_id": "material_180", "rc": 0, "wall_s": 324.6, "event": "worker_end", "utc": "2026-10-08T14:34:15Z"}
+{"material_id": "material_180", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 180, "event": "material_resolved", "utc": "2026-10-08T14:34:16Z"}
+{"material_id": "material_194", "queue_position": 194, "pid": 34166, "event": "dispatch", "utc": "2026-10-08T14:34:16Z"}
+{"material_id": "material_181", "rc": 0, "wall_s": 319.3, "event": "worker_end", "utc": "2026-10-08T14:34:21Z"}
+{"material_id": "material_181", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 181, "event": "material_resolved", "utc": "2026-10-08T14:34:22Z"}
+{"material_id": "material_182", "rc": 0, "wall_s": 313.3, "event": "worker_end", "utc": "2026-10-08T14:34:22Z"}
+{"material_id": "material_182", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 182, "event": "material_resolved", "utc": "2026-10-08T14:34:22Z"}
+{"material_id": "material_185", "rc": 0, "wall_s": 250.5, "event": "worker_end", "utc": "2026-10-08T14:34:22Z"}
+{"material_id": "material_185", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 183, "event": "material_resolved", "utc": "2026-10-08T14:34:23Z"}
+{"material_id": "material_195", "queue_position": 195, "pid": 34258, "event": "dispatch", "utc": "2026-10-08T14:34:23Z"}
+{"material_id": "material_196", "queue_position": 196, "pid": 34263, "event": "dispatch", "utc": "2026-10-08T14:34:23Z"}
+{"material_id": "material_197", "queue_position": 197, "pid": 34271, "event": "dispatch", "utc": "2026-10-08T14:34:24Z"}
+{"material_id": "material_186", "rc": 0, "wall_s": 251.0, "event": "worker_end", "utc": "2026-10-08T14:34:29Z"}
+{"material_id": "material_186", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 184, "event": "material_resolved", "utc": "2026-10-08T14:34:30Z"}
+{"material_id": "material_198", "queue_position": 198, "pid": 34327, "event": "dispatch", "utc": "2026-10-08T14:34:30Z"}
+{"material_id": "material_184", "rc": 0, "wall_s": 274.4, "event": "worker_end", "utc": "2026-10-08T14:34:40Z"}
+{"material_id": "material_184", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 185, "event": "material_resolved", "utc": "2026-10-08T14:34:41Z"}
+{"material_id": "material_199", "queue_position": 199, "pid": 34461, "event": "dispatch", "utc": "2026-10-08T14:34:41Z"}
+{"material_id": "material_187", "rc": 0, "wall_s": 247.5, "event": "worker_end", "utc": "2026-10-08T14:34:51Z"}
+{"material_id": "material_187", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 186, "event": "material_resolved", "utc": "2026-10-08T14:34:52Z"}
+{"material_id": "material_200", "queue_position": 200, "pid": 34541, "event": "dispatch", "utc": "2026-10-08T14:34:52Z"}
+{"material_id": "material_183", "rc": 0, "wall_s": 322.7, "event": "worker_end", "utc": "2026-10-08T14:35:13Z"}
+{"material_id": "material_183", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 187, "event": "material_resolved", "utc": "2026-10-08T14:35:13Z"}
+{"material_id": "material_201", "queue_position": 201, "pid": 34593, "event": "dispatch", "utc": "2026-10-08T14:35:14Z"}
+{"material_id": "material_190", "rc": 0, "wall_s": 236.9, "event": "worker_end", "utc": "2026-10-08T14:36:49Z"}
+{"material_id": "material_190", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 188, "event": "material_resolved", "utc": "2026-10-08T14:36:50Z"}
+{"material_id": "material_191", "rc": 0, "wall_s": 231.7, "event": "worker_end", "utc": "2026-10-08T14:36:50Z"}
+{"material_id": "material_191", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 189, "event": "material_resolved", "utc": "2026-10-08T14:36:51Z"}
+{"material_id": "material_202", "queue_position": 202, "pid": 34857, "event": "dispatch", "utc": "2026-10-08T14:36:51Z"}
+{"material_id": "material_203", "queue_position": 203, "pid": 34860, "event": "dispatch", "utc": "2026-10-08T14:36:51Z"}
+{"material_id": "material_188", "rc": 0, "wall_s": 266.2, "event": "worker_end", "utc": "2026-10-08T14:37:02Z"}
+{"material_id": "material_188", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 190, "event": "material_resolved", "utc": "2026-10-08T14:37:02Z"}
+{"material_id": "material_204", "queue_position": 204, "pid": 34883, "event": "dispatch", "utc": "2026-10-08T14:37:03Z"}
+{"material_id": "material_189", "rc": 0, "wall_s": 255.8, "event": "worker_end", "utc": "2026-10-08T14:37:08Z"}
+{"material_id": "material_189", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 191, "event": "material_resolved", "utc": "2026-10-08T14:37:09Z"}
+{"material_id": "material_205", "queue_position": 205, "pid": 34899, "event": "dispatch", "utc": "2026-10-08T14:37:09Z"}
+{"material_id": "material_192", "rc": 0, "wall_s": 260.3, "event": "worker_end", "utc": "2026-10-08T14:38:00Z"}
+{"material_id": "material_192", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 192, "event": "material_resolved", "utc": "2026-10-08T14:38:00Z"}
+{"material_id": "material_206", "queue_position": 206, "pid": 35059, "event": "dispatch", "utc": "2026-10-08T14:38:01Z"}
+{"material_id": "material_193", "rc": 0, "wall_s": 333.6, "event": "worker_end", "utc": "2026-10-08T14:39:44Z"}
+{"material_id": "material_193", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 193, "event": "material_resolved", "utc": "2026-10-08T14:39:45Z"}
+{"material_id": "material_207", "queue_position": 207, "pid": 35355, "event": "dispatch", "utc": "2026-10-08T14:39:47Z"}
+{"material_id": "material_194", "rc": 0, "wall_s": 402.0, "event": "worker_end", "utc": "2026-10-08T14:40:58Z"}
+{"material_id": "material_194", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 194, "event": "material_resolved", "utc": "2026-10-08T14:40:59Z"}
+{"material_id": "material_208", "queue_position": 208, "pid": 35608, "event": "dispatch", "utc": "2026-10-08T14:40:59Z"}
+{"event": "implementation_incident", "utc": "2026-10-08T14:42:18Z", "material_id": "material_197", "detail": "baseline go converged (err -6.016, M=4.5655, manual re-parse: converged/valid/eligible) but Rscript returned 0 without writing go_check.csv under load; worker treated it as failure and launched run_002_scf_retry1 (implementation-induced). Worker could not be isolated safely; retry allowed to finish and will be documented as numerically equivalent if it reproduces the baseline SCF. Parse steps now retried up to 3x for subsequently dispatched materials."}
+{"material_id": "material_195", "rc": 0, "wall_s": 493.8, "event": "worker_end", "utc": "2026-10-08T14:42:37Z"}
+{"material_id": "material_195", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 195, "event": "material_resolved", "utc": "2026-10-08T14:42:37Z"}
+{"material_id": "material_209", "queue_position": 209, "pid": 35995, "event": "dispatch", "utc": "2026-10-08T14:42:38Z"}
+{"material_id": "material_197", "rc": 0, "wall_s": 580.7, "event": "worker_end", "utc": "2026-10-08T14:44:04Z"}
+{"material_id": "material_197", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 196, "event": "material_resolved", "utc": "2026-10-08T14:44:05Z"}
+{"material_id": "material_200", "rc": 0, "wall_s": 552.3, "event": "worker_end", "utc": "2026-10-08T14:44:05Z"}
+{"material_id": "material_200", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 197, "event": "material_resolved", "utc": "2026-10-08T14:44:05Z"}
+{"material_id": "material_210", "queue_position": 210, "pid": 36191, "event": "dispatch", "utc": "2026-10-08T14:44:06Z"}
+{"material_id": "material_211", "queue_position": 211, "pid": 36196, "event": "dispatch", "utc": "2026-10-08T14:44:06Z"}
+{"material_id": "material_206", "rc": 0, "wall_s": 380.9, "event": "worker_end", "utc": "2026-10-08T14:44:22Z"}
+{"material_id": "material_206", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 198, "event": "material_resolved", "utc": "2026-10-08T14:44:22Z"}
+{"material_id": "material_212", "queue_position": 212, "pid": 36286, "event": "dispatch", "utc": "2026-10-08T14:44:23Z"}
+{"material_id": "material_201", "rc": 0, "wall_s": 564.1, "event": "worker_end", "utc": "2026-10-08T14:44:38Z"}
+{"material_id": "material_201", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 199, "event": "material_resolved", "utc": "2026-10-08T14:44:38Z"}
+{"material_id": "material_213", "queue_position": 213, "pid": 36347, "event": "dispatch", "utc": "2026-10-08T14:44:39Z"}
+{"material_id": "material_196", "rc": 0, "wall_s": 656.5, "event": "worker_end", "utc": "2026-10-08T14:45:20Z"}
+{"material_id": "material_196", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 200, "event": "material_resolved", "utc": "2026-10-08T14:45:21Z"}
+{"material_id": "material_214", "queue_position": 214, "pid": 36510, "event": "dispatch", "utc": "2026-10-08T14:45:22Z"}
+{"material_id": "material_198", "rc": 0, "wall_s": 672.6, "event": "worker_end", "utc": "2026-10-08T14:45:43Z"}
+{"material_id": "material_198", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 201, "event": "material_resolved", "utc": "2026-10-08T14:45:44Z"}
+{"material_id": "material_215", "queue_position": 215, "pid": 36566, "event": "dispatch", "utc": "2026-10-08T14:45:44Z"}
+{"material_id": "material_199", "rc": 0, "wall_s": 667.6, "event": "worker_end", "utc": "2026-10-08T14:45:49Z"}
+{"material_id": "material_199", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 202, "event": "material_resolved", "utc": "2026-10-08T14:45:50Z"}
+{"material_id": "material_216", "queue_position": 216, "pid": 36621, "event": "dispatch", "utc": "2026-10-08T14:45:50Z"}
+{"material_id": "material_205", "rc": 0, "wall_s": 624.6, "event": "worker_end", "utc": "2026-10-08T14:47:34Z"}
+{"material_id": "material_205", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 203, "event": "material_resolved", "utc": "2026-10-08T14:47:34Z"}
+{"material_id": "material_217", "queue_position": 217, "pid": 36962, "event": "dispatch", "utc": "2026-10-08T14:47:35Z"}
+{"material_id": "material_203", "rc": 0, "wall_s": 678.8, "event": "worker_end", "utc": "2026-10-08T14:48:10Z"}
+{"material_id": "material_203", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 204, "event": "material_resolved", "utc": "2026-10-08T14:48:11Z"}
+{"material_id": "material_218", "queue_position": 218, "pid": 37094, "event": "dispatch", "utc": "2026-10-08T14:48:13Z"}
+{"material_id": "material_204", "rc": 0, "wall_s": 711.2, "event": "worker_end", "utc": "2026-10-08T14:48:54Z"}
+{"material_id": "material_204", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 205, "event": "material_resolved", "utc": "2026-10-08T14:48:55Z"}
+{"material_id": "material_219", "queue_position": 219, "pid": 37232, "event": "dispatch", "utc": "2026-10-08T14:48:55Z"}
+{"material_id": "material_202", "rc": 0, "wall_s": 779.7, "event": "worker_end", "utc": "2026-10-08T14:49:51Z"}
+{"material_id": "material_202", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 206, "event": "material_resolved", "utc": "2026-10-08T14:49:51Z"}
+{"material_id": "material_220", "queue_position": 220, "pid": 37581, "event": "dispatch", "utc": "2026-10-08T14:49:51Z"}
+{"material_id": "material_211", "rc": 0, "wall_s": 350.5, "event": "worker_end", "utc": "2026-10-08T14:49:56Z"}
+{"material_id": "material_211", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 207, "event": "material_resolved", "utc": "2026-10-08T14:49:57Z"}
+{"material_id": "material_221", "queue_position": 221, "pid": 37625, "event": "dispatch", "utc": "2026-10-08T14:49:57Z"}
+{"material_id": "material_208", "rc": 0, "wall_s": 542.9, "event": "worker_end", "utc": "2026-10-08T14:50:02Z"}
+{"material_id": "material_208", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 208, "event": "material_resolved", "utc": "2026-10-08T14:50:02Z"}
+{"material_id": "material_212", "rc": 0, "wall_s": 339.9, "event": "worker_end", "utc": "2026-10-08T14:50:02Z"}
+{"material_id": "material_212", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 209, "event": "material_resolved", "utc": "2026-10-08T14:50:03Z"}
+{"material_id": "material_222", "queue_position": 222, "pid": 37676, "event": "dispatch", "utc": "2026-10-08T14:50:03Z"}
+{"material_id": "material_223", "queue_position": 223, "pid": 37681, "event": "dispatch", "utc": "2026-10-08T14:50:04Z"}
+{"material_id": "material_207", "rc": 0, "wall_s": 662.5, "event": "worker_end", "utc": "2026-10-08T14:50:49Z"}
+{"material_id": "material_207", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 210, "event": "material_resolved", "utc": "2026-10-08T14:50:50Z"}
+{"material_id": "material_224", "queue_position": 224, "pid": 37854, "event": "dispatch", "utc": "2026-10-08T14:50:50Z"}
+{"material_id": "material_213", "rc": 0, "wall_s": 390.7, "event": "worker_end", "utc": "2026-10-08T14:51:10Z"}
+{"material_id": "material_213", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 211, "event": "material_resolved", "utc": "2026-10-08T14:51:11Z"}
+{"material_id": "material_225", "queue_position": 225, "pid": 37893, "event": "dispatch", "utc": "2026-10-08T14:51:11Z"}
+{"material_id": "material_216", "rc": 0, "wall_s": 366.0, "event": "worker_end", "utc": "2026-10-08T14:51:56Z"}
+{"material_id": "material_216", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 212, "event": "material_resolved", "utc": "2026-10-08T14:51:57Z"}
+{"material_id": "material_226", "queue_position": 226, "pid": 38098, "event": "dispatch", "utc": "2026-10-08T14:51:57Z"}
+{"material_id": "material_209", "rc": 0, "wall_s": 574.1, "event": "worker_end", "utc": "2026-10-08T14:52:12Z"}
+{"material_id": "material_209", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 213, "event": "material_resolved", "utc": "2026-10-08T14:52:13Z"}
+{"material_id": "material_227", "queue_position": 227, "pid": 38197, "event": "dispatch", "utc": "2026-10-08T14:52:14Z"}
+{"material_id": "material_214", "rc": 0, "wall_s": 431.4, "event": "worker_end", "utc": "2026-10-08T14:52:34Z"}
+{"material_id": "material_214", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 214, "event": "material_resolved", "utc": "2026-10-08T14:52:35Z"}
+{"material_id": "material_228", "queue_position": 228, "pid": 38298, "event": "dispatch", "utc": "2026-10-08T14:52:35Z"}
+{"material_id": "material_215", "rc": 0, "wall_s": 426.1, "event": "worker_end", "utc": "2026-10-08T14:52:50Z"}
+{"material_id": "material_215", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 215, "event": "material_resolved", "utc": "2026-10-08T14:52:51Z"}
+{"material_id": "material_229", "queue_position": 229, "pid": 38436, "event": "dispatch", "utc": "2026-10-08T14:52:52Z"}
+{"material_id": "material_217", "rc": 0, "wall_s": 321.5, "event": "worker_end", "utc": "2026-10-08T14:52:57Z"}
+{"material_id": "material_217", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 216, "event": "material_resolved", "utc": "2026-10-08T14:52:57Z"}
+{"material_id": "material_230", "queue_position": 230, "pid": 38467, "event": "dispatch", "utc": "2026-10-08T14:52:58Z"}
+{"material_id": "material_210", "rc": 0, "wall_s": 542.1, "event": "worker_end", "utc": "2026-10-08T14:53:08Z"}
+{"material_id": "material_210", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 217, "event": "material_resolved", "utc": "2026-10-08T14:53:08Z"}
+{"material_id": "material_231", "queue_position": 231, "pid": 38547, "event": "dispatch", "utc": "2026-10-08T14:53:09Z"}
+{"material_id": "material_219", "rc": 0, "wall_s": 313.8, "event": "worker_end", "utc": "2026-10-08T14:54:09Z"}
+{"material_id": "material_219", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 218, "event": "material_resolved", "utc": "2026-10-08T14:54:10Z"}
+{"material_id": "material_232", "queue_position": 232, "pid": 38781, "event": "dispatch", "utc": "2026-10-08T14:54:10Z"}
+{"material_id": "material_218", "rc": 0, "wall_s": 377.5, "event": "worker_end", "utc": "2026-10-08T14:54:31Z"}
+{"material_id": "material_218", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 219, "event": "material_resolved", "utc": "2026-10-08T14:54:32Z"}
+{"material_id": "material_233", "queue_position": 233, "pid": 38927, "event": "dispatch", "utc": "2026-10-08T14:54:33Z"}
+{"material_id": "material_220", "rc": 0, "wall_s": 296.6, "event": "worker_end", "utc": "2026-10-08T14:54:48Z"}
+{"material_id": "material_220", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 220, "event": "material_resolved", "utc": "2026-10-08T14:54:50Z"}
+{"material_id": "material_234", "queue_position": 234, "pid": 39028, "event": "dispatch", "utc": "2026-10-08T14:54:50Z"}
+{"material_id": "material_222", "rc": 0, "wall_s": 317.2, "event": "worker_end", "utc": "2026-10-08T14:55:20Z"}
+{"material_id": "material_222", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 221, "event": "material_resolved", "utc": "2026-10-08T14:55:21Z"}
+{"material_id": "material_235", "queue_position": 235, "pid": 39294, "event": "dispatch", "utc": "2026-10-08T14:55:22Z"}
+{"material_id": "material_221", "rc": 0, "wall_s": 339.7, "event": "worker_end", "utc": "2026-10-08T14:55:37Z"}
+{"material_id": "material_221", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 222, "event": "material_resolved", "utc": "2026-10-08T14:55:37Z"}
+{"material_id": "material_236", "queue_position": 236, "pid": 39452, "event": "dispatch", "utc": "2026-10-08T14:55:38Z"}
+{"material_id": "material_223", "rc": 0, "wall_s": 343.9, "event": "worker_end", "utc": "2026-10-08T14:55:48Z"}
+{"material_id": "material_223", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 223, "event": "material_resolved", "utc": "2026-10-08T14:55:48Z"}
+{"material_id": "material_237", "queue_position": 237, "pid": 39488, "event": "dispatch", "utc": "2026-10-08T14:55:48Z"}
+{"material_id": "material_224", "rc": 0, "wall_s": 343.8, "event": "worker_end", "utc": "2026-10-08T14:56:34Z"}
+{"material_id": "material_224", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 224, "event": "material_resolved", "utc": "2026-10-08T14:56:34Z"}
+{"material_id": "material_238", "queue_position": 238, "pid": 39730, "event": "dispatch", "utc": "2026-10-08T14:56:35Z"}
+{"material_id": "material_228", "rc": 0, "wall_s": 244.6, "event": "worker_end", "utc": "2026-10-08T14:56:40Z"}
+{"material_id": "material_228", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 225, "event": "material_resolved", "utc": "2026-10-08T14:56:40Z"}
+{"material_id": "material_239", "queue_position": 239, "pid": 39765, "event": "dispatch", "utc": "2026-10-08T14:56:41Z"}
+{"material_id": "material_225", "rc": 0, "wall_s": 334.6, "event": "worker_end", "utc": "2026-10-08T14:56:46Z"}
+{"material_id": "material_225", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 226, "event": "material_resolved", "utc": "2026-10-08T14:56:46Z"}
+{"material_id": "material_229", "rc": 0, "wall_s": 234.5, "event": "worker_end", "utc": "2026-10-08T14:56:46Z"}
+{"material_id": "material_229", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 227, "event": "material_resolved", "utc": "2026-10-08T14:56:47Z"}
+{"material_id": "material_240", "queue_position": 240, "pid": 39786, "event": "dispatch", "utc": "2026-10-08T14:56:47Z"}
+{"material_id": "material_241", "queue_position": 241, "pid": 39793, "event": "dispatch", "utc": "2026-10-08T14:56:47Z"}
+{"material_id": "material_226", "rc": 0, "wall_s": 320.2, "event": "worker_end", "utc": "2026-10-08T14:57:17Z"}
+{"material_id": "material_226", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 228, "event": "material_resolved", "utc": "2026-10-08T14:57:18Z"}
+{"material_id": "material_230", "rc": 0, "wall_s": 260.4, "event": "worker_end", "utc": "2026-10-08T14:57:18Z"}
+{"material_id": "material_230", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 229, "event": "material_resolved", "utc": "2026-10-08T14:57:18Z"}
+{"material_id": "material_231", "rc": 0, "wall_s": 249.6, "event": "worker_end", "utc": "2026-10-08T14:57:18Z"}
+{"material_id": "material_231", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 230, "event": "material_resolved", "utc": "2026-10-08T14:57:19Z"}
+{"material_id": "material_242", "queue_position": 242, "pid": 40023, "event": "dispatch", "utc": "2026-10-08T14:57:19Z"}
+{"material_id": "material_243", "queue_position": 243, "pid": 40030, "event": "dispatch", "utc": "2026-10-08T14:57:20Z"}
+{"material_id": "material_244", "queue_position": 244, "pid": 40039, "event": "dispatch", "utc": "2026-10-08T14:57:20Z"}
+{"material_id": "material_227", "rc": 0, "wall_s": 336.7, "event": "worker_end", "utc": "2026-10-08T14:57:50Z"}
+{"material_id": "material_227", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 231, "event": "material_resolved", "utc": "2026-10-08T14:57:51Z"}
+{"material_id": "material_245", "queue_position": 245, "pid": 40157, "event": "dispatch", "utc": "2026-10-08T14:57:51Z"}
+{"material_id": "material_232", "rc": 0, "wall_s": 266.3, "event": "worker_end", "utc": "2026-10-08T14:58:37Z"}
+{"material_id": "material_232", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 232, "event": "material_resolved", "utc": "2026-10-08T14:58:37Z"}
+{"material_id": "material_246", "queue_position": 246, "pid": 40282, "event": "dispatch", "utc": "2026-10-08T14:58:38Z"}
+{"material_id": "material_233", "rc": 0, "wall_s": 260.0, "event": "worker_end", "utc": "2026-10-08T14:58:53Z"}
+{"material_id": "material_233", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 233, "event": "material_resolved", "utc": "2026-10-08T14:58:53Z"}
+{"material_id": "material_247", "queue_position": 247, "pid": 40344, "event": "dispatch", "utc": "2026-10-08T14:58:54Z"}
+{"material_id": "material_234", "rc": 0, "wall_s": 258.8, "event": "worker_end", "utc": "2026-10-08T14:59:09Z"}
+{"material_id": "material_234", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 234, "event": "material_resolved", "utc": "2026-10-08T14:59:10Z"}
+{"material_id": "material_248", "queue_position": 248, "pid": 40397, "event": "dispatch", "utc": "2026-10-08T14:59:11Z"}
+{"material_id": "material_235", "rc": 0, "wall_s": 265.0, "event": "worker_end", "utc": "2026-10-08T14:59:47Z"}
+{"material_id": "material_235", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 235, "event": "material_resolved", "utc": "2026-10-08T14:59:47Z"}
+{"material_id": "material_249", "queue_position": 249, "pid": 40670, "event": "dispatch", "utc": "2026-10-08T14:59:49Z"}
+{"material_id": "material_236", "rc": 0, "wall_s": 317.4, "event": "worker_end", "utc": "2026-10-08T15:00:55Z"}
+{"material_id": "material_236", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 236, "event": "material_resolved", "utc": "2026-10-08T15:00:56Z"}
+{"material_id": "material_250", "queue_position": 250, "pid": 41051, "event": "dispatch", "utc": "2026-10-08T15:00:56Z"}
+{"material_id": "material_238", "rc": 0, "wall_s": 308.1, "event": "worker_end", "utc": "2026-10-08T15:01:43Z"}
+{"material_id": "material_238", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 237, "event": "material_resolved", "utc": "2026-10-08T15:01:43Z"}
+{"material_id": "material_251", "queue_position": 251, "pid": 41349, "event": "dispatch", "utc": "2026-10-08T15:01:44Z"}
+{"material_id": "material_244", "rc": 0, "wall_s": 279.0, "event": "worker_end", "utc": "2026-10-08T15:01:59Z"}
+{"material_id": "material_244", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 238, "event": "material_resolved", "utc": "2026-10-08T15:02:00Z"}
+{"material_id": "material_252", "queue_position": 252, "pid": 41404, "event": "dispatch", "utc": "2026-10-08T15:02:00Z"}
+{"material_id": "material_239", "rc": 0, "wall_s": 340.2, "event": "worker_end", "utc": "2026-10-08T15:02:21Z"}
+{"material_id": "material_239", "msg": "  File \"campaigns/claude_batch/tools/interpret.py\", line 468\n    limits = limits + \" CORRECTION RECORD: \" + open(CORR).read().replace(\"\n                                                                          ^\nSyntaxError: EOL while scanning string literal\n", "event": "interpret_failed", "utc": "2026-10-08T15:02:22Z"}
+{"material_id": "material_253", "queue_position": 253, "pid": 41534, "event": "dispatch", "utc": "2026-10-08T15:02:23Z"}
+{"material_id": "material_241", "rc": 0, "wall_s": 340.3, "event": "worker_end", "utc": "2026-10-08T15:02:28Z"}
+{"material_id": "material_241", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 239, "event": "material_resolved", "utc": "2026-10-08T15:02:28Z"}
+{"material_id": "material_254", "queue_position": 254, "pid": 41557, "event": "dispatch", "utc": "2026-10-08T15:02:29Z"}
+{"event": "implementation_incident", "utc": "2026-10-08T15:02:31Z", "material_id": "material_239", "detail": "interpret.py briefly had a syntax error during an edit (15:02Z); material_239 interpretation failed and was marked interrupted; its calculation is closed and will be re-interpreted (no solver rerun) in the post-queue driver pass"}
+{"material_id": "material_243", "rc": 0, "wall_s": 319.5, "event": "worker_end", "utc": "2026-10-08T15:02:39Z"}
+{"material_id": "material_243", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 240, "event": "material_resolved", "utc": "2026-10-08T15:02:41Z"}
+{"material_id": "material_255", "queue_position": 255, "pid": 41636, "event": "dispatch", "utc": "2026-10-08T15:02:41Z"}
+{"material_id": "material_237", "rc": 0, "wall_s": 428.4, "event": "worker_end", "utc": "2026-10-08T15:02:57Z"}
+{"material_id": "material_237", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 241, "event": "material_resolved", "utc": "2026-10-08T15:02:58Z"}
+{"material_id": "material_256", "queue_position": 256, "pid": 41656, "event": "dispatch", "utc": "2026-10-08T15:02:58Z"}
+{"material_id": "material_242", "rc": 0, "wall_s": 386.6, "event": "worker_end", "utc": "2026-10-08T15:03:46Z"}
+{"material_id": "material_242", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 242, "event": "material_resolved", "utc": "2026-10-08T15:03:47Z"}
+{"material_id": "material_257", "queue_position": 257, "pid": 41756, "event": "dispatch", "utc": "2026-10-08T15:03:49Z"}
+{"material_id": "material_246", "rc": 0, "wall_s": 332.2, "event": "worker_end", "utc": "2026-10-08T15:04:10Z"}
+{"material_id": "material_246", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 243, "event": "material_resolved", "utc": "2026-10-08T15:04:11Z"}
+{"material_id": "material_258", "queue_position": 258, "pid": 41776, "event": "dispatch", "utc": "2026-10-08T15:04:13Z"}
+{"material_id": "material_245", "rc": 0, "wall_s": 428.5, "event": "worker_end", "utc": "2026-10-08T15:05:00Z"}
+{"material_id": "material_245", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 244, "event": "material_resolved", "utc": "2026-10-08T15:05:01Z"}
+{"material_id": "material_259", "queue_position": 259, "pid": 41872, "event": "dispatch", "utc": "2026-10-08T15:05:02Z"}
+{"material_id": "material_247", "rc": 0, "wall_s": 373.2, "event": "worker_end", "utc": "2026-10-08T15:05:07Z"}
+{"material_id": "material_247", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 245, "event": "material_resolved", "utc": "2026-10-08T15:05:08Z"}
+{"material_id": "material_260", "queue_position": 260, "pid": 41889, "event": "dispatch", "utc": "2026-10-08T15:05:08Z"}
+{"material_id": "material_240", "rc": 0, "wall_s": 518.0, "event": "worker_end", "utc": "2026-10-08T15:05:25Z"}
+{"material_id": "material_240", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 246, "event": "material_resolved", "utc": "2026-10-08T15:05:27Z"}
+{"material_id": "material_261", "queue_position": 261, "pid": 41904, "event": "dispatch", "utc": "2026-10-08T15:05:28Z"}
+{"material_id": "material_248", "rc": 0, "wall_s": 479.9, "event": "worker_end", "utc": "2026-10-08T15:07:11Z"}
+{"material_id": "material_248", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 247, "event": "material_resolved", "utc": "2026-10-08T15:07:15Z"}
+{"material_id": "material_262", "queue_position": 262, "pid": 41968, "event": "dispatch", "utc": "2026-10-08T15:07:17Z"}
+{"material_id": "material_249", "rc": 0, "wall_s": 2183.6, "event": "worker_end", "utc": "2026-10-08T15:36:12Z"}
+{"material_id": "material_249", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 248, "event": "material_resolved", "utc": "2026-10-08T15:36:13Z"}
+{"material_id": "material_263", "queue_position": 263, "pid": 43618, "event": "dispatch", "utc": "2026-10-08T15:36:14Z"}
+{"material_id": "material_260", "rc": 0, "wall_s": 2077.5, "event": "worker_end", "utc": "2026-10-08T15:39:46Z"}
+{"material_id": "material_260", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 249, "event": "material_resolved", "utc": "2026-10-08T15:39:46Z"}
+{"material_id": "material_264", "queue_position": 264, "pid": 43788, "event": "dispatch", "utc": "2026-10-08T15:39:47Z"}
+{"material_id": "material_251", "rc": 0, "wall_s": 2293.2, "event": "worker_end", "utc": "2026-10-08T15:39:57Z"}
+{"material_id": "material_251", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 250, "event": "material_resolved", "utc": "2026-10-08T15:39:58Z"}
+{"material_id": "material_265", "queue_position": 265, "pid": 43805, "event": "dispatch", "utc": "2026-10-08T15:39:58Z"}
+{"material_id": "material_261", "rc": 0, "wall_s": 2136.1, "event": "worker_end", "utc": "2026-10-08T15:41:04Z"}
+{"material_id": "material_261", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 251, "event": "material_resolved", "utc": "2026-10-08T15:41:05Z"}
+{"material_id": "material_266", "queue_position": 266, "pid": 43903, "event": "dispatch", "utc": "2026-10-08T15:41:06Z"}
+{"material_id": "material_256", "rc": 0, "wall_s": 2307.6, "event": "worker_end", "utc": "2026-10-08T15:41:26Z"}
+{"material_id": "material_256", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 252, "event": "material_resolved", "utc": "2026-10-08T15:41:26Z"}
+{"material_id": "material_267", "queue_position": 267, "pid": 43965, "event": "dispatch", "utc": "2026-10-08T15:41:27Z"}
+{"material_id": "material_262", "rc": 0, "wall_s": 2054.3, "event": "worker_end", "utc": "2026-10-08T15:41:32Z"}
+{"material_id": "material_262", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 253, "event": "material_resolved", "utc": "2026-10-08T15:41:33Z"}
+{"material_id": "material_268", "queue_position": 268, "pid": 43980, "event": "dispatch", "utc": "2026-10-08T15:41:34Z"}
+{"material_id": "material_250", "rc": 0, "wall_s": 2442.1, "event": "worker_end", "utc": "2026-10-08T15:41:39Z"}
+{"material_id": "material_250", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 254, "event": "material_resolved", "utc": "2026-10-08T15:41:39Z"}
+{"material_id": "material_269", "queue_position": 269, "pid": 43992, "event": "dispatch", "utc": "2026-10-08T15:41:39Z"}
+{"material_id": "material_252", "rc": 0, "wall_s": 2414.3, "event": "worker_end", "utc": "2026-10-08T15:42:15Z"}
+{"material_id": "material_252", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 255, "event": "material_resolved", "utc": "2026-10-08T15:42:16Z"}
+{"material_id": "material_270", "queue_position": 270, "pid": 44032, "event": "dispatch", "utc": "2026-10-08T15:42:17Z"}
+{"material_id": "material_258", "rc": 0, "wall_s": 2394.8, "event": "worker_end", "utc": "2026-10-08T15:44:08Z"}
+{"material_id": "material_258", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 256, "event": "material_resolved", "utc": "2026-10-08T15:44:13Z"}
+{"material_id": "material_271", "queue_position": 271, "pid": 44161, "event": "dispatch", "utc": "2026-10-08T15:44:13Z"}
+{"material_id": "material_254", "rc": 0, "wall_s": 2519.0, "event": "worker_end", "utc": "2026-10-08T15:44:28Z"}
+{"material_id": "material_254", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 257, "event": "material_resolved", "utc": "2026-10-08T15:44:29Z"}
+{"material_id": "material_272", "queue_position": 272, "pid": 44245, "event": "dispatch", "utc": "2026-10-08T15:44:29Z"}
+{"material_id": "material_253", "rc": 0, "wall_s": 2531.7, "event": "worker_end", "utc": "2026-10-08T15:44:34Z"}
+{"material_id": "material_253", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 258, "event": "material_resolved", "utc": "2026-10-08T15:44:38Z"}
+{"material_id": "material_273", "queue_position": 273, "pid": 44260, "event": "dispatch", "utc": "2026-10-08T15:44:40Z"}
+{"material_id": "material_269", "rc": 0, "wall_s": 286.5, "event": "worker_end", "utc": "2026-10-08T15:46:26Z"}
+{"material_id": "material_269", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 259, "event": "material_resolved", "utc": "2026-10-08T15:46:27Z"}
+{"material_id": "material_274", "queue_position": 274, "pid": 44415, "event": "dispatch", "utc": "2026-10-08T15:46:27Z"}
+{"material_id": "material_255", "rc": 0, "wall_s": 2666.6, "event": "worker_end", "utc": "2026-10-08T15:47:08Z"}
+{"material_id": "material_255", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 260, "event": "material_resolved", "utc": "2026-10-08T15:47:11Z"}
+{"material_id": "material_259", "rc": 0, "wall_s": 2529.1, "event": "worker_end", "utc": "2026-10-08T15:47:11Z"}
+{"material_id": "material_259", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 261, "event": "material_resolved", "utc": "2026-10-08T15:47:11Z"}
+{"material_id": "material_275", "queue_position": 275, "pid": 44612, "event": "dispatch", "utc": "2026-10-08T15:47:12Z"}
+{"material_id": "material_276", "queue_position": 276, "pid": 44621, "event": "dispatch", "utc": "2026-10-08T15:47:12Z"}
+{"material_id": "material_257", "rc": 0, "wall_s": 2689.6, "event": "worker_end", "utc": "2026-10-08T15:48:39Z"}
+{"material_id": "material_257", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 262, "event": "material_resolved", "utc": "2026-10-08T15:48:40Z"}
+{"material_id": "material_270", "rc": 0, "wall_s": 383.3, "event": "worker_end", "utc": "2026-10-08T15:48:40Z"}
+{"material_id": "material_270", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 263, "event": "material_resolved", "utc": "2026-10-08T15:48:40Z"}
+{"material_id": "material_277", "queue_position": 277, "pid": 44970, "event": "dispatch", "utc": "2026-10-08T15:48:41Z"}
+{"material_id": "material_278", "queue_position": 278, "pid": 44974, "event": "dispatch", "utc": "2026-10-08T15:48:41Z"}
+{"material_id": "material_272", "rc": 0, "wall_s": 353.5, "event": "worker_end", "utc": "2026-10-08T15:50:23Z"}
+{"material_id": "material_272", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 264, "event": "material_resolved", "utc": "2026-10-08T15:50:29Z"}
+{"material_id": "material_279", "queue_position": 279, "pid": 45173, "event": "dispatch", "utc": "2026-10-08T15:50:30Z"}
+{"material_id": "material_273", "rc": 0, "wall_s": 354.9, "event": "worker_end", "utc": "2026-10-08T15:50:35Z"}
+{"material_id": "material_273", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 265, "event": "material_resolved", "utc": "2026-10-08T15:50:38Z"}
+{"material_id": "material_280", "queue_position": 280, "pid": 45214, "event": "dispatch", "utc": "2026-10-08T15:50:38Z"}
+{"material_id": "material_271", "rc": 0, "wall_s": 410.8, "event": "worker_end", "utc": "2026-10-08T15:51:04Z"}
+{"material_id": "material_271", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 266, "event": "material_resolved", "utc": "2026-10-08T15:51:05Z"}
+{"material_id": "material_281", "queue_position": 281, "pid": 45315, "event": "dispatch", "utc": "2026-10-08T15:51:06Z"}
+{"material_id": "material_263", "rc": 0, "wall_s": 988.2, "event": "worker_end", "utc": "2026-10-08T15:52:42Z"}
+{"material_id": "material_263", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 267, "event": "material_resolved", "utc": "2026-10-08T15:52:42Z"}
+{"material_id": "material_282", "queue_position": 282, "pid": 45734, "event": "dispatch", "utc": "2026-10-08T15:52:43Z"}
+{"material_id": "material_274", "rc": 0, "wall_s": 400.6, "event": "worker_end", "utc": "2026-10-08T15:53:08Z"}
+{"material_id": "material_274", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 268, "event": "material_resolved", "utc": "2026-10-08T15:53:08Z"}
+{"material_id": "material_283", "queue_position": 283, "pid": 45868, "event": "dispatch", "utc": "2026-10-08T15:53:09Z"}
+{"material_id": "material_275", "rc": 0, "wall_s": 463.8, "event": "worker_end", "utc": "2026-10-08T15:54:56Z"}
+{"material_id": "material_275", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 269, "event": "material_resolved", "utc": "2026-10-08T15:54:56Z"}
+{"material_id": "material_284", "queue_position": 284, "pid": 46159, "event": "dispatch", "utc": "2026-10-08T15:54:57Z"}
+{"material_id": "material_278", "rc": 0, "wall_s": 380.4, "event": "worker_end", "utc": "2026-10-08T15:55:02Z"}
+{"material_id": "material_278", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 270, "event": "material_resolved", "utc": "2026-10-08T15:55:03Z"}
+{"material_id": "material_285", "queue_position": 285, "pid": 46177, "event": "dispatch", "utc": "2026-10-08T15:55:04Z"}
+{"material_id": "material_277", "rc": 0, "wall_s": 398.0, "event": "worker_end", "utc": "2026-10-08T15:55:19Z"}
+{"material_id": "material_277", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 271, "event": "material_resolved", "utc": "2026-10-08T15:55:20Z"}
+{"material_id": "material_286", "queue_position": 286, "pid": 46192, "event": "dispatch", "utc": "2026-10-08T15:55:21Z"}
+{"material_id": "material_280", "rc": 0, "wall_s": 313.1, "event": "worker_end", "utc": "2026-10-08T15:55:51Z"}
+{"material_id": "material_280", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 272, "event": "material_resolved", "utc": "2026-10-08T15:55:52Z"}
+{"material_id": "material_287", "queue_position": 287, "pid": 46270, "event": "dispatch", "utc": "2026-10-08T15:55:53Z"}
+{"material_id": "material_276", "rc": 0, "wall_s": 602.3, "event": "worker_end", "utc": "2026-10-08T15:57:15Z"}
+{"material_id": "material_276", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 273, "event": "material_resolved", "utc": "2026-10-08T15:57:15Z"}
+{"material_id": "material_288", "queue_position": 288, "pid": 46364, "event": "dispatch", "utc": "2026-10-08T15:57:16Z"}
+{"material_id": "material_281", "rc": 0, "wall_s": 452.9, "event": "worker_end", "utc": "2026-10-08T15:58:39Z"}
+{"material_id": "material_281", "calculation_status": "converged", "hypothesis_outcome": "inconclusive", "resolved_count": 274, "event": "material_resolved", "utc": "2026-10-08T15:58:40Z"}
+{"material_id": "material_289", "queue_position": 289, "pid": 46481, "event": "dispatch", "utc": "2026-10-08T15:58:41Z"}
+{"material_id": "material_264", "rc": 0, "wall_s": 1218.1, "event": "worker_end", "utc": "2026-10-08T16:00:05Z"}
+{"material_id": "material_264", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 275, "event": "material_resolved", "utc": "2026-10-08T16:00:07Z"}
+{"material_id": "material_290", "queue_position": 290, "pid": 46552, "event": "dispatch", "utc": "2026-10-08T16:00:10Z"}
+{"material_id": "material_279", "rc": 0, "wall_s": 586.1, "event": "worker_end", "utc": "2026-10-08T16:00:16Z"}
+{"material_id": "material_279", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 276, "event": "material_resolved", "utc": "2026-10-08T16:00:22Z"}
+{"material_id": "material_291", "queue_position": 291, "pid": 46587, "event": "dispatch", "utc": "2026-10-08T16:00:22Z"}
+{"material_id": "material_266", "rc": 0, "wall_s": 1447.6, "event": "worker_end", "utc": "2026-10-08T16:05:13Z"}
+{"material_id": "material_266", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 277, "event": "material_resolved", "utc": "2026-10-08T16:05:20Z"}
+{"material_id": "material_292", "queue_position": 292, "pid": 46937, "event": "dispatch", "utc": "2026-10-08T16:05:20Z"}
+{"material_id": "material_265", "rc": 0, "wall_s": 1570.0, "event": "worker_end", "utc": "2026-10-08T16:06:08Z"}
+{"material_id": "material_265", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 278, "event": "material_resolved", "utc": "2026-10-08T16:06:14Z"}
+{"material_id": "material_293", "queue_position": 293, "pid": 47005, "event": "dispatch", "utc": "2026-10-08T16:06:17Z"}
+{"material_id": "material_267", "rc": 0, "wall_s": 1645.1, "event": "worker_end", "utc": "2026-10-08T16:08:52Z"}
+{"material_id": "material_267", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 279, "event": "material_resolved", "utc": "2026-10-08T16:08:53Z"}
+{"material_id": "material_294", "queue_position": 294, "pid": 47222, "event": "dispatch", "utc": "2026-10-08T16:08:53Z"}
+{"material_id": "material_268", "rc": 0, "wall_s": 1773.7, "event": "worker_end", "utc": "2026-10-08T16:11:07Z"}
+{"material_id": "material_268", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 280, "event": "material_resolved", "utc": "2026-10-08T16:11:18Z"}
+{"material_id": "material_295", "queue_position": 295, "pid": 47383, "event": "dispatch", "utc": "2026-10-08T16:11:18Z"}
+{"material_id": "material_283", "rc": 0, "wall_s": 1512.1, "event": "worker_end", "utc": "2026-10-08T16:18:22Z"}
+{"material_id": "material_283", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 281, "event": "material_resolved", "utc": "2026-10-08T16:18:23Z"}
+{"material_id": "material_296", "queue_position": 296, "pid": 47871, "event": "dispatch", "utc": "2026-10-08T16:18:24Z"}
+{"material_id": "material_282", "rc": 0, "wall_s": 1546.5, "event": "worker_end", "utc": "2026-10-08T16:18:29Z"}
+{"material_id": "material_282", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 282, "event": "material_resolved", "utc": "2026-10-08T16:18:30Z"}
+{"material_id": "material_297", "queue_position": 297, "pid": 47886, "event": "dispatch", "utc": "2026-10-08T16:18:30Z"}
+{"material_id": "material_286", "rc": 0, "wall_s": 1525.6, "event": "worker_end", "utc": "2026-10-08T16:20:47Z"}
+{"material_id": "material_286", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 283, "event": "material_resolved", "utc": "2026-10-08T16:20:48Z"}
+{"material_id": "material_298", "queue_position": 298, "pid": 48047, "event": "dispatch", "utc": "2026-10-08T16:20:48Z"}
+{"material_id": "material_287", "rc": 0, "wall_s": 1627.1, "event": "worker_end", "utc": "2026-10-08T16:23:00Z"}
+{"material_id": "material_287", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 284, "event": "material_resolved", "utc": "2026-10-08T16:23:01Z"}
+{"material_id": "material_299", "queue_position": 299, "pid": 48208, "event": "dispatch", "utc": "2026-10-08T16:23:01Z"}
+{"material_id": "material_284", "rc": 0, "wall_s": 1722.0, "event": "worker_end", "utc": "2026-10-08T16:23:39Z"}
+{"material_id": "material_284", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 285, "event": "material_resolved", "utc": "2026-10-08T16:23:40Z"}
+{"material_id": "material_300", "queue_position": 300, "pid": 48301, "event": "dispatch", "utc": "2026-10-08T16:23:42Z"}
+{"material_id": "material_288", "rc": 0, "wall_s": 1672.1, "event": "worker_end", "utc": "2026-10-08T16:25:08Z"}
+{"material_id": "material_288", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 286, "event": "material_resolved", "utc": "2026-10-08T16:25:09Z"}
+{"material_id": "material_285", "rc": 0, "wall_s": 1815.3, "event": "worker_end", "utc": "2026-10-08T16:25:19Z"}
+{"material_id": "material_285", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 287, "event": "material_resolved", "utc": "2026-10-08T16:25:20Z"}
+{"material_id": "material_290", "rc": 0, "wall_s": 1539.6, "event": "worker_end", "utc": "2026-10-08T16:25:50Z"}
+{"material_id": "material_290", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 288, "event": "material_resolved", "utc": "2026-10-08T16:25:51Z"}
+{"material_id": "material_289", "rc": 0, "wall_s": 1639.4, "event": "worker_end", "utc": "2026-10-08T16:26:01Z"}
+{"material_id": "material_289", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 289, "event": "material_resolved", "utc": "2026-10-08T16:26:01Z"}
+{"material_id": "material_292", "rc": 0, "wall_s": 1421.5, "event": "worker_end", "utc": "2026-10-08T16:29:02Z"}
+{"material_id": "material_292", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 290, "event": "material_resolved", "utc": "2026-10-08T16:29:02Z"}
+{"material_id": "material_294", "rc": 0, "wall_s": 1390.2, "event": "worker_end", "utc": "2026-10-08T16:32:03Z"}
+{"material_id": "material_294", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 291, "event": "material_resolved", "utc": "2026-10-08T16:32:04Z"}
+{"material_id": "material_295", "rc": 0, "wall_s": 1345.7, "event": "worker_end", "utc": "2026-10-08T16:33:44Z"}
+{"material_id": "material_295", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 292, "event": "material_resolved", "utc": "2026-10-08T16:33:45Z"}
+{"material_id": "material_296", "rc": 0, "wall_s": 945.6, "event": "worker_end", "utc": "2026-10-08T16:34:10Z"}
+{"material_id": "material_296", "calculation_status": "converged", "hypothesis_outcome": "supported", "resolved_count": 293, "event": "material_resolved", "utc": "2026-10-08T16:34:10Z"}
+{"material_id": "material_297", "rc": 0, "wall_s": 995.2, "event": "worker_end", "utc": "2026-10-08T16:35:05Z"}
+{"material_id": "material_297", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 294, "event": "material_resolved", "utc": "2026-10-08T16:35:06Z"}
+{"material_id": "material_298", "rc": 0, "wall_s": 953.4, "event": "worker_end", "utc": "2026-10-08T16:36:41Z"}
+{"material_id": "material_298", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 295, "event": "material_resolved", "utc": "2026-10-08T16:36:42Z"}
+{"material_id": "material_299", "rc": 0, "wall_s": 865.8, "event": "worker_end", "utc": "2026-10-08T16:37:27Z"}
+{"material_id": "material_299", "calculation_status": "converged", "hypothesis_outcome": "not_supported", "resolved_count": 296, "event": "material_resolved", "utc": "2026-10-08T16:37:27Z"}
+{"material_id": "material_300", "rc": 0, "wall_s": 1091.1, "event": "worker_end", "utc": "2026-10-08T16:41:53Z"}
+{"material_id": "material_300", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 297, "event": "material_resolved", "utc": "2026-10-08T16:41:54Z"}
+{"material_id": "material_291", "rc": 0, "wall_s": 3364.0, "event": "worker_end", "utc": "2026-10-08T16:56:26Z"}
+{"material_id": "material_291", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 298, "event": "material_resolved", "utc": "2026-10-08T16:56:27Z"}
+{"material_id": "material_293", "rc": 0, "wall_s": 3421.2, "event": "worker_end", "utc": "2026-10-08T17:03:18Z"}
+{"material_id": "material_293", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 299, "event": "material_resolved", "utc": "2026-10-08T17:03:18Z"}
+{"resolved": 299, "event": "driver_exit", "utc": "2026-10-08T17:03:19Z"}
+{"workers": 1, "queue_remaining": 1, "manifest_ok": true, "spec_hash_ok": true, "event": "driver_start", "utc": "2026-10-08T17:03:33Z"}
+{"material_id": "material_239", "queue_position": 239, "pid": 50161, "event": "dispatch", "utc": "2026-10-08T17:03:34Z"}
+{"material_id": "material_239", "rc": 0, "wall_s": 5.0, "event": "worker_end", "utc": "2026-10-08T17:03:39Z"}
+{"material_id": "material_239", "calculation_status": "converged", "hypothesis_outcome": "partially_supported", "resolved_count": 300, "event": "material_resolved", "utc": "2026-10-08T17:03:39Z"}
+{"resolved": 300, "event": "driver_exit", "utc": "2026-10-08T17:03:39Z"}
+{"event": "campaign_complete", "utc": "2026-10-08T17:09:33Z", "resolved": 300, "converged": 300, "final_summary": "final_summary.txt"}

@@ -1,0 +1,22 @@
+c---------------------- go ----------------------
+     go   dat/Mn3Ga_D022f
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     bct     7.3000 ,    1.8163,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      8        500    0.005ch
+c    ntyp
+      3
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    Z       1       0      0.000     3   31    1.000000
+    Mb      1       0      0.000     3   25    1.000000
+    Md      1       0      0.000     3   25    1.000000
+c   natm
+     4
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     Z
+      0.000000    0.000000    0.908150     Mb
+      0.000000    0.500000    0.454075     Md
+      0.500000    0.000000    0.454075     Md
+c------------------------------------------------------------

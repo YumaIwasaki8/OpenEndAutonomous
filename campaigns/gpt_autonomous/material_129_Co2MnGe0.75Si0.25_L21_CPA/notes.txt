@@ -1,0 +1,5 @@
+Material129 final
+Ge-rich xSi0.25 gives M5.0029,P_DOS0.8447,bz45 P_sigma0.992712,rho6.22,Tc_j835.4K and Tc_tc836.7K. It remains an excellent spin-current conductor but loses strict full-support polarization and exchange strength relative to Si-richer points.
+Across M128 xSi0.75 -> M127 xSi0.50 -> M129 xSi0.25,Tc declines 895.0 -> 865.4 -> 836.7K and P_sigma declines 0.999931 -> 0.999818 -> 0.992712,while rho stays near 6.22-6.28. This resolves a monotonic Ge-rich degradation in exchange and spin-current polarization.
+S0270 predicts exact xSi0.25 half-metallicity at a5.701A,whereas the random-CPA calculation gives high but sub-threshold P_sigma0.992712. S0273 finds pure Co2MnGe non-half-metallic due to Gamma hole pockets;the family trend toward lower P and Tc with Ge enrichment is directionally consistent but not a direct endpoint test.
+Close the Co2MnGe1-xSix local branch:three matched points establish Ge-rich loss in Tc and P without a meaningful rho benefit. M130 must diversify to a different family/mechanism after a fresh full specification reload and trend review as due.

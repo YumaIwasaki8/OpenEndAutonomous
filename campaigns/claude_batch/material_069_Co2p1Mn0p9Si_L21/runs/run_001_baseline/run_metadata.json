@@ -1,0 +1,20 @@
+{
+ "material_id": "material_069",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "For d>0 the Slater-Pauling moment 5.20 muB and P_DOS>=0.9 survive; for d<0 Co antisites reduce P_DOS below the stoichiometric parent.",
+ "planned_comparators": "material_068;material_070; literature: S021 (site-dependent impurity states in Co2MnSi)",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 6,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T12:06:50Z"
+}

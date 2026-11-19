@@ -1,0 +1,9 @@
+Material289 frozen
+M288 3C-SiC was spin balanced but returned invalid scalar conductivity,reinforcing that semiconductor carrier transport requires physics outside fixed-broadening cnd. M289 shifts to direct-gap zincblende InP to test a heavier III-V while preserving the same no-mobility-inference rule.
+Ideal zincblende InP releases below0.05muB/atom and is spin balanced;fixed-broadening cnd cannot reproduce donor-,temperature- or phonon-controlled mobility.
+Fixed-cell PBE/SRA,no quantitative gap,full SOC,phonons,carrier populations,defects,doping,temperature or interfaces;fixed broadening controls cnd.
+Material289 final
+Ideal zincblende InP released to M=0;mandatory j/tc skipping applies.P_sigma=0 and P_DOS=0.The bz35 fixed-broadening scalar rho 4768.64 micro-ohm-cm is not intrinsic or doped InP transport because carrier populations,defects,temperature and scattering are absent.The trigger was false,so exactly zero bz45 runs were made.
+InP fixed-broadening rho 4768.64 is above GaAs 1488.13,while SiC cnd was invalid;this model ordering is not a mobility ranking.
+S0554 supports zincblende InP band and effective-mass context.S0555 shows the need for many-body band alignment.S0556 demonstrates temperature- and deep-donor-sensitive Hall mobility.The calculated 4768.64 value omits those carrier/scattering mechanisms.
+Retain InP as a zincblende fixed-broadening control.After full reload select a distinct exact material;do not infer Hall mobility or device resistivity from cnd.

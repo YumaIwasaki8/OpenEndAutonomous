@@ -1,0 +1,5 @@
+Material 029 final interpretation
+M=2.5123 P_DOS=0.925756 Tc_j=23.079 Tc_tc=134.680 P_sigma=0.806932 rho=185.15158
+Frozen hypothesis not supported overall: moment and DOS-gap signatures transfer, but exchange and transport fail.
+Fe is antiparallel in the equivalent-X CPA state; atomic order is the decisive discrepancy with experiment.
+No mesh validation or local composition exploitation triggered.

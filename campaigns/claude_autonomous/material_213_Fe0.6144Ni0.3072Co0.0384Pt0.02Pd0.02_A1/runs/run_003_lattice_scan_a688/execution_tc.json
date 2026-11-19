@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "38A72987332FA26CEF1E673F11C324D6D3610B714295E7C4EED6E072C9EA7857",
+    "output_sha256":  "ECE0E7B1D94C9C212E6A29F9049ABC42BBD9090A1CE1789F6EEF618D69BC3531",
+    "potential_file":  "dat/FeNiCoPtPd_Invar_mag.info",
+    "potential_sha256_after":  "6E84627FCFCA16B62E0591F8CD5F8F47726E34B4808D96292205E6777339F6AA",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-07T03:12:28Z",
+    "end_utc":  "2026-10-07T03:16:08Z",
+    "elapsed_sec":  220,
+    "exit_code":  0
+}

@@ -1,0 +1,8 @@
+MATERIAL 020 - Fe0.65Co0.27Si0.04Cr0.04 B2 (partial order of material_019)
+Spec reload 2026-09-28T17:14:45Z.
+1. Why: B2 ordering is the largest model risk for the A2 designs; S0035 shows the sign of the ordering effect depends on Co content. Rejected: Si3Cr3 A2 (after robustness), Al/Si limiter control (done), Mn blocker (ambiguous).
+2. Occupancy: A Fe0.92Cr0.08, B Co0.54Fe0.38Si0.08; sc 2-atom, bzqlty 10/13/32.
+3. Results: M 2.055 (A Fe 2.66, Cr -1.74; B Co 1.76, Fe 2.44, Si -0.10). sigma up 0.574 / dn 0.158 -> P_sigma 0.57; rho 59.38 (59.38 at bzqlty 44). Tc_tc 1651 K. go needed ~450 iterations (slow but converged).
+4. Supported; ordering raises rho (+11%) - consistent with S0035 30-40% Co regime.
+5. trend_review_005 written after this material.
+

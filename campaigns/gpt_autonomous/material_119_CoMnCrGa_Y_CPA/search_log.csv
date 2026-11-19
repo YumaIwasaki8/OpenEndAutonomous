@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q119_01","2026-09-28T12:07:15Z","exact","web_primary_publishers","CoMnCrGa exact","all","exact synthesis verified","S0255","single principal experiment"
+"Q119_02","2026-09-28T12:07:15Z","structure","web_primary_publishers","CoMnCrGa atomic sites lattice","all","sites and a verified","S0255","same principal study"
+"Q119_03","2026-09-28T12:07:15Z","disorder","web_primary_publishers","CoMnCrGa Mn Cr disorder","all","55:45 reciprocal swap verified","S0255","single neutron refinement"
+"Q119_04","2026-09-28T12:07:15Z","recent","web_primary_publishers","2026 CoMnCrGa Hall Nernst","2024-2026","recent exact source verified","S0259","ordered SOC theory differs from CPA"
+"Q119_05","2026-09-28T12:07:15Z","device","web_primary_publishers","CoMnCrGa room temperature spintronics","2020-2026","Tc/polarization/device evidence verified","S0255","bulk screen only"
+"Q119_06","2026-09-28T12:07:15Z","alternative","web_primary_publishers","CoFeMnGe disorder PCAR","all","strong finalist but occupancy unresolved","S0260","PCAR differs from Kubo and fraction unresolved"
+"Q119_07","2026-09-28T12:07:15Z","alternative","web_primary_publishers","CoFeRuSn disorder Tc","2020-2026","strong finalist but occupancy unresolved","S0227;S0234","Ru and disorder uncertainty"

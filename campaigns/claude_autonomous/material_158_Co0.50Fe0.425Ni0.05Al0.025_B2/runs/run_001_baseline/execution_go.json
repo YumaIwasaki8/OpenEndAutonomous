@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "A20DF90F3A16607DF76F799CA5E2E9FA74A79E4BB2023D9405345D1C584FF265",
+    "output_sha256":  "D0EFB57C338119719629F4D5869FC72953B88D14A685FD4977EB824D65D03B7C",
+    "potential_file":  "dat/CFNA_B2.info",
+    "potential_sha256_after":  "3A6907EE69720DEB30ED4BCF1A5F3E48C22C62E6F79234A105FEED7591EF164E",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-05T01:42:58Z",
+    "end_utc":  "2026-10-05T01:47:26Z",
+    "elapsed_sec":  267.9,
+    "exit_code":  0
+}

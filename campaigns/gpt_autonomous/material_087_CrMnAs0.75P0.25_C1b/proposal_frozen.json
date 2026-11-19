@@ -1,0 +1,4 @@
+list(material_id = "material_087", iteration_id = "iteration_087", 
+    frozen_at_utc = "2026-09-27T20:47:58Z", formula = "CrMnAs0.75P0.25", 
+    prototype = "C1b", a_bohr = 10.5981986736628, hypothesis = "Relative to M086,doubling P to25% further increases P_DOS above0.466 while retaining compensation,P_sigma>.90 and rho<30;failure of either transport bound will close this composition direction.", 
+    criteria = "Support:M<.05/atom,P_DOS>.466,P_sigma>.90,rho<30. Partial:compensation plus any two transport/DOS bounds. Refute:M>.15/atom,P_sigma<.5 or rho>300. P_sigma>=.95 triggers one bz45 check;otherwise no extra mesh run. This is the final planned local P-slope material unless a new Pareto improvement appears.")

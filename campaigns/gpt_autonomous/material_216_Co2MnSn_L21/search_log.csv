@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q216_01","2026-09-30T20:07:02Z","exact","primary_full_text","Co2MnSn experiment theory","all","exact primary source","S0372","single exact study"
+"Q216_02","2026-09-30T20:07:02Z","structure","primary_full_text","Co2MnSn L21 inverse energy","all","L21 favored over inverse","S0372","XRD disorder ambiguity"
+"Q216_03","2026-09-30T20:07:02Z","lattice","primary_full_text","Co2MnSn experimental lattice","all","experimental a=6.000A","S0372","bulk polycrystal"
+"Q216_04","2026-09-30T20:07:02Z","magnetism","primary_full_text","Co2MnSn moment Curie","all","Ms6.1 Tc1073K","S0372","finite-T experiment"
+"Q216_05","2026-09-30T20:07:02Z","electronic","primary_full_text","Co2MnSn spin polarization GGA","all","method-sensitive GGA/GGA+U","S0372","GGA correlation sensitivity"
+"Q216_06","2026-09-30T20:07:02Z","alternatives","primary_full_text","Co2FeGa Co2FeSn alternatives","all","bounded alternatives","S0372","not fully opened"

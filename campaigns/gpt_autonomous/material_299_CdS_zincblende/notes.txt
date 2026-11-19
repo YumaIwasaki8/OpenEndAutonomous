@@ -1,0 +1,9 @@
+Material295 frozen
+M294 cubic BAs was spin balanced and gave finite but explicitly model-limited scalar cnd despite direct high-mobility and thermal benchmarks. M295 selects lighter cubic BP to compare the boron-pnictide trend against measured high thermal conductivity and dopability/mobility evidence,without conflating scalar cnd with carrier or phonon transport.
+Ideal zincblende CdS releases below0.05muB/atom and is spin balanced;fixed-broadening cnd cannot quantitatively reproduce its gap,optical,phonon or polytype response.
+Fixed metastable zincblende CdS,PBE/SRA,no quantitative gap,Cd4d correction,optical response,phonons,polytype energetics,carriers,defects,temperature or interfaces;fixed broadening controls cnd.
+Material292 final
+Mandatory zero-field zincblende CdS converged at M=0 with DOS(EF)=0.12855 states/Ry-cell and P_DOS=0.J/Tc were correctly skipped;the bz35 conductivity was missing/invalid,so no rho or P_sigma claim is made and exactly zero bz45 runs were performed.The result is a spin-balanced wide-gap screen,not a quantitative gap or carrier-transport calculation.
+CdS joins ZnS,ZnSe and the NaCl null in returning invalid scalar conductivity after spin-balanced release;these outcomes cannot rank mobility,optics or polytype stability.
+S0581 provides hybrid-corrected structural,electronic,optical,phonon and thermodynamic benchmarks.S0582 supplies dielectric,Born-charge,LO-TO and thermodynamic response.S0583 compares zincblende and wurtzite CdS bands.The present M0 and invalid cnd support only a qualitative spin-balanced zincblende screen.
+Retain zincblende CdS as a spin-balanced metastable-polytype II-VI control.Do not retry bz45 without valid baseline P_sigma;after full reload select the final distinct material.

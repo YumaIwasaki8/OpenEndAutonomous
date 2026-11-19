@@ -1,0 +1,4 @@
+Material 036 final interpretation
+M=4.5353 P_DOS=-0.360701 Tc_j=1782.436 Tc_tc=1874.107 P_sigma_bz45=0.895496599 rho_bz45=3.62927
+Mesh passed dP=-0.003321 drho=-4.87%
+Partial hypothesis support; validated exchange/rho Pareto point.

@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q184_01","2026-09-30T05:21:48Z","exact","web_primary_publishers","Cr2CoSi inverse Heusler","all","primary theory","S0320","theory"
+"Q184_02","2026-09-30T05:21:48Z","lattice","web_primary_publishers","Cr2CoSi5.657","all","a verified","S0320","calculated"
+"Q184_03","2026-09-30T05:21:48Z","magnetism","web_primary_publishers","Cr2CoSi moment polarization Tc","all","M1.0086 near-HM;other theory Pabout.94","S0320","method dependent"
+"Q184_04","2026-09-30T05:21:48Z","experiment","web_primary_publishers","Cr2CoSi nanoparticle","all","nanoparticle Heusler magnetism;L21 caveat","S0333","order ambiguous"
+"Q184_05","2026-09-30T05:21:48Z","alternatives","web_primary_publishers","Cr2CoSi Mn2FeGe Cr2MnGa Cr2NiGa Cr2CoGe","all","five alternatives","S0320;S0333","mixed"

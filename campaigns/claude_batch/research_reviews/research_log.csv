@@ -1,0 +1,56 @@
+timestamp_utc,service_or_scope,exact_query_or_url,purpose_or_result_count,result_count,inspected_source_ids,outcome
+2026-10-08T09:00:20Z,web_fetch,https://academeia.github.io/AkaiKKR_Documents/input_en,official input format,1,S001,verified
+2026-10-08T09:00:20Z,web_fetch,https://academeia.github.io/AkaiKKR_Documents/jij,official j/tc methods,1,S002,verified
+2026-10-08T09:01:00Z,web_search,Co2MnSi lattice constant 5.654 half-metallic Heusler Curie temperature 985 K,discovery,9,,discovery only; leads not verified (snippets)
+2026-10-08T09:01:00Z,web_search,Co2FeAl1-xSix quaternary Heusler half-metal Fermi level tuning spin polarization,discovery,9,,discovery only; STAM 2008 review lead
+2026-10-08T09:01:00Z,web_search,"Co2(Mn,Fe)Si KKR-CPA Fermi level half-metallic gap Slater-Pauling",discovery,9,,"leads -> S004, S007"
+2026-10-08T09:01:00Z,web_search,Co2MnGa1-xGex CPP-GMR spin polarization B2 L21 disorder,discovery,9,,no exact-series source found
+2026-10-08T09:01:00Z,web_search,Slater-Pauling behavior Heusler alloys Galanakis Dederichs Papanikolaou 2002 PRB,discovery,9,,lead -> S003
+2026-10-08T09:01:00Z,web_search,Fe-Co-V Hiperco saturation magnetization Slater-Pauling curve FeCo alloys lattice,discovery,10,,discovery only; vendor/secondary; no verified Hiperco data
+2026-10-08T09:01:40Z,web_search,FeCoNi medium entropy alloy KKR-CPA magnetic moment Curie temperature CoCrFeNi Mn Al,discovery,20,,"leads -> S011, S020; NiCoMn PRMaterials lead"
+2026-10-08T09:01:40Z,web_search,Mn2CoAl spin gapless semiconductor inverse Heusler lattice constant Curie temperature 720 K,discovery,10,,"leads -> S005, S019, S024"
+2026-10-08T09:01:40Z,web_search,NiMnSb half-Heusler lattice constant 5.92 Curie temperature 730 K half-metal substitution,discovery,9,,lead -> S009; lattice 5.92 not verified
+2026-10-08T09:01:40Z,web_search,Fe3-xMnxSi D03 Heusler half-metallic magnetic moment lattice constant Fe3Si 5.655,discovery,9,,lead -> S006
+2026-10-08T09:01:40Z,web_search,first-principles residual resistivity Heusler alloys Kubo-Greenwood CPA disorder Kudrnovsky Co2MnSi antisite,discovery,10,,lead PRB 86 144423 (inaccessible)
+2026-10-08T09:01:40Z,web_search,Co2CrxFe1-xAl Heusler spin polarization Curie temperature lattice constant,discovery,9,,lead -> S010
+2026-10-08T09:02:30Z,web_fetch,https://arxiv.org/abs/cond-mat/0205129,verify SP rule,1,S003,verified abstract
+2026-10-08T09:02:30Z,web_fetch,https://arxiv.org/abs/cond-mat/0606108,verify Co2Mn1-xFexSi,1,S004,verified abstract
+2026-10-08T09:02:30Z,web_fetch,https://arxiv.org/abs/1210.0148,verify Mn2CoAl,1,S005,verified abstract
+2026-10-08T09:02:30Z,web_fetch,https://arxiv.org/abs/1012.3463,verify Fe3-xMnxSi abstract,1,S006,verified abstract (full text later)
+2026-10-08T09:02:30Z,web_fetch,https://arxiv.org/abs/0707.0728,verify quinternary CPA,1,S007,verified abstract
+2026-10-08T09:02:30Z,web_fetch,https://arxiv.org/abs/cond-mat/0408068,verify review,1,S008,abstract lacks requested claims
+2026-10-08T09:03:40Z,web_fetch,https://arxiv.org/abs/cond-mat/0203534,verify half-Heusler gap/SP,1,S009,verified abstract
+2026-10-08T09:03:40Z,web_fetch,https://doaj.org/article/fdb9e5aec1fd41aa907bbca6658b2a4f,Co2FeAl0.5Si0.5 review (STAM 2008),0,,FAILED HTTP 403; not registered
+2026-10-08T09:03:40Z,web_fetch,https://arxiv.org/abs/cond-mat/0603649,verify Co2CrFeAl films,1,S010,verified abstract
+2026-10-08T09:03:40Z,web_fetch,https://arxiv.org/abs/2106.08765,verify FeNi KKR,1,S011,verified abstract
+2026-10-08T09:03:40Z,web_fetch,https://link.aps.org/accepted/10.1103/PhysRevMaterials.3.014411,NiCoMn MEA CPA,0,,FAILED: PDF text not extractable; not registered
+2026-10-08T09:03:40Z,web_fetch,https://www.fkf.mpg.de/458736/Kudrnovsky.pdf,SDR Heusler Kubo-Greenwood,0,,FAILED: PDF text not extractable; not registered
+2026-10-08T09:05:10Z,web_fetch,https://en.wikipedia.org/wiki/Lattice_constant,elemental lattice constants,1,S012,verified secondary table
+2026-10-08T09:05:10Z,web_search,Co2FeSi Heusler 6 muB Curie temperature 1100 K lattice parameter 5.64 Wurmehl,discovery,9,,"leads -> S013, S023"
+2026-10-08T09:05:10Z,web_search,Heusler compounds table lattice parameter Co2MnAl 5.756 Co2FeAl 5.730 Co2MnGe 5.743 Co2MnGa 5.770 Webster,discovery,9,,no verified table found
+2026-10-08T09:05:10Z,web_search,Fe2MnSi Fe2MnAl Heusler lattice constant magnetic moment Curie temperature experimental,discovery,10,,leads (MDPI/vsb) later inaccessible
+2026-10-08T09:05:10Z,web_search,Ni3Fe L12 permalloy ordering lattice constant 3.55 Ni-Fe-Mo Ni-Fe-Cu resistivity,discovery,19,,lead -> S015; no verified Ni3Fe lattice
+2026-10-08T09:05:10Z,web_search,CoFeMnSi quaternary Heusler LiMgPdSn-type spin gapless half-metal Curie temperature lattice,discovery,10,,lead -> S014
+2026-10-08T09:06:20Z,web_fetch,https://arxiv.org/abs/cond-mat/0506729,verify Co2FeSi,1,S013,verified abstract
+2026-10-08T09:06:20Z,web_fetch,https://pmc.ncbi.nlm.nih.gov/articles/PMC6427256,Fe2MnSi/Fe2MnAl lattice,0,,FAILED: bot-verification page; not registered
+2026-10-08T09:06:20Z,web_fetch,https://arxiv.org/abs/1410.0177,verify CoFeMnSi,1,S014,verified abstract
+2026-10-08T09:06:20Z,web_fetch,https://arxiv.org/abs/cond-mat/0407355,verify permalloy KKR-CPA,1,S015,verified abstract
+2026-10-08T09:06:20Z,web_search,Co2FeZ Z=Al Si Ga Ge lattice parameters Rietveld XRD EXAFS Heusler table Balke,discovery,9,,lead -> S016; Balke APL table not accessed
+2026-10-08T09:06:20Z,web_search,FeCo Pt addition small amount B2 FeCo magnetic anisotropy tetragonal FeCo first principles Burkert,discovery,9,,lead -> S018; no Pt-doped B2 FeCo source
+2026-10-08T09:06:50Z,web_fetch,https://arxiv.org/abs/2410.12611,verify Co2FeZ,1,S016,verified abstract
+2026-10-08T09:06:50Z,web_fetch,https://arxiv.org/abs/2512.20358,verify Co2MnZ,1,S017,verified abstract
+2026-10-08T09:06:50Z,web_fetch,https://arxiv.org/abs/1210.1028,verify FeCo CPA MAE,1,S018,verified abstract
+2026-10-08T09:06:50Z,web_fetch,https://arxiv.org/abs/1505.03632,verify inverse Heusler exchange,1,S019,verified abstract
+2026-10-08T09:06:50Z,web_search,"Co2MnAl1-xSix or Co2Mn(Al,Si) B2 disorder Fermi level spin polarization TMR Tc",discovery,10,,discovery only; no exact-series source
+2026-10-08T09:06:50Z,web_search,Ni2MnGa Co substitution Curie temperature Heusler Ni2MnSn Ni-Co-Mn-In lattice constant,discovery,19,,discovery only; leads not verified
+2026-10-08T09:07:00Z,web_search,Graf Parkin Felser Simple rules for the understanding of Heusler compounds lattice parameters table pdf,discovery,19,,table not accessible
+2026-10-08T09:07:00Z,web_fetch,https://www.doi.org/10.1103/PhysRevMaterials.3.014411,NiCoMn MEA CPA,0,,redirect chain; publisher page not fetched; not registered
+2026-10-08T09:07:00Z,web_fetch,https://arxiv.org/abs/1803.06771,verify CoCrFeMn-Al,1,S020,verified abstract
+2026-10-08T09:07:30Z,web_fetch,https://www.mdpi.com/1996-1944/12/5/710,Fe2MnSi/Fe2MnAl lattice,0,,FAILED HTTP 403; not registered
+2026-10-08T09:07:30Z,web_fetch,https://arxiv.org/abs/1001.0480,verify Co2MnSi impurity,1,S021,verified abstract
+2026-10-08T09:07:30Z,web_fetch,https://arxiv.org/abs/1409.6532,verify Mn-rich Heusler guidelines,1,S022,verified abstract
+2026-10-08T09:07:30Z,web_fetch,https://ar5iv.arxiv.org/html/1012.3463,Fe3Si lattice and Tc table,1,S006,verified full text
+2026-10-08T09:07:30Z,web_fetch,https://arxiv.org/abs/1212.0168,Co2FeSi lattice/PCAR,1,S023,verified abstract; lattice not stated
+2026-10-08T09:07:30Z,web_fetch,https://dspace.vsb.cz/items/6a8ac3bf-b61a-474b-9aee-0bcda53809bd,Fe2MnSi/Fe2MnAl lattice,0,,FAILED HTTP 429; not registered
+2026-10-08T09:07:30Z,web_fetch,https://ar5iv.arxiv.org/html/1210.5355,Mn2CoAl lattice,1,S024,verified full text
+2026-10-08T09:08:13Z,local_inspection,"template_*.in, parse_akaikkr.R, specification",local,11,,templates and parser read; spec sha256 237c6498...

@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "425FF16190D778EDB9F2D9093B53C0B51585DBCC0B34FD8F5EAF07EB28FD62C5",
+    "output_sha256":  "0E8B404C2B2F425CFFAAFCB9DCE00EF44136AAE3D0136FC7ADA1BF525420315D",
+    "potential_file":  "dat/CFGGCu.info",
+    "potential_sha256_after":  "F4D123AF3250D8C61BC9452D8F4F00F8FA71525AE079769CC9D6D884AE98DA1B",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-06T10:50:38Z",
+    "end_utc":  "2026-10-06T10:59:49Z",
+    "elapsed_sec":  551.8,
+    "exit_code":  0
+}

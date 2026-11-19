@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "j",
+    "tag":  "",
+    "input":  "input_j.in",
+    "output":  "output_j.out",
+    "input_sha256":  "AE7D799787B0D847801F991107EF9D414670A663424DE9F70D3FDE12C84317EC",
+    "output_sha256":  "C19311DD2853EB054EE003202B11ADCB68459B589313EE4DCA78989568E076C7",
+    "potential_file":  "dat/CoMnFeSi_ZFe_L21_a1071.info",
+    "potential_sha256_after":  "163F3694A216679DF58BC4BAD545AF13FF721D51812258224BDDE7F813DB3F1C",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-29T18:52:05Z",
+    "end_utc":  "2026-09-29T18:55:00Z",
+    "elapsed_sec":  175.2,
+    "exit_code":  0
+}

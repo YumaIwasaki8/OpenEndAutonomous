@@ -1,0 +1,4 @@
+list(material_id = "material_119", frozen_at_utc = "2026-09-28T12:07:15Z", 
+    formula = "CoMnCrGa", site_occupancy = "{\"4a\":{\"Ga\":1},\"4b\":{\"Mn\":0.55,\"Cr\":0.45},\"4c\":{\"Cr\":0.55,\"Mn\":0.45},\"4d\":{\"Co\":1}}", 
+    a_bohr = 11.0378902939391, hypothesis = "Antiparallel Cr and Mn moments in the neutron-refined reciprocal CPA state preserve a low net moment near1muB/f.u. while Co-mediated exchange remains strong;the ordered minority-gap tendency should retain positive P_sigma despite alloy scattering.", 
+    criteria = "Support:M0.5-1.5,Tc_tc>=500K,P_sigma>=.80,rho<=150. Partial:any three including Tc. Refute:Tc<300 or P_sigma<.50 or rho>250. P_sigma>=.95 triggers exactly one bz45 validation.")

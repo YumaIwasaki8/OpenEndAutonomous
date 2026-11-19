@@ -1,0 +1,5 @@
+Material145 final
+The reported A2 disorder is compatible with robust ferromagnetism (Tc650.0K,M_formula4.8888) but not useful high-polarization transport:P_DOS-0.3668,P_sigma0.3946 and rho69.52. Complete randomization destroys the ordered-parent spin-filtering advantage.
+Versus M143,P_DOS 0.7515->-0.3668,P_sigma 0.999322->0.3946,rho 7.92->69.52,Tc 970.9->650.0K. The A2 phase is inferior on every transport/exchange objective despite retaining a sizable formula moment. M109 confirms that one-site A2 CPA is a validated campaign representation,not an L21 comparison.
+S0290 reports exact A2 material ferromagnetic at15/300K,consistent qualitatively with Tc650.0K and M_formula4.8888. S0002's ordered-parent90-93% polarization contrasts with the A2 result P_sigma0.3946 and negative P_DOS-0.3668.
+Close the fully random A2 route for spin-polarized transport. The exact experiment supports ferromagnetism but the calculation rejects high polarization. After full reload select a distinct ordered/disorder-controlled family;do not rescue this same identity with L21,which would be a separate structural candidate requiring fresh evidence.

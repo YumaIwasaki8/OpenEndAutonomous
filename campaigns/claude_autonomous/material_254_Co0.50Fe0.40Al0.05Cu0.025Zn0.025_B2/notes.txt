@@ -1,0 +1,8 @@
+MATERIAL 254 - B2 Co50Fe40Al5Cu2.5Zn2.5 (Al co-doping of the 185 Cu/Zn spin filter; order-robustness test)
+Spec reloads 2026-10-08T18:46:07Z and 19:06:25Z (after the 185 order-sensitivity re-closure); trend_review_097 (with re-entry addendum).
+0. During this decision 185 got an internal S = 0.8 run: P 0.9822 (S = 1: 0.9964), ordering energy 1.68 mRy/atom.
+1. Why: front point 185 is order-fragile; S0349 suggests Al stabilizes the Co sublattice. Rejected: Zn+Al (confounded), Co-rich Cu/Zn (does not target Fe_A), S = 0.8 of 253 (dominated point), leaving the front.
+2. Scan min 5.40 (vertex 5.390). S = 1: P 0.984, rho 10.65, Tc 1604 K; S = 0.8: 0.965, 11.15, 1582 K; ordering energy 1.94 mRy/atom.
+3. Not supported (1/4); T121: Al neither filters nor stabilizes enough; processing control of B2 order is required.
+4. Next: leave the FeCo front; other fronts or new mechanism; refresh at 260.
+

@@ -1,0 +1,5 @@
+2026-10-01T15:38:33Z
+trend_review_149
+M240 supported the ideal ordered-film parent;its disorder sweep is deferred.
+Decision:ideal prediction-scoped L21 Co2CrGe.
+Sources:S0420;S0421;S0422

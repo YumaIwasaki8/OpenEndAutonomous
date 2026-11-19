@@ -1,0 +1,3 @@
+list(material_id = "material_145", frozen_at_utc = "2026-09-29T04:09:43Z", 
+    formula = "Co1.75Ni0.25MnSi", a_bohr = 5.34216375, hypothesis = "Despite complete A2 disorder,the experimentally observed ferromagnetic phase retains moderate spin-selective transport and exchange,but will fall far below ordered Co2MnSi polarization.", 
+    criteria = "Supported:P_DOS>=.30,P_sigma>=.70,rho<=80,Tc>=600,M3.5-5.5. Partial:any four including Tc>=450. Refute:P_sigma<.30,rho>200,Tc<300 or M<2. P_sigma>=.95 triggers exactly one bz45 cnd.")

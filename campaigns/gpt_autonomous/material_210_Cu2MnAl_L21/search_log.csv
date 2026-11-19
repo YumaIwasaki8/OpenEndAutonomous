@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q210_01","2026-09-30T18:23:32Z","exact","primary_full_text","Cu2MnAl experiment theory","all","exact primary study","S0362","integrated theory/experiment comparison"
+"Q210_02","2026-09-30T18:23:32Z","structure","primary_full_text","Cu2MnAl L21","all","Fm-3m L21","S0362","order sensitive"
+"Q210_03","2026-09-30T18:23:32Z","lattice","primary_full_text","Cu2MnAl lattice 5.949","all","a=5.949A","S0362","reported benchmark"
+"Q210_04","2026-09-30T18:23:32Z","moment","primary_full_text","Cu2MnAl saturation moment","all","4.12muB/f.u.","S0362","historical experiment cited"
+"Q210_05","2026-09-30T18:23:32Z","Tc/electronic","primary_full_text","Cu2MnAl Tc electronic structure","all","Tc603K;localized Mn","S0362","transport polarization not measured"
+"Q210_06","2026-09-30T18:23:32Z","alternatives","primary_full_text","Cu2MnIn Cu2MnSn alternatives","all","bounded alternatives","S0362","not fully opened"

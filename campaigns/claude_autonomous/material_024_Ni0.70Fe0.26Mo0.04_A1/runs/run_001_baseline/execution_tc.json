@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "BBFDA8D46341F74CA52FED95E80C494CBE376E355A35FE18CB2F98DA57228BF1",
+    "output_sha256":  "96A525F9A4A220428048CC74EE8238D4EBBCF0162B14DB215C8D6A85CC400CB6",
+    "potential_file":  "dat/Ni70Fe26Mo4_A1.info",
+    "potential_sha256_after":  "8BB25B1F21416CA70F7980382A69F2C349CA96DD2ED80D8AA597C611ECDAF69D",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-28T18:37:26Z",
+    "end_utc":  "2026-09-28T18:38:58Z",
+    "elapsed_sec":  91.8,
+    "exit_code":  0
+}

@@ -1,0 +1,7 @@
+MATERIAL 244 - B2 Cu50Zn45Ga5 (CPP-GMR spacer with interdiffused Ga)
+Spec reload 2026-10-08T11:06:11Z; trend_review_095.
+1. Why: S0269 (2026) treats Cu-Zn spacer disorder with VCA (no scattering); CPA can supply the bulk residual resistivity. Rejected: CoFeRuSn (Ru scarcity, T96), Co1.5Mo0.5FeAl (non-spin-polarized), B2 Co2MnGe (low added value after T110).
+2. Scan min 5.60 (vertex 5.598); nonmagnetic; rho 4.05 (cnd 60); DOS 6.29 total (sp-like).
+3. Not supported by frozen count (1/3; DOS threshold mis-set); T111: Ga gives about 0.8 uOhm cm per at.% in ordered beta'-brass.
+4. Next: weigh the A2 counterpart (disorder penalty) against returning to magnetic families.
+

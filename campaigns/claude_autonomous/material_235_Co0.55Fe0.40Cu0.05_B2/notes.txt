@@ -1,0 +1,7 @@
+MATERIAL 235 - B2 Co55Fe40Cu5 (Co-rich side of the 180 front)
+Spec reload 2026-10-08T04:15:32Z; trend_review_087.
+1. Why: B2 P_sigma rose as Fe left the Co sublattice; Co > 50% never computed; beta stays 0.88 at Co70 (S0331) vs peak near Co50 (S0233). Rejected: Co-rich + Cu/Zn (confounded), partial-order run of 180 (internal), Co70Fe25Cu5 (too far).
+2. Scan min 5.38 (vertex 5.379). M 2.03; P_sigma 0.983; rho 4.27; Tc 1726 K.
+3. H-peak supported; T102: P_sigma peaks at Co50 in B2 Co-Fe(Cu).
+4. Next: leave the B2 front (saturated).
+

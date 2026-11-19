@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q104_01","2026-09-28T06:00:39Z","exact","web_primary_records","CoRuMnSi 50% swap disorder","all","S0232 exact quantified disorder","S0232","no newer exact measurement"
+"Q104_02","2026-09-28T06:00:39Z","mechanism","web_primary_records","CoRuMnSi Ru localization half metal","all","S0232 localization risk","S0232","no direct PCAR"
+"Q104_03","2026-09-28T06:00:39Z","series","web_primary_records","Co2-xRuxMnSi synthesis Tc lattice","all","S0233 phase/Tc/lattice series","S0233","microstructure-dependent"
+"Q104_04","2026-09-28T06:00:39Z","alternative","web_primary_records","CoFeRuSn D03 disorder","all","S0227 disorder fraction unresolved","S0227","small disorder unquantified"
+"Q104_05","2026-09-28T06:00:39Z","recent","web_primary_records","2025 CoFeRuSn strain","2024-2026","S0234 recent strain evidence","S0234","ordered theory"
+"Q104_06","2026-09-28T06:00:39Z","device","web_primary_records","quaternary Heusler tunnel diode","all","S0038 device design constraints","S0038","ordered screen"

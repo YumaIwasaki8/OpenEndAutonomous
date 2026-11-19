@@ -1,0 +1,20 @@
+{
+ "material_id": "material_062",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "CPA moment equals Zt-24=4.50 muB and P_DOS>=0.9; Si-rich, Cr-rich points place EF nearest mid-gap (S007).",
+ "planned_comparators": "material_061; literature: S007 (CPA/VCA/supercell quinternary Co2[Cr,Mn][Al,Si])",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 6,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T11:58:53Z"
+}

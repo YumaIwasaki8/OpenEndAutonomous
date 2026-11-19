@@ -1,0 +1,7 @@
+MATERIAL 198 - B2 Co50Fe45Mn5 (A Co / B Fe0.90Mn0.10)
+Spec reload 2026-10-06T20:29:37Z; trend_review_069 (mechanism change: magnetic hole donor).
+1. Why: reach the minority dip by hole doping instead of dilution, raising M/Tc. Rejected: Co0.50Fe0.45Mn0.025Zn0.025 (confounded), Co0.50Fe0.45Cr0.05 (Cr majority resonance, 036-038), Ni0.3333Mn0.3333Sb0.30Si0.0333 (interpolation).
+2. Fit 5.398; cnd 60 P_sigma 0.9587, rho 6.42; Tc 1823 K; M 2.289; Mn +3.13; sigma_dn 0.140; E_F unchanged vs dip.
+3. Partially supported by rule, mechanism rejected: local hole (T66).
+4. B2 Fe-Co family mapped (closed-shell T63/T65, hole donors T66); change family at 199 with trend refresh.
+

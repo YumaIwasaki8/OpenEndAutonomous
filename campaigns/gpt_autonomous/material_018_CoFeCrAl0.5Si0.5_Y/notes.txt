@@ -1,0 +1,4 @@
+Material 018 final interpretation
+M=2.4899 P_DOS=0.956132 Tc_j=463.297 Tc_tc=470.716
+Transport not run: frozen Tc_tc>650 K eligibility gate failed.
+Hypothesis partially supported: exact moment and high DOS polarization, but no exchange enhancement.

@@ -1,0 +1,1 @@
+{"run_id":"run_004_lattice_ext_a1146","purpose":"L21 Co2FeSn a=11.46 registered extension (minimum at 11.38 end point)","hypothesis":"D227 lattice bracketing","depends_on":"none","settings":"fcc 4-site L21, go 8","acceptance_and_stopping":"single registered extension; properties at lowest computed point","retry_count":0,"notes":"ferromagnetic start","scf_file":"output_go.out"}

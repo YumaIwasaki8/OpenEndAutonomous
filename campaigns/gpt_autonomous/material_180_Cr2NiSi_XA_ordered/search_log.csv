@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q180_01","2026-09-30T04:12:17Z","exact","web_primary_publishers","Cr2NiSi inverse Heusler DOI","all","primary survey located","S0320","computational survey"
+"Q180_02","2026-09-30T04:12:17Z","lattice","web_primary_publishers","Cr2NiSi lattice 5.705","all","a=5.705A verified","S0320","calculated"
+"Q180_03","2026-09-30T04:12:17Z","magnetism","web_primary_publishers","Cr2NiSi magnetic moment near half metal","all","M=1.8915muB near-half-metal prediction","S0320","theory only"
+"Q180_04","2026-09-30T04:12:17Z","independent_check","web_primary_publishers","Cr2NiSi 2024 inverse Heusler metallic","all","independent ferrimagnetic metallic classification retained","S0328","abstract-level details"
+"Q180_05","2026-09-30T04:12:17Z","experiment","web_primary_publishers","Cr2NiSi experimental synthesis Curie temperature","all","no phase-matched experiment found","S0320;S0328","negative search cannot prove absence"
+"Q180_06","2026-09-30T04:12:17Z","alternatives","web_primary_publishers","Cr2NiSi Cr2NiGe Cr2CoAs Cr2CoSb Cr2NiSn","all","five distinct alternatives compared","S0320;S0328","mixed evidence"

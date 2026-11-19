@@ -1,0 +1,7 @@
+MATERIAL 265 - B2 Co50Fe45Mg5 (d-free sp2 solute; mechanism benchmark completing the sp-count x d10 matrix)
+Spec reload 2026-10-09T00:57:36Z; trend_review_098.
+1. Why: T131 (Ga overshoot) could be sp count or d10; Al = Ga at sp3 already; Mg vs Zn at sp2 decides. Rejected: Co0.45Fe0.50Ga0.05 (pre-answered by 162), Co0.50Fe0.45Zn0.05 at S = 0.8 (internal run), Co0.50Fe0.45Li0.05 (unrealistic, sp1).
+2. Scan min 5.42 (vertex 5.415). P 0.993, rho 8.23, Tc 1778 K; sigma_up 5.26 (Zn 7.46), sigma_dn 0.0185 (Zn 0.0176); E_F in the minority valley.
+3. Partially supported (2/3); H-count supported; T132: sp count sets the minority filter, d10/size sets the majority cost; Zn and Cu optimal.
+4. Next: solute line closed; rule transfer or untested families; refresh at 270.
+

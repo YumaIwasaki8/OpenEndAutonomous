@@ -1,0 +1,7 @@
+MATERIAL 296 - L21 Co2Fe(Si0.9Al0.1), dilute Z-site Fermi-level tuning test
+Spec reload 2026-10-10T04:14:25Z; trend_review_103.
+1. Why: test whether a dilute Al dose moves E_F of Co2FeSi (high Tc, E_F in the conduction band in this method) into the gap. Comparator corrected before commit to the ordered 170 control (0.950 / 4.59 / 1105 K). Rejected: Co0.50Fe0.25Si0.2375Zn0.0125 (site-ambiguous), Co0.50Fe0.25Si0.20Al0.05 (more disorder), Ni0.76Fe0.19Zn0.05 (T124).
+2. Scan bracketed (vertex 10.677). P_sigma 0.9735, rho 6.38, Tc 1147 K, M 5.31 muB/f.u.; minority DOS at E_F 25.7 (40.8 ordered).
+3. Not supported; E_F pinned on a steep conduction peak (rigid shift about 0.002 Ry).
+4. T163: no half-metallic Co2FeSi by dilute Z tuning in PBE-CPA; method limitation for Fe-rich L21 stated.
+

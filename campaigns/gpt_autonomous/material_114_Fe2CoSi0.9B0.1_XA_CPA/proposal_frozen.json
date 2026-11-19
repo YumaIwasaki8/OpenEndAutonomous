@@ -1,0 +1,4 @@
+list(material_id = "material_114", frozen_at_utc = "2026-09-28T10:03:16Z", 
+    formula = "Fe2CoSi0.9B0.1", site_occupancy = "{\"4a\":{\"Fe\":1},\"4c\":{\"Fe\":1},\"4b\":{\"Co\":1},\"4d\":{\"Si\":0.9,\"B\":0.1}}", 
+    a_bohr = 10.6202608203968, hypothesis = "Ten-percent substitutional B acts as an acceptor and contracts the lattice,shifting EF within the minority near-gap while keeping the strong Fe-Co exchange network mostly intact;CPA disorder may raise rho.", 
+    criteria = "Support:P_sigma>=.9,Tc>=900,rho<=30 and improve P_DOS by>=.1 versus M113. Partial:P_sigma>=.8,Tc>=800,rho<=60. Refute:P_sigma<.7,Tc<700 or rho>100. P_sigma>=.95 triggers bz45;leave B series unless two objectives improve.")

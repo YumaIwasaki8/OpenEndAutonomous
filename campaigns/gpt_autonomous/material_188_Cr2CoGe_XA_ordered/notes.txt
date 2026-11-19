@@ -1,0 +1,5 @@
+Material188 final
+Ordered inverse-XA Cr2CoGe reproduces the predicted approximately1muB branch(absM=1.0546) with Tc 1199.330K,P_DOS 0.8942,P_sigma 0.751116 and rho 24.78.All frozen targets pass;abs(P_sigma)<.95 suppresses bz45.
+Versus M187 Cr2MnGa,absM 1.9863->1.0546 enters the one-muB regime,Tc 921.191->1199.330K rises,absP 0.5596->0.7511 crosses target,and rho 65.80->24.78 improves.Versus supported M184 Cr2CoSi,Ge raises Tc but lowers absP 0.7930->0.7511.
+S0320 predicts inverse-XA Cr2CoGe at a=5.792A with M=1.0225muB and near-half-metallicity.AkaiKKR matches the moment magnitude at -1.0546muB and supports spin-selective current with P_sigma 0.751116,while no phase-matched experiment was verified.
+Retain Cr2CoGe as a supported theoretical candidate,but note its polarization is weaker than Cr2CoSi and Cr2CoP.After full reload,pivot to a distinct mechanism or test disorder tolerance rather than extending the same family indefinitely.

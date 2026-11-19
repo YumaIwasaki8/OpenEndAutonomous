@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q148_01","2026-09-29T05:23:40Z","exact","web_primary_publishers","Co2Mn1-xVxSi 0.2","2024-2026","exact experimental series identified","S0291","abstract-level"
+"Q148_02","2026-09-29T05:23:40Z","series","web_primary_publishers","Co2MnVSi substitution series","2024-2026","x=.2-.6 series verified","S0291","no full numerical table"
+"Q148_03","2026-09-29T05:23:40Z","transport","web_primary_publishers","Co2Mn0.8V0.2Si transport","all","metallic low-dose and high-dose crossover reported","S0291","no AkaiKKR Kubo value"
+"Q148_04","2026-09-29T05:23:40Z","magnetism","web_primary_publishers","Co2Mn0.8V0.2Si Curie moment","all","moment and Tc decrease with V","S0291","exact x=.2 values not accessible"
+"Q148_05","2026-09-29T05:23:40Z","alternatives","web_primary_publishers","Co2MnSi V Cr substitution","all","V route selected over comparator","S0291","bounded comparator search"

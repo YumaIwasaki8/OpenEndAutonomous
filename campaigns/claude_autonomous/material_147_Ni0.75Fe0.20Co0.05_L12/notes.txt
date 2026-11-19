@@ -1,0 +1,6 @@
+MATERIAL 147 - Ni0.75Fe0.20Co0.05 L12 (ordered Co-permalloy)
+Spec reload 2026-10-04T19:18:07Z; trend_review_047.
+1. Why: test the sign of the order effect on spin asymmetry in fcc Ni-rich vs bcc CoFe (145). Rejected: Ni0.75Fe0.20Co0.05 A1 (deferred reference), Co0.50Fe0.45Ni0.025Al0.025 B2 (interpolation), Co0.50Fe0.45Pt0.05 B2 (Pt benefit untestable).
+2. Fit 6.718; rho 3.57; P_sigma 0.810 (sigma_dn 1.16); M 1.146; Tc_tc 755 K.
+3. Partially supported: order lowers spin asymmetry in fcc Ni-rich, opposite to B2 CoFe.
+

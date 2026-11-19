@@ -1,0 +1,7 @@
+MATERIAL 248 - B2 Co2FeGa0.75Ge0.25 (electron-count threshold of B2 tolerance in the Ga host)
+Spec reload 2026-10-08T13:16:12Z; trend_review_094.
+1. Why: 247 showed B2 Co2FeGa (29 e) is not filtered; CFGG (29.5 e) is. Rejected: B2 Co2FeGe (T110-predicted), B2 Co2FeAl0.5Ga0.5 (lattice-only), B2 Ga/Si (confounded).
+2. Scan min 5.44 (vertex 5.448). P_sigma 0.9958, rho 31.1 (cnd 60 identical), Tc 1057 K; minority DOS 4.2; sigma_dn 0.0029.
+3. Supported; T115: tolerance switches on between x = 1 and 0.75; x = 0.75 is the rho-optimal Ga electrode.
+4. Next: refresh due after 249; validation of front points or new question.
+

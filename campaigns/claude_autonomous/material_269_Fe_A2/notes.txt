@@ -1,0 +1,7 @@
+MATERIAL 269 - bcc Fe (Tc calibration benchmark for the Fe-based bcc/B2 families)
+Spec reload 2026-10-09T02:50:06Z; trend_review_098.
+1. Why: the B2/A2 FeCo candidates' Tc (1630-1860 K) had no family calibration; FeCo's own Curie point is masked by the bcc-fcc transformation. Rejected: Co0.50Fe0.50 B2 S=1 (no clean experiment), Fe0.97Si0.03 A2 (extra solute), Co0.45Fe0.50Ga0.05 B2 (pre-answered by 162).
+2. Scan 5.32/5.36/5.40 + extension 5.44: minimum 5.40 (vertex 5.400). M 2.41; Tc_tc 1024 K, Tc_j 1265 K.
+3. Partially supported (M marginally above window); H-accurate: f = 1.02. T136: FeCo Tc need no downward scaling (upper bounds); calibration set complete (Fe 1.02, Co2MnSi 1.08, Ni2MnGa 1.02, NiMnSb 0.74).
+4. Next: trend_review_099 (260-269) before decision 270.
+

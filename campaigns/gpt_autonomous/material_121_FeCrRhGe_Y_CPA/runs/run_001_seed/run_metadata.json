@@ -1,0 +1,2 @@
+list(material_id = "material_121", run_id = "run_001", frozen_at_utc = "2026-09-28T12:48:18Z", 
+    seed_excluded = TRUE, normalization = "four-real-atom Y cell;50:50 Fe-Rh CPA on 4c and4d")

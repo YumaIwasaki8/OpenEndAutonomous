@@ -1,0 +1,1 @@
+{"depends_on":"none","hypothesis":"D210 H-Cr-lean-moment-gain vs H-on-line","purpose":"A1 Fe0.30Co0.20Ni0.30Cr0.08Cu0.12 a=6.78","retry_count":0,"notes":"ferromagnetic start","scf_file":"output_go.out","acceptance_and_stopping":"scan 6.70/6.74/6.78; single extension if minimum at end point","run_id":"run_003_lattice_scan_a678","settings":"fcc 1-site A1, go 12"}

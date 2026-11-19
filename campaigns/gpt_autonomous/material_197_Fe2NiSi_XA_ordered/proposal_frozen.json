@@ -1,0 +1,7 @@
+list(material_id = "material_197", frozen_at_utc = "2026-09-30T12:56:50Z", 
+    formula = "Fe2NiSi", material_key = "Fe0.50000000Ni0.25000000Si0.25000000|XA", 
+    a_bohr = 10.7166368527527, a_ang = 5.671, site_occupancy = list(
+        `4a` = list(Si = 1), `4b` = list(Fe = 1), `4c` = list(
+            Ni = 1), `4d` = list(Fe = 1)), source_ids = "S0343", 
+    hypothesis = "Ordered inverse Fe2NiSi preserves useful current polarization but lowers moment and exchange relative to Fe2NiAl because stronger p-d covalency reduces band splitting.", 
+    criteria = "Supported:M3.8-4.8,Tc>=600,rho<=150,absP>=.70.Partial:any three including M and Tc.Refute:M<3,Tc<400,rho>400 or absP<.10.")

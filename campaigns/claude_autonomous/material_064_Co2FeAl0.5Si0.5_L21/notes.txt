@@ -1,0 +1,6 @@
+MATERIAL 064 - Co2FeAl0.5Si0.5 L21 (BENCHMARK)
+Spec reload 2026-09-29T17:38:30Z; trend_review_017.
+1. Why: same-method calibration of the device-proven CFAS electrode for ranking. Rejected: Ni0.85Co0.15MnSb, Ni0.65Co0.25Cu0.1MnSb (C1b trade-off already quantified), Co2FeAl0.25Si0.75 (benchmark first).
+2. E(a) min 10.735 bohr. M 5.19/f.u. (SP 5.5); dn 10.46 (E_F in minority CB); P_sigma 0.957; rho 10.6; Tc_tc 1274 K.
+3. Partially supported (GGA picture reproduced; M deviation 0.31). Benchmark scale: CFAS ~0.96.
+

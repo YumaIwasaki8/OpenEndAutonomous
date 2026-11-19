@@ -1,0 +1,5 @@
+list(material_id = "material_041", iteration_id = "iteration_041", 
+    frozen_at_utc = "2026-09-27T01:58:21Z", formula = "Co4N", 
+    prototype = "antiperovskite", a_bohr = 7.04867844485412, 
+    hypothesis = "Replacing Fe by Co in the same N-centered antiperovskite shifts EF into a strongly positive spin-polarized d-band regime,so both P_DOS and velocity-weighted P_sigma should be positive and large while high Tc is retained.", 
+    criteria = "Supported if M=6.2-7.2,P_DOS>.7,P_sigma>.5,rho<100 and Tc_tc>700; partially supported if M/Tc pass and either polarization>.3 with rho<300; refuted if Tc<300,both polarizations<.3 or rho>1000. Validate if P_sigma>=.95,new Pareto point,or another mechanistic surprise. Stop nitride branch afterward unless new evidence compels one further decision.")

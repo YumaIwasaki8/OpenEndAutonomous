@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q115_01","2026-09-28T10:19:13Z","exact","web_primary_records","Co1.8ZrSn vacancies","all","reported Co-deficient experimental range brackets1.8","S0242","no exact continuous CPA value"
+"Q115_02","2026-09-28T10:19:13Z","mechanism","web_primary_records","Co2ZrSn Co vacancy transport","all","S0242 vacancy minor transport impact","S0242;S0243","supercell defects differ from CPA"
+"Q115_03","2026-09-28T10:19:13Z","recent","web_primary_records","2026 defective Co2ZrSn","2024-2026","S0242 current full text","S0242","single recent study"
+"Q115_04","2026-09-28T10:19:13Z","alternative","web_primary_records","Co2HfSn defect spin flip","2024-2026","S0242 Hf margin smaller","S0242","no local comparator"
+"Q115_05","2026-09-28T10:19:13Z","alternative","web_primary_records","Co2VGa Curie polarization","all","experimental Tc337K","S0242","different compound"
+"Q115_06","2026-09-28T10:19:13Z","device","web_primary_records","Co2ZrSn spin filtering spin caloritronic","2024-2026","S0242 device roles","S0242","bulk descriptors only"

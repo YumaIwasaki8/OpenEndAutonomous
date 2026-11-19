@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q054_01","2026-09-27T05:14:34Z","exact","web_search","Fe3Al D03","2023-2026","stoichiometric parent selected","S0149-S0152","real samples partially ordered"
+"Q054_02","2026-09-27T05:14:34Z","synthesis","web_search","D03 Fe3Al nanopowder 2024","2023-2026","S0149 demonstrated","S0149","nano/microstructure"
+"Q054_03","2026-09-27T05:14:34Z","tc","web_search","Fe3Al Curie","2023-2026","S0150-S0151 620-906K","S0150;S0151","composition dependent"
+"Q054_04","2026-09-27T05:14:34Z","magnetocaloric","web_search","Fe72Al28 magnetocaloric","2024-2026","current application","S0150;S0151","entropy not calculated"
+"Q054_05","2026-09-27T05:14:34Z","resistivity","web_search","FeAl resistivity order","all","S0152 order dependence","S0152","finite-T measurement"
+"Q054_06","2026-09-27T05:14:34Z","structure","web_search","Fe3Al lattice 5.79","all","a=5.79A established","established primary records","qualified lattice"
+"Q054_07","2026-09-27T05:14:34Z","alternatives","web_search","Fe3Ga Fe3Si FeAl","2023-2026","five alternatives compared","screened","not selected"

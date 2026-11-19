@@ -1,0 +1,5 @@
+Material 007 final interpretation
+P_DOS=0.095842 P_sigma_bz45=0.963889 rho_bz45=9.43457 Tc_tc=1216.667 M_cell=5.2914
+Mesh sensitivity: delta P_sigma=+0.000970 relative rho=-1.53%
+Hypothesis supported under frozen bulk criteria; not a DOS half-metal claim.
+Exact-family device evidence supports further experimental study, with stoichiometry/order caveats.

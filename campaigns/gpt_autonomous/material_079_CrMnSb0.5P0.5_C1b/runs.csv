@@ -1,0 +1,4 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_opposite_Cr_Mn_seed","complete_diagnostic_excluded",0,"2026-09-27T15:51:33Z","2026-09-27T16:10:16Z","material_079_CrMnSb0.5P0.5_C1b/runs/run_001_seed","Diagnostic only:opposite Mn/Cr fields;excluded from properties"
+"run_002","production_zero_field","complete_valid_small_net",0,"2026-09-27T15:54:13Z","2026-09-27T16:10:16Z","material_079_CrMnSb0.5P0.5_C1b/runs/run_002_zero_field","Eligible production:exact gamma-C1b Sb/P CPA with all fields zero after transfer"
+"run_003","cnd_mesh_validation_bz45","complete_valid_property_validation",0,"2026-09-27T16:01:14Z","2026-09-27T16:10:16Z","material_079_CrMnSb0.5P0.5_C1b/runs/run_003_cnd_bz45","Bounded validation of extreme P_sigma;depends explicitly on run_002 zero-field SCF"

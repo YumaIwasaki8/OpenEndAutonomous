@@ -1,0 +1,6 @@
+MATERIAL 098 - Co2(Mn0.6Fe0.4)Ge L21 (X Co / Y Mn0.6Fe0.4 / Z Ge)
+Spec reload 2026-10-01T00:39:25Z; trend_review_026.
+1. Why: XA line closed (097); return to L21 electrodes; CMFG is a read-sensor free layer (S0124) and D03 disorder limits Ge-based CPP-GMR (S0123). Rejected: Co0.50Mn0.25Ga0.0625Ge0.1875 L21, Co0.50Mn0.25Ge0.25 L21, Mn0.50Co0.25Al0.2375Si0.0125 XA.
+2. Scan monotonic -> extension 11.03; minimum 10.93. M 1.322; P_sigma 0.995 (P_DOS 0.46); rho 9.3; Tc_tc 988 K. run_005 10% D03: P_sigma 0.977, rho 32.3, Tc 948 K, cost ~1.1 eV/pair.
+3. Supported; new Pareto electrode point; bulk P_sigma D03-tolerant at 10%. Exploitation interrupt.
+

@@ -1,0 +1,5 @@
+2026-10-02T23:09:08Z
+trend_review_181
+M272 closes fragile weak-itinerant CoTi endpoint.
+Decision:L21 Ni2MnSn robust magnetic calibration.
+Sources:S0509;S0510;S0511

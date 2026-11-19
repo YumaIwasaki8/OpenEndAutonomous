@@ -1,0 +1,6 @@
+MATERIAL 108 - Mn2(Ru0.5Cr0.5)Ga XA (4a Mn / 4c Mn / 4b Ga / 4d Ru0.5Cr0.5)
+Spec reload 2026-10-01T15:23:13Z; trend_review_029.
+1. Why: vacancy-free Nv 24 MRG analogue after the 107 vacancy CPA failure; discriminates the 051 (TM disorder) and 052 (sp disorder) precedents. Rejected: Mn0.50Ru0.25Ga0.125Al0.125 XA (Nv 25), Mn0.533333Ru0.186667Ga0.28 XA (vacancy), Mn0.625Ru0.125Ga0.25 XA (Nv 24.5).
+2. Default: parallel Mn, M about 5, unbracketed. Seed at 11.15 -> compensated ferrimagnet 89 meV/atom lower; minimum about 11.32 (unbracketed above). Props at 11.25: M -0.008/f.u., P_DOS -0.81, P_sigma 0.155, rho 121. Host time limit interrupted run_006 and the first cnd; reruns recorded.
+3. Partially supported: compensation yes, transport no; TM-site disorder regime (as 051).
+

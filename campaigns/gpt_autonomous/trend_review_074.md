@@ -1,0 +1,5 @@
+# Trend review 074 — tetragonal Mn2FeGa for low moment and restored exchange
+
+Material 165 showed that experimentally constrained Mn/Co disorder can recover a moderate ferrimagnetic moment and much of the exchange scale, but its calculated Tc and current polarization still miss the frozen objectives. Fresh research points to exact-composition Mn2FeGa as a distinct structural strategy. The D0₂₂ tetragonal phase is experimentally stabilized by low-temperature annealing, has a = 3.7879 Å and c = 7.2557 Å, a compensated moment near 0.71 μB/f.u., and Tc near 720 K. An earlier exact-composition report independently found a tetragonal phase with Tc about 650 K and exchange-spring behavior.
+
+Material 166 freezes the experimentally measured D0₂₂ cell and inverse-tetragonal site sequence, with opposing Mn seeds. Pseudocubic and hexagonal Mn2FeGa are rejected because they represent different heat-treatment products and magnetic states. Tetragonal Mn2NiAl is theory-led and lacks equally strong exact experimental anchors, while Mn2CoSn has a lower reported ordering scale near 600 K.

@@ -1,0 +1,5 @@
+Material193 final
+Ordered inverse-XA V2FeSi stabilizes a 1.8662muB branch with Tc 344.917K,P_DOS -0.5442,P_sigma -0.624447 and rho 35.20.The Si analogue remains magnetic and above room temperature but loses both DOS and current polarization versus V2FeGe;no bz45 is triggered.
+Versus supported M192 V2FeGe,absM 1.8983->1.8662,Tc 415.606->344.917K,absP 0.702182->0.624447 and absP_DOS 0.8058->0.5442 all decrease,while rho 27.79->35.20 rises.The Si substitution does not strengthen the marginal Ge frontier.
+S0339 predicts a=5.80A,M about-1.99muB and high spin polarization;S0340 calls stable XA V2FeSi half-metallic,while S0320 reserves its near-half-metal classification for V2FeGe.AkaiKKR gives M 1.8662muB but P_sigma -0.624447 and P_DOS -0.5442,favoring S0320's caution for transport.
+Close the Si direction and retain V2FeGe as the better V2Fe screen.V2FeSi's lower P_sigma,P_DOS,Tc and higher rho provide no exploitation trigger.After full reload,pivot to a different chemistry or experimentally anchored V compound rather than interpolate Si-Ge.

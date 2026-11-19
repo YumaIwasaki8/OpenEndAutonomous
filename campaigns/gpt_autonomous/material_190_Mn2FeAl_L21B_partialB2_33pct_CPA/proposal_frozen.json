@@ -1,0 +1,7 @@
+list(material_id = "material_190", frozen_at_utc = "2026-09-30T09:42:59Z", 
+    formula = "Mn2FeAl", material_key = "Al0.25000000Fe0.25000000Mn0.50000000|L21B_partialB2_33pct_CPA", 
+    a_bohr = 10.8659252165982, a_ang = 5.75, site_occupancy = list(
+        A = list(Mn = 0.5, Fe = 0.5), B = list(Mn = 0.67, Al = 0.33), 
+        C = list(Mn = 0.5, Fe = 0.5), D = list(Al = 0.67, Mn = 0.33)), 
+    source_ids = c("S0320", "S0336", "S0337"), hypothesis = "The measured L21B plus33percent B2 disorder reduces current polarization by at least0.15 from ideal M189 or below0.70 while preserving a finite magnetic solution.", 
+    criteria = "Supported:abs(P_sigma)<=.70 or at least.15 below M189,with finite abs(M)>=.05.Partial:abs(P_sigma)<.80.Refuted:abs(P_sigma)>=.80 and drop<.15.Universal abs(P_sigma)>=.95 triggers one bz45.")

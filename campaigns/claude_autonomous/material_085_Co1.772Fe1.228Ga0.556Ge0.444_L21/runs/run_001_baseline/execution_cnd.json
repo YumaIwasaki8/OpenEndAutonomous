@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "cnd",
+    "tag":  "",
+    "input":  "input_cnd.in",
+    "output":  "output_cnd.out",
+    "input_sha256":  "DAE69BA58CE47B142D6C1F0DD9A17E4EB240508A6DF6856FFDFEDD54A11BC8B6",
+    "output_sha256":  "5F352725A8B164B78674C686B4C2884440CDA4E4CB7EF6A30B93954B5A24B9AD",
+    "potential_file":  "dat/CFGG_offstoich_L21.info",
+    "potential_sha256_after":  "5062480CF332E5472198CE83D2D924A3739F74955D75C3D64083905A491E77AC",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-30T14:51:18Z",
+    "end_utc":  "2026-09-30T15:03:43Z",
+    "elapsed_sec":  745.5,
+    "exit_code":  0
+}

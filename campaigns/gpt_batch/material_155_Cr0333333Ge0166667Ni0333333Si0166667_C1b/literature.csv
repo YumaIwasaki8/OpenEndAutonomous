@@ -1,0 +1,3 @@
+﻿source_id,source_locator,supported_or_contradictory_claim,candidate_relevance,limitations
+SRC001,lines 185-203 and input parameter sections,AkaiKKR uses bohr for lattice length; bravais defaults and SCF input fields require explicit checking.,family-level Phase-A rationale; no property transfer,"Technical documentation, not a materials-property source."
+SRC004,abstract lines 96-99,Epitaxial NiMnSb is a room-temperature ferromagnetic half-Heusler platform with spin-orbit transport responses.,family-level Phase-A rationale; no property transfer,Device/interface study; it does not establish bulk properties of substituted candidates.

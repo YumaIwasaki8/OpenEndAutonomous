@@ -1,0 +1,7 @@
+MATERIAL 208 - A1 CoCrFeNiCu
+Spec reload 2026-10-07T00:45:38Z; trend_review_074.
+1. Why: resolve the S0297 (dilution) vs S0298 (enhancement) conflict on Cu's effect on Tc using same-method differences from 207. Rejected: Fe/Co-enriched FeNiCoCrCu (multi-variable), CoCrFeNiPd0.10 (no exact Tc), Cr reduction (no conflict).
+2. Fit 6.762 (extension run_004); M 0.545; Fe 2.32, Co 1.32, Cr -1.15; Tc_tc 461 K (+28%); rho 60.3.
+3. Supported on primary criterion; secondary M marginally missed. T75: Cu strengthens Fe/Co exchange via volume and band filling.
+4. Next: higher-Tc reference/lever (Fe/Co enrichment or Cr reduction) and test ratio drift.
+

@@ -1,0 +1,5 @@
+# Trend review 067 — Co-driven exchange versus Al-site order sensitivity
+
+Material 158 showed that Fe2NiGe can be an unusually low-resistivity, positively current-polarized metal while its ideal-order magnetic response misses the joint moment/Tc window. Fe2CoAl is the strongest exact all-3d recovery test found in the refreshed search: full-text work places the ferromagnetic inverse-XA polymorph lowest in energy at a = 5.73 Å, reports a high mean-field ordering scale, and explicitly warns that plain PBE is metallic while GGA+U changes the minority state. Independent full-text disorder work shows that B2/A2 order, vacancies, and nonstoichiometry strongly affect Fe2CoAl.
+
+The information gap is therefore not whether a favorable correlated ordered model can be constructed, but whether the fixed campaign PBE/SRA ordered baseline simultaneously retains Co-driven exchange and useful Kubo transport. The ideal XA state is selected as the reproducible baseline; no disorder fraction is invented. Fe2CoGa, Fe2NiAl, an unspecified B2/A2 state, and resolved Fe2NiGe were rejected for this iteration.

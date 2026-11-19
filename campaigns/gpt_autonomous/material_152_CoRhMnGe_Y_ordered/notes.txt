@@ -1,0 +1,5 @@
+Material152 final
+Ordered CoRhMnGe is a supported quantitative benchmark:P_DOS0.8005,P_sigma0.977477,rho6.59,Tc746.9K,M4.9849. Moment and Tc closely reproduce S0296,while ideal-model rho is lower than the measured defect residual.
+Versus B2 M151,P_DOS 0.8541->0.8005 remains at the target edge,P_sigma 0.9326->0.9775,rho 121.00->6.59,Tc 381.6->746.9K and M 3.8309->4.9849 all improve. Ordered Y-type chemistry recovers the balanced frontier lost to B2 localization.
+S0296:Mcalc4.9849 vs4.9muB;Tccalc746.9 vs~760K;calculated P_DOS0.8005/P_sigma0.977477 qualitatively support the0.23eV minority gap. rho6.59 is not directly comparable to experimental rho0=48.16 because ideal Kubo broadening omits defects.
+Retain M152 as a quantitative ordered frontier comparator. No local subdivision is justified because the exact material already passes all targets and is experimentally established;after full reload explore a distinct exact ordered quaternary or a literature-mandated disorder state.

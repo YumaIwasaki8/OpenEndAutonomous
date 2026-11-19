@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q285_01","2026-10-03T03:18:52Z","exact","primary_web_and_registry","Si exact","all","three primaries","S0544;S0545;S0546","PBE/SRA fixed broadening omits quantitative gap,phonons,doping,carrier activation,temperature and surfaces"
+"Q285_02","2026-10-03T03:18:52Z","structure","primary_web_and_registry","Si diamond A4","all","two-atom diamond cell","S0544;S0545","PBE/SRA fixed broadening omits quantitative gap,phonons,doping,carrier activation,temperature and surfaces"
+"Q285_03","2026-10-03T03:18:52Z","lattice","primary_web_and_registry","Si a5.430941","all","geometry frozen","S0544","PBE/SRA fixed broadening omits quantitative gap,phonons,doping,carrier activation,temperature and surfaces"
+"Q285_04","2026-10-03T03:18:52Z","bands","primary_web_and_registry","Si indirect bands","all","indirect semiconductor expectation","S0545","PBE/SRA fixed broadening omits quantitative gap,phonons,doping,carrier activation,temperature and surfaces"
+"Q285_05","2026-10-03T03:18:52Z","transport","primary_web_and_registry","pure doped silicon gap transport","all","carrier activation caveat","S0546","PBE/SRA fixed broadening omits quantitative gap,phonons,doping,carrier activation,temperature and surfaces"

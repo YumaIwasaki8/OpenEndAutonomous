@@ -1,0 +1,2 @@
+{"depends_on":"none","hypothesis":"D211 H-Mn-antiparallel-reducer vs H-Mn-parallel","purpose":"A1 FeCoNiCuMn a=6.86 (registered extension: minimum at 6.82 end point)","retry_count":0,"notes":"ferromagnetic start","scf_file":"output_go.out","acceptance_and_stopping":"scan 6.74/6.78/6.82; single extension if minimum at end point","run_id":"run_004_lattice_scan_a686","settings":"fcc 1-site A1, go 12"}
+

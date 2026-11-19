@@ -1,0 +1,20 @@
+{
+ "material_id": "material_268",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "Co (Fe) substitution increases the mean-field Tc(tc) relative to the unsubstituted parent with the same Z, with the Mn moment staying ~3.5 muB.",
+ "planned_comparators": "material_267;material_011; literature: No verified quantitative comparator was identified in the inspected sources",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 6,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T15:41:34Z"
+}

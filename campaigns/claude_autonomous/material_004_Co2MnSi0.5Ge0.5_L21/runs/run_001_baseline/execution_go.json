@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "3A9238EFCEFFB3419E70B8D88D329D98364C64DDF2E754414C1433DCB6B10D29",
+    "output_sha256":  "860079902050E325E556C5C97860E70C6469404147288F2177FEC6557F94E861",
+    "potential_file":  "dat/Co2MnSiGe_L21.info",
+    "potential_sha256_after":  "6DF2A25A7F1A9905D51A4B49BCA42FEFA62B0FB26E68E6456CD4975454EF1A06",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-28T10:23:50Z",
+    "end_utc":  "2026-09-28T10:30:31Z",
+    "elapsed_sec":  400.8,
+    "exit_code":  0
+}

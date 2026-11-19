@@ -1,0 +1,4 @@
+list(material_id = "material_047", iteration_id = "iteration_047", 
+    frozen_at_utc = "2026-09-27T03:21:35Z", formula = "FeMnVGa", 
+    prototype = "Y", a_bohr = 11.0152135804436, hypothesis = "The experimentally observed 50:50 Fe/Mn disorder on both 4c/4d sites preserves useful positive velocity-weighted current polarization above 0.65,about 1 muB/f.u. Slater-Pauling magnetization,and near-room-temperature exchange despite strong chemical disorder.", 
+    criteria = "Supported if M=0.7-1.3,Tc_tc=200-650,P_DOS>.65,P_sigma>.65 and rho=20-500; partially supported if M=0.4-1.6,Tc>150,either polarization>.4 and rho<1000; refuted if M<0.1,Tc<100,both polarizations<.3 or rho>3000. Validate if P_sigma>=.95,new Pareto point,or mechanistic surprise.")

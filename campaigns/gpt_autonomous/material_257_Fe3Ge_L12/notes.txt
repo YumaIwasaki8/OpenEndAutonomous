@@ -1,0 +1,10 @@
+Material257 frozen
+M256 established the clean ordered-CoAl nonmagnetic null and separated intrinsic bulk from defect-induced magnetism. M257 returns to intrinsic composition-bearing ferromagnetism with cubic L12 Fe3Ge,a compact four-atom quenchable polymorph having about2muB/Fe and about750K experimental Tc.
+Quenched cubic L12 Fe3Ge at a3.590A releases ferromagnetic with M5.2-6.8muB/f.u.,Tc550-950K,rho<50 and sub-trigger or trigger-qualified polarization.
+Support if M5.2-6.8,Tc550-950,rho<50.Partial if robust FM outside one bound.Refute if zero-field nonmagnetic or incompatible branch.
+Fixed quenched L12 phase and lattice,PBE/SRA,no SOC anisotropy,phonons,finite-temperature polymorph transformation,disorder or surfaces;mean-field Tc and zero-T Kubo.
+Material257 final
+Quenched cubic L12 Fe3Ge releases to a strong ferromagnetic metal with M6.3115muB/f.u.(1.5779/atom),Fe2.1407muB,antiparallel Ge-0.1677muB,Tc_j/tc 1129.9/1173.7K,P_DOS -0.7471,P_sigma 0.0864 and rho 14.26 micro-ohm-cm.The moment agrees with the about2muB/Fe literature scale and metallicity passes,but static mean-field exchange overestimates the approximately750K cubic-phase Tc by about424K.
+Relative to M256 ordered CoAl,Fe3Ge restores intrinsic M6.3115 and Tc1173.7K with similar metallic transport.Relative to M222 Fe3Ga,Fe3Ge has lower M 7.7577->6.3115,Tc 1190.1->1173.7K,P_sigma 0.8410->0.0864 and higher rho 4.22->14.26;Ge substitution strongly suppresses current polarization while leaving static exchange similarly overlarge.
+S0461-S0463 report quenchable cubic L12 Fe3Ge with about2muB/Fe and Tc near750K.Calculation gives Fe2.1407muB and Tc_tc1173.7K:the local moment is close while Tc is about424K high.The sources also require a temperature-window/quench qualification absent from the fixed0K cell.
+Retain cubic Fe3Ge as a strong-moment but mean-field-overexchange calibration.P_sigma is weak,so do not run bz45.Next target should test an intrinsic compact ferromagnet with experimentally constrained Tc and a different chemical family.

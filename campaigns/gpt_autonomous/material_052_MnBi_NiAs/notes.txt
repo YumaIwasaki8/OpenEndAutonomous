@@ -1,0 +1,4 @@
+Material 052 final interpretation
+M=3.6440/f.u. P_DOS=-0.249618 Tc_j=497.463 Tc_tc=774.089 P_sigma_bz45=0.817084 rho_bz45=10.79885
+bz30->bz45 delta P=-0.015380 relative rho=+6.19%
+Supported longitudinal screen;DOS/current sign reversal validated;SOC anisotropy/MR excluded;branch stopped.

@@ -1,0 +1,6 @@
+list(material_id = "material_018", run_id = "run_001", frozen_at_utc = "2026-09-26T11:14:51Z", 
+    hypothesis = "Al/Si Z-site CPA will retain the Cr-derived minority gap and mesh-stable polarization of M017 while electron-count tuning raises exchange/Tc toward the exact experimental mixed-Z range; disorder scattering may increase rho.", 
+    criteria = "Supported if P_DOS>0.85,P_sigma>0.93,rho<80,moment=2.2-2.8,Tc_tc>650; partially supported if polarization survives but Tc remains 450-650 or rho misses; refuted if both polarizations<0.7 or Tc<400; inconclusive on failure.", 
+    settings = list(a_bohr = 10.793, occupancy = list(A = c(Fe = 1), 
+        B = c(Cr = 1), C = c(Co = 1), D = c(Al = 0.5, Si = 0.5
+        ))))

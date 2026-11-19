@@ -1,0 +1,5 @@
+Material234 final
+Ordered B2 FeRh FM branch gives M4.2202muB/f.u. (Fe3.1966,Rh0.9704),Tc725.3K,P_DOS-0.6900,P_sigma0.5763 and rho6.08.The sublattice moments and FM Curie scale closely match primary evidence,and the phase is a low-rho moderately spin-polarized metal;none of this validates the low-temperature AF state or metamagnetic transition.
+Versus M036 B2 FeCo,M4.5353->4.2202,Tc1874.1->725.3K,P_sigma0.8955->0.5763 and rho3.63->6.08.FeRh's FM branch is comparably low-rho but less current-polarized and uniquely phase/metamagnetism limited.
+S0403 gives FM sublattice moments Fe3.2/Rh0.9muB;calculated Fe3.1966/Rh0.9704 agree closely.S0404 gives FM Tc about670K;calculated mean-field Tc725.3K is 55.3K higher.The370K AF-FM transition is outside the primitive FM model.
+Retain this record only as a validated high-temperature FM-phase baseline.Do not rank it as a zero-temperature ferromagnet or infer transition energetics;an AF supercell plus magnetovolume/free-energy study is a separate question,not immediate exploitation.

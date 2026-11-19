@@ -1,0 +1,6 @@
+MATERIAL 141 - NiCoFe A1 resistivity benchmark
+Spec reload 2026-10-04T16:34:08Z; trend_review_046.
+1. Why: calibrate the uncalibrated 0 K Kubo-CPA rho against measured rho0 4.87 uOhm cm (S0225 full text). Rejected: Ni0.25Co0.25Fe0.25Cr0.25 (non-collinear, Tc about 120 K), Co0.525Fe0.225Ga0.125Ge0.125 L21 (method-limited CFGG line), Co0.50Mn0.125Fe0.125Ge0.25 B2 (third B2 repeat).
+2. Fit 6.741; rho 4.60 (mesh 60: 4.29); M 1.639; P_sigma 0.874 (P_DOS -0.72); Tc_tc 1202 K.
+3. Supported: f_rho 0.88-0.94. Benchmark closed by its stopping rule.
+

@@ -1,0 +1,6 @@
+MATERIAL 129 - (Fe0.8Co0.2)4N antiperovskite
+Spec reload 2026-10-04T05:17:55Z; trend_review_039 (T34 closed; T35 opened).
+1. Why: first collinear negative-polarization family; S0198 minority peak at x = 0.8; S0193 |P| about 1 for Fe4N. Rejected: Fe0.46Co0.34N0.20 (second step), Fe0.60Ni0.20N0.20 (weaker transport anchor), Fe0.60Co0.20N0.20 Co(I)-ordered (contradicted by S0194).
+2. Scan method-invalid (monotonic, 3p leakage 17.63/18); ewidth 5.0 diverged. At 7.15: Fe(I) 2.98, Fe(II) 2.06, Co 1.88/1.35; P_DOS -0.53; P_sigma +0.54; rho 25.4; Tc_tc 1400 K (7.25: 1447) vs MC 668 K (S0195): inflated.
+3. Partially supported by predicates; scientifically: DOS-transport sign decoupling under Co disorder; method-limited family. T35 closed after one material.
+

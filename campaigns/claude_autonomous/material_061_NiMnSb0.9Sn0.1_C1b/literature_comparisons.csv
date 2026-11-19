@@ -1,0 +1,2 @@
+"comparison_id","source_id","source_locator","reference_material","reference_structure_or_disorder","property","candidate_value","reference_value","unit","normalization","reference_conditions","candidate_conditions","comparability","difference","interpretation_or_limitation"
+"C061-1","S0061","earlier campaign record (NiMnSb Tc cited)","NiMnSb","C1b, experiment","Curie temperature","1035 (Tc_tc, mean field)","~730","K","none","measured","NiMnSb0.9Sn0.1 CPA mean field, a=11.17 bohr","qualitative_only","NA","mean-field overestimate; relative gain vs 045 is meaningful"

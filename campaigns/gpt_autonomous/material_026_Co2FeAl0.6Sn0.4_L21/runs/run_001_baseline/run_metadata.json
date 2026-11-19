@@ -1,0 +1,5 @@
+list(material_id = "material_026", run_id = "run_001", frozen_at_utc = "2026-09-26T13:42:49Z", 
+    hypothesis = "Increasing Al from y=.4 to y=.6 shifts EF away from the minority conduction edge while keeping the ideal binary-CPA disorder factor unchanged; M should fall toward 5.1 muB but P_sigma should remain at least 0.96, rho remain near 10, and Tc stay above 1150 K.", 
+    criteria = "Supported if M=5.0-5.3,P_sigma>=0.96,rho<=12.6,Tc_tc>=1150 K; partially supported if P_sigma>0.94,rho<20,Tc_tc>1000 with the expected lower M; refuted if P_sigma<0.92,rho>30,or Tc_tc<900; P_DOS is diagnostic; inconclusive on invalid stages.", 
+    settings = list(a_bohr = 10.99317, X = c(Co = 1), Y = c(Fe = 1), 
+        Z = c(Al = 0.6, Sn = 0.4)))

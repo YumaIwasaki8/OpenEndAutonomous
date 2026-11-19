@@ -1,0 +1,7 @@
+list(material_id = "material_079", run_id = "run_003", frozen_at_utc = "2026-09-27T16:01:14Z", 
+    role = "bounded_transport_mesh_validation", uncertainty = "bz35 P_sigma=.999675 may be mesh-extreme", 
+    comparator = "run_002 cnd bz35", acceptance = "same polarization sign;abs(P_sigma)>=.95;rho change <=50 percent", 
+    stopping_condition = "one bz45 cnd calculation", scf_dependency = "../run_002_zero_field/output_go.out", 
+    scf_md5 = "240008fa5680942c66327007ee1594a5", potential_md5 = "49eb40e7055b615ba7353efffed8d9ad", 
+    settings = list(mode = "cnd", bzqlty = 45, ewidth = 1.4, 
+        fields = "zero inherited potential"))

@@ -1,0 +1,8 @@
+MATERIAL 272 - B2 Co0.475Fe0.475Cu0.025Al0.025 (266 host, Zn5 replaced by the iso-average-sp pair Cu2.5 + Al2.5)
+Spec reload 2026-10-09T05:17:42Z; trend_review_099.
+1. Why: the top B2 filters use insoluble Zn/Cu; T132/T135/T138 suggest that a pair with the same average sp count (Cu sp1 + Al sp3) should place the valley like Zn while making half the solute soluble. Rejected: Co0.56Fe0.37V0.02Zn0.05 (predictable early-TM collapse, 089/100), Co2.05Fe0.95Si DO3swap (closed Heusler line), Co2.1Fe0.9Si internal run of 172 (not a new material).
+2. Scan 5.36/5.40/5.44 bracketed (vertex 5.388). cnd 44: 0.9915 / 7.06; cnd 60 (run_004): 0.9915 / 7.16, sigma_up 6.05, sigma_dn 0.0259; Tc_tc 1741 K, M 2.085.
+3. Frozen predicates: not_supported ((a) fails; (b),(c) pass); discriminator inconclusive (sigma_dn 0.0259 just above 0.025). Valley centred at E_F (count rule holds for the pair) but the filter is 40% weaker than Zn.
+4. T139: valley position follows the pair's average count, filter depth set per solute. Improves the soluble route (161: 0.991 / 8.8) but not the front (185).
+5. Next: trend refresh due at 280; weigh a different information gap.
+

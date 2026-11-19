@@ -1,0 +1,5 @@
+Material144 final
+xFe=.25 raises Tc to1029.9K while retaining validated P_sigma0.996499 and rho8.62,but P_DOS drops to0.5013. The exchange gain is real but the balanced M143 frontier does not survive the doubled Fe dose.
+Versus M143,P_DOS 0.7515->0.5013,P_sigma 0.999322->0.996499,rho 7.92->8.62,Tc 970.9->1029.9K,M 5.1026->5.1715. The 59.0K Tc gain costs 0.2502 P_DOS and adds 0.70 micro-ohm-cm,so M143 remains the balanced optimum. M012 confirms further Fe drives P_DOS still lower.
+S0012/S0289 predict near-half-metallicity for ordered x=.25 in DFT+U,but the matched PBE/SRA CPA result has P_DOS0.5013 despite P_sigma0.996499. This is a method-sensitive literature conflict,not evidence for an experimental gap.
+Close the Fe-dose branch:M143 x=.125 is the balanced optimum,while x=.25 gains Tc but loses too much P_DOS and x=.5 is worse. After full reload choose a distinct synthesis-supported family/mechanism;do not subdivide x=.125-.25.

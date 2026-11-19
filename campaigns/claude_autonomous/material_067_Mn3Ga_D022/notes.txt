@@ -1,0 +1,6 @@
+MATERIAL 067 - Mn3Ga D022 (BENCHMARK)
+Spec reload 2026-09-29T21:35:37Z; trend_review_018.
+1. Why: decide whether 066's Tc 384 K is a method limitation or a Ge effect. Rejected: Mn3Ga0.75Ge0.25 (uncalibrated), Co2Cr0.6Fe0.4Al (low-Tc family, question unanswered), 010 antisite internal check (different question).
+2. E(a) min ~7.29 bohr (-1.2%). Mn2b -3.15, Mn4d +2.41; M 1.69/f.u.; P_DOS -0.46; P_sigma 0.00; rho 9.7 (broadening artefact); Tc_tc 365 K (Tc_j 451).
+3. H_method supported: the method under-estimates D022 Tc by >= 50%; D022 closed for ranking; 052/053 Tc flagged method-limited.
+

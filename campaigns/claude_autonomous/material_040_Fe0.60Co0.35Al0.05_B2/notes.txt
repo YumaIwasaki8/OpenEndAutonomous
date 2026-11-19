@@ -1,0 +1,7 @@
+MATERIAL 040 - Fe0.60Co0.35Al0.05 B2 (A: Fe0.90Al0.10 | B: Co0.70Fe0.30)
+Spec reload 2026-09-29T01:49:11Z; trend_review_011 (ten-material refresh + new application: low damping, T12).
+1. Why: N(E_F) as damping proxy (S0052/S0053/S0054); B2 order halved N(E_F) in 028 vs 027; test the Fe-rich side for higher Ms. Rejected: A2 Fe0.70Co0.25Al0.05 (bounded by 011), B2 V (deferred), B2 Al10 (Ms loss).
+2. Results: M 2.123 (Fe_A 2.76, Fe_B 2.34, Co 1.65, Al -0.13). DOS up 5.28 / dn 9.98 per cell -> N 7.63/atom, P_DOS -0.31. sigma up 3.827 / dn 0.103 -> P_sigma 0.947; rho 11.06. Tc_tc 1724 K.
+3. Not supported: Fe antisites on B fill the minority pseudogap; N/M 3.59 vs 028 2.39.
+4. Next: keep B sublattice Co-rich; test A-site chemistry (V, Mn) on 028-like host.
+

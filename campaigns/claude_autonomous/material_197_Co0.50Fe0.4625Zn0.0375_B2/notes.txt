@@ -1,0 +1,7 @@
+MATERIAL 197 - B2 Co50Fe46.25Zn3.75 (A Co / B Fe0.925Zn0.075)
+Spec reload 2026-10-06T19:22:52Z; trend_review_068 (family change; Zn solubility S0287).
+1. Why: bisect the T63 dose threshold on the soluble Zn-only line. Rejected: Co0.50Fe0.45Zn0.025Al0.025 (sp donor penalty), Co0.50Mn0.20Fe0.05Si0.2375Al0.0125 (Al penalty; T64 line mapped), Co0.50Fe0.45Zn0.05 partial order (internal run of 184).
+2. Fit 5.3936; cnd 60 P_sigma 0.98961, rho 5.25; Tc 1795 K; M 2.137; sigma_dn 0.043.
+3. Partially supported (a marginal fail); H-gradual; P >= 0.99 from ~3.8% Zn.
+4. Zn line mapped; next: Zn site-preference internal run for ranking; new question for 198.
+

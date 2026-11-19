@@ -1,0 +1,6 @@
+MATERIAL 079 - (Fe0.75Co0.25)98Al2 A2 (benchmark)
+Spec reload 2026-09-30T10:15:03Z; trend_review_021 (ten-material refresh + family change).
+1. Why: anchor the N(E_F) damping proxy at the experimental low-damping composition (S0093 alpha 0.002). Rejected: Fe0.70Co0.25Si0.05 A2 (proxy not anchored), Fe0.735Co0.245V0.02 A2 (041 contradiction), Fe0.75Co0.25 A2 (binary).
+2. a 5.40 bracketed; M 2.306; N(E_F) 7.24 (up 2.18, dn 5.06, minority valley at E_F); rho 7.2; P_sigma 0.82; Tc 1812 K.
+3. Partially supported. A2 trend Co45 12.2 -> Co27 9.2 -> Co24.5 7.2 reproduces experiment; B2 028 5.0 is an ordering effect.
+

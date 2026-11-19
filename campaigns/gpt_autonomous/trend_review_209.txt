@@ -1,0 +1,5 @@
+2026-10-03T07:31:02Z
+trend_review_209
+M301 closes BAs high-mobility scalar-cnd limitation audit.
+Decision:CdTe II-VI phonon,optical and thermal benchmark.
+Sources:S0590;S0591;S0592

@@ -1,0 +1,6 @@
+list(material_id = "material_109", frozen_at_utc = "2026-09-28T08:31:05Z", 
+    formula = "Co2FeAl", site_occupancy = "{\"bcc_site\":{\"Co\":0.50,\"Fe\":0.25,\"Al\":0.25}}", 
+    a_bohr = 5.4046167164297, hypothesis = "The fully random one-site A2 limit of Co2FeAl retains strong ferromagnetism and high exchange temperature but Co/Fe/Al disorder introduces minority states and strongly degrades DOS and current polarization relative to ordered Co2FeAl.", 
+    criteria = "Normalize the one-atom primitive CPA moment by x4 to Co2FeAl formula unit. Support:M_f.u.5.0-7.5,Tc_tc>=900K,finite rho<200 and either P_DOS<.60 or P_sigma<.60. Partial:robust moment(M_f.u.>=4) and Tc>=600K but not both high-Tc/degraded-polarization clauses. Refute:M_f.u.<4 or Tc<600K. P_sigma>=.95 triggers one bz45 validation.", 
+    crystallographic_correction_at_utc = "2026-09-28T08:34:58Z", 
+    reported_full_heusler_a_bohr = 10.8092334328594, correction_reason = "A2 one-site bcc subcell edge is half the full-Heusler-indexed lattice;composition/disorder/hypothesis unchanged")

@@ -1,0 +1,4 @@
+list(material_id = "material_005", run_id = "run_001", frozen_at_utc = "2026-09-26T05:29:47Z", 
+    hypothesis = "Increasing Al from 0.5 to 0.75 lowers electron count and should move EF to the opposite side of the minority pseudogap, raising positive P_DOS while preserving high P_sigma, Tc and relatively low rho; ideal ordered sources S0009/S0017 may overstate the effect under CPA-PBE.", 
+    settings = list(a_bohr = 10.74, occupancy = list(X = c(Co = 1), 
+        Y = c(Fe = 1), Z = c(Al = 0.75, Si = 0.25))))

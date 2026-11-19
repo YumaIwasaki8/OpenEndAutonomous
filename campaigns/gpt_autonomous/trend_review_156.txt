@@ -1,0 +1,5 @@
+2026-10-01T19:51:14Z
+trend_review_156
+M247 blocks L21 exploitation after repeated zero-field low branches.
+Decision:fcc Ni itinerant-ferromagnet calibration.
+Sources:S0440;S0441;S0442

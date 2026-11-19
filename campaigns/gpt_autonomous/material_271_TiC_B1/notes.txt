@@ -1,0 +1,10 @@
+Material271 frozen
+M270 closed the immediate nitride comparison as spin-balanced B1 VN with rho10.66. M271 deliberately changes anion chemistry to B1 TiC,using stoichiometric epitaxial evidence to test whether the ideal carbide remains spin-balanced while separating intrinsic AkaiKKR transport from vacancy- and microstructure-dominated film resistivity.
+At a4.325A,ideal stoichiometric B1 TiC releases below0.05muB/atom and is a spin-balanced metal with finite rho and no bz45.
+Support if released abs(M)<.05 with metallic spin-balanced transport.Partial if weak magnetism or high fixed-broadening rho.Refute if robust FM or invalid transport.
+Ideal stoichiometric B1 bulk,PBE/SRA,no carbon vacancies,phonons,temperature,grain boundaries,stress,oxygen or surfaces;fixed broadening controls Kubo rho.
+Material271 final
+Ideal stoichiometric B1 TiC released exactly to M=0,so mandatory j/tc skipping applies.DOS and current polarizations are zero,and bz35 ideal-bulk resistivity is 102.47 micro-ohm-cm.The trigger was false,so exactly zero bz45 runs were made.This supports a spin-balanced but relatively resistive carbide endpoint within the frozen perfect-crystal broadening model.
+TiC is spin-balanced like M265 B1 TiN and M270 B1 VN,but its ideal rho 102.47 greatly exceeds TiN 11.38 and VN 10.66 micro-ohm-cm under identical screening.This isolates a strong anion/electronic-structure effect rather than a magnetic one.
+S0503 supports metallic bulk TiC and strong Ti-C covalency.S0504 reports near-stoichiometric epitaxial TiC rho83 micro-ohm-cm at298K,close in scale to the fixed-broadening 102.47 result despite different scattering.S0505 reports80-140 micro-ohm-cm in PLD films,bracketing the calculation but also demonstrating processing,oxygen and stress sensitivity.
+Retain TiC as a high-rho spin-balanced B1 carbide comparator against TiN and VN.Do not run bz45 because P_sigma=0.Next leave the B1 family and test a compact ordered magnetic or B2 mechanism.

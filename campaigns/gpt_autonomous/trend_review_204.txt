@@ -1,0 +1,5 @@
+2026-10-03T06:18:30Z
+trend_review_204
+M294 closes BAs high-mobility scalar-cnd limitation audit.
+Decision:BP lighter boron-pnictide thermal/carrier benchmark.
+Sources:S0575;S0576;S0577

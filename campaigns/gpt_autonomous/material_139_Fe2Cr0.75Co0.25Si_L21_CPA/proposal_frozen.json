@@ -1,0 +1,4 @@
+list(material_id = "material_139", frozen_at_utc = "2026-09-28T21:07:55Z", 
+    formula = "Fe2Cr0.75Co0.25Si", a_bohr = 10.6958498653819, 
+    hypothesis = "Replacing25% of Cr by Co on the L21 Y site increases electron count and exchange/phase ordering enough to exceed600K while retaining a Cr-derived minority gap and P_sigma above.95.", 
+    criteria = "Supported:P_DOS>=.80,P_sigma>=.95,rho<=40,Tc>=600,M2.2-2.8. Partial:any four including P_sigma>=.85 and Tc>=500. Refute:P_sigma<.60,rho>300 or Tc<350. P_sigma>=.95 triggers exactly one bz45 cnd.")

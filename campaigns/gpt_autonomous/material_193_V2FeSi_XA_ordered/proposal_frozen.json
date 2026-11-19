@@ -1,0 +1,7 @@
+list(material_id = "material_193", frozen_at_utc = "2026-09-30T11:10:05Z", 
+    formula = "V2FeSi", material_key = "Fe0.25000000Si0.25000000V0.50000000|XA", 
+    a_bohr = 10.9604115228295, a_ang = 5.8, site_occupancy = list(
+        `4a` = list(Si = 1), `4b` = list(V = 1), `4c` = list(
+            Fe = 1), `4d` = list(V = 1)), source_ids = c("S0320", 
+    "S0339", "S0340"), hypothesis = "Ordered inverse-XA V2FeSi retains the approximately2muB branch and improves the narrow V2FeGe current-polarization margin while remaining above room temperature.", 
+    criteria = "Supported:absM1.5-2.5,Tc>=300,rho<=300,absP>=.70.Partial:any three including M and Tc.Refute:absM>4,Tc<100,rho>600 or absP<.05.")

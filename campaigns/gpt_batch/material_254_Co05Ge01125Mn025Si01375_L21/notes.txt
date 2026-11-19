@@ -1,0 +1,20 @@
+Material: material_254 — Co0.5Ge0.1125Mn0.25Si0.1375 (L21)
+
+1. Frozen proposal rationale
+Co0.5Ge0.1125Mn0.25Si0.1375 is the L21_Co2MnGe_Si_q4 contrast point. The ordered L21 backbone fixes Co2Mn while q=0.55 Ge->Si substitution shifts valence count through the predicted minority-gap region.
+Comparator(s): material_251;SRC012. Original hypothesis: The ordered L21 backbone fixes Co2Mn while q=0.55 Ge->Si substitution shifts valence count through the predicted minority-gap region. The hypothesis is supported only if validated AkaiKKR observables improve against within_group:L21_Co2MnGe_Si without an offsetting collapse in magnetic order or transport.
+
+2. Result meaning
+Valid SCF gives M=1.25208 muB/atom, tc-mode Tc=804.373 K, P_DOS=0.850892, P_sigma=0.994758, and rho=6.56019 micro-ohm cm. Against the frozen thresholds, the hypothesis is supported; missing values remain inconclusive and no source value was transferred to the candidate.
+Site moments and stage provenance are retained in result sidecars. A small net moment would not by itself establish a paramagnet; here the branch was selected from the parser-normalized real-atom moment.
+
+3. Frozen-candidate and literature comparison
+Frozen comparator material_251 resolved: M=1.2521 vs 1.2514 muB/atom (delta 0.00065); Tc=804.37 vs 805.84 K (delta -1.463); |P_DOS|=0.85089 vs 0.81391 (delta 0.036986); |P_sigma|=0.99476 vs 0.98534 (delta 0.0094188); rho=6.5602 vs 6.4153 micro-ohm cm (delta 0.14487). No verified quantitative comparator was identified in the inspected sources for this exact composition/prototype/settings. Family context is limited to SRC008;SRC009;SRC012; comparisons are qualitative because experiment, disorder, temperature, and normalization differ.
+4. Device/component assessment
+Design intent: MTJ reference/free-layer electrode or spin injector bulk screen. The present result is a bulk-screening proxy only. Interface tunneling, anisotropy, damping, switching, thermal stability and fabrication compatibility are missing, so no working-device claim is made.
+
+5. Synthesis plausibility
+Unknown for this exact composition. Antisite disorder and interfaces can suppress polarization; PBE/CPA and the estimated lattice may misplace the minority gap. The estimated lattice is not an equilibrium calculation and competing phases/order must be checked experimentally or with a separately authorized stability workflow.
+
+6. Future work (not authorized in this campaign)
+After this fixed campaign, consider formation-energy/phonon/order studies and direct interface/finite-temperature experiments only if the validated bulk trade-off remains competitive. No additional composition is added here.

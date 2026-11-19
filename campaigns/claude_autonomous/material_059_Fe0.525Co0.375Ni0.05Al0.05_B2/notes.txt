@@ -1,0 +1,6 @@
+MATERIAL 059 - Fe0.525Co0.375Ni0.05Al0.05 B2 (A Fe0.9Al0.1 | B Co0.75Fe0.15Ni0.10)
+Spec reload 2026-09-29T14:16:12Z; trend_review_016.
+1. Why: fixed-e/a chemistry test of the N(E_F) minimum found at 028. Rejected: Fe0.475Co0.475Al0.05 (no separation), Fe0.50Co0.45Ga0.05 (valence known), bct strain internal run.
+2. E(a) min 5.399 bohr. dn 14.08 (028 5.56), P_sigma 0.961, rho 10.36, Tc_tc 1661 K; Ni 0.76 muB.
+3. Not supported: chemistry (Ni minority d states) dominates; 056 e/a interpretation weakened.
+

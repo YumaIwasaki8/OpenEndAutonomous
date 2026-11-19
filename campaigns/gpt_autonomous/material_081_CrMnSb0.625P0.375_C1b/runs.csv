@@ -1,0 +1,4 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_opposite_Cr_Mn_seed","complete_diagnostic_excluded",0,"2026-09-27T16:29:28Z","2026-09-27T16:49:29Z","material_081_CrMnSb0.625P0.375_C1b/runs/run_001_seed","Diagnostic excluded"
+"run_002","production_zero_field","complete_valid_small_net",0,"2026-09-27T16:32:39Z","2026-09-27T16:49:29Z","material_081_CrMnSb0.625P0.375_C1b/runs/run_002_zero_field","Exact zero-field production"
+"run_003","cnd_mesh_validation_bz45","complete_valid_property_validation",0,"2026-09-27T16:40:09Z","2026-09-27T16:49:29Z","material_081_CrMnSb0.625P0.375_C1b/runs/run_003_cnd_bz45","Bounded validation of extreme P_sigma;explicit run_002 SCF dependency"

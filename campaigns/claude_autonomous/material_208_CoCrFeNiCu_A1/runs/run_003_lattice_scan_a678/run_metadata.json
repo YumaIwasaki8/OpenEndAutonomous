@@ -1,0 +1,1 @@
+{"depends_on":"none","hypothesis":"D208 H-Cu-enhance vs H-Cu-dilute","purpose":"A1 CoCrFeNiCu a=6.78","retry_count":0,"notes":"ferromagnetic start","scf_file":"output_go.out","acceptance_and_stopping":"scan 6.70/6.74/6.78; single extension if minimum at end point","run_id":"run_003_lattice_scan_a678","settings":"fcc 1-site A1, go 12"}

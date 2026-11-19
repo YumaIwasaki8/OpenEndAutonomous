@@ -1,0 +1,4 @@
+list(material_id = "material_060", iteration_id = "iteration_060", 
+    frozen_at_utc = "2026-09-27T07:30:00Z", formula = "Co2TiSi0.5Al0.5", 
+    prototype = "L21", a_bohr = 10.967592482103, hypothesis = "At the exact 5.8038 A lattice,Al/Si Z-site CPA disorder with ordered Co/Ti retains M=1.0-2.5 muB/f.u.,Tc=200-500 K and |P_sigma|>.40;therefore the 13.5% polarization reported for partially B2-disordered material is primarily associated with additional antisite disorder rather than Z mixing alone.", 
+    criteria = "Supported if M=1.0-2.5,Tc=200-500,|P_sigma|>.40,rho<200;partially supported if M=.5-3,Tc=100-650,rho<500 and either |P_sigma|>.10 or |P_DOS|>.20;not supported if M<.2,Tc<80,|P_sigma|<.05 or rho>1000. Validate |P_sigma|>=.95,new Pareto point,or a mechanistic surprise;consider B2 internal run only if baseline strongly polarized or contradicts S0173.")

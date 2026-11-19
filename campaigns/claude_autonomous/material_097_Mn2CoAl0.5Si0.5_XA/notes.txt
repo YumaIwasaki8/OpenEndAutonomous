@@ -1,0 +1,6 @@
+MATERIAL 097 - Mn2Co(Al0.5Si0.5) XA (4a Mn / 4c Mn / 4b Al0.5Si0.5 / 4d Co)
+Spec reload 2026-09-30T23:48:03Z (after DEVIATION: decision drafted before re-reload following the 096 reopen closure; decision unchanged).
+1. Why: 096 limited by rho 361; test gap tracking along Al->Si (S0122). Rejected: Mn0.50Co0.25Al0.25 XA, Mn0.50Co0.25Si0.25 XA, Mn0.50Co0.225Fe0.025Al0.225Si0.025 XA.
+2. Minimum 10.80 bohr. M 2.46 muB/f.u. (Mn4c -1.14); P_sigma 0.920; rho 218; Tc_tc 618 K.
+3. Not supported: rigid-band filling, monotonic rho-P-Tc trade-off; 096 remains best XA point.
+

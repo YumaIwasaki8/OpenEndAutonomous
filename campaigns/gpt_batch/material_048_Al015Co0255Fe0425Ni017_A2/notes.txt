@@ -1,0 +1,20 @@
+Material: material_048 — Al0.15Co0.255Fe0.425Ni0.17 (A2)
+
+1. Frozen proposal rationale
+Al0.15Co0.255Fe0.425Ni0.17 is the A2_FeCoNi_Al_x3 contrast point. A predeclared Al fraction of 0.15 probes band filling and disorder scattering in a A2 Fe-Co-Ni matrix; the ladder separates magnetic dilution from possible resistivity gain.
+Comparator(s): material_046;SRC007. Original hypothesis: A predeclared Al fraction of 0.15 probes band filling and disorder scattering in a A2 Fe-Co-Ni matrix; the ladder separates magnetic dilution from possible resistivity gain. The hypothesis is supported only if validated AkaiKKR observables improve against within_group:A2_FeCoNi_Al without an offsetting collapse in magnetic order or transport.
+
+2. Result meaning
+Valid SCF gives M=1.5831 muB/atom, tc-mode Tc=1263.88 K, P_DOS=-0.635728, P_sigma=0.787656, and rho=21.3946 micro-ohm cm. Against the frozen thresholds, the hypothesis is supported; missing values remain inconclusive and no source value was transferred to the candidate.
+Site moments and stage provenance are retained in result sidecars. A small net moment would not by itself establish a paramagnet; here the branch was selected from the parser-normalized real-atom moment.
+
+3. Frozen-candidate and literature comparison
+Frozen comparator material_046 resolved: M=1.5831 vs 1.8657 muB/atom (delta -0.2826); Tc=1263.9 vs 1418 K (delta -154.15); |P_DOS|=0.63573 vs 0.58792 (delta 0.047806); |P_sigma|=0.78766 vs 0.86511 (delta -0.077457); rho=21.395 vs 10.29 micro-ohm cm (delta 11.105). No verified quantitative comparator was identified in the inspected sources for this exact composition/prototype/settings. Family context is limited to SRC005;SRC006;SRC007; comparisons are qualitative because experiment, disorder, temperature, and normalization differ.
+4. Device/component assessment
+Design intent: high-temperature soft-magnetic conductor or sensor magnetic layer. The present result is a bulk-screening proxy only. Interface tunneling, anisotropy, damping, switching, thermal stability and fabrication compatibility are missing, so no working-device claim is made.
+
+5. Synthesis plausibility
+Unknown for this exact composition. A2 may be metastable; Al can reduce moment or promote phase separation; CPA omits short-range order. The estimated lattice is not an equilibrium calculation and competing phases/order must be checked experimentally or with a separately authorized stability workflow.
+
+6. Future work (not authorized in this campaign)
+After this fixed campaign, consider formation-energy/phonon/order studies and direct interface/finite-temperature experiments only if the validated bulk trade-off remains competitive. No additional composition is added here.

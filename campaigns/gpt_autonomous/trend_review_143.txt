@@ -1,0 +1,5 @@
+2026-10-01T13:05:06Z
+trend_review_143
+M234 FM branch supported but AF/metamagnetic phase inaccessible;no exploitation.
+Decision:ordered L21 Ni2MnAl chemical-order FM parent.
+Sources:S0405;S0406

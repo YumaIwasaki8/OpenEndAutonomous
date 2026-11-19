@@ -1,0 +1,7 @@
+MATERIAL 188 - B2 Co50Fe47.5Cu1.25Zn1.25 (A Co / B Fe0.95Cu0.025Zn0.025)
+Spec reload 2026-10-06T09:57:24Z; trend_review_063 + T58.
+1. Why: halve the 185 dose at 1:1 Cu/Zn to reach a low-rho, high-M/Tc front point. Rejected: Co0.55Fe0.40Cu0.025Zn0.025 (lowers M), Co0.50Fe0.45Cu0.025Zn0.025 A2 (anticipated), Co0.50Fe0.45Cu0.025Al0.025 (Ga-like rho).
+2. Fit 5.390; cnd 60: P_sigma 0.9832, rho 4.24; M 2.181; Tc 1810 K; sigma_dn 0.0866 (181: 0.0670); Cu minority DOS 1.89 (181: 1.88); Fe minority DOS 5.85 (181: 5.56).
+3. Not supported: at low dose Zn overshoots E_F up the Fe minority edge (T59). Dominated by 181.
+4. Cu/Zn family closed; write refresh 064 and re-broaden.
+

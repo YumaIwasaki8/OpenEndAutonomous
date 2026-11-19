@@ -1,0 +1,7 @@
+MATERIAL 214 - A1 (Fe63Ni32Co5)95Cu5
+Spec reload 2026-10-07T03:20:32Z; trend_review_075.
+1. Why: earth-abundant dopant test in the exact 212 host with experimental anchor (S0304 +40 K). Rejected: Mn5 (T78 risk), Al5 (no anchor), closing now.
+2. FM fit 6.805 (= host), NM fit 6.588; omega_s 9.88%; Tc_tc 1004 K (+31); J(Fe-Fe) 12.07 (+9.4%); E_NM-E_FM 149.
+3. Supported; T81: Cu reproduces the Pt/Pd Tc gain at fixed volume via minority-band filling.
+4. Invar thread closed; next trend refresh 076 and return to validated families.
+

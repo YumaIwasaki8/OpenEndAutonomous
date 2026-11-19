@@ -1,0 +1,7 @@
+MATERIAL 230 - Y-type CoFeCr(Ge0.75Ga0.25) (exploitation of 229 on rho)
+Spec reload 2026-10-08T01:38:13Z; trend_review_083 (T96).
+1. Why: 229 type-I CoFeCrGe gap-adjacent (M 0.75/atom, P 0.994, exp Tc 866 K) but rho 34.7 with E_F at the minority edge; S0166 says doping restores half-metallicity. Rejected: Co1.25Fe0.75CrGe (adds e, P loss), CoFeCrGe0.5Si0.5 (no rho route), CoFeCrGa (coarse, SGS).
+2. Scan min 10.86 (vertex 10.863). M 2.75 (SP) via Fe(4d) -0.21; E_F still at edge; P_sigma 0.869; rho 64.4; Tc 443 K.
+3. Not supported; T97: sp hole doping does not centre E_F; Ge/Ga disorder halves sigma_up. Ge-host rho line closed.
+4. Next: leave Y-type Cr family; validation of top candidates or a new mechanism.
+

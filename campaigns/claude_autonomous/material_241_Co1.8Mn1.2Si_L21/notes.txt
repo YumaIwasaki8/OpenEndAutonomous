@@ -1,0 +1,7 @@
+MATERIAL 241 - L21 Co45Mn30Si25 (Mn-rich benchmark beyond the 2025 experimental optimum)
+Spec reload 2026-10-08T08:50:16Z; trend_review_092.
+1. Why: S0006 (2025) finds the best half-metallicity at x = 27 in Co(75-x)MnxSi25; campaign 133/086 show flat minority DOS between 25 and 27. Rejected: Co-rich x = 23 (interpolation), 086 antisite pairs (internal run), NiMn0.9V0.1Sb (no evidence, scattering).
+2. Scan min 10.71 (vertex 10.705). M 4.594 (SP); minority DOS 1.01; total 22.4; P_sigma 0.99917; rho 85.9; Tc 827 K.
+3. H-antisite-compensation supported; T108: Mn-rich side keeps the gap; experimental optimum extrinsic; about 8 uOhm cm and 8-9 K per % Mn on X.
+4. Next: close Co-Mn-Si series; leave L21 Co-Mn-Si.
+

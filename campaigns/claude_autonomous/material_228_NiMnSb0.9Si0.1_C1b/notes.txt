@@ -1,0 +1,7 @@
+MATERIAL 228 - C1b NiMnSb0.9Si0.1 (dilute-Si point on the NiMnSb front)
+Spec reload 2026-10-07T12:59:15Z; trend_review_082 (with CORRECTION on C1b lattice anchoring).
+1. Why: map the unexplored dilute end of NiMnSb1-xSix. Rejected: Cu+Si (more scattering), x = 0.3 (saturated), Co2Fe(Si,Al) (mapped).
+2. E(a) monotonic 11.00-11.24 (C1b bias) -> anchored 11.08 used. P_sigma 0.99996; Tc_tc 1053 K; rho 10.64; gap 0.35 eV with E_F inside; M 3.90 = SP.
+3. Partially supported (rho missed by 0.64); T95: dilute Si/Sn alike; rho excess near-Nordheim at x = 0.1, saturating by x = 0.25.
+4. Next: leave C1b; robustness of top candidates or new mechanism.
+

@@ -1,0 +1,7 @@
+MATERIAL 025 - Ni0.76Fe0.20Si0.04 A1 (sp control in permalloy)
+Spec reload 2026-09-28T18:42:41Z.
+1. Why: test channel selectivity (sp vs d) before leaving permalloy. Rejected: Fe-richer Mo (incremental), Mo+Cr (same channel), Co-host exploration (next).
+2. Results: M 0.937 (Ni 0.59, Fe 2.59, Si -0.07). DOS up 3.09 / dn 13.67 -> P_DOS -0.63. sigma up 2.794 / dn 0.524 -> P_sigma 0.68; rho 13.11. Tc_tc 650 K.
+3. Supported: Si weak; majority blockers needed. Family closed.
+4. Next: exploration (Co-rich fcc host).
+

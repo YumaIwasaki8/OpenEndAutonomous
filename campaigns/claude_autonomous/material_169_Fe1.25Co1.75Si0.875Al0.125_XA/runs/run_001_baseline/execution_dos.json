@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "4DDF50BB98B7B42B5AE171818A6B8FDAA0CABB61FC88E675DB3DC84CCFC47BC1",
+    "output_sha256":  "A484D0A1984C56097C9107812F7C77607A20FF7AFCB43C72153E1141C18A9863",
+    "potential_file":  "dat/Fe125Co175SiAl_XA.info",
+    "potential_sha256_after":  "EFB43A11B14A94CC3CA5B70FBB6FD860F8C3A80B44E5EEB92E47FB69158DB2AB",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-05T13:21:44Z",
+    "end_utc":  "2026-10-05T13:23:04Z",
+    "elapsed_sec":  79.7,
+    "exit_code":  0
+}

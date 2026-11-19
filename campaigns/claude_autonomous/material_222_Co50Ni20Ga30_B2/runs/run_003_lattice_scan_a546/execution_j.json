@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "j",
+    "tag":  "",
+    "input":  "input_j.in",
+    "output":  "output_j.out",
+    "input_sha256":  "B2203A89B4F8174D51676FE1484A56E18C8F693FE384F964833EAB40C32A63CC",
+    "output_sha256":  "CDDB9FBF146F5BF54B23BF7BC223AE96EC5896CE5B989D9FB034629988B62AD9",
+    "potential_file":  "dat/B2_Co50Ni20Ga30.info",
+    "potential_sha256_after":  "77ACDE17382204A83D0A0BC0371FAB2C79ADAE0809E760C4BF1AB7C886B2DCE7",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-07T08:52:15Z",
+    "end_utc":  "2026-10-07T08:52:33Z",
+    "elapsed_sec":  18.4,
+    "exit_code":  0
+}

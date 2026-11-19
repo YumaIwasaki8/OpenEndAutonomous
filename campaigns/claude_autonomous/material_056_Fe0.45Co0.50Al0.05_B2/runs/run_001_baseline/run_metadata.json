@@ -1,0 +1,1 @@
+{"run_id":"run_001_baseline","purpose":"baseline go+props for B2 Fe0.45Co0.50Al0.05 (fully Co-ordered B site)","hypothesis":"dn < 5.56, |P_sigma| >= 0.995, rho <= 10","settings":"sc B2 a=5.40 (028 E(a) minimum), go/dos/j/tc 10/13/10/10, cnd 44 (validated B2 mesh), PBE SRA","scf_file":"output_go.out","retry_count":0,"depends_on":"none","notes":""}

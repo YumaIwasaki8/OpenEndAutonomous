@@ -1,0 +1,7 @@
+MATERIAL 201 - A2 Fe0.70Co0.27Zn0.03
+Spec reload 2026-10-06T21:45:31Z; trend_review_071 (application change: ultralow damping).
+1. Why: Zn (light, soluble, closed-shell) to deepen the minority valley at E_F of Fe-rich Fe-Co (binary 200: DOS 7.30). Rejected: Fe0.70Co0.27Cu0.03 (Cu immiscible), Fe0.70Co0.27Al0.03 (079 Al majority penalty), Fe0.48Co0.47Zn0.05 B2 (not the A2 damping regime).
+2. Fit 5.411; DOS(E_F) 8.05 (2.34/5.71); P_sigma 0.868; rho 5.76; M 2.278; Tc 1827 K.
+3. Not supported (H-overshoot); T68: solutes do not lower DOS(E_F) in A2 Fe-rich Fe-Co; Zn is a minority-selective scatterer.
+4. Fe-Co family mapped; change family at 202.
+

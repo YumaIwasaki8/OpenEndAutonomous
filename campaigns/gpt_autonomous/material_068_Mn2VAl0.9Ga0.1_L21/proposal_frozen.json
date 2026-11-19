@@ -1,0 +1,4 @@
+list(material_id = "material_068", iteration_id = "iteration_068", 
+    frozen_at_utc = "2026-09-27T11:21:20Z", formula = "Mn2VAl0.9Ga0.1", 
+    prototype = "L21", a_bohr = 11.1843440685976, hypothesis = "After opposite diagnostic fields are removed,Mn2VAl0.9Ga0.1 retains antiparallel Mn/V moments,a 0.7-2.2 muB/f.u. net moment,300-900 K exchange scale,negative longitudinal current polarization below -.20,and metallic rho below300 micro-ohm cm.", 
+    criteria = "Supported only on zero-field run if Mn*V<0,M=.7-2.2,Tc=300-900,P_sigma<-.20,rho<300;partially supported if opposition persists,M=.3-3,Tc=150-1100,|P_sigma|>.08,rho<600;refuted if opposition is lost,M<.05/cell,Tc<75,|P_sigma|<.05 or rho>1500. Validate |P_sigma|>=.95,new Pareto point,or mechanistic surprise. Seed is diagnostic only.")

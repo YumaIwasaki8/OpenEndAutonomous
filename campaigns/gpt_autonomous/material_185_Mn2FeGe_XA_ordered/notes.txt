@@ -1,0 +1,5 @@
+Material185 final
+Ideal cubic inverse-XA Mn2FeGe reproduces the predicted approximately2muB branch(absM=2.0241),with Tc 346.490K,P_DOS 0.8191,P_sigma 0.660772 and rho 57.04.The moment,Tc and rho pass,but current polarization is sub-target;no bz45 is triggered.
+Versus supported M184 Cr2CoSi,absM 1.0381->2.0241 increases to the two-muB branch,Tc 600.823->346.490K falls but remains above300K,absP 0.7930->0.6608 falls below target,and rho 37.42->57.04 rises but remains acceptable.
+S0320 predicts cubic inverse-XA Mn2FeGe at a=5.72A with M=2.0135muB and near-half-metallicity;S0334 instead finds hexagonal D019 Mn2FeGe with about1.6-1.7muB/f.u. at10K and a transition near200K.AkaiKKR matches the ideal cubic moment at -2.0241muB and gives Tc 346.5K,but P_sigma 0.6608 is below target and cannot be transferred to the experimental hexagonal phase.
+Treat Mn2FeGe-XA as a metastable partial result rather than a synthesis recommendation.After full reload,pivot to a distinct experimentally plausible composition or explicitly test structural stabilization evidence.

@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q202_01","2026-09-30T15:07:02Z","exact","primary_full_text","Co2FeGa magnetic transport","all","exact source","S0349","bulk sample"
+"Q202_02","2026-09-30T15:07:02Z","structure","primary_full_text","Co2FeGa L21 peaks","all","111/200 verify L21","S0349","order may vary"
+"Q202_03","2026-09-30T15:07:02Z","lattice","primary_full_text","Co2FeGa a5.727","all","measured","S0349","fixed lattice"
+"Q202_04","2026-09-30T15:07:02Z","magnetism","primary_full_text","Co2FeGa M5.15","all","5K moment","S0349;S0350","finite T"
+"Q202_05","2026-09-30T15:07:02Z","polarization","primary_full_text","Co2FeGa PCAR59","all","direct experiment","S0349","PCAR not Kubo"
+"Q202_06","2026-09-30T15:07:02Z","disorder","primary_full_text","Co2FeGa single crystal disorder","all","independent caveat","S0350","different sample"

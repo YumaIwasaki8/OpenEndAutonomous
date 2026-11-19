@@ -1,0 +1,6 @@
+"stage","status","reason","source_file","source_line"
+"go","converged","valid","campaigns/gpt_autonomous/material_106_Co1.875Ru0.125MnSi_L21_CPA/runs/run_002_zero_field/output_go.out",9
+"dos","calculated","fixed_potential:explicit_SCF_dependency","campaigns/gpt_autonomous/material_106_Co1.875Ru0.125MnSi_L21_CPA/runs/run_002_zero_field/output_dos.out",9
+"j","calculated","fixed_potential:explicit_SCF_dependency","campaigns/gpt_autonomous/material_106_Co1.875Ru0.125MnSi_L21_CPA/runs/run_002_zero_field/output_j.out",9
+"tc","calculated","fixed_potential:explicit_SCF_dependency","campaigns/gpt_autonomous/material_106_Co1.875Ru0.125MnSi_L21_CPA/runs/run_002_zero_field/output_tc.out",9
+"cnd","calculated","fixed_potential:explicit_SCF_dependency","campaigns/gpt_autonomous/material_106_Co1.875Ru0.125MnSi_L21_CPA/runs/run_002_zero_field/output_cnd.out",9

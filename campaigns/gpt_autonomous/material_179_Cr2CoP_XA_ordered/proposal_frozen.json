@@ -1,0 +1,7 @@
+list(material_id = "material_179", frozen_at_utc = "2026-09-30T03:38:14Z", 
+    formula = "Cr2CoP", material_key = "Co0.25000000Cr0.50000000P0.25000000|XA", 
+    a_bohr = 10.6183710942722, a_ang = 5.619, site_occupancy = list(
+        `4a` = list(P = 1), `4b` = list(Cr = 1), `4c` = list(
+            Co = 1), `4d` = list(Cr = 1)), source_ids = "S0320", 
+    hypothesis = "Cr2CoP realizes a finite 2 muB high-polarization half-metal with calculable useful exchange.", 
+    criteria = "Supported:abs(M)1.5-2.5,Tc>=300,rho<=300,abs(P_sigma)>=.70. Partial:any three including M and Tc. Refute:abs(M)>4,Tc<100,rho>600 or abs(P_sigma)<0.05. abs(P_sigma)>=.95 triggers exactly one bz45 CND validation.")

@@ -1,0 +1,4 @@
+list(material_id = "material_024", iteration_id = "iteration_024", 
+    frozen_at_utc = "2026-09-26T13:07:40Z", formula = "Fe1.5Cr0.5CoSi", 
+    prototype = "XA", a_bohr = 10.635, hypothesis = "Replacing half of one Fe sublattice by Cr lowers electron count to the Slater-Pauling M=4 state and moves EF into a minority gap, so P_DOS should exceed 0.80; retaining 1.5 Fe should raise matched Tc clearly above M017's 478 K while site-selective CPA may preserve useful P_sigma.", 
+    criteria = "Supported if M=3.8-4.2,P_DOS>0.80,Tc_tc>600 and, if transport is valid,P_sigma>0.90,rho<40; partially supported if P_DOS>0.70 and Tc_tc>M017 478 K but one main threshold misses; refuted if P_DOS<=0.50 or Tc_tc<=478 K; inconclusive on invalid stages.")

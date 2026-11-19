@@ -1,0 +1,5 @@
+Material218 final
+Exact-average-cell NiAs CrTe gives M7.3822muB per two formula units,Tc1015.9K,P_DOS0.2906,P_sigma0.8423 and rho10.53.The moment and metallic transport are credible,but Tc is an ideal hexagonal exchange scale rather than the experimental first-order transition temperature.
+Versus M052 MnBi NiAs,M7.2880->7.3822,Tc774.1->1015.9K,P_sigma0.8171->0.8423 and rho10.80->10.53.CrTe has comparable clean metallic transport but a phase-transition-limited experimental magnetic scale.
+S0375 reports 2.86muB/f.u.(two-f.u.cell5.72muB),Tc about340K,a3.97A,c6.19A.Calculated M7.3822 agrees within1.6622muB,whereas Tc1015.9K exceeds experiment by675.9K.S0376 explains the strong volume/distortion sensitivity that invalidates a direct fixed-cell Tc comparison.
+Close CrTe as a partial magnetostructural benchmark.Do not treat Tc as a prediction of the first-order transition and do not launch small substitutions immediately;after full reload choose a distinct exact material.

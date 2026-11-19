@@ -1,0 +1,1 @@
+{"potential_name":"FeCoNiAlSi_A1","brvtyp":"fcc","a":6.76,"c_over_a":1.0,"sdftyp":"pbe","magtyp":"mag","reltyp":"sra","types":[{"name":"HEA","comps":[[26,0.2941],[27,0.2941],[28,0.2941],[13,0.0588],[14,0.0589]]}],"atoms":[[0,0,0,"HEA"]],"stage":{"go":{"bzqlty":12},"dos":{"bzqlty":16},"j":{"bzqlty":12},"tc":{"bzqlty":12},"cnd":{"bzqlty":40}}}

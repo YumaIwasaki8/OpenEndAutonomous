@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "BEEFFA203E6D5C4C49AF9BA26F348FB9680C0DC109AC008AFB16839A0ADFD44F",
+    "output_sha256":  "1C27FACC11D19D2FDB11A6F1DEA079D285EB7BD53734883A1BEE57E3658542E6",
+    "potential_file":  "dat/MVGp_L21.info",
+    "potential_sha256_after":  "9C795ED3C90D4EBFC483D4FEBC3223C40B86D6677DAAFE483FA0CBAE9B156654",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-03T07:44:24Z",
+    "end_utc":  "2026-10-03T07:45:33Z",
+    "elapsed_sec":  68.9,
+    "exit_code":  0
+}

@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "j",
+    "tag":  "",
+    "input":  "input_j.in",
+    "output":  "output_j.out",
+    "input_sha256":  "3558B0B825EBA6E44E76F996B93648476545F10991F84B4254A30DE78B06B137",
+    "output_sha256":  "F2769B7C4ECFEACEA9EF6E4488350E49B038473D9B9E6FC1023387F1BEE2BBF7",
+    "potential_file":  "dat/NiFeMo_L12.info",
+    "potential_sha256_after":  "9D8F2548D1715014F7C3B842E00E533BE7F8F8FC9424A0870F5004944DF692B5",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-30T13:57:35Z",
+    "end_utc":  "2026-09-30T13:58:29Z",
+    "elapsed_sec":  53.7,
+    "exit_code":  0
+}

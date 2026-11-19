@@ -1,0 +1,6 @@
+"stage","status","reason","source_file","source_line"
+"go","converged","valid","LOCAL_HOME/.claude/claudeWork/20260928OpenEndAutonomousCloude5.5middle/material_122_Mn3.8Ni0.2N_E21/runs/run_007_ew2_a731_exp/output_go.out",9
+"dos","calculated","fixed_potential:explicit_SCF_dependency","LOCAL_HOME/.claude/claudeWork/20260928OpenEndAutonomousCloude5.5middle/material_122_Mn3.8Ni0.2N_E21/runs/run_007_ew2_a731_exp/output_dos.out",9
+"j","calculated","fixed_potential:explicit_SCF_dependency","LOCAL_HOME/.claude/claudeWork/20260928OpenEndAutonomousCloude5.5middle/material_122_Mn3.8Ni0.2N_E21/runs/run_007_ew2_a731_exp/output_j.out",9
+"tc","calculated","fixed_potential:explicit_SCF_dependency","LOCAL_HOME/.claude/claudeWork/20260928OpenEndAutonomousCloude5.5middle/material_122_Mn3.8Ni0.2N_E21/runs/run_007_ew2_a731_exp/output_tc.out",9
+"cnd","calculated","fixed_potential:explicit_SCF_dependency","LOCAL_HOME/.claude/claudeWork/20260928OpenEndAutonomousCloude5.5middle/material_122_Mn3.8Ni0.2N_E21/runs/run_007_ew2_a731_exp/output_cnd.out",9

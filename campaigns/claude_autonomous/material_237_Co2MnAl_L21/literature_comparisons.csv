@@ -1,0 +1,3 @@
+"comparison_id","source_id","source_locator","reference_material","reference_structure_or_disorder","property","candidate_value","reference_value","unit","normalization","reference_conditions","candidate_conditions","comparability","difference","interpretation_or_limitation"
+"C237-1","S0245","JAP 103 (2008) abstract (registry)","Co2MnAl","L21","Curie temperature","439 (Tc_tc, L21)","726","K","none","measured","mean-field tc mode, PBE KKR, a = 10.82 bohr","approximate","-287 K (ratio 0.605)","zero-T mean field under-estimates Co2MnAl (S0339)"
+"C237-2","S0245","JAP 103 (2008) abstract (registry)","Co2MnAl","L21","saturation moment","4.11","4.07","muB/f.u.","per formula unit","measured (low T)","0 K","approximate","+0.04 (+1%)","Slater-Pauling consistent"

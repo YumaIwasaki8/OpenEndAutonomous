@@ -1,0 +1,1 @@
+{"run_id":"run_001_baseline","purpose":"baseline SCF + properties for frozen proposal","hypothesis":"see proposal_frozen.json","settings":"PBE SRA mxl3 fcc a=10.6818 bohr; go/j/tc bzqlty 8, dos 12 (ewidth 1.2), cnd 35; edelt 0.001; pmix 0.005ch; ewidth 1.0","scf_file":"output_go.out","retry_count":0,"depends_on":"none","notes":"dilute disorder: transport may need mesh check"}

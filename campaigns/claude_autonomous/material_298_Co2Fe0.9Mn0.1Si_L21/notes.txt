@@ -1,0 +1,7 @@
+MATERIAL 298 - L21 Co2(Fe0.9Mn0.1)Si, equal-count Y-site partner of 296
+Spec reload 2026-10-10T05:15:41Z; trend_review_103.
+1. Why: separate count shift from Fe-band removal at the same -0.1 e/f.u. as Z-site Al (296). Rejected: Co0.50Fe0.20Mn0.05Si0.25 (no equal-count partner), Co0.50Fe0.225Cr0.025Si0.25 (confounded), Co0.50Fe0.25Si0.2375Ga0.0125 (predicted by T163).
+2. Scan bracketed (vertex 10.666). P_sigma 0.9710, rho 5.96, Tc 1110 K, M 5.32 muB/f.u.; minority DOS at E_F 29.7 (Al: 25.7; ordered 40.8).
+3. Not supported; H-Fe-band-removal refuted; count-only band narrowly missed (inconclusive discriminator).
+4. T165: E_F pinning is a count effect shared by Y and Z sites; Fe-rich CFMS stays at P_sigma <= 0.975 until x(Mn) about 0.5.
+

@@ -1,0 +1,4 @@
+list(material_id = "material_224", frozen_at_utc = "2026-10-01T04:48:24Z", 
+    formula = "Ni3Fe", material_key = "Fe0.25000000Ni0.75000000|L12", 
+    a_bohr = 6.69907911179836, source_ids = c("S0385", "S0386"
+    ))

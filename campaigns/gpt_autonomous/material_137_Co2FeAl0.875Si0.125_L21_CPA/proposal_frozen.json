@@ -1,0 +1,4 @@
+list(material_id = "material_137", frozen_at_utc = "2026-09-28T19:58:13Z", 
+    formula = "Co2FeAl0.875Si0.125", a_bohr = 10.7557194551834, 
+    hypothesis = "A small Si dose raises electron count and shifts EF without the full scattering penalty seen at xSi0.25,so M137 should retain most of M111's P_DOS,current polarization and low rho while keeping Tc near1290K.", 
+    criteria = "Supported:P_DOS>=.30,P_sigma>=.97,rho<=7,Tc>=1250,M5.0-5.5. Partial:any four including P_sigma>=.95 and Tc>=1150. Refute:P_sigma<.85,rho>30 or Tc<900. P_sigma>=.95 triggers exactly one bz45 cnd.")

@@ -1,0 +1,7 @@
+MATERIAL 293 - B2 Co50Fe42.5Zn7.5 (Zn dose above 5%)
+Spec reload 2026-10-10T01:51:01Z; trend_review_103.
+1. Why: Zn is the site-robust B2 filter (T156 vs T158/T159); dose above 5% untested. Rejected: Co0.50Fe0.4375Zn0.0625 (step too small), Co0.50Fe0.45Zn0.025Mg0.025 (predicted by T154), 184 at S = 0.8 (internal).
+2. Scan bracketed (vertex 5.392). cnd 60: P_sigma 0.99630, rho 6.88, Tc 1696 K, M 1.968, sigma_dn 0.0117.
+3. Partially supported ((c) marginal fails); H-continuing marginal.
+4. T160: sublinear saturation above 5%; Zn5 efficiency optimum; Zn7.5 = highest site-robust P_sigma; B2 front complete.
+

@@ -1,0 +1,5 @@
+2026-10-03T04:33:49Z
+trend_review_197
+M289 closes InP direct-gap fixed-broadening control.
+Decision:GaP indirect-gap III-V audit.
+Sources:S0554;S0555;S0557

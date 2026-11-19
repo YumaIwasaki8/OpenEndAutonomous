@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "j",
+    "tag":  "",
+    "input":  "input_j.in",
+    "output":  "output_j.out",
+    "input_sha256":  "148597C0A7EB961CE4B7E77EFABF49A5FAA12A1880C46AD9B02EB42E7D25A8E0",
+    "output_sha256":  "EBE8CB007A1A58191149889A84FA0C690A08BCD283A760CB143557123731D4B1",
+    "potential_file":  "dat/CFGG_offstoich_L21.info",
+    "potential_sha256_after":  "209A2D78E89BF2F76B3F3D281D8E6FDCD5021908F2B85C69EFDC3304D11EB0EA",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-30T14:46:12Z",
+    "end_utc":  "2026-09-30T14:49:03Z",
+    "elapsed_sec":  170.8,
+    "exit_code":  0
+}

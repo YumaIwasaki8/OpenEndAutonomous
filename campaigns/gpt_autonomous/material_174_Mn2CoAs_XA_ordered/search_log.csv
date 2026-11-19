@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q174_01","2026-09-29T18:49:57Z","exact","web_primary_publishers","Mn2CoAs inverse Heusler half metal DOI","all","two exact primary studies opened","S0319;S0321","theory-only"
+"Q174_02","2026-09-29T18:49:57Z","lattice","web_primary_publishers","Mn2CoAs equilibrium lattice constant","all","a=5.68 A selected","S0319;S0321","optimized theory"
+"Q174_03","2026-09-29T18:49:57Z","stability","web_primary_publishers","Mn2CoAs dynamical mechanical stability","all","stability supported","S0319;S0321","phonon theory"
+"Q174_04","2026-09-29T18:49:57Z","experiment","web_primary_publishers","Mn2CoAs experimental synthesis Curie temperature","all","no phase-matched experimental Tc found","S0319;S0321","negative search cannot prove absence"
+"Q174_05","2026-09-29T18:49:57Z","alternatives","web_primary_publishers","Mn2FeP Mn2FeAs Cr2CoP Cr2CoAs inverse Heusler","all","four distinct alternatives compared","S0319;S0321","mixed evidence"

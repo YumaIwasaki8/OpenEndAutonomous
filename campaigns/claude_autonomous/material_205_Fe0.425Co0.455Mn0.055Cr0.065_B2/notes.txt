@@ -1,0 +1,7 @@
+MATERIAL 205 - B2 Fe0.425Co0.455Mn0.055Cr0.065 (A Co0.91Fe0.09 / B Fe0.76Mn0.11Cr0.13)
+Spec reload 2026-10-06T23:26:57Z; trend_review_073.
+1. Why: test whether B2 order (Co-rich shell) keeps Cr parallel and raises Bs (T71). Rejected: Fe0.425Co0.455Mn0.12 A2 (Mn-Mn AF), 204 Cr-seed internal run, Co0.50Fe0.45Cr0.05 B2 (no comparator).
+2. Fit 5.403; M 2.193 (2.19 T); Cr +1.54; Mn +3.05; rho 45.9; Tc 1609 K; E(B2)-E(A2) = -68 meV/atom.
+3. Supported; T72: order makes Cr ferromagnetic, +0.2 T at constant rho. 090 (Mo4) still dominates calculated objectives.
+4. Optional Cr-rich B2 follow-up or change direction.
+

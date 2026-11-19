@@ -1,0 +1,5 @@
+list(material_id = "material_076", iteration_id = "iteration_076", 
+    frozen_at_utc = "2026-09-27T14:39:41Z", formula = "CrVTiAl", 
+    prototype = "L21", site_occupancy = "{\"0\":{\"Cr\":0.5,\"V\":0.5},\"1/4\":{\"Ti\":1},\"1/2\":{\"Cr\":0.5,\"V\":0.5},\"3/4\":{\"Al\":1}}", 
+    a_bohr = 11.5953595007037, hypothesis = "Two inequivalent Cr/V-mixed sites with ordered Ti and Al will retain a compensated ferrimagnetic low-DOS state because Cr/V exchange does not destroy the p-d/t2g-t1u gap mechanism;unlike M075,the primary success observable is a low-DOS spin-filter barrier state rather than a low-resistivity metallic electrode.", 
+    criteria = "Supported if released |M_cell|<.20 with nonzero opposed local components and DOS_total(EF)<1;partial if |M_cell|<.40 and DOS_total(EF)<5;refuted if |M_cell|>.40 or DOS_total(EF)>=5. Under |M|<.05 muB/atom skip j/tc. Cnd may be unavailable/very resistive for a gap and cannot alone refute a barrier hypothesis;no P_sigma extreme trigger when conductivities are effectively zero.")

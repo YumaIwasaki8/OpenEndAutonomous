@@ -1,0 +1,3 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_seed_ferrimagnetic","complete_seed_excluded",0,"2026-09-29T14:47:14Z","2026-09-29T14:50:55Z","material_165_Mn2CoGa_L21b_MnCo_CPA/runs/run_001_seed","opposed pure-Mn/mixed-site seed excluded"
+"run_002","production_zero_field","complete_valid_selected_no_trigger",0,"2026-09-29T14:50:55Z","2026-09-29T15:05:52Z","material_165_Mn2CoGa_L21b_MnCo_CPA/runs/run_002_zero_field","mandatory zero-field release"

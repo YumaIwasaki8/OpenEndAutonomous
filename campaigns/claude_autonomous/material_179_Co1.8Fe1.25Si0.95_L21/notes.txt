@@ -1,0 +1,7 @@
+MATERIAL 179 - Co1.8Fe1.25Si0.95 L21 (4a Fe; 4c/4d Co0.9Fe0.1; 4b Si0.95Fe0.05), 30 e
+Spec reload 2026-10-06T03:34:54Z; trend_review_061 (T54).
+1. Why: raise the Heusler front's M/Tc at fixed 30 e by paired Fe_Co + Fe_Si antisites. Rejected: Co0.475Fe0.28125Si0.24375 (too small a step), Co0.40Fe0.375Si0.225 (unattributable), Co0.425Fe0.5375Al0.0375 (within uncertainty).
+2. Fit 10.660; P_sigma 0.986; rho 10.69; M 1.371; Tc 1208 K; sigma_up 4.04; sigma_dn 0.029; Fe_Si 2.93 muB.
+3. Partially supported: M/Tc up, minority localised, majority strongly scattered by Fe_Si.
+4. Z-site rule completed; fronts complementary; move to a new class; refresh due by 184.
+

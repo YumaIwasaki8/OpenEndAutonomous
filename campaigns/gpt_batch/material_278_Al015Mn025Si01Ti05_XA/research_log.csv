@@ -1,0 +1,2 @@
+﻿timestamp_utc,scope,purpose,inspected_source_ids,outcome
+2026-10-08T07:58:20Z,Phase-A shared review,Official AkaiKKR documentation and inspected primary-source pages/PDFs listed in source_registry.csv; exact-composition coverage is incomplete.,SRC003;SRC011,SRC003;SRC011 supports the family mechanism/risks; the exact composition remains a predeclared screening hypothesis.

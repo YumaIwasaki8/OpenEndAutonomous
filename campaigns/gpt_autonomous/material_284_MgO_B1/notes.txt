@@ -1,0 +1,9 @@
+Material284 frozen
+M283 completed the immediate diboride sequence and required diversification. M284 shifts to rocksalt MgO as a wide-gap ionic-insulator control,testing whether scalar AkaiKKR releases nonmagnetic and whether cnd is correctly treated as invalid or effectively nonconducting rather than forced into a metallic comparison.
+Ideal B1 MgO releases below0.05muB/atom and is insulating;transport may be parser-invalid and must not be promoted.
+Fixed-cell PBE/SRA underestimates gap;no GW,BSE,excitons,temperature,defects,ionic conduction or surfaces;fixed broadening may make cnd invalid.
+Material284 final
+Mandatory zero-field B1 MgO converged at M=0 with DOS(EF)=0.02582 states/Ry-cell and P_DOS=0.J/Tc were correctly skipped;the bz35 conductivity was missing/invalid,so no rho or P_sigma claim is made and exactly zero bz45 runs were performed.This is the expected qualitative transport-null behavior of a wide-gap insulator,not a quantitative gap calculation.
+M283 TiB2 was a spin-balanced conductor with rho101.31,whereas M284 MgO yields no valid conductivity.M265 TiN was also conductive in B1,so the MgO null distinguishes ionic band filling within the same prototype.
+S0541 establishes insulating MgO bands.S0542 shows PBEsol underestimates the experimental7.7eV gap and requires GW/BSE for quantitative spectra.S0543 supports rocksalt stability.The present zero DOS and invalid cnd are qualitatively compatible but do not determine a gap.
+Retain MgO as an insulating transport-null control.Do not retry bz45 without valid baseline P_sigma;after full reload select a distinct exact material.

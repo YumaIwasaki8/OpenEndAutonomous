@@ -1,0 +1,5 @@
+list(material_id = "material_034", iteration_id = "iteration_034", 
+    frozen_at_utc = "2026-09-27T00:36:27Z", formula = "CoMnSb", 
+    prototype = "C1b", a_bohr = 11.0926923515533, real_atoms = 3, 
+    hypothesis = "In the ideal C1b topology,Ni-to-Co electron-count reduction preserves the minority gap and metallic majority channel but lowers moment to 3 muB and exchange relative to M033.", 
+    criteria = "Supported for the ideal model if M=2.8-3.2,P_DOS>.7,P_sigma>.85,rho<100,Tc_tc>550; partially supported if M/Tc pass and either polarization>.5; refuted if Tc<300,both polarizations<.3 or rho>1000. Regardless, do not infer experimental CoMnSb superstructure properties. Validate on extreme/Pareto trigger; stop branch afterward.")

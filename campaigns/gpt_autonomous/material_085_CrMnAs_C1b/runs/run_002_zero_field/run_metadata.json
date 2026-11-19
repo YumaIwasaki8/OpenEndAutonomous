@@ -1,0 +1,2 @@
+list(material_id = "material_085", run_id = "run_002", created_at_utc = "2026-09-27T20:06:59Z", 
+    dependency = "run_001 converged seed", purpose = "mandatory zero-field release;seed excluded")

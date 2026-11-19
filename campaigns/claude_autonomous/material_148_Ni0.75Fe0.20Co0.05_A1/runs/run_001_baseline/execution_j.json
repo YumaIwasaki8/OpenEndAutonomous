@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "j",
+    "tag":  "",
+    "input":  "input_j.in",
+    "output":  "output_j.out",
+    "input_sha256":  "6884CA5E337098B7B53372E962C4B34D55091A1831E6DA9B2713FF650BD21BCB",
+    "output_sha256":  "442EE88A063660EF26F9F897D6AE478248F3496BD58835E5CF2E497EC1D294C2",
+    "potential_file":  "dat/NiFeCo_A1.info",
+    "potential_sha256_after":  "2821C099476E1ED3152A63D33D9EFB523BCC4C4D5C14F82D5F4336CF0563C6C9",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-04T20:10:39Z",
+    "end_utc":  "2026-10-04T20:10:50Z",
+    "elapsed_sec":  11.2,
+    "exit_code":  0
+}

@@ -1,0 +1,2 @@
+comparison_id,source_id,source_locator,reference_material,reference_structure_or_disorder,property,candidate_value,reference_value,unit,normalization,reference_conditions,candidate_conditions,comparability,difference,interpretation_or_limitation
+material_019_LC0,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,NA,qualitative_only,NA,"No verified quantitative comparator was identified in the inspected sources. Nearest qualitative reference: S017: Co2MnSi half-metallic (gap ~0.6 eV), Co2MnAl not half-metallic (qualitative)"

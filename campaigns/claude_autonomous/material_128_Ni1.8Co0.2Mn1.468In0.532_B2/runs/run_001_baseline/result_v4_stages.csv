@@ -1,0 +1,6 @@
+"stage","status","reason","source_file","source_line"
+"go","converged","valid","LOCAL_HOME/.claude/claudeWork/20260928OpenEndAutonomousCloude5.5middle/material_128_Ni1.8Co0.2Mn1.468In0.532_B2/runs/run_001_baseline/output_go.out",9
+"dos","calculated","fixed_potential:explicit_SCF_dependency","LOCAL_HOME/.claude/claudeWork/20260928OpenEndAutonomousCloude5.5middle/material_128_Ni1.8Co0.2Mn1.468In0.532_B2/runs/run_001_baseline/output_dos.out",9
+"j","failed","fatal_error_or_incomplete_output","LOCAL_HOME/.claude/claudeWork/20260928OpenEndAutonomousCloude5.5middle/material_128_Ni1.8Co0.2Mn1.468In0.532_B2/runs/run_001_baseline/output_j.out",9
+"tc","calculated","fixed_potential:explicit_SCF_dependency","LOCAL_HOME/.claude/claudeWork/20260928OpenEndAutonomousCloude5.5middle/material_128_Ni1.8Co0.2Mn1.468In0.532_B2/runs/run_001_baseline/output_tc.out",9
+"cnd","calculated","fixed_potential:explicit_SCF_dependency","LOCAL_HOME/.claude/claudeWork/20260928OpenEndAutonomousCloude5.5middle/material_128_Ni1.8Co0.2Mn1.468In0.532_B2/runs/run_001_baseline/output_cnd.out",9

@@ -1,0 +1,1 @@
+{"potential_name":"Co50Fe44Zn6_A2","brvtyp":"bcc","a":5.39,"c_over_a":1.0,"sdftyp":"pbe","magtyp":"mag","reltyp":"sra","types":[{"name":"CFZ","comps":[[27,0.50],[26,0.44],[30,0.06]]}],"atoms":[[0,0,0,"CFZ"]],"stage":{"go":{"bzqlty":12},"dos":{"bzqlty":16},"j":{"bzqlty":12},"tc":{"bzqlty":12},"cnd":{"bzqlty":40}}}

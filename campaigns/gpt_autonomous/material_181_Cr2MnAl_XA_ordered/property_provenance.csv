@@ -1,0 +1,6 @@
+"property","run_id","stage","settings","source_file","status","unit","normalization"
+"SCF_energy_moment_and_sites","run_002","go","bz8 zero-field release","material_181_Cr2MnAl_XA_ordered/runs/run_002_zero_field/output_go.out","valid","Ry;muB","actual calculation cell;real atoms exclude vacancy occupancy"
+"dos","run_002","dos","bz12 fixed potential","material_181_Cr2MnAl_XA_ordered/runs/run_002_zero_field/output_dos.out","valid","states/Ry/cell","actual calculation cell;real atoms exclude vacancy occupancy"
+"j","run_002","j","bz12 fixed potential","material_181_Cr2MnAl_XA_ordered/runs/run_002_zero_field/output_j.out","valid","meV","actual calculation cell;real atoms exclude vacancy occupancy"
+"tc","run_002","tc","bz12 fixed potential","material_181_Cr2MnAl_XA_ordered/runs/run_002_zero_field/output_tc.out","valid","K","actual calculation cell;real atoms exclude vacancy occupancy"
+"cnd_bz35","run_002","cnd","bz35 fixed potential","material_181_Cr2MnAl_XA_ordered/runs/run_002_zero_field/output_cnd.out","valid","a.u.;micro-ohm cm","actual calculation cell;real atoms exclude vacancy occupancy"

@@ -1,0 +1,34 @@
+MATERIAL material_120 - CoFe0.25Mn1.75Al (XA) - queue 120 - key Al0.25000000Co0.25000000Fe0.06250000Mn0.43750000|XA
+Updated 2026-10-08T17:08:42Z (final cross-material pass)
+
+14.1 Why proposed (frozen Phase A rationale, unchanged)
+Inverse (XA, Hg2CuTi-type) (Mn0.75Fe0.25)MnCoAl, Zt=26.25. Mn2CoAl is the verified spin-gapless reference (S005, S024: a=5.798 A, 2 muB, Tc 720 K); this member tests how sp/TM substitution shifts EF relative to the SGS/half-metal gaps.
+Hypothesis: Ferrimagnetic Mn-Mn coupling (S022) with total moment |Zt-24|=2.25 muB and high |P_DOS| (>=0.8) persists.
+Test criteria: supported if converged SCF yields antiparallel Mn(X1)/Mn(X2) moments with |M_cell-(Zt-24)|<=0.2 muB and |P_DOS|>=0.8; partially_supported if ferrimagnetic order holds but |P_DOS|<0.8 or SP deviation >0.2; not_supported if a ferromagnetic or collapsed state results; inconclusive if SCF fails
+Planned comparators: material_119;material_121;material_005; literature: S005/S024 (Mn2CoAl a=5.798 A, 2 muB, Tc 720 K)
+Evidence status at freeze: limited (S005: Realization of spin gapless semiconductors: the Heusler compound Mn2CoAl (S. Ouardi, G. H. Fecher, J. Kubler, C. Felser, 2013) doi:10.1103/PhysRevLett.110.100401 [abstract_only] | S019: First-principles calculations of exchange interactions, spin waves, and temperature dependence of magnetization in inverse-Heusler-based spin gapless semiconductors (A. Jakobsson, P. Mavropoulos, E. Sasioglu, S. Blugel, M. Lezaic, B. Sanyal, I. Galanakis, 2015) https://arxiv.org/abs/1505.03632 [abstract_only] | S022: Guidelines for understanding cubic manganese-rich Heusler compounds (L. Wollmann, S. Chadov, J. Kubler, C. Felser, 2014) doi:10.1103/PhysRevB.90.214420 [abstract_only] | S024: Search for spin gapless semiconductors: the case of inverse Heusler compounds (S. Skaftouros, K. Ozdogan, E. Sasioglu, I. Galanakis, 2013) https://ar5iv.arxiv.org/html/1210.5355 [full_text])
+
+14.2 What the results mean
+Calculation: converged; attempts: baseline: status=converged valid=valid err=-6.039
+Stages: go=converged(valid); dos=calculated(fixed_potential:explicit_SCF_dependency); j=calculated(fixed_potential:explicit_SCF_dependency); tc=calculated(fixed_potential:explicit_SCF_dependency); cnd=calculated(fixed_potential:explicit_SCF_dependency)
+Converged SCF (runs/run_001_baseline, 0 retries). M_cell=2.238 muB (0.560 muB/real atom; Zt=26.25, VEC=6.562). DOS(EF) up/down=27.30/1.99 states/Ry/cell -> P_DOS=0.864; Kubo-Greenwood P_sigma=0.928, rho=714.50 muOhm cm; mean-field Tc(tc)=839 K (Tc(j,1.5a)=841 K); J1 status multiple_inequivalent_nearest_bonds:see_nearest_exchange_pairs. Site moments: X1:Mn x=0.750 m=-1.827; X1:Fe x=0.250 m=-0.178; X2:Mn x=1.000 m=+2.897; Y:Co x=1.000 m=+0.845; Z:Al x=1.000 m=-0.040. Hypothesis test: antiparallel sites: ['X1:Mn(-1.83)']; |M_cell|=2.238 vs |Zt-24|=2.25 (dev 0.012); P_DOS=0.864. Antiparallel d-element local moments present (X1:Mn(-1.83)): partial compensation/ferrimagnetic arrangement. Small induced antiparallel sp moments (Al-0.04) are ordinary hybridization-induced polarization. Trade-off: high polarization accompanied by high resistivity (>100 muOhm cm) would raise device resistance-area products. Mean-field Tc is an upper-bound-type estimate (S002, S006, S011). Parser validation: valid; issues: none.
+Hypothesis outcome: supported
+
+14.3 Comparison with frozen candidates and literature
+Cross-material (complete): planned comparator material_119 (Co0.5Fe0.5Mn2Al XA): M_cell=1.538 muB, mu_atom=0.385, P_DOS=0.870, P_sigma=0.386, rho=105.57 muOhm cm, Tc(tc)=752 K | planned comparator material_121 (CoFe0.5Mn1.5Al XA): M_cell=2.502 muB, mu_atom=0.626, P_DOS=0.928, P_sigma=0.946, rho=370.95 muOhm cm, Tc(tc)=772 K | planned comparator material_005 (CoMn2Al XA): M_cell=1.987 muB, mu_atom=0.497, P_DOS=0.643, P_sigma=0.873, rho=1619.49 muOhm cm, Tc(tc)=932 K
+Literature: No verified quantitative comparator was identified in the inspected sources. Nearest qualitative reference: S019/S022: ferrimagnetic inverse Heuslers (qualitative)
+(Spin-polarization convention: (up-down)/(up+down) with AkaiKKR spin 1 = up; P_DOS and P_sigma are not PCAR or TMR values.)
+
+14.4 Possible use
+Possible electrode candidate only as design intent: P_DOS=0.864, P_sigma=0.928, Tc(tc)=839 K [application_confidence=hypothesis_only]
+Rationale: Screening targets (P_DOS>=0.9 and Tc(tc)>=800 K) not both met; any electrode role is a hypothesis
+Missing evidence: tunneling spin polarization/TMR at interfaces, Gilbert damping, magnetocrystalline anisotropy (no SOC), finite-temperature polarization, thin-film ordering
+
+14.5 Synthesis plausibility
+Inverse Heusler order is reported for Mn2CoAl (S005, S024); for other members L21B-type disorder competition is unknown. Raw total energies of different compositions were not used for stability claims.
+Recommended next validation: Total-energy/lattice relaxation and a k-mesh/broadening check of P_DOS/P_sigma; DLM or finite-temperature treatment for Tc; for electrodes, interface/tunneling calculations
+
+14.6 Future work (recommendation only; not executed in this campaign)
+Future (not authorized here): lattice relaxation and antisite-disorder internal study; interface TMR modelling; check compensated/ferrimagnetic order with a dedicated exchange treatment
+
+Limitations: Estimated (unrelaxed) lattice; collinear scalar-relativistic PBE single-site CPA; no SRO/SOC; fixed-potential property stages; mesh/broadening sensitivity not tested (no internal sensitivity runs planned). 

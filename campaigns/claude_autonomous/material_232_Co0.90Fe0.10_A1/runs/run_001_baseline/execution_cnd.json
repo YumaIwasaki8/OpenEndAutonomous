@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "cnd",
+    "tag":  "",
+    "input":  "input_cnd.in",
+    "output":  "output_cnd.out",
+    "input_sha256":  "5AC4D9D24AFE037A9D1C04DED6A24EBF814AD22C91BFC3E234544958F3CA39B5",
+    "output_sha256":  "5385AEF933B31C3C0AD182FF62BDD2DF65D4B73CC37530AE939E6A69457A4A1B",
+    "potential_file":  "dat/Co90Fe10_A1.info",
+    "potential_sha256_after":  "E21F3EF7F8A9A29C6DD3BA4D07284471ED885A18160201449CD855AB0D31679C",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-08T03:24:56Z",
+    "end_utc":  "2026-10-08T03:26:58Z",
+    "elapsed_sec":  122.3,
+    "exit_code":  0
+}

@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "C0FBE642EE389F5183346D5CDDFF1519CC91E79F07A58A2735C49F877C82337E",
+    "output_sha256":  "22AE8D238695536E1846B9A3D3F07CD80801C9F55798DCEB5C3E106F4527853B",
+    "potential_file":  "dat/Mn2CoAl5Si5_XA.info",
+    "potential_sha256_after":  "65CB00C7BB0550F3F02F93AB3AE6347BFC777F97C00D0BE39BA4DE1F68813A81",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-30T23:48:11Z",
+    "end_utc":  "2026-09-30T23:55:00Z",
+    "elapsed_sec":  409,
+    "exit_code":  0
+}

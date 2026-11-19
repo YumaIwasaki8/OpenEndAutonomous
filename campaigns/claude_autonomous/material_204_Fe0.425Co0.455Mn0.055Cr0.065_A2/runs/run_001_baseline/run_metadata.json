@@ -1,0 +1,1 @@
+{"run_id":"run_001_baseline","purpose":"A2 Fe0.425Co0.455Mn0.055Cr0.065 baseline 5.40","hypothesis":"D204 H-parallel-resistive vs H-AF-Cr vs H-low-rho","acceptance_and_stopping":"scan 5.36/5.40/5.44; properties at lowest point","settings":"bcc 1-site, go 12, dos 16, j/tc 12, cnd 40","scf_file":"output_go.out","retry_count":0,"depends_on":"none","notes":"ferromagnetic start"}

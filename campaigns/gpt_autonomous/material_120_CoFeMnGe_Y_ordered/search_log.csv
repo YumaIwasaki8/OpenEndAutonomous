@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q120_01","2026-09-28T12:26:03Z","exact","web_primary_publishers","CoFeMnGe exact","all","exact full text verified","S0260","single principal experiment"
+"Q120_02","2026-09-28T12:26:03Z","structure","web_primary_publishers","CoFeMnGe Type II sites","all","ordered assignment verified","S0260","position convention inferred from stated X/Xprime/Y/Z sequence"
+"Q120_03","2026-09-28T12:26:03Z","disorder","web_primary_publishers","CoFeMnGe DO3 disorder","all","33% phase fraction not occupancy","S0260","CPA fraction unresolved"
+"Q120_04","2026-09-28T12:26:03Z","transport","web_primary_publishers","CoFeMnGe PCAR polarization","all","P0.70+/-0.01 verified","S0260","PCAR differs from Kubo"
+"Q120_05","2026-09-28T12:26:03Z","recent","web_primary_publishers","2025 CoFeMnGe pressure","2024-2026","recent pressure study lead only","unverified_lead","DOI/full text not verified"
+"Q120_06","2026-09-28T12:26:03Z","alternative","web_primary_publishers","CoFeRuSn disorder","2020-2026","alternative already verified","S0227;S0234","Ru disorder unresolved"
+"Q120_07","2026-09-28T12:26:03Z","comparator","web_primary_publishers","Co2FeGaGe PCAR","all","campaign duplicate detected","S0020","existing result not new"

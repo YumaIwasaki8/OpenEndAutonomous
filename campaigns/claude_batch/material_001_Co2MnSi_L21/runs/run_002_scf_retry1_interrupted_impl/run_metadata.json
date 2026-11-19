@@ -1,0 +1,20 @@
+{
+ "material_id": "material_001",
+ "run_id": "run_002",
+ "run_label": "scf_retry1",
+ "purpose": "bounded SCF retry 1/5 (frozen schedule)",
+ "pre_calculation_hypothesis": "In ordered L21 with CPA only on the substituted sublattice, the total moment follows Zt-24=5.00 muB/cell and P_DOS stays >=0.9 because the minority gap is set by Co-Co hybridization (S003); deviation indicates EF leaving the gap.",
+ "planned_comparators": "material_073;material_087;material_019; literature: S017 (Co2MnSi half-metal, Co2MnAl not half-metallic)",
+ "settings": {
+  "ewidth": 1.1,
+  "pmix": "0.010ch",
+  "maxitr": 500,
+  "bzqlty": 6,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "previous SCF attempt not converged/invalid",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T09:24:51Z"
+}

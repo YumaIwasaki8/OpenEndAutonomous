@@ -1,0 +1,5 @@
+2026-10-01T15:08:30Z
+trend_review_148
+M239 partial intrinsic semiconductor control;no family sweep.
+Decision:ideal metastable L21 Co2FeSn ordered-film parent.
+Sources:S0060;S0418;S0419

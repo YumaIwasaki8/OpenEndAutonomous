@@ -1,0 +1,8 @@
+MATERIAL 290 - L21 Co2Mn(Si0.9P0.1), equal-count Z-site donor test
+Spec reload 2026-10-09T23:02:07Z; trend_review_102.
+1. Why: re-analysis showed 010's conduction margin +0.003 Ry vs 133 +0.011; test count vs Fe-band origin with P on Z (+0.1 e). Rejected: Co0.50Mn0.2375Fe0.0125Si0.2375Al0.0125 (bracketed), Co0.50Fe0.25Si0.1875Sn0.0625 (off-front), 010 lattice check (internal).
+2. Scan bracketed (vertex 10.696). P_sigma 0.99991, rho 8.77, Tc 914 K, M 5.09 muB/f.u., window -0.021..+0.009.
+3. Not supported ((b),(c) fail); H-count-rigid supported.
+4. T157: Tc gain and margin loss are Fe-specific; no count lever; 133 is the margin-robust L21 reference.
+5. cnd 45 formally triggered but not run (Tc fails independently).
+

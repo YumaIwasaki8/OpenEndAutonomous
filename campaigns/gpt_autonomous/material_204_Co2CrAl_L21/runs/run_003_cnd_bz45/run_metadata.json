@@ -1,0 +1,2 @@
+list(material_id = "material_204", run_id = "run_003", frozen_at_utc = "2026-09-30T16:02:58Z", 
+    acceptance = "same sign;rho delta<=20percent", stopping_condition = "exactly one bz45")

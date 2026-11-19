@@ -1,0 +1,8 @@
+MATERIAL 271 - Co2.05Fe0.9Mn0.05Si = Co2(Fe0.90Mn0.05Co0.05)Si, L21 with 10% DO3-type Fe/Co swap (count-neutral 30 e)
+Spec reload 2026-10-09T04:01:05Z; trend_review_099.
+1. Why: 270 showed the count rule keeps the minority filter but Cu/Al costs 36% of sigma_up; test whether a majority-matched count-neutral 3d pair is cheap. Rejected: Co2Fe0.9Ru0.1Si (4d mismatch), Co2FeSi0.9Sn0.1 (answered by 177), Co2Fe0.9Mn0.1Si (count confound).
+2. Scan 10.58/10.64/10.70 bracketed (vertex 10.6395). cnd 35: 0.9920 / 7.94; cnd 45 (run_004): 0.9922 / 7.79, sigma_up 5.56, sigma_dn 0.0218. Tc_tc 1094 K, M 1.233.
+3. Frozen predicates: not_supported (only (a)); discriminator inconclusive (sigma_up between 5.0 and 6.0); minority filter kept (T137 holds for a 3d pair).
+4. T138: majority cost scales with mismatch (Mn/Co -18%, Cu/Al -36%, Si/Ge -3%); P_sigma saturated, so additions only raise rho. Heusler antisite line closed with 170/177 as front points. Open: 172's lower rho (count +0.1 e and fewer Fe-on-Co antisites, confounded).
+5. Process note: a first cnd 45 launch aborted before the solver started (inputs had been written relative to the wrong working directory); recorded in run_metadata and logs.
+

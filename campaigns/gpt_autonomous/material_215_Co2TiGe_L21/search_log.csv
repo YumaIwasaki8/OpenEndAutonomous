@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q215_01","2026-09-30T19:47:09Z","exact","primary_publishers_and_repository","Co2TiGe experiment","all","exact primary study","S0358","single exact modern study"
+"Q215_02","2026-09-30T19:47:09Z","structure","primary_publishers_and_repository","Co2TiGe L21","all","L21 Fm-3m","S0358","order quality dependent"
+"Q215_03","2026-09-30T19:47:09Z","lattice","primary_publishers_and_repository","Co2TiGe lattice 5.823","all","bulk a=5.823A","S0358","lattice value cross-reported from bulk XRD"
+"Q215_04","2026-09-30T19:47:09Z","moment","primary_publishers_and_repository","Co2TiGe saturation moment","all","2.0muB/f.u. at5K","S0358","finite-field saturation"
+"Q215_05","2026-09-30T19:47:09Z","Tc/polarization","primary_publishers_and_repository","Co2TiGe Curie current polarization","all","Tc371K P0.64+/-0.02","S0358","point-contact model dependent"
+"Q215_06","2026-09-30T19:47:09Z","alternatives","primary_publishers_and_repository","Co2TiGe Co2TiGa alternatives","all","bounded alternatives","S0358","not fully opened"

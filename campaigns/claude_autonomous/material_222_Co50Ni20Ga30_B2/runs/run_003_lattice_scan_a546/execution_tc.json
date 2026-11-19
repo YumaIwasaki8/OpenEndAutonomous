@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "FDCDF539210B9DDAFB41BF2C3E29008AF73FFD8C4B6D8F4E4C0478BA1583BCD0",
+    "output_sha256":  "7E77A930744B5529FE46DD55148483800E8BFF158190CC748870AC4081752708",
+    "potential_file":  "dat/B2_Co50Ni20Ga30.info",
+    "potential_sha256_after":  "C4726C1DBF3C6EE29C4CB8F216CE8C49508E307DDB2817516CF45F61906B09BF",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-07T08:52:33Z",
+    "end_utc":  "2026-10-07T08:54:45Z",
+    "elapsed_sec":  131.9,
+    "exit_code":  0
+}

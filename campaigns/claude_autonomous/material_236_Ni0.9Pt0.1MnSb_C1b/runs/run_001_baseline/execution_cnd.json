@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "cnd",
+    "tag":  "",
+    "input":  "input_cnd.in",
+    "output":  "output_cnd.out",
+    "input_sha256":  "B2FA6A7EA2B00BFDD1A8F419755283B50E8084896D8677C9E0FFD68E18B48ED1",
+    "output_sha256":  "C966DF611BF2D538D235B5BC9372633208C04801CF549B086B701B93267AB881",
+    "potential_file":  "dat/NiPtMnSb_C1b.info",
+    "potential_sha256_after":  "7665764DB6440CD951240AB19A757FD23C803A171FC5CF1B0BC75C700C038116",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-08T05:18:13Z",
+    "end_utc":  "2026-10-08T05:34:17Z",
+    "elapsed_sec":  963.6,
+    "exit_code":  0
+}

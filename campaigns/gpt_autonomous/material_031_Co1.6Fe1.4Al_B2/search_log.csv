@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q031_01","2026-09-27T00:00:05Z","exact","web_search","""Co1.6Fe1.4Al""","all","S0071 exact synthesized member","S0071","no exact transport"
+"Q031_02","2026-09-27T00:00:05Z","series","web_search","Fe2-xCo1+xAl x=0.6","2024-2026","S0071 exact series","S0071","mixed phases"
+"Q031_03","2026-09-27T00:00:05Z","structure","web_search","Fe-Co-Al B2 A2 disorder","2024-2026","S0071 confirms B2 chemical disorder","S0071","not pure B2"
+"Q031_04","2026-09-27T00:00:05Z","neighbor_lattice","web_search","Co1.6Fe1.4Al lattice parameter","all","Indexed accessible record lacks refined neighbor value; hold M030 a","S0071","lattice approximated"
+"Q031_05","2026-09-27T00:00:05Z","endpoint_disorder","web_search","Fe2CoAl B2 A2 vacancies","all","S0074 supports endpoint order sensitivity","S0074","endpoint not exact composition"
+"Q031_06","2026-09-27T00:00:05Z","transport_context","web_search","CoFeAl disorder transport","all","S0069/S0058 retain device/metric caveats","S0069;S0058","not exact composition"
+"Q031_07","2026-09-27T00:00:05Z","branch_gate","web_search","Co1.8Fe1.2Al neighbor","all","M030 allows exactly one local point","M030","campaign evidence"

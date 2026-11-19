@@ -1,0 +1,5 @@
+Material212 final
+Ideal Fe2TiSn releases exactly nonmagnetic(M=0.0000),with DOS(EF)=4.3285,P_DOS=0.000006,P_sigma=0.0000 and rho=466.68.J/Tc were correctly skipped.This supports the intrinsic nonmagnetic pseudogap-like parent and separates it from antisite-induced sample magnetism.
+M211 Rh2MnSn was a moderate-polarization ferromagnet;M212 Fe2TiSn is a distinct exactly nonmagnetic high-resistivity branch-control,so Tc is intentionally not compared.
+S0365/S0366 report ideal Fe2TiSn nonmagnetism and weak/superparamagnetic responses induced by Fe/Ti disorder.Calculated M0.0000 and spin-degenerate transport support the ideal classification;rho466.68 reflects a low-carrier pseudogap-like metal under the chosen broadening.
+Close Fe2TiSn as a successful intrinsic nonmagnetic disorder-sensitive control.Do not launch the Cr-doping series immediately;after full reload choose a distinct experimentally anchored question.

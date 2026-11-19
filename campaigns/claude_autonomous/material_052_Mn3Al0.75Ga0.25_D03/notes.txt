@@ -1,0 +1,11 @@
+MATERIAL 052 - Mn3Al0.75Ga0.25 D03 (MnY 4a | MnX 8c | Al0.75Ga0.25 4b)
+Spec reload 2026-09-29T08:36:24Z; trend_review_013.
+1. Why: remove the 051 d-site disorder at 24 e. Rejected: Mn3Al0.5Si0.5 (24.5 e), Mn2FeAl0.5Mg0.5 (weak basis), Mn2V0.5Co0.5Ga (keeps d disorder).
+2. Runs: run_001 default -> metastable parallel 0.57/atom; run_002 field seed (seed_only); run_003 released field: M -0.0012/atom, MnY -2.84, MnX +1.41, E lower by 0.0226 Ry/cell.
+3. DOS 94.84 / 1.62 -> P_DOS 0.966; sigma 1.148 / 0.045 -> P_sigma 0.925; rho 36.4. j/tc skipped.
+4. Supported. First compensated high-P point. Next: Mn antisite robustness or Z tuning.
+
+
+ADDENDUM [2026-09-29T10:07:10Z] run_004_assumed_order_exchange (diagnostic, reopening reason: 053 Tc 150 K needed a same-method comparator). Frozen justification in run_metadata.json; parser override magnetic_branch=compensated_exchange_justified. J(4a-8c) +4.51 meV x8; 8c-8c-type 0.24-0.28 meV; Tc_tc 134 K, Tc_j 122 K (assumed-order transition scale). Master Tc for 052 remains NA under the default small-moment policy. Conclusion: mean-field ordering scale of D03 Mn3Z in this method is ~130-150 K, about 4x below the ~600 K film value (S0067, qualitative comparison).
+
+ADDENDUM 2026-09-29T22:41:34Z (from material_067 benchmark): same-method D022 Mn3Ga gives Tc_tc 365 K vs experiment > 730 K (S0075). Collinear mean-field Tc of frustrated Mn ferrimagnets is under-estimated by >= 50% in this method; this material's Tc/ordering scale is flagged METHOD-LIMITED for ranking. Original values and hypothesis outcome are unchanged.

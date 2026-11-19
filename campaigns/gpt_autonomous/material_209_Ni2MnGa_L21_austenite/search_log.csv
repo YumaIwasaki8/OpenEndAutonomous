@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q209_01","2026-09-30T18:02:53Z","exact","primary_publishers","Ni2MnGa experiment","all","two exact primary studies","S0360;S0361","two exact studies"
+"Q209_02","2026-09-30T18:02:53Z","structure","primary_publishers","Ni2MnGa cubic L21","all","parent Fm-3m L21","S0360","high-temperature parent"
+"Q209_03","2026-09-30T18:02:53Z","lattice","primary_publishers","Ni2MnGa austenite lattice 5.833","all","a=5.833A","S0360","temperature-specific lattice"
+"Q209_04","2026-09-30T18:02:53Z","moment","primary_publishers","Ni2MnGa spontaneous moment","all","about4.5muB/f.u.","S0361","itinerant analysis"
+"Q209_05","2026-09-30T18:02:53Z","Tc/transition","primary_publishers","Ni2MnGa Tc martensitic transition","all","Tc363-370K;MT220-235K","S0360;S0361","0K cubic metastability"
+"Q209_06","2026-09-30T18:02:53Z","alternatives","primary_publishers","Ni2MnSn Fe2TiSn alternatives","all","bounded alternatives","S0360","not fully opened"

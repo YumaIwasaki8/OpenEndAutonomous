@@ -1,0 +1,5 @@
+list(material_id = "material_101", iteration_id = "iteration_101", 
+    frozen_at_utc = "2026-09-28T04:15:02Z", formula = "Co2.04Mn0.96Si", 
+    prototype = "L21", site_occupancy = "{\"4a\":{\"Si\":1},\"4b\":{\"Mn\":0.96,\"Co\":0.04},\"4c\":{\"Co\":1},\"4d\":{\"Co\":1}}", 
+    a_bohr = 10.6845115086341, hypothesis = "At matched lattice,4% Co_Mn introduces minority states and lowers P_DOS/P_sigma relative to M100's Mn_Co state,while reduced spin-disorder scattering may lower rho;the host should retain M near5 and Tc above800K.", 
+    criteria = "Support:P_sigma decreases by>=.005 or P_DOS by>=.03 versus M100 while M4.7-5.2 and Tc>=750K;rho improvement is a secondary benefit. Partial:same direction but smaller change or P_sigma remains>=.95 with clear DOS degradation. Refute:P_sigma/DOS improve materially over M100 or magnetic/Tc collapse. Seed excluded;P_sigma>=.95 triggers bz45.")

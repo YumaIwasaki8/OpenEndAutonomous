@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "cnd",
+    "tag":  "",
+    "input":  "input_cnd.in",
+    "output":  "output_cnd.out",
+    "input_sha256":  "A4BD2F475AE1BEF945E99181166092B11497E68228D783A74B28E6FBE478DB0A",
+    "output_sha256":  "9CDAB274F7BB2AF71979779CF588F73D03CC223228F75E918ADC3DD3E9D6EC2F",
+    "potential_file":  "dat/FeCoNiCrCu_lowCr_A1.info",
+    "potential_sha256_after":  "449944B5F2732227FCB388B5D26F7F6E5A2B5C6A3237071DBB86FE828EF2492A",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-07T01:57:56Z",
+    "end_utc":  "2026-10-07T02:00:02Z",
+    "elapsed_sec":  125.6,
+    "exit_code":  0
+}

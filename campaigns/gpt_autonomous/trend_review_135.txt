@@ -1,0 +1,5 @@
+2026-10-01T07:31:12Z
+trend_review_135
+M226 closed weak-exchange Co2VAl branch.
+Decision:exact B2 FeAl marginal-magnetism method control.
+Sources:S0391;S0392

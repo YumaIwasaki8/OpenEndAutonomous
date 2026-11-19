@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "E1B8227D8BE2DA8A03EF98DA02B0579677E874EA7E4FFF710B67C3656E721213",
+    "output_sha256":  "91FA4DEC45DB639567552639851A45F4B972FF27E0CBCB12B7AEF68C3939EB71",
+    "potential_file":  "dat/B2_Co50Ni20Ga30.info",
+    "potential_sha256_after":  "2485752D52726FF2A7FE144FE755106750F41E56ABF2C1E245E0D6C6823C4E07",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-07T08:51:41Z",
+    "end_utc":  "2026-10-07T08:52:14Z",
+    "elapsed_sec":  33.5,
+    "exit_code":  0
+}

@@ -1,0 +1,6 @@
+MATERIAL 088 - Fe0.49Co0.49V0.02 B2 (benchmark; A Fe0.96V0.04 / B Co0.98Fe0.02)
+Spec reload 2026-09-30T16:38:58Z; trend_review_023. Pre-commit correction: placeholder first-author fields replaced with Crossref authors; S0036 reused for Han 2022.
+1. Why: anchor soft-magnet ranking to the commercial Fe-49Co-2V class. Rejected: Fe0.70Co0.25Si0.05 A2 (unanchored), Fe0.49Co0.49V0.02 A2 (quenched), Fe0.40Co0.35Ni0.15Al0.05Ta0.05 A1 (precipitate mechanism).
+2. a 5.40; M 2.213; V -0.46; N(E_F) 9.1/atom; rho 27.3; P_sigma 0.32; Tc 1781 K.
+3. Supported benchmark: commercial class is a Pareto point between 079 and 077.
+

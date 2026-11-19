@@ -1,0 +1,7 @@
+MATERIAL 044 - Co2Mn0.7Fe0.3Si0.7Al0.3 L21 (Mn0.7Fe0.3 4a | Co 8c | Si0.7Al0.3 4b)
+Spec reload 2026-09-29T03:38:35Z; trend_review_011.
+1. Why: Co2Fe host lacks a GGA gap (042/043); Co2Mn gap hosts (009) with iso-electronic Fe+Al to raise Tc. Rejected: uncompensated Fe0.3 (known failure), Sn on Z (no Tc lever), small perturbation of 009.
+2. Results: M 4.97/f.u. (Mn 3.08, Fe 2.93, Co 1.04). DOS up 15.80 / dn 3.18 per cell -> P_DOS 0.665. sigma up 2.679 / dn 0.0075 -> P_sigma 0.9944; rho 16.18. Tc_tc 1005 K.
+3. Partially supported: Tc +75 K vs 009 at 2.7x minority N(E_F); linear series 009-044-002.
+4. Next: a Tc lever without Z-site disorder, or return to CPP-GMR; trend refresh at 050.
+

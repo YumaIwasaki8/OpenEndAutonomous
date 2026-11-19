@@ -1,0 +1,5 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_opposite_seed","complete_diagnostic_excluded",0,"2026-09-27T08:33:28Z","2026-09-27T08:37:00Z","material_062_Mn2VAl0.5Si0.5_L21/runs/run_001_seed","seed excluded"
+"run_002","production_zero_field","complete_valid_zero_field_dos_limited_triggered",0,"2026-09-27T08:37:28Z","2026-09-27T08:48:55Z","material_062_Mn2VAl0.5Si0.5_L21/runs/run_002_zero_field","eligible zero-field chain;DOS invalid"
+"run_003","dos_retry_ewidth2_bz16","complete_invalid_dos_retry_exhausted",1,"2026-09-27T08:49:37Z","2026-09-27T08:51:58Z","material_062_Mn2VAl0.5Si0.5_L21/runs/run_003_dos_retry","bounded DOS retry exhausted"
+"run_004","cnd_dense_bz45_validation","complete_valid_trigger_validation",0,"2026-09-27T08:49:37Z","2026-09-27T09:04:00Z","material_062_Mn2VAl0.5Si0.5_L21/runs/run_004_cnd_dense_validation","bz45 validates near-unit negative P_sigma"

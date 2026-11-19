@@ -1,0 +1,23 @@
+c---------------------- cnd ----------------------
+     cnd   dat/CrVTiAl_cfgI
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     fcc     11.7000 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      35        300    0.005ch
+c    ntyp
+      4
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    SA      1       0      0.000     3   22    1.000000
+    SC      1       0      0.000     3   23    1.000000
+    AlB     1       0      0.000     3   13    1.000000
+    SD      1       0      0.000     3   24    1.000000
+c   natm
+     4
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     SA
+      0.250000    0.250000    0.250000     SC
+      0.500000    0.500000    0.500000     AlB
+      0.750000    0.750000    0.750000     SD
+c------------------------------------------------------------

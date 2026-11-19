@@ -1,0 +1,137 @@
+# Summary schema 4.1 — final campaign record
+
+`summary.csv` has exactly one row per frozen candidate in queue order. `NA` means unavailable and never numeric zero. Proposal fields are byte-for-byte value copies of the frozen proposal table and are immutable after the freeze gate.
+
+## Allowed workflow states
+
+- `execution_status`: `planned`, `running`, `resolved` (final table: `resolved`).
+- `calculation_status`: `converged`, `failed` (final table: `converged`).
+- `analysis_status`: `pending`, `complete`, `complete_with_limitations` (final table: `complete_with_limitations`).
+- `comparison_status`: `pending_partner`, `complete`, `unavailable`, `not_applicable` (final table: `complete`).
+- `hypothesis_outcome`: `supported`, `partially_supported`, `not_supported`, `inconclusive`.
+- `validation_status`: `valid` or a specific limitation state; parser states are retained separately.
+
+## Fields
+
+- `campaign_id` — Frozen proposal field.
+- `candidate_set_id` — Frozen proposal field.
+- `summary_schema_version` — Frozen proposal field.
+- `material_id` — Frozen proposal field.
+- `iteration_id` — Frozen proposal field.
+- `queue_position` — Frozen proposal field.
+- `material_key` — Frozen proposal field.
+- `candidate_dir` — Frozen proposal field.
+- `formula` — Frozen proposal field.
+- `structure` — Frozen proposal field.
+- `composition_json` — Frozen proposal field.
+- `site_occupancy` — Frozen proposal field.
+- `lattice_a_bohr` — Frozen proposal field.
+- `lattice_estimation_basis` — Frozen proposal field.
+- `candidate_role` — Frozen proposal field.
+- `comparison_group_id` — Frozen proposal field.
+- `selection_timestamp_utc` — Frozen proposal field.
+- `proposal_rationale` — Frozen proposal field.
+- `physical_hypothesis` — Frozen proposal field.
+- `target_properties` — Frozen proposal field.
+- `hypothesis_test_criteria` — Frozen proposal field.
+- `planned_comparator_ids` — Frozen proposal field.
+- `selection_evidence_summary` — Frozen proposal field.
+- `theoretical_assumptions` — Frozen proposal field.
+- `initial_magnetic_model` — Frozen proposal field.
+- `baseline_settings` — Frozen proposal field.
+- `planned_property_stages` — Frozen proposal field.
+- `internal_validation_policy` — Frozen proposal field.
+- `expected_benefit` — Frozen proposal field.
+- `main_risks` — Frozen proposal field.
+- `intended_application` — Frozen proposal field.
+- `internet_research_policy` — Frozen proposal field.
+- `internet_research_performed` — Frozen proposal field.
+- `research_mode` — Frozen proposal field.
+- `evidence_status` — Frozen proposal field.
+- `web_research_scope` — Frozen proposal field.
+- `local_evidence_scope` — Frozen proposal field.
+- `web_research_reviewed_at_utc` — Frozen proposal field.
+- `local_evidence_reviewed_at_utc` — Frozen proposal field.
+- `research_review_id` — Frozen proposal field.
+- `evidence_cutoff_utc` — Frozen proposal field.
+- `key_references` — Frozen proposal field.
+- `evidence_to_proposal` — Frozen proposal field.
+- `novelty_assessment` — Frozen proposal field.
+- `novelty_status` — Frozen proposal field.
+- `nearest_prior_art` — Frozen proposal field.
+- `research_limitations` — Frozen proposal field.
+- `execution_status` — Mutable execution/provenance field.
+- `calculation_status` — Mutable execution/provenance field.
+- `run_count` — Mutable execution/provenance field.
+- `solver_invocation_count` — Mutable execution/provenance field.
+- `retry_count` — Mutable execution/provenance field.
+- `selected_run_ids` — Mutable execution/provenance field.
+- `property_status` — Mutable execution/provenance field.
+- `validation_status` — Mutable analysis/comparison field.
+- `scientific_limitations` — Mutable analysis/comparison field.
+- `analysis_status` — Mutable analysis/comparison field.
+- `comparison_status` — Mutable analysis/comparison field.
+- `hypothesis_outcome` — Mutable analysis/comparison field.
+- `result_analysis` — Mutable analysis/comparison field.
+- `cross_material_comparison` — Mutable analysis/comparison field.
+- `literature_comparison` — Mutable analysis/comparison field.
+- `comparison_source_ids` — Mutable analysis/comparison field.
+- `device_applications` — Mutable analysis/comparison field.
+- `application_rationale` — Mutable analysis/comparison field.
+- `device_requirements_missing` — Mutable analysis/comparison field.
+- `synthesis_feasibility` — Mutable analysis/comparison field.
+- `recommended_validation` — Mutable analysis/comparison field.
+- `future_work_recommendation` — Mutable analysis/comparison field.
+- `application_confidence` — Mutable analysis/comparison field.
+- `updated_utc` — Mutable analysis/comparison field.
+- `evidence_files` — Mutable analysis/comparison field.
+- `file` — Parser-derived numerical, geometry, stage, or normalization field.
+- `folder` — Parser-derived numerical, geometry, stage, or normalization field.
+- `status` — Parser-derived numerical, geometry, stage, or normalization field.
+- `brvtyp` — Parser-derived numerical, geometry, stage, or normalization field.
+- `a_bohr` — Parser-derived numerical, geometry, stage, or normalization field.
+- `a_ang` — Parser-derived numerical, geometry, stage, or normalization field.
+- `c_over_a` — Parser-derived numerical, geometry, stage, or normalization field.
+- `natm_cell` — Parser-derived numerical, geometry, stage, or normalization field.
+- `natm_real` — Parser-derived numerical, geometry, stage, or normalization field.
+- `total_energy_raw_Ry` — Parser-derived numerical, geometry, stage, or normalization field.
+- `total_energy_Ry_atom` — Parser-derived numerical, geometry, stage, or normalization field.
+- `total_energy_eV_atom` — Parser-derived numerical, geometry, stage, or normalization field.
+- `fermi_energy_Ry` — Parser-derived numerical, geometry, stage, or normalization field.
+- `fermi_energy_eV` — Parser-derived numerical, geometry, stage, or normalization field.
+- `total_moment_cell` — Parser-derived numerical, geometry, stage, or normalization field.
+- `total_moment_atom` — Parser-derived numerical, geometry, stage, or normalization field.
+- `element_spin_moments` — Parser-derived numerical, geometry, stage, or normalization field.
+- `element_orbital_moments` — Parser-derived numerical, geometry, stage, or normalization field.
+- `curie_temp_K` — Parser-derived numerical, geometry, stage, or normalization field.
+- `J1_meV` — Parser-derived numerical, geometry, stage, or normalization field.
+- `J1_dist_bohr` — Parser-derived numerical, geometry, stage, or normalization field.
+- `dos_up_ef` — Parser-derived numerical, geometry, stage, or normalization field.
+- `dos_down_ef` — Parser-derived numerical, geometry, stage, or normalization field.
+- `dos_total_ef` — Parser-derived numerical, geometry, stage, or normalization field.
+- `P_DOS` — Parser-derived numerical, geometry, stage, or normalization field.
+- `conductivity_total` — Parser-derived numerical, geometry, stage, or normalization field.
+- `conductivity_up` — Parser-derived numerical, geometry, stage, or normalization field.
+- `conductivity_down` — Parser-derived numerical, geometry, stage, or normalization field.
+- `P_sigma` — Parser-derived numerical, geometry, stage, or normalization field.
+- `resistivity_micro_ohm_cm` — Parser-derived numerical, geometry, stage, or normalization field.
+- `parser_version` — Parser-derived numerical, geometry, stage, or normalization field.
+- `parser_validation_status` — Parser-derived numerical, geometry, stage, or normalization field.
+- `parser_issues` — Parser-derived numerical, geometry, stage, or normalization field.
+- `parser_stage_status` — Parser-derived numerical, geometry, stage, or normalization field.
+- `b_over_a` — Parser-derived numerical, geometry, stage, or normalization field.
+- `input_c_over_a` — Parser-derived numerical, geometry, stage, or normalization field.
+- `cell_volume_bohr3` — Parser-derived numerical, geometry, stage, or normalization field.
+- `Tc_j_K` — Parser-derived numerical, geometry, stage, or normalization field.
+- `Tc_tc_K` — Parser-derived numerical, geometry, stage, or normalization field.
+- `Tc_source` — Parser-derived numerical, geometry, stage, or normalization field.
+- `J1_dist_over_a` — Parser-derived numerical, geometry, stage, or normalization field.
+- `J1_status` — Parser-derived numerical, geometry, stage, or normalization field.
+- `orbital_status` — Parser-derived numerical, geometry, stage, or normalization field.
+- `magnetic_branch` — Parser-derived numerical, geometry, stage, or normalization field.
+- `last_scf_log10_error` — Parser-derived numerical, geometry, stage, or normalization field.
+- `normalization` — Parser-derived numerical, geometry, stage, or normalization field.
+
+## Units and interpretation
+
+Lattice lengths are bohr unless `_ang`; energies are Ry or eV as named; moments are muB per normalized real atom; Tc is K; conductivity is the solver/parser quantity; resistivity is micro-ohm cm. `P_DOS` and `P_sigma` are signed dimensionless polarizations. Prototype aliases are FCC→A1, BCC→A2, and DO3→D03; C1b is canonicalized only in parser helper keys.

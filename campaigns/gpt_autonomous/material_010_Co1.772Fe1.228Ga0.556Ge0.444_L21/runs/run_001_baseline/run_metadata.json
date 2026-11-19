@@ -1,0 +1,5 @@
+list(material_id = "material_010", run_id = "run_001", frozen_at_utc = "2026-09-26T07:45:47Z", 
+    hypothesis = "Fe0.114Co0.886 disorder on both X sites at the S0030 composition will shift EF toward a minority pseudogap and raise P_DOS above material_009, while retaining P_sigma>=0.93, rho<=16 and Tc>=1000 K.", 
+    criteria = "Supported if P_DOS>0.1553, P_sigma>=0.93, rho<=16 and Tc_tc>=1000; partially supported if the DOS gain occurs with moderate transport degradation; refuted if P_DOS fails to rise or P_sigma<0.90 or rho>30; inconclusive if required stages fail.", 
+    settings = list(a_bohr = 10.85, occupancy = list(X = c(Co = 0.886, 
+    Fe = 0.114), Y = c(Fe = 1), Z = c(Ga = 0.556, Ge = 0.444))))

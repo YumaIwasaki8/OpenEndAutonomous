@@ -1,0 +1,25 @@
+c---------------------- j ----------------------
+     j   dat/NCMA_typeIas
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     fcc     11.0500 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      8        300    0.005ch
+c    ntyp
+      4
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    A       1       0      0.000     3   25    1.000000
+    B       2       0      0.000     3   28    0.900000
+                                            24    0.100000
+    C       1       0      0.000     3   13    1.000000
+    D       2       0      0.000     3   24    0.900000
+                                            28    0.100000
+c   natm
+     4
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     A
+      0.250000    0.250000    0.250000     B
+      0.500000    0.500000    0.500000     C
+      0.750000    0.750000    0.750000     D
+c------------------------------------------------------------

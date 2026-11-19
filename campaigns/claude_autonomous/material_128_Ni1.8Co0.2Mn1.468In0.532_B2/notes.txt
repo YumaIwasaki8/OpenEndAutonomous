@@ -1,0 +1,6 @@
+MATERIAL 128 - Ni45Co5Mn36.7In13.3 in B2 order ((Ni0.9Co0.1) | (Mn0.734In0.266))
+Spec reload 2026-10-04T04:22:59Z; trend_review_038 (T34, third and final).
+1. Why: test the documented order effect (S0182) at the 126 composition with the calibrated method. Rejected: Ni0.40Co0.10Mn0.367In0.133 (predictable), Ni0.37Co0.13Mn0.34Ti0.16 (unverified composition), Co0.50Fe0.125Mn0.125Si0.25 (premature exit, redundant).
+2. Fit 11.414. M 6.60; Mn 3.76, Co 1.20, Ni 0.48. j failed in fcc 4-site cell (apairs symmetry) -> sc 2-site run_004 (E, moments, Tc cross-check passed): Mn-Ni 6.29, Mn-Co 12.89, Mn-Mn(a/2) -5.45 meV. Tc_tc 337 K (L21 432), Tc_j 316. rho 13.6; P_sigma 0.70; P_DOS -0.33. B2 is 5.10 mRy/cell above L21.
+3. Supported: order lowers Tc by 95 K via AFM Mn-Mn pairs. T34 closed.
+

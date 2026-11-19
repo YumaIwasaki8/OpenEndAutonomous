@@ -1,0 +1,25 @@
+c---------------------- cnd ----------------------
+     cnd   dat/CFASCu
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     fcc     10.6600 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      35        300    0.005ch
+c    ntyp
+      4
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    A       2       0      0.000     3   26    0.900000
+                                            29    0.100000
+    C       1       0      0.000     3   27    1.000000
+    Z       2       0      0.000     3   13    0.100000
+                                            14    0.900000
+    D       1       0      0.000     3   27    1.000000
+c   natm
+     4
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     A
+      0.250000    0.250000    0.250000     C
+      0.500000    0.500000    0.500000     Z
+      0.750000    0.750000    0.750000     D
+c------------------------------------------------------------

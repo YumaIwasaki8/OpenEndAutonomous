@@ -1,0 +1,4 @@
+list(material_id = "material_127", run_id = "run_003", frozen_at_utc = "2026-09-28T15:15:19Z", 
+    uncertainty = "bz35 transport mesh sensitivity after P_sigma trigger", 
+    comparator = "run_002 cnd bz35", acceptance_tolerance = "retain sign and P_sigma>=0.98;report numerical delta", 
+    stopping_condition = "exactly one bz45 cnd run", dependency = "run_002 validated zero-field potential")

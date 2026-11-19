@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q196_01","2026-09-30T12:34:33Z","exact","primary_publishers","Fe2NiAl Physica B420","all","exact systematic study","S0343","one systematic study"
+"Q196_02","2026-09-30T12:34:33Z","structure","primary_publishers","Fe2NiAl ordered Hg2CuTi","all","superlattice peaks/high order","S0343","XRD order sensitivity"
+"Q196_03","2026-09-30T12:34:33Z","lattice","primary_publishers","Fe2NiAl a5.778","all","measured","S0343","room temperature"
+"Q196_04","2026-09-30T12:34:33Z","moment","primary_publishers","Fe2NiAl moment4.46","all","measured and calculated","S0343","bulk"
+"Q196_05","2026-09-30T12:34:33Z","Curie","primary_publishers","Fe2NiAl Tc691C","all","measured","S0343","reported in Celsius"
+"Q196_06","2026-09-30T12:34:33Z","mechanism","primary_publishers","Fe2NiZ covalency band splitting","all","group-III weaker covalency","S0343","no direct P_sigma"

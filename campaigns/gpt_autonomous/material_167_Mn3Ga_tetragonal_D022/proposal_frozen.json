@@ -1,0 +1,4 @@
+list(material_id = "material_167", frozen_at_utc = "2026-09-29T15:43:18Z", 
+    formula = "Mn3Ga", a_bohr = 7.3931755173734, c_over_a = 1.8140480024538, 
+    hypothesis = "Removing Fe stabilizes the known Mn2b-Mn4d ferrimagnetic compensation while retaining strong exchange and polarized bands.", 
+    criteria = "Supported:abs(M)0.5-2.0,Tc>=650,rho<=250,abs(P_sigma)>=.50. Partial:any three including M and Tc. Refute:abs(M)>3,Tc<450,rho>500 or abs(P_sigma)<0.05. abs(P_sigma)>=.95 triggers exactly one bz45 cnd.")

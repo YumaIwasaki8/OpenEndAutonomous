@@ -1,0 +1,6 @@
+MATERIAL 142 - Co0.65Ni0.12Fe0.23 A2 (Co-rich bcc CoNiFe)
+Spec reload 2026-10-04T17:03:57Z; trend_review_046.
+1. Why: carry the 141-validated majority short circuit to the high-Bs Co-rich bcc CoNiFe corner. Rejected: Co0.65Ni0.12Fe0.23 A1 (lower-Bs phase, close to 141), Ni0.30Co0.30Fe0.30Cu0.10 A1 (unverified mechanism, M/Tc dilution), Ni0.25Co0.25Fe0.25Cr0.25 A1 (non-collinear).
+2. Fit 5.349; M 1.82 (1.86 T); P_sigma 0.898; rho 4.16 (mesh 60: 4.31); P_DOS -0.73; Tc_tc 1508 K.
+3. Partially supported (M narrowly short). Lowest residual rho in the campaign at P_sigma 0.9; exploitation signal.
+

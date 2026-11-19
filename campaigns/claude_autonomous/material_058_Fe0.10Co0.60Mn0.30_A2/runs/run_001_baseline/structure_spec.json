@@ -1,0 +1,1 @@
+{"potential_name":"Fe10Co60Mn30_A2_a539","brvtyp":"bcc","a":5.39,"c_over_a":1.0,"sdftyp":"pbe","magtyp":"mag","reltyp":"sra","types":[{"name":"FCM","comps":[[26,0.10],[27,0.60],[25,0.30]]}],"atoms":[[0,0,0,"FCM"]],"stage":{"go":{"bzqlty":12},"dos":{"bzqlty":16},"j":{"bzqlty":12},"tc":{"bzqlty":12},"cnd":{"bzqlty":40}}}

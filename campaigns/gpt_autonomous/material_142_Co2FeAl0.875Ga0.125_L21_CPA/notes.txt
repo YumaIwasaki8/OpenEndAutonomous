@@ -1,0 +1,5 @@
+Material142 final
+Low-dose Ga retained a strong Co2FeAl-like state:validated P_sigma0.967426,rho6.04 micro-ohm-cm,Tc1275.7K and M4.9012. P_DOS0.3886 is just below the frozen .40 threshold,so the perturbation is useful but does not establish a new DOS-polarization frontier.
+Versus ordered M111,P_DOS 0.4003->0.3886,P_sigma 0.974230->0.967426,rho 5.51->6.04,Tc 1288.7->1275.7K,M 4.8916->4.9012. Ga retains transport and exchange quality with modest changes but does not improve the parent on the registered balanced objectives.
+S0001 supports the Co2FeAl parent and 5.70A lattice anchor;S0288 supports ordered Co2FeGa/Co2FeAl endpoint plausibility. Neither supplies an exact Al0.875Ga0.125 Kubo comparator,so the calculated P_sigma0.967426 remains method-specific.
+Treat M142 as a bounded informative point,not an exploitation trigger:it nearly reproduces M111 but does not improve the parent. Do not subdivide Al/Ga immediately;after full reload choose a distinct synthesis-supported mechanism with potential to move P_DOS or device-relevant transport materially.

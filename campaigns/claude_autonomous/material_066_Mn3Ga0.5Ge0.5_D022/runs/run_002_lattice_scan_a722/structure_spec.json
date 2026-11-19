@@ -1,0 +1,2 @@
+{"potential_name":"Mn3GaGe_D022f_a72944","brvtyp":"bct","a":7.22,"c_over_a":1.8591,"sdftyp":"pbe","magtyp":"mag","reltyp":"sra","types":[{"name":"Z","comps":[[31,0.50],[32,0.50]]},{"name":"Mb","comps":[[25,1.0]]},{"name":"Md","comps":[[25,1.0]]}],"atoms":[[0,0,0,"Z"],[0,0,0.92955,"Mb"],[0,0.5,0.464775,"Md"],[0.5,0,0.464775,"Md"]],"stage":{"go":{"bzqlty":8},"dos":{"bzqlty":12},"j":{"bzqlty":8},"tc":{"bzqlty":8},"cnd":{"bzqlty":35}}}
+

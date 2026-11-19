@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "D48BED8A53AFDDD6A782971706AFE5BB0AB906C4B971AC89294A76491AFB38D1",
+    "output_sha256":  "15BBC384ED07D55CC5ADDCFCB73CF5A245E61E8AF4C49AA67F677EE98F5C80E7",
+    "potential_file":  "dat/MAG_L10s2.info",
+    "potential_sha256_after":  "F8591F34535F0099B4022A4CF9D34AF4DC6EF4706C6A2EFC17B380DE8AB6C0C5",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-03T09:23:16Z",
+    "end_utc":  "2026-10-03T09:24:27Z",
+    "elapsed_sec":  70.2,
+    "exit_code":  0
+}

@@ -1,0 +1,5 @@
+Material240 final
+Ideal ordered L21 Co2FeSn gives M5.4543muB/f.u. (Fe2.8394,Co1.3061 each),Tc1055.0K,P_DOS-0.5453,bz35 P_sigma0.9746/rho4.85 and exactly-one bz45 P_sigma0.9766/rho4.56.The high-moment/high-Tc/low-rho parent is internally strong,but it represents a metastable optimized cell rather than equilibrium bulk or a specific strained film.
+M239 CoTiSb was M0 with rho552753;M240 Co2FeSn is M5.4543,Tc1055.0K and rho4.56.This intended semiconductor-to-high-moment-metal contrast is structural/electron-count information,not a device ranking.
+S0060 reports ordered films M5.08-5.18 and Tc995-1123K;calculated M5.4543/Tc1055.0K lie inside those ranges.S0419 ideal theory gives a6.013A,M5.994;moment is lower by-0.540muB but the high-current-polarization parent persists.S0418 shows disorder/annealing sensitivity.
+Retain Co2FeSn as a strong ideal metastable ordered-film parent only.Do not claim equilibrium bulk stability or guaranteed film polarization;disorder/lattice/SOC validation is required,and immediate family exploitation is blocked by phase uncertainty.

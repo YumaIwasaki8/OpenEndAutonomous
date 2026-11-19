@@ -1,0 +1,5 @@
+Material120 final
+Corrected ordered CoFeMnGe recovers the expected near4muB state(M4.0567) and low rho48.88,with high P_DOS0.8405 but only moderate P_sigma0.5043 and Tc420.2K. Thus PCAR0.70 does not transfer quantitatively to this ordered Kubo/SRA model,and DO3 disorder/method differences remain plausible causes.
+Versus M119,P_sigma rises from0.1226 to0.5043 and rho drops by31.44,but Tc falls by915.7K. Versus M118,Tc rises by187.5K while P_sigma falls by0.3850;M120 occupies an intermediate trade-off rather than dominating.
+S0260 reports M4.2,Tc711-750K,PCAR P0.70+/-0.01 and rho310microohmcm;the corrected ordered calculation gives M4.0567,Tc420.2K,P_sigma0.5043 and rho48.88. Moment agrees best;transport/exchange differences cannot be assigned solely to disorder because measurement and model definitions differ.
+Close the one-material PCAR benchmark:moderate P_sigma and Tc do not justify local exploitation. Next seek a distinct source-quantified disorder model or validated campaign family that raises Tc without the M119 transport collapse.

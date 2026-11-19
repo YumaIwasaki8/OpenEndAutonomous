@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q139_01","2026-09-28T21:07:55Z","exact","web_primary_publishers","Fe2Cr0.75Co0.25Si lattice spin polarization","all","exact x=.25 identified as half-metallic candidate","S0285","no matched Kubo"
+"Q139_02","2026-09-28T21:07:55Z","mechanism","web_primary_publishers","Fe2Cr1-xCoxSi Co substitution phase purity Curie temperature","all","Co raises Tc and phase purity;too much Co may lower polarization","S0285","GGA+U/equilibrium differences"
+"Q139_03","2026-09-28T21:07:55Z","recent","web_primary_publishers","2024 2025 Fe2CrSi Heusler spintronics","2024-2026","mechanosynthesis and annealing evidence verified","S0286;S0287","not exact composition"
+"Q139_04","2026-09-28T21:07:55Z","alternative","web_primary_publishers","Fe2Cr0.5Co0.5Si annealing","2024-2026","x=.5 recent single-phase anchor","S0286","different x"
+"Q139_05","2026-09-28T21:07:55Z","local_exploitation","web_primary_publishers","Co2MnGe1-xSix finer interpolation","all","branch closed by M138","S0270","stopping rule"

@@ -1,0 +1,5 @@
+list(material_id = "material_085", iteration_id = "iteration_085", 
+    frozen_at_utc = "2026-09-27T20:04:56Z", formula = "CrMnAs", 
+    prototype = "C1b", ordering = "As0,Cr.25,Mn.5,Vc.75", a_bohr = 10.7903361716131, 
+    hypothesis = "At the S0208 CrMnAs C1b ordering and lattice,Cr and Mn converge antiparallel near -2.6/+2.7 muB,net moment remains near zero,and ordered Cr-Mn-As hybridization yields |P_DOS|>.90 and |P_sigma|>.80 with lower rho than M084.", 
+    criteria = "Support:opposed Cr/Mn,|M|<.15,|P_DOS|>.90,|P_sigma|>.80,rho<300. Partial:opposition and small M plus either polarization bound. Refute:parallel Cr/Mn,|M|>1,both |P|<.30 or rho>1000. Small-net policy skips j/tc;P_sigma>=.95 triggers one bz45 cnd check;large disagreement may justify one alternate-order internal run.")

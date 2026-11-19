@@ -1,0 +1,5 @@
+2026-09-30T20:54:49Z
+trend_review_127
+M213-M216 include one policy exclusion,qualified C1b benchmark,failed Co2Ti pair,and supported Co2MnSn.
+Decision:independent MnSb NiAs magnetostructural topology.
+Sources:S0377;S0378

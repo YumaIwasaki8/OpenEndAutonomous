@@ -1,0 +1,6 @@
+list(material_id = "material_209", frozen_at_utc = "2026-09-30T18:02:53Z", 
+    formula = "Ni2MnGa", material_key = "Ga0.25000000Mn0.25000000Ni0.50000000|L21", 
+    a_bohr = 11.0227724849421, a_ang = 5.833, site_occupancy = list(
+        `8c` = list(Ni = 1), `4a` = list(Ga = 1), `4b` = list(
+            Mn = 1)), source_ids = c("S0360", "S0361"), hypothesis = "Experimental-lattice cubic Ni2MnGa retains the measured 4-5muB ferromagnetic moment and 350-400K exchange scale, while direct-current polarization distinguishes a magnetic shape-memory metal from a half-metal.", 
+    criteria = "Supported:M3.5-5.0,Tc250-500,rho<=200,absP>=.30.Partial:any three including M.Refute:M<2,Tc<150,rho>600 or absP<.10.")

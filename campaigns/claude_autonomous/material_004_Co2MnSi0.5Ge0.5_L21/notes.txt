@@ -1,0 +1,9 @@
+MATERIAL 004 - Co2MnSi0.5Ge0.5 L21 (isoelectronic Z disorder at 29.0 e/f.u.)
+Spec reload 2026-09-28T10:21:15Z.
+1. Why: materials 002/003 showed rho penalty from valence/d contrast disorder at 29.0 e (19.0, 42.3 uOhm cm). Isoelectronic Si/Ge tests valence-contrast mechanism. Rejected: Co2FeGa0.5Ge0.5 (deferred benchmark, 29.5 e gap edge), Co2Mn0.75Fe0.25Si (reported series), CoFeMnSi (family hypothesis still open).
+2. Results run_001: M 5.0023 muB/f.u.; Mn 3.17, Co 0.97, Si -0.09, Ge -0.08. DOS up 17.78 / dn 1.23 -> P_DOS 0.871 (0.865 at bzqlty 16). sigma up 6.901 / dn 0.0042 -> P_sigma 0.9988; rho 6.296 (6.342 at bzqlty 45) uOhm cm. Tc_tc 851 K (Tc_j 851); Co-Mn 13.0 meV.
+3. Partially supported (Tc < 900 K); central mechanism supported.
+4. Mechanism: rho set by valence/d contrast of disordered species; isoelectronic disorder nearly transparent to majority carriers.
+5. Application: CPP-GMR/MTJ electrode, supported_bulk_screen.
+6. Next: raise Tc while keeping valence-matched disorder; antisite robustness test.
+

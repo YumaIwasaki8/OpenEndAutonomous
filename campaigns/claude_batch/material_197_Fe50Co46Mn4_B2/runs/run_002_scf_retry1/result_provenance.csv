@@ -1,0 +1,6 @@
+"property","stage","source_file","source_line","block","units","normalization","bzqlty","edelt_Ry"
+"SCF_energy_moment_and_sites","go","campaigns/claude_batch/material_197_Fe50Co46Mn4_B2/runs/run_002_scf_retry1/output_go.out",9,1,"Ry;muB;per_real_atom","actual_cell_or_intensive",8,0.001
+"dos","dos","campaigns/claude_batch/material_197_Fe50Co46Mn4_B2/runs/run_002_scf_retry1/output_dos.out",9,1,"states/Ry/cell;fraction","actual_cell_or_intensive",10,0.001
+"j","j","campaigns/claude_batch/material_197_Fe50Co46Mn4_B2/runs/run_002_scf_retry1/output_j.out",9,1,"meV;bohr;K","actual_cell_or_intensive",8,0.001
+"tc","tc","campaigns/claude_batch/material_197_Fe50Co46Mn4_B2/runs/run_002_scf_retry1/output_tc.out",9,1,"K","actual_cell_or_intensive",8,0.001
+"cnd","cnd","campaigns/claude_batch/material_197_Fe50Co46Mn4_B2/runs/run_002_scf_retry1/output_cnd.out",9,1,"a.u.;micro-ohm cm;fraction","actual_cell_or_intensive",35,0.001

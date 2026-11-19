@@ -1,0 +1,5 @@
+list(material_id = "material_061", run_id = "run_002", created_utc = "2026-09-27T08:02:00Z", 
+    dependency = "potential copied from run_001_seed after convergence", 
+    eligibility = "production;all type fields exactly zero", 
+    settings = list(a_bohr = 11.2400909892741, fields = "all zero", 
+        prototype = "L21"))

@@ -1,0 +1,1 @@
+{"run_id":"run_001_baseline","purpose":"scan centre (a=11.06), default start, L21 (Mn0.9V0.1)2VGa","hypothesis":"V_Mn alone: |P_sigma| <= 0.70, P_DOS > -0.85","acceptance_and_stopping":"go at 10.96/11.06/11.16; one extension; props at minimum","settings":"fcc 4-site L21, 8/12/8/8, cnd 35, PBE SRA","scf_file":"output_go.out","retry_count":0,"depends_on":"none","notes":""}

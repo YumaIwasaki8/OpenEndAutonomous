@@ -1,0 +1,5 @@
+2026-10-02T11:17:42Z
+trend_review_167
+M258 validates ZrFe2 moment but keeps weak P and high mean-field Tc.
+Decision:symmetry-safe C16 Co2B endpoint comparison.
+Sources:S0455;S0467;S0468

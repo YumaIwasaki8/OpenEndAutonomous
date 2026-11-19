@@ -1,0 +1,5 @@
+Material 017 final interpretation
+M=2.9747 P_DOS=0.912266 P_sigma_bz45=0.971718 rho_bz45=47.99753 Tc_j=453.876 Tc_tc=478.037
+Mesh sensitivity dP=+0.002549 drho=+0.256%
+Hypothesis supported: exact moment and two strong polarization metrics; known Tc underestimation remains.
+New ordered-quaternary Pareto point; local Cr-family exploitation is required next.

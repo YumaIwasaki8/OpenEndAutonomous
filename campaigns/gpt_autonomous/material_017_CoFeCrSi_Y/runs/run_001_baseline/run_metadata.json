@@ -1,0 +1,5 @@
+list(material_id = "material_017", run_id = "run_001", frozen_at_utc = "2026-09-26T10:47:37Z", 
+    hypothesis = "The S0037 ordered Fe/Cr/Co/Si occupancy will converge near the three-muB Slater-Pauling state and restore strong DOS/Kubo polarization relative to M016, with Tc between the S0038 517 K theory and S0036 790 K experiment.", 
+    criteria = "Supported if moment=2.5-3.5,P_DOS>0.60,P_sigma>0.85,rho<50,Tc_tc=450-850; partially supported if moment/Tc match but one polarization criterion misses; refuted if both polarizations<0.5 or moment lies outside 2-4; inconclusive on stage failure.", 
+    settings = list(a_bohr = 10.601, occupancy = list(A = c(Fe = 1), 
+        B = c(Cr = 1), C = c(Co = 1), D = c(Si = 1))))

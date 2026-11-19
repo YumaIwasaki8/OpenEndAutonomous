@@ -1,0 +1,7 @@
+list(material_id = "material_046", run_id = "run_002", registered_before_launch_utc = "2026-09-27T03:13:49Z", 
+    documented_after_completion_utc = "2026-09-27T03:19:18Z", 
+    uncertainty = "baseline bz35 P_sigma=.3982 was a mechanistic surprise relative to M036=.8955", 
+    comparator = "run_001 baseline", settings = "cnd bz45;identical copied converged potential", 
+    acceptance_tolerance = "campaign transport standard |delta P_sigma|<=.03 and |relative delta rho|<=.20", 
+    stopping_condition = "one dense check; if tolerance fails select dense result,report range/mesh sensitivity,and close with limitations rather than extending a marginal mesh chain", 
+    registration_note = "Reason and run were registered in runs.csv/campaign_state before launch; this detailed metadata file was completed after execution and is not represented as contemporaneous.")

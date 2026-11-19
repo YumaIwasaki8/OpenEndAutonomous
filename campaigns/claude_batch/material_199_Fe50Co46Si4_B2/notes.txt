@@ -1,0 +1,34 @@
+MATERIAL material_199 - Fe50Co46Si4 (B2) - queue 199 - key Co0.46000000Fe0.50000000Si0.04000000|B2
+Updated 2026-10-08T17:09:00Z (final cross-material pass)
+
+14.1 Why proposed (frozen Phase A rationale, unchanged)
+B2-ordered FeCo with 8% of the Co sublattice replaced by Si (Fe50Co46Si4): ordered counterpart of the A2 FeCo-Si series; tests whether site-selective substitution on Co sites keeps the higher B2 moment/polarization.
+Hypothesis: B2 Fe50Co46Si4 has moment per atom >= the A2 Fe49Co49Si2 partner and lower resistivity than the A2 Fe47Co47Si6 partner (ordering reduces scattering).
+Test criteria: supported if the converged moment per atom and mean-field Tc(tc) satisfy the stated direction/threshold relative to the planned comparator; partially_supported if only moment or Tc criterion holds; not_supported if both fail; inconclusive if SCF/tc missing
+Planned comparators: material_198;material_200; literature: S018 (CPA, order effects in Fe-Co)
+Evidence status at freeze: limited (S012: Lattice constant (table of elemental lattice constants) (Wikipedia contributors, accessed 2026-10-08) https://en.wikipedia.org/wiki/Lattice_constant [database_record] | S018: Magnetic anisotropy energy of disordered tetragonal Fe-Co systems from ab initio alloy theory (I. Turek, J. Kudrnovsky, K. Carva, 2012) doi:10.1103/PhysRevB.86.174430 [abstract_only])
+
+14.2 What the results mean
+Calculation: converged; attempts: baseline: status=converged valid=valid err=-6.038
+Stages: go=converged(valid); dos=calculated(fixed_potential:explicit_SCF_dependency); j=calculated(fixed_potential:explicit_SCF_dependency); tc=calculated(fixed_potential:explicit_SCF_dependency); cnd=calculated(fixed_potential:explicit_SCF_dependency)
+Converged SCF (runs/run_001_baseline, 0 retries). M_cell=4.274 muB (2.137 muB/real atom; Zt=16.60, VEC=8.300). DOS(EF) up/down=4.54/18.76 states/Ry/cell -> P_DOS=-0.610; Kubo-Greenwood P_sigma=0.800, rho=16.79 muOhm cm; mean-field Tc(tc)=1737 K (Tc(j,1.5a)=1646 K); J1 status multiple_inequivalent_nearest_bonds:see_nearest_exchange_pairs. Site moments: A:Fe x=1.000 m=+2.687; B:Co x=0.920 m=+1.801; B:Si x=0.080 m=-0.112. Hypothesis test: B2 mu_atom 2.137 vs A2(2%) 2.120; B2 rho 16.79 vs A2(6%) 21.29 muOhm cm. Small induced antiparallel sp moments (Si-0.11) are ordinary hybridization-induced polarization. Mean-field Tc is an upper-bound-type estimate (S002, S006, S011). Parser validation: valid; issues: none.
+Hypothesis outcome: supported
+
+14.3 Comparison with frozen candidates and literature
+Cross-material (complete): A2 2% partner material_162 (Co49Fe49Si2 A2): M_cell=2.120 muB, mu_atom=2.120, P_DOS=-0.638, P_sigma=0.780, rho=11.09 muOhm cm, Tc(tc)=1706 K | A2 6% partner material_163 (Co47Fe47Si6 A2): M_cell=1.996 muB, mu_atom=1.996, P_DOS=-0.603, P_sigma=0.686, rho=21.29 muOhm cm, Tc(tc)=1600 K | planned comparator material_198 (Fe50Co46Al4 B2): M_cell=4.293 muB, mu_atom=2.147, P_DOS=-0.629, P_sigma=0.906, rho=8.35 muOhm cm, Tc(tc)=1773 K | planned comparator material_200 (Fe50Co46Ga4 B2): M_cell=4.318 muB, mu_atom=2.159, P_DOS=-0.648, P_sigma=0.882, rho=8.94 muOhm cm, Tc(tc)=1773 K
+Literature: No verified quantitative comparator was identified in the inspected sources.
+(Spin-polarization convention: (up-down)/(up+down) with AkaiKKR spin 1 = up; P_DOS and P_sigma are not PCAR or TMR values.)
+
+14.4 Possible use
+High-saturation soft-magnetic core / write-pole material (bulk screen): mu_atom=2.137 muB, Tc(tc)=1737 K, rho=16.79 muOhm cm [application_confidence=supported_bulk_screen]
+Rationale: mu_atom>=2.0 muB and Tc(tc)>=1000 K meet the high-Bs screen
+Missing evidence: magnetocrystalline anisotropy and magnetostriction (not computed), coercivity, permeability spectrum, finite-temperature magnetization, mechanical properties
+
+14.5 Synthesis plausibility
+B2 order is the common partially ordered state of Heusler films and of FeCo; formation energy and order-disorder temperature were not computed. Raw total energies of different compositions were not used for stability claims.
+Recommended next validation: Total-energy/lattice relaxation and a k-mesh/broadening check of P_DOS/P_sigma; DLM or finite-temperature treatment for Tc; for electrodes, interface/tunneling calculations
+
+14.6 Future work (recommendation only; not executed in this campaign)
+Future (not authorized here): MAE/magnetostriction with SOC; SRO/ordering energetics
+
+Limitations: Estimated (unrelaxed) lattice; collinear scalar-relativistic PBE single-site CPA; no SRO/SOC; fixed-potential property stages; mesh/broadening sensitivity not tested (no internal sensitivity runs planned). 

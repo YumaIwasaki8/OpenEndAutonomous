@@ -1,0 +1,7 @@
+MATERIAL 270 - Co2(Fe0.95Cu0.05)(Si0.85Al0.15), L21 with 10% DO3-type Fe/Co swap (count-neutral 30 e)
+Spec reload 2026-10-09T03:03:50Z; trend_review_099.
+1. Why: transfer of the B2 count rule (T135) to the order-tolerant Co2FeSi antisite host 170. Rejected: Co2Fe0.9Cu0.1Al0.3Si0.7 (dose confound), Co2FeAl0.1Si0.9 (bracketed by 170/176), Co2Fe0.9Ni0.1Al0.2Si0.8 (not closed-shell).
+2. Scan 10.61/10.67/10.73 bracketed (vertex 10.659). P_sigma 0.9921, sigma_dn 0.0168, sigma_up 4.24, rho 10.22, Tc_tc 1098 K, M 1.179.
+3. Frozen predicates: not_supported (only (a)); mechanism: H-count supported (minority filter kept at exactly 30 e). Majority factors multiply (antisite x solute), rho +56%.
+4. T137. 190's swap sensitivity was a count effect. Next: decision 271 from these observations; trend refresh due at 280.
+

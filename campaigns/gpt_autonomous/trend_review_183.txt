@@ -1,0 +1,5 @@
+2026-10-03T00:44:46Z
+trend_review_183
+M275 closed as solver-mapping error without physical promotion.
+Decision:CrSe NiAs forced-collinear limitation audit.
+Sources:S0518;S0519;S0520

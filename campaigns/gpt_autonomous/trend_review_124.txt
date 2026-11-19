@@ -1,0 +1,5 @@
+2026-09-30T20:07:02Z
+trend_review_124
+M212-M215 covered nonmagnetic control,C1b correction,and weak Co2Ti pair.
+Decision:distinct high-moment Co2MnSn RPES benchmark;avoid ideal half-metal overclaim.
+Source:S0372

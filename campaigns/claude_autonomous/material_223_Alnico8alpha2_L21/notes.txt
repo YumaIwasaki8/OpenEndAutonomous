@@ -1,0 +1,7 @@
+MATERIAL 223 - L21 alnico 8 alpha2 matrix (APT composition)
+Spec reload 2026-10-07T09:04:38Z; trend_review_079 (application change to rare-earth-free magnets).
+1. Why: transfer T88/T89 antisite-moment picture to the alnico alpha2 matrix whose residual Ms limits coercivity. Rejected: alpha1 (bracketed by 158/180/200), Fe-free CoNiTiAl reference, unverified alnico 5-7 alpha2.
+2. Fit 10.989; M 0.505; Tc_tc 389 K (about 215 K calibrated); Fe_Y 3.08 muB (56% of M); J Fe_Y-Co_X 16.3 meV; rho 68.0; P_sigma 0.42.
+3. Partially supported (b, c met; a failed). T90: alpha2 residual magnetism Fe_Y-controlled; paramagnetic at RT after calibration.
+4. Next: Fe-depleted alpha2 contrast design, or return to core objectives.
+

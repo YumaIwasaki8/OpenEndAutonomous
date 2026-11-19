@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "1EAB93AF77B54F33CED59F3DB0F98E68AFE0C57974C6932B8BBC576B4CF723B5",
+    "output_sha256":  "4FEB48C7C3FC992D1AA415A06E49FAD39BB97D8764719163013C87E18DAA3B96",
+    "potential_file":  "dat/Mn3Al75Si25_D03f.info",
+    "potential_sha256_after":  "0041FEC4294DABF5133891A08AE3B07F2142119641B1305A92912C27689BEDEF",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-29T09:40:09Z",
+    "end_utc":  "2026-09-29T09:41:27Z",
+    "elapsed_sec":  78.2,
+    "exit_code":  0
+}

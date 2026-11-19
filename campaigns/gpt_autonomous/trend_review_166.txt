@@ -1,0 +1,5 @@
+2026-10-02T09:34:54Z
+trend_review_166
+M257 local moment agrees but mean-field Tc is high and current polarization weak.
+Decision:C15 ZrFe2 magnetovolume-sensitive intrinsic ferromagnet.
+Sources:S0464;S0465;S0466

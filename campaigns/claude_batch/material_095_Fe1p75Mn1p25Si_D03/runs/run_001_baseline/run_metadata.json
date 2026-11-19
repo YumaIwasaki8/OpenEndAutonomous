@@ -1,0 +1,20 @@
+{
+ "material_id": "material_095",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "P_DOS >= +0.8 and moment decreasing with x (Mn couples ferromagnetically, S006); Tc decreases with x.",
+ "planned_comparators": "material_004;material_096; literature: S006 (Fe3-xMnxSi KKR-CPA; Fe3Si a=5.653 A)",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 6,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T12:40:03Z"
+}

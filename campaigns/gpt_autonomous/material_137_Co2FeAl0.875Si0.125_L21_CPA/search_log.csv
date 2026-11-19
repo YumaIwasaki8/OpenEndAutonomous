@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q137_01","2026-09-28T19:58:13Z","exact","web_primary_publishers_and_repositories","Co2FeAl0.875Si0.125","all","no exact verified report","S0009","bounded search"
+"Q137_02","2026-09-28T19:58:13Z","series","web_primary_publishers_and_repositories","Co2FeAl1-xSix","all","x=.25 grid starts above selected dose","S0009","no x.125"
+"Q137_03","2026-09-28T19:58:13Z","mechanism","web_primary_publishers_and_repositories","Si Fermi tuning antisite Co2FeAl","all","series mechanism verified","S0009","different method"
+"Q137_04","2026-09-28T19:58:13Z","recent","web_primary_publishers_and_repositories","2025 Co2FeAl disorder spin polarization","2024-2026","A2 disorder penalty verified","S0235","A2 nanoalloy"
+"Q137_05","2026-09-28T19:58:13Z","device","web_primary_publishers_and_repositories","Co2FeAlSi TMR free layer","2024-2026","bulk-interface gap retained","S0001","not exact candidate"
+"Q137_06","2026-09-28T19:58:13Z","alternative","web_primary_publishers_and_repositories","Co2FeGa0.7Ge0.3","all","existing campaign grid more complete","S0019;S0020","different ratio"

@@ -1,0 +1,1 @@
+{"run_id":"run_001_baseline","purpose":"baseline SCF + properties for frozen proposal (Fe-free Y site Mn/Cr)","hypothesis":"see proposal_frozen.json","settings":"PBE SRA mxl3 fcc 4-site L21 a=10.7800 bohr; go/j/tc 8, dos 12, cnd 35 (validated in 031 run_004); pmix 0.005ch; ewidth 1.0","scf_file":"output_go.out","retry_count":0,"depends_on":"none","notes":""}

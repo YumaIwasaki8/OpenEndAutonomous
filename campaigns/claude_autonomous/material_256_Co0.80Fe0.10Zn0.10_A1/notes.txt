@@ -1,0 +1,7 @@
+MATERIAL 256 - fcc Co80Fe10Zn10 (Zn-dose follow-up of 255)
+Spec reload 2026-10-08T20:18:55Z; trend_review_097.
+1. Why: 255 gave P 0.716 at Zn5 (T122); dose response decides between continued filtering and saturation. Rejected: Co80Fe15Zn5 (host confound), Cu+Zn in fcc (immiscibility, B2-specific synergy), Zn2.5 (interpolation).
+2. Scan min 6.73 (vertex 6.732). P 0.731, rho 7.69, Tc 1317 K; sigma_up 4.89, sigma_dn 0.761; minority DOS 14.1 (unchanged).
+3. Partially supported (2/3); H-saturation; T123: fcc Zn filter saturates near 0.73; 5% optimal.
+4. Next: host (minority DOS at E_F) test or other fronts; refresh at 260.
+

@@ -1,0 +1,5 @@
+2026-10-02T19:18:37Z
+trend_review_172
+M263 closes compact Pauli-metal control.
+Decision:fcc Cu noble-metal conductivity endpoint.
+Sources:S0482;S0483;S0484

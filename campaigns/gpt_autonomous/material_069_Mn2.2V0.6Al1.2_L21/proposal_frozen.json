@@ -1,0 +1,5 @@
+list(material_id = "material_069", iteration_id = "iteration_069", 
+    frozen_at_utc = "2026-09-27T11:44:56Z", formula = "Mn2.2V0.6Al1.2", 
+    prototype = "L21", site_occupancy = "{\"4a\":{\"V\":0.6,\"Mn\":0.2,\"Al\":0.2},\"8c\":{\"Mn\":1},\"4b\":{\"Al\":1}}", 
+    a_bohr = 11.1021409821764, hypothesis = "With the V site represented as V0.6Mn0.2Al0.2 and no V_Mn antisites,Mn2.2V0.6Al1.2 will retain a roughly 2 muB ferrimagnetic state and Tc above600 K,match the literature's about -0.8 DOS polarization,and make P_sigma more negative than M066 (-.747) despite higher disorder resistivity.", 
+    criteria = "Supported on zero-field run if opposing Mn/V moments,M1.5-2.5,Tc>600,P_DOS<-.70,P_sigma<-.75,rho<150;partial if opposition,Tc>450,and either P_DOS<-.60 or P_sigma<-.60 with rho<300;refuted if opposition is lost,Tc<300,P_DOS>-.40,P_sigma>-.40,or rho>600. Validate any |P_sigma|>=.95 or new Pareto point.")

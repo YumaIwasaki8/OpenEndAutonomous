@@ -1,0 +1,6 @@
+MATERIAL 137 - NiCrMnAl Y-type (Co-free)
+Spec reload 2026-10-04T13:27:41Z; trend_review_044 (T38).
+1. Why: 136 DOS showed a minority pseudogap 0.04 Ry below E_F (one excess electron); Si -> Al removes one electron. Rejected: Ni0.25Cr0.25Mn0.25Si0.125Al0.125 (undershoot), Fe0.25Cr0.25Mn0.25Si0.25 (two-electron overshoot), Co0.25Cr0.25Mn0.25Si0.25 (Co).
+2. Type I lowest (II +5.6). Fit 11.04. Ordered: M 1.83, minority DOS 2.0/5.0/10.2 at -0.02/-0.01/0 Ry, P_DOS 0.09, Tc_tc 1288 K, Mn-Cr 41 meV. 10% antisite (selected): M 1.57, P_DOS 0.08, P_sigma -0.49, rho 200, Tc_tc 1241 K.
+3. Not supported; T38 closed (high Tc, not half-metallic, antisite scattering).
+

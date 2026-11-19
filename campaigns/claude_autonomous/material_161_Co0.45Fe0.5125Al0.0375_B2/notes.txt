@@ -1,0 +1,6 @@
+MATERIAL 161 - B2 Co0.45Fe0.5125Al0.0375 (A Fe0.925Al0.075 / B Co0.9Fe0.1)
+Spec reload 2026-10-05T04:10:12Z (repeated after the 160 site-swap re-close); trend_review_051.
+1. Why: 3/4-dose step on the validated sub-linear Al curve. Rejected: Co0.40Fe0.525Ni0.05Al0.025 B2 (unfavourable Ni site), Co0.45Fe0.525Ga0.025 B2 (chemistry later), Co0.40Fe0.575Al0.025 B2 (antisite overshoot), numerical check of 160.
+2. Fit 5.395; P_DOS -0.16; sigma_dn 0.022; P_sigma 0.991; rho 8.77 (cnd 44) / 8.66 (cnd 60); M 2.150; Tc_tc 1780 K.
+3. Partially supported (rho misses 8.5 by 1.8%). 161 dominates 028; dose curve mapped (P_sigma saturates by x of about 0.075).
+

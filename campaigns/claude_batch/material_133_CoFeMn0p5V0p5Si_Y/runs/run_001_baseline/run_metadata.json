@@ -1,0 +1,20 @@
+{
+ "material_id": "material_133",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "Total moment |M|=|Zt-24|=3.00 muB with |P_DOS|>=0.8 in the ordered Y-type arrangement.",
+ "planned_comparators": "material_132;material_134;material_006; literature: S014 (CoFeMnSi)",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 6,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T13:37:33Z"
+}

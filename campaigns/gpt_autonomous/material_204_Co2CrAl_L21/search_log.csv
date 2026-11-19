@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q204_01","2026-09-30T15:48:20Z","exact","primary_publishers","Co2CrAl","all","exact","S0352;S0353","disordered samples"
+"Q204_02","2026-09-30T15:48:20Z","structure","primary_publishers","Co2CrAl L21","all","nanocrystalline L21","S0352","nano"
+"Q204_03","2026-09-30T15:48:20Z","moment","primary_publishers","Co2CrAl moment","all","1.62-2.0 versus2.96","S0352;S0353","phase separation"
+"Q204_04","2026-09-30T15:48:20Z","Tc","primary_publishers","Co2CrAl Tc","all","305K","S0353","sample dependent"
+"Q204_05","2026-09-30T15:48:20Z","alternatives","primary_publishers","Co2CrGa Co2VAl","all","bounded","S0352","not opened"

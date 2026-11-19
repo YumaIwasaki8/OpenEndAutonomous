@@ -1,0 +1,84 @@
+{
+  "campaign_id": "akaikkr_web300_20261008",
+  "candidate_set_id": "web300_fixed_v1",
+  "summary_schema_version": "4.1",
+  "material_id": "material_155",
+  "iteration_id": "iteration_155",
+  "queue_position": "155",
+  "material_key": "Cr0.333333Ge0.166667Ni0.333333Si0.166667|C1B",
+  "candidate_dir": "material_155_Cr0333333Ge0166667Ni0333333Si0166667_C1b",
+  "formula": "Cr0.333333Ge0.166667Ni0.333333Si0.166667",
+  "structure": "C1b",
+  "composition_json": {
+    "Cr": 0.3333333333,
+    "Ge": 0.1666666667,
+    "Ni": 0.3333333333,
+    "Si": 0.1666666667
+  },
+  "site_occupancy": [
+    {
+      "multiplicity": 1,
+      "occupancy": {
+        "Ni": 1
+      },
+      "site": "X_4a"
+    },
+    {
+      "multiplicity": 1,
+      "occupancy": {
+        "Cr": 1
+      },
+      "site": "Y_4c"
+    },
+    {
+      "multiplicity": 1,
+      "occupancy": {
+        "Vc": 1
+      },
+      "site": "Vc_4b"
+    },
+    {
+      "multiplicity": 1,
+      "occupancy": {
+        "Ge": 0.5,
+        "Si": 0.5
+      },
+      "site": "Z_4d"
+    }
+  ],
+  "lattice_a_bohr": "11.1740",
+  "lattice_estimation_basis": "Family anchor C1b lattice with a composition-weighted elemental-size proxy and bounded series offset; theoretical Phase-A estimate in bohr, +/-4% model uncertainty, not an equilibrium prediction.",
+  "candidate_role": "discovery",
+  "comparison_group_id": "C1b_NiCrSi_Ge_q5",
+  "selection_timestamp_utc": "2026-10-08T07:58:20Z",
+  "proposal_rationale": "Cr0.333333Ge0.166667Ni0.333333Si0.166667 is the C1b_NiCrSi_Ge_q5 contrast point. The Si->Ge substitution q=0.50 changes valence count around the C1b minority gap while retaining the explicit vacant sublattice.",
+  "physical_hypothesis": "The Si->Ge substitution q=0.50 changes valence count around the C1b minority gap while retaining the explicit vacant sublattice. The hypothesis is supported only if validated AkaiKKR observables improve against within_group:C1b_NiCrSi_Ge without an offsetting collapse in magnetic order or transport.",
+  "target_properties": "Test for high net moment, robust tc-mode Curie temperature, spin-selective total DOS at EF, and a conductivity/resistivity trade-off appropriate to the declared component role.",
+  "hypothesis_test_criteria": "Supported: valid converged SCF plus >=0.05 muB/atom, validated tc-mode Tc >=800 K or a clear family-relative gain, and either |P_DOS|>=0.70 or |P_sigma|>=0.70 without invalid transport. Partially supported: one major target improves with a documented trade-off. Refuted: valid results show lower polarization and ordering scale than comparator. Inconclusive: missing/invalid quantities or unavailable comparator.",
+  "planned_comparator_ids": "material_151;SRC001",
+  "selection_evidence_summary": "SRC004;SRC001 supports the family mechanism/risks; the exact composition remains a predeclared screening hypothesis.",
+  "theoretical_assumptions": "CPA single-site disorder; collinear scalar-relativistic PBE; ideal frozen prototype; estimated unrelaxed lattice; zero-temperature bulk proxy.",
+  "initial_magnetic_model": "collinear ferromagnetic seed followed by zero-field magnetic SCF; inspect site-resolved compensation before property branching",
+  "baseline_settings": "edelt=0.001 Ry; ewidth=1.0 Ry; sra; pbe; mag; bzqlty from prototype template; maxitr=500; pmix=0.005ch",
+  "planned_property_stages": "go->dos->[j->tc if |M|>=0.05 muB/atom]->cnd",
+  "internal_validation_policy": "Initial SCF plus at most five ewidth/pmix retries; one DOS mesh and one transport broadening check only when the frozen acceptance threshold is within 0.05 polarization or 15% resistivity; then stop.",
+  "expected_benefit": "Candidate-specific composition contrast may improve the polarization/order/transport balance relative to its frozen comparator.",
+  "main_risks": "Half-metallicity is defect/interface sensitive; vacancy treatment, Z disorder and lattice error may close the gap, and phase stability is uncalculated.",
+  "intended_application": "MTJ electrode or spin-orbit-torque active-layer bulk screen",
+  "internet_research_policy": "allowed_required",
+  "internet_research_performed": "true",
+  "research_mode": "web_and_local",
+  "evidence_status": "limited",
+  "web_research_scope": "Official AkaiKKR documentation and inspected primary-source pages/PDFs listed in source_registry.csv; exact-composition coverage is incomplete.",
+  "local_evidence_scope": "Bundled templates and parser inspected; no historical campaign calculations were present.",
+  "web_research_reviewed_at_utc": "2026-10-08T07:58:20Z",
+  "local_evidence_reviewed_at_utc": "2026-10-08T07:58:20Z",
+  "research_review_id": "web_review_001",
+  "evidence_cutoff_utc": "2026-10-08T07:58:20Z",
+  "key_references": "SRC004;SRC001",
+  "evidence_to_proposal": "Family-level evidence SRC004,SRC001 motivates the mechanism; no source value is transferred to Cr0.333333Ge0.166667Ni0.333333Si0.166667.",
+  "novelty_assessment": "Date-bounded targeted web queries through 2026-10-08; not an exhaustive worldwide search.",
+  "novelty_status": "uncertain",
+  "nearest_prior_art": "SRC001",
+  "research_limitations": "Coverage is family-level and predominantly abstract/full-page text in English; phase stability, interfaces, finite temperature and synthesis are not established."
+}

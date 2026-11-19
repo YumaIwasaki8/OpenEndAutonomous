@@ -1,0 +1,1 @@
+{"potential_name":"Ni70Fe26Mo4_A1","brvtyp":"fcc","a":6.7550,"c_over_a":1.0,"sdftyp":"pbe","magtyp":"mag","reltyp":"sra","types":[{"name":"NFM","comps":[[28,0.70],[26,0.26],[42,0.04]]}],"atoms":[[0,0,0,"NFM"]],"stage":{"go":{"bzqlty":12},"dos":{"bzqlty":16},"j":{"bzqlty":12},"tc":{"bzqlty":12},"cnd":{"bzqlty":40}}}

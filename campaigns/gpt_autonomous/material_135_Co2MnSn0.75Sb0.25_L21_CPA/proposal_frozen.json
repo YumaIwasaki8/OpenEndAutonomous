@@ -1,0 +1,4 @@
+list(material_id = "material_135", frozen_at_utc = "2026-09-28T18:46:51Z", 
+    formula = "Co2MnSn0.75Sb0.25", a_bohr = 11.3289081171315, 
+    hypothesis = "Reducing Sb from0.5 to0.25 lowers electron count and moment toward the S0283 value,shifts EF toward the Co2MnSn side,and may raise exchange/lower scattering while retaining P_DOS>=.45 and P_sigma>=.95;failure would locate the polarization optimum at xSb near0.5.", 
+    criteria = "Supported:P_DOS>=.45,P_sigma>=.95,rho<=12,Tc>=850,M4.8-5.6. Partial:any four including P_sigma>=.90 and Tc>=750. Refute:P_sigma<.70,rho>60 or Tc<600. P_sigma>=.95 triggers exactly one bz45 cnd.")

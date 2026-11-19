@@ -1,0 +1,9 @@
+MATERIAL 045 - Ni0.9Cu0.1MnSb C1b (Mn 4a | Ni0.9Cu0.1 4c | Sb 4b | Vac 4d)
+Spec reload 2026-09-29T04:10:05Z; trend_review_011.
+1. Why: L21 dn-Tc trade-off (009/044/002); C1b wider gap and low-damping films (S0059); Cu dopant precedent (S0060). Rejected: Sn on Z (no precedent), Y-site Cr compensation in L21 (Cr lowers Tc), Co on Ni (more d disorder).
+2. Results: M 4.09/f.u. (SP 4.1; Mn 3.91, Ni 0.22, Cu 0.10, Sb -0.08). DOS up 8.49 / dn 0.56 per cell -> P_DOS 0.876. sigma up 5.175 / dn 7e-5 -> P_sigma 0.99997; rho 8.40 (cnd 45: 7.98). Tc_tc 880 K (Tc_j 954 K).
+3. Partially supported (dn 0.56 vs 0.5 target); exploitation interrupt triggered: new Pareto point (P_sigma, rho, damping proxy).
+4. Next: Tc-raising C1b neighbours; antisite internal run.
+
+
+VALIDATION ADDENDUM [2026-09-29T15:14:59Z] (reason: C1b lattice question, trend_review_017). E(a): 11.05 -18348.713525, 11.19 -18348.723769, 11.33 -18348.730236 Ry/cell; monotonic, extrapolated parabolic minimum ~11.50 bohr (+2.8%), outside scan -> no property rerun (registered stopping rule). Because the experimental NiMnSb lattice is 5.903 A = 11.155 bohr, this ~3% overshoot is interpreted as a METHOD BIAS of the E(a) minimum for the open C1b structure (empty-sphere 4d site) in this KKR setup, not as the physical lattice. Compact B2/L21 structures showed no such bias (028 -0.27%, 010 +0.17%, 032 0.0%). The 045 claim (P 0.99997, rho 8.0, Tc 880 K) is retained at the experimentally anchored lattice.

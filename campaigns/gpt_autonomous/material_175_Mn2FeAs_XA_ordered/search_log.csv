@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q175_01","2026-09-29T19:22:00Z","exact","web_primary_publishers","Mn2FeAs ferrimagnetic half-metal DOI","all","exact primary study identified","S0320;S0322","abstract only"
+"Q175_02","2026-09-29T19:22:00Z","lattice","web_primary_publishers","Mn2FeAs inverse Heusler lattice constant","all","a=5.72 A independently tabulated","S0320;S0322","theory survey"
+"Q175_03","2026-09-29T19:22:00Z","robustness","web_primary_publishers","Mn2FeAs lattice-range half-metallicity","all","broad robustness reported","S0320;S0322","theory only"
+"Q175_04","2026-09-29T19:22:00Z","experiment","web_primary_publishers","Mn2FeAs experimental synthesis Curie temperature","all","no phase-matched experimental Tc found","S0320;S0322","negative search cannot prove absence"
+"Q175_05","2026-09-29T19:22:00Z","alternatives","web_primary_publishers","Mn2FeP Cr2CoP Cr2CoAs Mn2FeSi","all","four alternatives compared","S0320;S0322","mixed evidence"

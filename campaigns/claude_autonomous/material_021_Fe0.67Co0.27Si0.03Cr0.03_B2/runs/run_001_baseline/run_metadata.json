@@ -1,0 +1,1 @@
+{"run_id":"run_001_baseline","purpose":"baseline SCF + properties for frozen proposal (B2 partial order)","hypothesis":"see proposal_frozen.json","settings":"PBE SRA mxl3 sc 2-atom B2 a=5.4220 bohr; go/j/tc bzqlty 10, dos 13, cnd 32; pmix 0.005ch; ewidth 1.0","scf_file":"output_go.out","retry_count":0,"depends_on":"none","notes":"same settings as material_020"}

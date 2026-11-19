@@ -1,0 +1,6 @@
+list(material_id = "material_208", frozen_at_utc = "2026-09-30T17:43:17Z", 
+    formula = "Fe2VAl", material_key = "Al0.25000000Fe0.50000000V0.25000000|L21", 
+    a_bohr = 10.8848224778444, a_ang = 5.76, site_occupancy = list(
+        `8c` = list(Fe = 1), `4a` = list(Al = 1), `4b` = list(
+            V = 1)), source_ids = "S0359", hypothesis = "Experimental-lattice ordered Fe2VAl converges to the documented nonmagnetic pseudogap state; if abs(moment/atom)<0.05, exchange and Tc must be skipped while DOS and conductivity are still resolved.", 
+    criteria = "Supported:abs(M/atom)<0.05 with converged DOS/cnd and reduced DOS(EF).Partial:small moment but metallic DOS.Refute:abs(M/atom)>=0.20 or failed release.")

@@ -1,0 +1,6 @@
+MATERIAL 063 - Ni0.75Co0.25MnSb C1b
+Spec reload 2026-09-29T17:08:49Z; trend_review_017.
+1. Why: widen the minority gap via Co to allow hole-doped high Tc with margin. Rejected: Ni0.5Co0.5MnSb, Ni0.9Co0.1MnSb0.9Sn0.1, NiMnSb0.95Sn0.05.
+2. M 3.77/f.u.; gap 0.003..0.031 Ry (width 0.028; E_F 0.003 below); dn 2.16, P_DOS 0.71; P_sigma 0.9971; rho 19.0; Tc_tc 1020 K.
+3. Partially supported: gap widens; too many holes.
+

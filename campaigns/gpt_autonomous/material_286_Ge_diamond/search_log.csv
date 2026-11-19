@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q286_01","2026-10-03T03:33:35Z","exact","primary_web_and_registry","Ge exact","all","three primaries","S0544;S0545;S0547","PBE/SRA fixed broadening omits quantitative gap,SOC detail,phonons,carrier activation,doping and temperature"
+"Q286_02","2026-10-03T03:33:35Z","structure","primary_web_and_registry","Ge diamond","all","diamond cell","S0544;S0545","PBE/SRA fixed broadening omits quantitative gap,SOC detail,phonons,carrier activation,doping and temperature"
+"Q286_03","2026-10-03T03:33:35Z","lattice","primary_web_and_registry","Ge a5.657820","all","geometry frozen","S0544","PBE/SRA fixed broadening omits quantitative gap,SOC detail,phonons,carrier activation,doping and temperature"
+"Q286_04","2026-10-03T03:33:35Z","bands","primary_web_and_registry","Ge Si bands","all","indirect semiconductor","S0545","PBE/SRA fixed broadening omits quantitative gap,SOC detail,phonons,carrier activation,doping and temperature"
+"Q286_05","2026-10-03T03:33:35Z","transport","primary_web_and_registry","intrinsic Ge Hall conductivity","all","temperature carrier caveat","S0547","PBE/SRA fixed broadening omits quantitative gap,SOC detail,phonons,carrier activation,doping and temperature"

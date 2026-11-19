@@ -1,0 +1,8 @@
+MATERIAL 089 - Fe0.49Co0.49Mo0.02 B2 (A Fe0.96Mo0.04 / B Co0.98Fe0.02)
+Spec reload 2026-09-30T17:04:52Z; trend_review_023.
+1. Why: test a 4d scatterer against the calibrated V reference 088. Rejected: Fe0.49Co0.49Cr0.02 (repeats V), Fe0.49Co0.49Si0.02 (too weak), Fe0.49Co0.49W0.02 (Mo first).
+2. a 5.41 bracketed; Mo +0.23 parallel; M 2.242; rho 34.3; N(E_F) 8.72; P_sigma 0.33; Tc 1776 K.
+3. Supported: Mo Pareto-dominates V; new soft-magnet frontier point.
+
+
+ADDENDUM 2026-09-30T17:48:05Z (internal run_004, registered bounded validation of the exploitation signal): Mo on the Co sublattice (A Fe0.98Co0.02 / B Co0.96Mo0.04) at a = 5.41 bohr is 24.4 meV/atom higher in energy than the Mo-on-Fe model (run_001), confirming the Fe-sublattice site model; in the higher-energy model Mo is antiparallel (-0.20 muB), M 2.227, rho 38.8 uOhm cm, P_sigma 0.49, Tc_tc 1799 K. Both site models give rho >= 25 and M >= 2.22, so the 089 conclusion (Mo outperforms V) is robust to site assignment. Selected properties remain those of run_001.

@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "cnd",
+    "tag":  "",
+    "input":  "input_cnd.in",
+    "output":  "output_cnd.out",
+    "input_sha256":  "0E6D0EF91D0FF223574A108A89C2A15A456DE0F2F084C7D47110F5A6E6E378B3",
+    "output_sha256":  "F74B77FB73C1F2950E5F56C11C3F4E0C6E87B27DE9B2DAAF9C997CF9A8BD2EFE",
+    "potential_file":  "dat/Fe735Co245Al2_A2.info",
+    "potential_sha256_after":  "18DFC6CA882049525346B2152625B518BE19F1B53A060A7DA9326A6BC04F17C9",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-30T10:30:48Z",
+    "end_utc":  "2026-09-30T10:32:50Z",
+    "elapsed_sec":  122,
+    "exit_code":  0
+}

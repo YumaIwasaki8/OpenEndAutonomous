@@ -1,0 +1,21 @@
+c----------------------j----------------------------------
+     j   dat/potential
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     fcc     6.789300 , 1.0000, , , , ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      10        300    0.005ch
+c    ntyp
+      1
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    RANDOM      4       0      0.0     3   27    0.2850000000
+                                                   26    0.3800000000
+                                                   31    0.0500000000
+                                                   28    0.2850000000
+c   natm
+      1
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     RANDOM
+c------------------------------------------------------------
+end

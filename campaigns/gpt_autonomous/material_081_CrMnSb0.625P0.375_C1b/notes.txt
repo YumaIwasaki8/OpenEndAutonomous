@@ -1,0 +1,4 @@
+Material 081 final
+M 0.0099;P_DOS 0.905715;P_sigma 0.999674/0.999671;rho 88.66/89.40;J/Tc NA.
+Supported:all frozen bulk criteria pass;new Pareto knee between M079 and M080.
+The lattice is linearly interpolated and unrelaxed;composition and volume change together. Single-site CPA omits local environments,short-range order,SOC,finite-temperature spin disorder,formation stability,surfaces and interfaces. J/Tc are NA under the small-net policy;the mesh check does not test broadening sensitivity.

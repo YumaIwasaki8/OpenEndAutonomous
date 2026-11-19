@@ -1,0 +1,10 @@
+Material255 frozen
+M254 supported C16 Fe2B moment,high exchange and low resistivity,while its six-independent-type transport path was unstable and the symmetry-restored path was valid. M255 therefore selects the one-atom fcc Co polymorph as a low-complexity phase-specific exchange/transport control against campaign M053 hcp Co.
+At fcc a=3.544A Co releases ferromagnetic with M1.4-1.9muB/atom,Tc1000-1800K,rho<20 and sub-trigger transport polarization;it should have weaker exchange than hcp Co.
+Support if M1.4-1.9,Tc1000-1800,rho<20 and fcc exchange does not exceed hcp comparator materially.Partial if ferromagnetic metal outside one bound.Refute if nonmagnetic or incompatible branch.
+Fixed ideal fcc lattice,PBE/SRA,no SOC,anisotropy,AHE,phonons,finite-temperature hcp-fcc competition,defects or surfaces;mean-field Tc and zero-T Kubo.
+Material255 final
+One-atom fcc Co releases to a robust ferromagnetic metal with M1.5941muB/atom,Co local spin1.6172muB,Tc_j/tc 1335.7/1346.8K,P_DOS -0.8112,P_sigma 0.1588 and rho 2.26 micro-ohm-cm. All frozen magnetic/metallic bounds pass; the low current polarization remains well below the bz45 trigger.
+Against matched M053 hcp Co,fcc Co changes M 3.2154->1.5941muB/atom,Tc 1525.9->1346.8K,P_sigma 0.4466->0.1588 and rho 2.55->2.26. The 179.1K lower fcc Tc agrees with the literature trend toward stronger hcp exchange,while both phases remain low-resistivity ferromagnets. Against M254 Fe2B,the one-site representation eliminates multisite transport instability.
+S0145 and S0147 directly predict stronger hcp than fcc Co exchange;campaign calculations reproduce that ordering with Tc_tc 1525.9K hcp versus 1346.8K fcc.S0146 establishes that fcc stability is temperature/phonon dependent,so this 0K fixed-phase result is a polymorph control rather than an ambient ground-state claim.
+The simple fcc control confirms the hcp>fcc exchange trend but yields only weak P_sigma. Do not validate at bz45; return to a composition-bearing yet computationally compact candidate with direct experimental evidence.

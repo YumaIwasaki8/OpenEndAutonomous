@@ -1,0 +1,7 @@
+MATERIAL 212 - A1 Fe0.63Ni0.32Co0.05 (super-Invar benchmark)
+Spec reload 2026-10-07T02:25:03Z; trend_review_075 (family/application change: Invar).
+1. Why: baseline for dopant design in high-entropy super-Invar. Rejected: Pt2Pd2-doped (needs baseline), Co2MnSi antisite (internal), Fe65Ni35 (binary).
+2. FM fit 6.803, NM fit 6.573 (not strictly bracketed); omega_s 10.5%; dlnM/dlna 2.6; M 1.928; Tc_tc 973 K; rho 4.9; P_sigma 0.88.
+3. Not supported; T79: FM/NM proxy unreliable for absolute Invar properties.
+4. Next: same-method dopant difference (Pt2Pd2) or close family.
+

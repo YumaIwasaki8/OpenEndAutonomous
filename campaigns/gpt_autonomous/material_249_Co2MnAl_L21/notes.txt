@@ -1,0 +1,5 @@
+Material249 final
+Measured-lattice ideal L21 Co2MnAl releases to M4.1286muB/f.u. (Mn2.95743,Co0.67405 each,Al-0.10640),Tc_j/tc 404.3/415.4K,P_DOS0.7228,P_sigma0.6033 and rho24.12.The local-moment metallic state and substantial DOS/current selectivity are supported,but exchange scale is underpredicted and polarization is not half-metallic.
+M248 fcc Ni had M0.5809,Tc386.4K,P_sigma0.2845,rho2.32;M249 Co2MnAl raises M to4.1286,Tc to415.4K and P_sigma to0.6033 at rho24.12.Versus M247 Co2TiSi(M1.0812,Tc115.0,P-0.0020),the Mn local moment restores the expected robust intermetallic branch.
+S0443 reports L21 a5.755A,M4.07,Tc726K;calculated M4.1286 agrees within0.06muB while Tc415.4K is311K low.S0444 finds moments robust to B2 disorder and order-sensitive spin polarization;ideal P_DOS0.723/P_sigma0.603 are substantial but below half-metallicity.S0445 supplies transport/electronic context without a directly comparable intrinsic rho.
+Retain Co2MnAl as a supported moderate-polarization local-moment parent,not a half-metal.The next gate should compare one explicit B2-CPA order test against distinct candidates before any family exploitation;Tc remains method-qualified.

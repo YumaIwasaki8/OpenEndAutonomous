@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "499ED21C88708196A85B14C11B7AC730CCA582EA2199B36E33866550FA2A85FD",
+    "output_sha256":  "DE858DFE91C5636F80DA679F5659D4F0AB5896EAEC3094A736C2FE8FCC6A6C59",
+    "potential_file":  "dat/Co2FeGe_DO3swap.info",
+    "potential_sha256_after":  "5A4E7956FC6FC89CB5194AEDE615C8267340E3604C735924CF4BD74332465F61",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-05T18:32:16Z",
+    "end_utc":  "2026-10-05T18:34:32Z",
+    "elapsed_sec":  136.5,
+    "exit_code":  0
+}

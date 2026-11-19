@@ -1,0 +1,23 @@
+c---------------------- tc ----------------------
+     tc   dat/NCMI_B2
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     fcc     11.4000 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      8        300    0.005ch
+c    ntyp
+      2
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    YZ      2       0      0.000     3   25    0.734000
+                                            49    0.266000
+    X       2       0      0.000     3   28    0.900000
+                                            27    0.100000
+c   natm
+     4
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     YZ
+      0.250000    0.250000    0.250000     X
+      0.500000    0.500000    0.500000     YZ
+      0.750000    0.750000    0.750000     X
+c------------------------------------------------------------

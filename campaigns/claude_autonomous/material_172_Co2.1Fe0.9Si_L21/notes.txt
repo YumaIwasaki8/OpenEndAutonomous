@@ -1,0 +1,9 @@
+MATERIAL 172 - Co2.1Fe0.9Si (4a Fe0.8Co0.2 / 4c,4d Co0.95Fe0.05 / 4b Si)
+Spec reload 2026-10-05T16:52:20Z; trend_review_055 (T47).
+1. Why: test additivity of Co_Fe (171) and Fe_Co (170) antisites at a low Fe_Co cost. Rejected: Co0.50Fe0.25Ge0.25 (Co2FeGe), Co0.55Fe0.20Si0.225Al0.025 (Z Al), 170 asymmetric exchange (internal), Co0.575Fe0.175Si0.25 (more Co_Fe).
+2. Fit 10.642; P_DOS -0.48; sigma_up 7.31 (7.80 at cnd 45), sigma_dn 0.040; P_sigma 0.9892 (0.9899); rho 5.92 (5.55); M 1.250; Tc_tc 1073 K.
+3. Supported: antisite effects additive; new front point 0.990 / 5.55.
+4. Front mapped (171, 172, 170); further antisite steps fall below the rho uncertainty.
+
+REOPENING 2026-10-09 (after material 272): run_005_swap10_cnd45 sets the Fe-on-Co antisite level to the 170 value at fixed composition; rho rises from 5.55 to 6.51 (cnd 45) and P_sigma changes from 0.9899 to 0.9916, so the antisite level, not the count, sets the majority channel (resolves the confound noted in 271). Implication for the final ranking: Co-rich Co2FeSi keeps P_sigma about 0.99 with fewer Fe-on-Co antisites and lower rho; the lower-antisite occupancy is also 2.6 mRy/cell lower in energy in CPA.
+

@@ -1,0 +1,77 @@
+{
+  "campaign_id": "akaikkr_web300_20261008",
+  "candidate_set_id": "web300_fixed_v1",
+  "summary_schema_version": "4.1",
+  "material_id": "material_271",
+  "iteration_id": "iteration_271",
+  "queue_position": "271",
+  "material_key": "Mn0.25Ni0.5Sb0.025Sn0.225|L21",
+  "candidate_dir": "material_271_Mn025Ni05Sb0025Sn0225_L21",
+  "formula": "Mn0.25Ni0.5Sb0.025Sn0.225",
+  "structure": "L21",
+  "composition_json": {
+    "Mn": 0.25,
+    "Ni": 0.5,
+    "Sb": 0.025,
+    "Sn": 0.225
+  },
+  "site_occupancy": [
+    {
+      "multiplicity": 2,
+      "occupancy": {
+        "Ni": 1
+      },
+      "site": "X_8c"
+    },
+    {
+      "multiplicity": 1,
+      "occupancy": {
+        "Mn": 1
+      },
+      "site": "Y_4a"
+    },
+    {
+      "multiplicity": 1,
+      "occupancy": {
+        "Sb": 0.1,
+        "Sn": 0.9
+      },
+      "site": "Z_4b"
+    }
+  ],
+  "lattice_a_bohr": "10.8413",
+  "lattice_estimation_basis": "Family anchor L21 lattice with a composition-weighted elemental-size proxy and bounded series offset; theoretical Phase-A estimate in bohr, +/-4% model uncertainty, not an equilibrium prediction.",
+  "candidate_role": "discovery",
+  "comparison_group_id": "L21_Ni2MnSn_Sb_q1",
+  "selection_timestamp_utc": "2026-10-08T07:58:20Z",
+  "proposal_rationale": "Mn0.25Ni0.5Sb0.025Sn0.225 is the L21_Ni2MnSn_Sb_q1 contrast point. The ordered L21 backbone fixes Ni2Mn while q=0.10 Sn->Sb substitution shifts valence count through the predicted minority-gap region.",
+  "physical_hypothesis": "The ordered L21 backbone fixes Ni2Mn while q=0.10 Sn->Sb substitution shifts valence count through the predicted minority-gap region. The hypothesis is supported only if validated AkaiKKR observables improve against within_group:L21_Ni2MnSn_Sb without an offsetting collapse in magnetic order or transport.",
+  "target_properties": "Test for high net moment, robust tc-mode Curie temperature, spin-selective total DOS at EF, and a conductivity/resistivity trade-off appropriate to the declared component role.",
+  "hypothesis_test_criteria": "Supported: valid converged SCF plus >=0.05 muB/atom, validated tc-mode Tc >=800 K or a clear family-relative gain, and either |P_DOS|>=0.70 or |P_sigma|>=0.70 without invalid transport. Partially supported: one major target improves with a documented trade-off. Refuted: valid results show lower polarization and ordering scale than comparator. Inconclusive: missing/invalid quantities or unavailable comparator.",
+  "planned_comparator_ids": "material_272;SRC012",
+  "selection_evidence_summary": "SRC008;SRC009;SRC012 supports the family mechanism/risks; the exact composition remains a predeclared screening hypothesis.",
+  "theoretical_assumptions": "CPA single-site disorder; collinear scalar-relativistic PBE; ideal frozen prototype; estimated unrelaxed lattice; zero-temperature bulk proxy.",
+  "initial_magnetic_model": "collinear ferromagnetic seed followed by zero-field magnetic SCF; inspect site-resolved compensation before property branching",
+  "baseline_settings": "edelt=0.001 Ry; ewidth=1.0 Ry; sra; pbe; mag; bzqlty from prototype template; maxitr=500; pmix=0.005ch",
+  "planned_property_stages": "go->dos->[j->tc if |M|>=0.05 muB/atom]->cnd",
+  "internal_validation_policy": "Initial SCF plus at most five ewidth/pmix retries; one DOS mesh and one transport broadening check only when the frozen acceptance threshold is within 0.05 polarization or 15% resistivity; then stop.",
+  "expected_benefit": "Candidate-specific composition contrast may improve the polarization/order/transport balance relative to its frozen comparator.",
+  "main_risks": "Antisite disorder and interfaces can suppress polarization; PBE/CPA and the estimated lattice may misplace the minority gap.",
+  "intended_application": "MTJ reference/free-layer electrode or spin injector bulk screen",
+  "internet_research_policy": "allowed_required",
+  "internet_research_performed": "true",
+  "research_mode": "web_and_local",
+  "evidence_status": "limited",
+  "web_research_scope": "Official AkaiKKR documentation and inspected primary-source pages/PDFs listed in source_registry.csv; exact-composition coverage is incomplete.",
+  "local_evidence_scope": "Bundled templates and parser inspected; no historical campaign calculations were present.",
+  "web_research_reviewed_at_utc": "2026-10-08T07:58:20Z",
+  "local_evidence_reviewed_at_utc": "2026-10-08T07:58:20Z",
+  "research_review_id": "web_review_001",
+  "evidence_cutoff_utc": "2026-10-08T07:58:20Z",
+  "key_references": "SRC008;SRC009;SRC012",
+  "evidence_to_proposal": "Family-level evidence SRC008,SRC009,SRC012 motivates the mechanism; no source value is transferred to Mn0.25Ni0.5Sb0.025Sn0.225.",
+  "novelty_assessment": "Date-bounded targeted web queries through 2026-10-08; not an exhaustive worldwide search.",
+  "novelty_status": "uncertain",
+  "nearest_prior_art": "SRC012",
+  "research_limitations": "Coverage is family-level and predominantly abstract/full-page text in English; phase stability, interfaces, finite temperature and synthesis are not established."
+}

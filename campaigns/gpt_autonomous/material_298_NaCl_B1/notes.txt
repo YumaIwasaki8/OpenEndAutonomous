@@ -1,0 +1,9 @@
+Material295 frozen
+M294 cubic BAs was spin balanced and gave finite but explicitly model-limited scalar cnd despite direct high-mobility and thermal benchmarks. M295 selects lighter cubic BP to compare the boron-pnictide trend against measured high thermal conductivity and dopability/mobility evidence,without conflating scalar cnd with carrier or phonon transport.
+Ideal B1 NaCl releases below0.05muB/atom and is spin balanced;intrinsic cnd should be invalid or purely model-limited and cannot reproduce phonons or pressure transitions.
+Fixed-cell ambient PBE/SRA,no quantitative gap,phonons,finite-temperature anharmonicity,elasticity,pressure transition,defects or ionic transport;fixed broadening controls cnd.
+Material292 final
+Mandatory zero-field zincblende NaCl converged at M=0 with DOS(EF)=0.07221 states/Ry-cell and P_DOS=0.J/Tc were correctly skipped;the bz35 conductivity was missing/invalid,so no rho or P_sigma claim is made and exactly zero bz45 runs were performed.The result is a spin-balanced wide-gap screen,not a quantitative gap or carrier-transport calculation.
+NaCl joins MgO,c-BN and3C-SiC as a spin-balanced intrinsic cnd null;unlike zincblende semiconductors it is an ionic B1 control,and no mobility ranking is attempted.
+S0578 measures room-temperature NaCl phonon dispersion by neutron scattering.S0579 calculates B1/B2 transition,elastic and thermodynamic properties.S0580 measures high-pressure elastic moduli and anisotropy through the B1-B2 transition.The present M0 and invalid cnd support only a qualitative ionic insulating null.
+Retain NaCl as a spin-balanced ionic B1 transport-null control.Do not retry bz45 without valid baseline P_sigma;after full reload select a distinct exact material.

@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "C34E0574A6E40642AE00D954B3644CA75CE281E8877B7959EFF0C00D6A7F24E3",
+    "output_sha256":  "530F844C05C08E1D246FB741065A6DFBFA68F3563F510BDE5DD0A6C4A44793B5",
+    "potential_file":  "dat/Fe2VTiAlSi_L21.info",
+    "potential_sha256_after":  "910A3620817CE9DA439363F1103F0743B44A3B131FDA8537231D0C0FF02E7602",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-30T11:49:09Z",
+    "end_utc":  "2026-09-30T11:56:37Z",
+    "elapsed_sec":  448,
+    "exit_code":  0
+}

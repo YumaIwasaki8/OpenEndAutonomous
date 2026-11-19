@@ -1,0 +1,8 @@
+MATERIAL 014 - Fe0.63Co0.27V0.10 A2 (d additive with antiparallel moment)
+Spec reload 2026-09-28T15:48:21Z.
+1. Why: test d-resonance scattering vs settled sp valence-count rule; V is the industrial FeCo additive. Rejected: Al+Si (predictable), Co-enriched Si (host curve), Cr (deferred).
+2. Results: M 1.923 (Fe 2.51, Co 1.78, V -1.00). DOS up 4.21 / dn 6.99 -> P_DOS -0.25. sigma up 0.401 / dn 0.789 -> P_sigma -0.33; rho 36.57 (36.75 at bzqlty 55). Tc_tc 1618 K; J Fe-Fe 25.9, Fe-Co 27.6, Fe-V 14.4, Co-V 3.9, V-V -6.4 meV.
+3. Supported (rho > 33.4, M >= 1.85); Tc secondary check failed (Tc not lowered).
+4. V resonantly scatters the majority channel; transport polarization inverts.
+5. Next: Si+V combination (channel additivity), Cr, low-V.
+

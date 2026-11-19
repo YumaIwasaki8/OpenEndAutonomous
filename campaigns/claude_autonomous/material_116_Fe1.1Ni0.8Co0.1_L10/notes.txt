@@ -1,0 +1,6 @@
+MATERIAL 116 - Fe(Ni0.8Fe0.1Co0.1) L1_0 (st, a = 4.79, c/a 1.4193)
+Spec reload 2026-10-03T11:28:35Z; trend_review_032 (T29).
+1. Why: isolate the Fe-on-Ni-layer moment lever seen in the 115 S = 0.6 run, at the natural Fe-rich tetrataenite composition (S0154, S0158), against Invar-type frustration (S0159). Rejected: Fe0.50Ni0.35Co0.15 L10 (outside the Ku-neutral Co window), Fe0.40Ni0.40N0.20 (MAE-driven), Fe0.50Ni0.45Co0.05 A1 (lower gain).
+2. Minimum 4.788 (bracketed). Fe(A) 2.70, Fe(B) 2.41, Ni 0.66, Co 1.52 muB; M 1.774 muB/atom (+5.4%); Tc_tc 1058 K (Tc_j 1087); Fe(A)-Fe(B) +9.38, Fe(B)-Fe(B) +26.4 meV; mu0Ms about 1.79 T (0 K).
+3. Supported: no frustration at 10% B-site Fe.
+

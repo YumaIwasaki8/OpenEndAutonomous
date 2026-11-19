@@ -1,0 +1,20 @@
+Material: material_291 — Al0.225Fe0.25Ga0.025Mn0.5 (XA)
+
+1. Frozen proposal rationale
+Al0.225Fe0.25Ga0.025Mn0.5 is the XA_Mn2FeAl_Ga_q1 contrast point. Inverse-XA Mn2Fe(Al,Ga) with q=0.10 tests whether valence tuning preserves a spin-gapless/high-polarization state and, where relevant, compensation.
+Comparator(s): material_292;SRC011. Original hypothesis: Inverse-XA Mn2Fe(Al,Ga) with q=0.10 tests whether valence tuning preserves a spin-gapless/high-polarization state and, where relevant, compensation. The hypothesis is supported only if validated AkaiKKR observables improve against within_group:XA_Mn2FeAl_Ga without an offsetting collapse in magnetic order or transport.
+
+2. Result meaning
+Valid SCF gives M=0.25835 muB/atom, tc-mode Tc=563.345 K, P_DOS=0.944084, P_sigma=0.844249, and rho=28.7266 micro-ohm cm. Against the frozen thresholds, the hypothesis is partially_supported; missing values remain inconclusive and no source value was transferred to the candidate.
+Site moments and stage provenance are retained in result sidecars. A small net moment would not by itself establish a paramagnet; here the branch was selected from the parser-normalized real-atom moment.
+
+3. Frozen-candidate and literature comparison
+Frozen comparator material_292 resolved: M=0.25835 vs 0.25895 muB/atom (delta -0.0006); Tc=563.35 vs 573.97 K (delta -10.621); |P_DOS|=0.94408 vs 0.93722 (delta 0.0068666); |P_sigma|=0.84425 vs 0.8052 (delta 0.039045); rho=28.727 vs 29.884 micro-ohm cm (delta -1.1571). No verified quantitative comparator was identified in the inspected sources for this exact composition/prototype/settings. Family context is limited to SRC003;SRC011; comparisons are qualitative because experiment, disorder, temperature, and normalization differ.
+4. Device/component assessment
+Design intent: low-stray-field spin injector, compensated electrode, or spin-caloritronic bulk screen. The present result is a bulk-screening proxy only. Interface tunneling, anisotropy, damping, switching, thermal stability and fabrication compatibility are missing, so no working-device claim is made.
+
+5. Synthesis plausibility
+Unknown for this exact composition. Several inverse-Heusler parents prefer tetragonal distortion; cubic idealization, compensation and disorder may invalidate a spin-gapless interpretation. The estimated lattice is not an equilibrium calculation and competing phases/order must be checked experimentally or with a separately authorized stability workflow.
+
+6. Future work (not authorized in this campaign)
+After this fixed campaign, consider formation-energy/phonon/order studies and direct interface/finite-temperature experiments only if the validated bulk trade-off remains competitive. No additional composition is added here.

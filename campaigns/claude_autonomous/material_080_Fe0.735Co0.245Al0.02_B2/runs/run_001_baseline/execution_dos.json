@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "2DAC3E061E8CCCE1133C79AFD7EDD8ABC6497DCBFAC88F1F2BD43DB29CF5EFBE",
+    "output_sha256":  "512347CF33AAFE81C8B05335F8AD233D98F1C83B70F5960EFF88CD9DC2EF64B7",
+    "potential_file":  "dat/Fe735Co245Al2_B2.info",
+    "potential_sha256_after":  "5B3FB7550BBCF523F6527CB56CC5A8F64A12F9B8DED504C1207FC1E9BC10AB5B",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-30T10:52:01Z",
+    "end_utc":  "2026-09-30T10:52:33Z",
+    "elapsed_sec":  31.8,
+    "exit_code":  0
+}

@@ -1,0 +1,20 @@
+     go   dat/Co2FeAl_L21_release
+c brvtyp a c/a b/a alpha beta gamma
+     fcc 10.77143891, 1.000000,      ,      ,       ,      ,
+c edelt ewidth reltyp sdftyp magtyp record
+    0.001 1.000 sra pbe mag 2nd
+c outtyp bzqlty maxitr pmix
+    update 8 800 0.005ch
+c ntyp
+ 3
+c type ncmp rmt field mxl anclr conc
+ Al 1 0  0.000 3 13 1.00000000
+ Fe 1 0  0.000 3 26 1.00000000
+ Co 1 0  0.000 3 27 1.00000000
+c natm
+ 4
+c atmicx atmtyp
+ 0.000000 0.000000 0.000000 Al
+ 0.250000 0.250000 0.250000 Co
+ 0.500000 0.500000 0.500000 Fe
+ 0.750000 0.750000 0.750000 Co

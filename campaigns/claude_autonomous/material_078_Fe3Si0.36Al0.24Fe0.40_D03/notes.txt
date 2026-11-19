@@ -1,0 +1,6 @@
+MATERIAL 078 - Fe0.85Si0.09Al0.06 D03
+Spec reload 2026-09-30T09:27:43Z; trend_review_020.
+1. Why: annealed-state counterpart of 077 Pareto point. Rejected: Fe0.85Si0.09Al0.06 A2 (not processing-relevant), Fe0.825Si0.105Al0.07 B2 (interpolation), Fe0.85Si0.15 D03 (binary, confounded).
+2. a 10.80 bracketed; M 1.891; rho 31.5; P_sigma 0.78; Tc 1345 K; D03 11.4 meV/atom below B2.
+3. Partially supported (rho criterion met; M 0.5% below 1.90). D03/B2 rho ratio 0.18/0.63/0.78 for 25/20/15% sp.
+

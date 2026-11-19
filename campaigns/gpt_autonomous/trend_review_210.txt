@@ -1,0 +1,5 @@
+2026-10-03T07:52:09Z
+trend_review_210
+M302 closes BAs high-mobility scalar-cnd limitation audit.
+Decision:GaSb II-VI phonon,optical and thermal benchmark.
+Sources:S0593;S0594;S0595

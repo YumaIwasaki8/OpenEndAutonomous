@@ -1,0 +1,20 @@
+{
+ "material_id": "material_255",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "Moment per atom decreases with non-magnetic B-site substitution (Al) roughly in proportion to the Fe removed, while ordered L12 resistivity stays below that of disordered permalloy members.",
+ "planned_comparators": "material_254;material_256; literature: No verified quantitative comparator was identified in the inspected sources",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 7,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T15:02:41Z"
+}

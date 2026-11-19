@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "cnd",
+    "tag":  "",
+    "input":  "input_cnd.in",
+    "output":  "output_cnd.out",
+    "input_sha256":  "64ABEC39B300AEA91EB953F867B1C4D8B644749169D0B087FCF76A9C087E8BC6",
+    "output_sha256":  "B0C023426AFEFE28E04C658A1EA202834A98B93C443A18EFD644A26EA783A690",
+    "potential_file":  "dat/Fe40Co50Si5Cr5_B2.info",
+    "potential_sha256_after":  "1184C7A2C44DD4255DE7A819C08D96D960E69D36A8E1B7AC790DC613BFBE6123",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-29T00:48:08Z",
+    "end_utc":  "2026-09-29T00:56:04Z",
+    "elapsed_sec":  475.7,
+    "exit_code":  0
+}

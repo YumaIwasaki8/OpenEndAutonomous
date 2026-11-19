@@ -1,0 +1,5 @@
+Material 030 final interpretation
+M_cell=2.3481 M4=4.6962 P_DOS=0.363280 Tc_j=886.083 Tc_tc=990.588 P_sigma_bz45=0.993272 rho_bz45=45.70876
+Mesh validation passed: delta P_sigma=+0.000008; relative delta rho=-0.0011
+Frozen hypothesis supported at all preregistered thresholds.
+New high-Tc B2 trade-off; retain M027 as lower-rho comparator.

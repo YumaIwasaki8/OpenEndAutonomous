@@ -1,0 +1,4 @@
+list(material_id = "material_231", frozen_at_utc = "2026-10-01T11:32:33Z", 
+    formula = "Co2CrSi", material_key = "Co0.50000000Cr0.25000000Si0.25000000|L21", 
+    a_bohr = 10.6391580816431, source_ids = c("S0399", "S0400"
+    ))

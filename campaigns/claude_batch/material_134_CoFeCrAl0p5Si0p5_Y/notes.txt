@@ -1,0 +1,34 @@
+MATERIAL material_134 - CoFeCrAl0.5Si0.5 (Y) - queue 134 - key Al0.12500000Co0.25000000Cr0.25000000Fe0.25000000Si0.12500000|Y
+Updated 2026-10-08T17:08:45Z (final cross-material pass)
+
+14.1 Why proposed (frozen Phase A rationale, unchanged)
+Equiatomic-type quaternary (LiMgPdSn / Y-type I: Co and Fe on the two X-type sites, CoFeCr(Al0.5Si0.5)), Zt=26.50. CoFeMnSi is the verified reference (S014: 3.7 muB/f.u., Tc 620 K, PCAR 0.64); Zt=26/28 members are SGS candidates by the Zt rule reported in the search lead (unverified), here tested directly.
+Hypothesis: Total moment |M|=|Zt-24|=2.50 muB with |P_DOS|>=0.8 in the ordered Y-type arrangement.
+Test criteria: supported if converged SCF gives ||M_cell|-|Zt-24||<=0.15 muB AND P_DOS>=0.90; partially_supported if P_DOS>=0.50 or the Slater-Pauling deviation is <=0.30 muB but not both; not_supported if P_DOS<0.50 and deviation >0.30 muB; inconclusive if SCF or DOS is missing/invalid
+Planned comparators: material_133;material_135;material_006; literature: S014 (CoFeMnSi)
+Evidence status at freeze: limited (S003: Slater-Pauling behavior of the half-ferromagnetic full-Heusler alloys (I. Galanakis, P. H. Dederichs, N. Papanikolaou, 2002) doi:10.1103/PhysRevB.66.174429 [abstract_only] | S014: Spin gapless semiconducting behavior in equiatomic quaternary CoFeMnSi Heusler alloy (L. Bainsla, A. I. Mallick, M. M. Raja, A. K. Nigam, B. S. D. Ch. S. Varaprasad, Y. K. Takahashi, A. Alam, K. G. Suresh, K. Hono, 2015) doi:10.1103/PhysRevB.91.104408 [abstract_only])
+
+14.2 What the results mean
+Calculation: converged; attempts: baseline: status=converged valid=valid err=-6.011
+Stages: go=converged(valid); dos=calculated(fixed_potential:explicit_SCF_dependency); j=calculated(fixed_potential:explicit_SCF_dependency); tc=calculated(fixed_potential:explicit_SCF_dependency); cnd=calculated(fixed_potential:explicit_SCF_dependency)
+Converged SCF (runs/run_001_baseline, 0 retries). M_cell=2.490 muB (0.623 muB/real atom; Zt=26.50, VEC=6.625). DOS(EF) up/down=53.97/1.20 states/Ry/cell -> P_DOS=0.956; Kubo-Greenwood P_sigma=0.999, rho=67.13 muOhm cm; mean-field Tc(tc)=467 K (Tc(j,1.5a)=459 K); J1 status multiple_inequivalent_nearest_bonds:see_nearest_exchange_pairs. Site moments: Z:Al x=0.500 m=-0.058; Z:Si x=0.500 m=-0.049; X:Co x=1.000 m=+0.980; Y:Cr x=1.000 m=+1.812; Xp:Fe x=1.000 m=-0.255. Hypothesis test: M_cell=2.490 muB vs SP target 2.50 muB (|dev|=0.010, tol 0.15); P_DOS=0.956 (threshold 0.9). Small induced antiparallel sp moments (Al-0.06, Si-0.05) are ordinary hybridization-induced polarization. Mean-field Tc is an upper-bound-type estimate (S002, S006, S011). Parser validation: valid; issues: none.
+Hypothesis outcome: supported
+
+14.3 Comparison with frozen candidates and literature
+Cross-material (complete): planned comparator material_133 (CoFeMn0.5V0.5Si Y): M_cell=2.929 muB, mu_atom=0.732, P_DOS=0.794, P_sigma=0.827, rho=199.02 muOhm cm, Tc(tc)=501 K | planned comparator material_135 (CoFeTiSi Y): M_cell=0.984 muB, mu_atom=0.246, P_DOS=0.908, P_sigma=0.999, rho=26.30 muOhm cm, Tc(tc)=145 K | planned comparator material_006 (CoFeMnSi Y): M_cell=4.025 muB, mu_atom=1.006, P_DOS=0.910, P_sigma=0.875, rho=54.21 muOhm cm, Tc(tc)=442 K
+Literature: No verified quantitative comparator was identified in the inspected sources.
+(Spin-polarization convention: (up-down)/(up+down) with AkaiKKR spin 1 = up; P_DOS and P_sigma are not PCAR or TMR values.)
+
+14.4 Possible use
+Possible electrode candidate only as design intent: P_DOS=0.956, P_sigma=0.999, Tc(tc)=467 K [application_confidence=hypothesis_only]
+Rationale: Screening targets (P_DOS>=0.9 and Tc(tc)>=800 K) not both met; any electrode role is a hypothesis
+Missing evidence: tunneling spin polarization/TMR at interfaces, Gilbert damping, magnetocrystalline anisotropy (no SOC), finite-temperature polarization, thin-film ordering
+
+14.5 Synthesis plausibility
+Y-type quaternary order with partial disorder is reported for CoFeMnSi (S014); site-swap energetics of other members were not computed. Raw total energies of different compositions were not used for stability claims.
+Recommended next validation: Total-energy/lattice relaxation and a k-mesh/broadening check of P_DOS/P_sigma; DLM or finite-temperature treatment for Tc; for electrodes, interface/tunneling calculations
+
+14.6 Future work (recommendation only; not executed in this campaign)
+Future (not authorized here): lattice relaxation and antisite-disorder internal study; interface TMR modelling
+
+Limitations: Estimated (unrelaxed) lattice; collinear scalar-relativistic PBE single-site CPA; no SRO/SOC; fixed-potential property stages; mesh/broadening sensitivity not tested (no internal sensitivity runs planned). 

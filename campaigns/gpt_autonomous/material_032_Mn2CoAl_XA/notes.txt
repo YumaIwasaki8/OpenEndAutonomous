@@ -1,0 +1,4 @@
+Material 032 final interpretation
+M=1.9851 P_DOS=0.583916 Tc_j=940.200 Tc_tc=936.753 P_sigma=0.813075 rho=2221.097
+Partial support: exact moment/high exchange/current asymmetry,moderate DOS polarization and severe SGS conductivity penalty.
+No mesh validation or local exploitation triggered.

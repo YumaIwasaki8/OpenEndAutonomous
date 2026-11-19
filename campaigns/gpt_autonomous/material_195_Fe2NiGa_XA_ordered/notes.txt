@@ -1,0 +1,5 @@
+Material195 final
+Ideal inverse-XA Fe2NiGa is a supported electronic ceiling:M 4.9737muB,Tc 719.224K,P_DOS -0.2117,P_sigma 0.945665 and rho 5.55.It is a very low-rho strongly polarized metal rather than a DOS half-metal under PBE/SRA,and no bz45 is permitted.
+Versus chemically matched M158 ordered Fe2NiGe,M 4.8417->4.9737,Tc 615.769->719.224K,absP 0.822395->0.945665 and rho 4.65->5.55.Ga raises moment,Tc and polarization while sharply reducing ideal-order resistivity,but the experimental Fe2NiGa moment3.00 shows disorder strongly suppresses this ceiling.
+S0342 reports F-43m a5.7961A,Ms3.00muB,Tc586K,significant disorder and an ordered half-metal prediction.AkaiKKR ideal order gives M4.9737,Tc719.2K,P_DOS-0.2117,P_sigma0.945665 and rho5.55:the high-polarization ceiling is supported,but moment/Tc overestimation quantifies the order/disorder mismatch.
+Retain ordered Fe2NiGa only as a near-trigger electronic ceiling.Do not invent a disorder fraction or run bz45 because absP_sigma<.95.After full reload,pivot to a distinct exact composition or an experimentally quantified disorder model.

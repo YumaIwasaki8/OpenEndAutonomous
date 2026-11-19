@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q149_01","2026-09-29T05:58:24Z","exact","web_primary_publishers","Co2Mn0.8Cr0.2Si","all","exact boundary identified","S0292;S0293","abstract-level"
+"Q149_02","2026-09-29T05:58:24Z","structure","web_primary_publishers","Co2Mn1-xCrxSi L21 x0.2","all","L21 and SP boundary verified","S0293","film order differs from ideal CPA"
+"Q149_03","2026-09-29T05:58:24Z","transport","web_primary_publishers","Co2Mn1-xCrxSi resistivity","all","rho/disorder trend verified","S0292;S0293","no exact residual rho extracted"
+"Q149_04","2026-09-29T05:58:24Z","theory","web_primary_publishers","Co2Mn Cr Si half metallic","all","half-metal inference verified","S0292","finite-T inference"
+"Q149_05","2026-09-29T05:58:24Z","alternatives","web_primary_publishers","Co2MnSi order preserving substitution","all","Cr selected over V escalation","S0292;S0293","bounded search"

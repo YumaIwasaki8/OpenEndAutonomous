@@ -1,0 +1,3 @@
+Material 039 final interpretation
+M=1.3174 P_DOS=-0.588251 Tc_j=940.030 Tc_tc=957.415 P_sigma=0.612425040 rho=23.21796
+Hypothesis supported; intrinsic chemical scattering explains the direction but not the full experimental rho; no mesh trigger.

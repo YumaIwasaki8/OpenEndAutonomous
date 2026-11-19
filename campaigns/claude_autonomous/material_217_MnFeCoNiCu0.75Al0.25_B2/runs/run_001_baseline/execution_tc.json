@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "243D7E81B50108600053CC0C1DCE75F091560E7D900BDC7AACF8D94DBE31E3E9",
+    "output_sha256":  "AF0FDC5BF93CCFE2B50DAED792687D4CBF2048C139FDB3C1FC614A5296DBC303",
+    "potential_file":  "dat/HEB2_MnFeCoNiCuAl.info",
+    "potential_sha256_after":  "8EDFCAFC452BB63845F7747968479B58831CCE22399849874CA030EEDA33EF12",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-07T05:42:05Z",
+    "end_utc":  "2026-10-07T05:51:26Z",
+    "elapsed_sec":  561.7,
+    "exit_code":  0
+}

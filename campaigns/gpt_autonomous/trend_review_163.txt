@@ -1,0 +1,5 @@
+2026-10-02T06:20:04Z
+trend_review_163
+M254 validates Fe2B but exposes avoidable multisite transport cost.
+Decision:one-atom fcc Co phase control against M053 hcp Co.
+Sources:S0145;S0146;S0147

@@ -1,0 +1,1 @@
+{"run_id":"run_001_baseline","purpose":"B2 equiatomic CoFeMnNiAl a=5.45","hypothesis":"D218 H-Mn-FM-stabilized vs H-Mn-still-frustrated","depends_on":"none","settings":"sc 2-site B2, go 10, dos 13, j/tc 10, cnd 44","acceptance_and_stopping":"scan 5.41/5.45/5.49; single extension if minimum at end point","retry_count":0,"notes":"ferromagnetic start","scf_file":"output_go.out"}

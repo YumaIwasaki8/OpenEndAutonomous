@@ -1,0 +1,6 @@
+MATERIAL 082 - Fe2(V0.9Ti0.1)(Al0.8Si0.2) L21
+Spec reload 2026-09-30T11:47:34Z; trend_review_022.
+1. Why: test V-site Ti pseudogap opening at the fixed net doping of 081. Rejected: Fe0.50V0.25Al0.20Si0.05 (confounded e count), Fe0.50V0.225Ti0.025Al0.225Si0.025 (zero net doping), Fe0.50V0.20Mn0.05Al0.25 (Mn moment).
+2. a ~10.79; nonmagnetic; DOS min 5.42 (081 5.72); N(E_F) 8.08; rho 247 (081 165).
+3. Not supported: minimum between frozen thresholds and change below resolution; rho +49%.
+

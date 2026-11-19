@@ -1,0 +1,4 @@
+list(material_id = "material_033", run_id = "run_002", frozen_at_utc = "2026-09-27T00:25:30Z", 
+    uncertainty = "Baseline P_sigma=0.999968 and rho=6.293 are extreme; verify vacancy-aware transport mesh sensitivity", 
+    settings = list(stage = "cnd", bzqlty = 45, potential_copy = "exact local copy"), 
+    acceptance_tolerance = "abs(delta P_sigma)<=0.03 and abs(relative delta rho)<=20%")

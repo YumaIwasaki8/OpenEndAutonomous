@@ -1,0 +1,3 @@
+Material 077 final
+M 0.2959 muB/cell (0.0986/real atom);P_DOS 0.302469;P_sigma -0.531338;rho 26.529;Tc_j 550.319;Tc_tc 551.336.
+Partial outcome:conductive and moderately current-polarized with robust exchange,but only partial compensation and weak DOS polarization. No exploitation trigger.

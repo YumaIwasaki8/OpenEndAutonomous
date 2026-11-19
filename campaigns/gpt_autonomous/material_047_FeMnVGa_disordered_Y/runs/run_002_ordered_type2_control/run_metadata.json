@@ -1,0 +1,4 @@
+list(material_id = "material_047", run_id = "run_002", registered_at_utc = "2026-09-27T03:30:37Z", 
+    validation_reason = "Frozen mechanistic-surprise trigger: disordered baseline has |P_DOS|=0.854 but P_sigma=0.0958; test whether measured Fe/Mn disorder causes current-polarization collapse.", 
+    settings = list(a_bohr = 11.0152135804436, sites = "Ga@4a;Mn@4c;V@4b;Fe@4d", 
+        prototype = "ordered_type2_Y", matched_to = "run_001 except Fe/Mn order"))

@@ -1,0 +1,9 @@
+MATERIAL 011 - Fe0.63Co0.27Al0.10 A2 (application change: high-frequency soft magnet)
+Spec reload 2026-09-28T14:59:00Z; trend_review_003 written.
+1. Why: reuse the campaign's valence-contrast scattering rule where high rho is desirable. Rejected: Si (larger Ms loss expected; comparison later), Cr (magnetic confound), Co2Mn0.8Fe0.2Si (why_not_exploit: interpolative).
+2. Results: M 2.006 muB/atom (Fe 2.51, Co 1.75, Al -0.12) -> mu0Ms ~1.98 T derived. DOS up 2.66 / dn 6.56 -> P_DOS -0.42. sigma up 2.359 / dn 0.140 -> P_sigma 0.888; rho 17.39 (17.37 at bzqlty 55). Tc_tc 1626 K (mean-field overestimate); J Fe-Fe 24.6, Fe-Co 26.9, Co-Co 20.1 meV.
+3. Partially supported (rho < 20).
+4. Figure of merit to track: delta_rho/delta_M across additives.
+5. Application: HF soft-magnet core, supported_bulk_screen.
+6. Next: compare Si, Cr/V or Al+X combinations on same host; B2 ordering bound.
+

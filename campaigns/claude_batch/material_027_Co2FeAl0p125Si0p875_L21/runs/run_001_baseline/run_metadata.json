@@ -1,0 +1,20 @@
+{
+ "material_id": "material_027",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "In ordered L21 with CPA only on the substituted sublattice, the total moment follows Zt-24=5.88 muB/cell and P_DOS stays >=0.9 because the minority gap is set by Co-Co hybridization (S003); deviation indicates EF leaving the gap.",
+ "planned_comparators": "material_026;material_002; literature: S013/S016 (Co2FeSi 6 muB, Tc 1100 K; Co2FeAl/Co2FeSi SP magnetization)",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 6,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T10:48:30Z"
+}

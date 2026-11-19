@@ -1,0 +1,5 @@
+list(material_id = "material_012", run_id = "run_001", frozen_at_utc = "2026-09-26T08:35:42Z", 
+    hypothesis = "If material_011's gain is primarily Y-site Mn filling, the Si-only control will retain P_DOS>=0.50 and P_sigma>=0.97 while reduced Z disorder lowers rho; if Al/Si mixing is essential, P_DOS will fall materially.", 
+    criteria = "Supported if P_DOS>=0.50, P_sigma>=0.97, rho<18.664 and Tc_tc>=1000; partially supported if polarization is retained without a rho gain or rho improves with moderate P_DOS loss; refuted if P_DOS<0.40 or P_sigma<0.95; inconclusive if stages fail.", 
+    settings = list(a_bohr = 10.77, occupancy = list(X = c(Co = 1), 
+        Y = c(Fe = 0.5, Mn = 0.5), Z = c(Si = 1))))

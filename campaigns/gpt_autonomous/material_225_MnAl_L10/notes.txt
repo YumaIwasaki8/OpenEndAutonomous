@@ -1,0 +1,5 @@
+Material225 final
+Tau-L10 MnAl gives M2.4446muB,Tc561.6K,P_DOS-0.3181,P_sigma0.5901 and rho7.05.The released moment,exchange scale and low intrinsic rho support the binary electronic parent,but anisotropy,coercivity and metastability are not validated.
+Versus M051 L10 FeNi,M3.1743->2.4446,Tc787.7->561.6K,P_sigma0.4286->0.5901 and rho8.95->7.05.MnAl has lower moment/exchange but stronger longitudinal current asymmetry under the matched SRA model.
+S0388 reports tau-MnAl Tc about655K;calculated mean-field Tc561.6K is -93.4K lower.S0387 shows coercivity is governed by twins/dislocations,which this perfect bulk calculation cannot represent.
+Retain binary MnAl as a supported intrinsic parent but do not infer hard-magnet performance.Next choose a distinct exact material rather than immediate C/B/Co doping unless phase stability becomes the explicit question.

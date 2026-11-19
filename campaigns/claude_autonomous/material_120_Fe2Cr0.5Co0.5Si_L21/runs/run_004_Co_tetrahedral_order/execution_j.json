@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "j",
+    "tag":  "",
+    "input":  "input_j.in",
+    "output":  "output_j.out",
+    "input_sha256":  "BB4ABB61266125B83C64F31FC53F3D290500C8A4F8CB89A6C35EB1F39CDEF7C4",
+    "output_sha256":  "AD5EE57C7DF4851F4853DD3817696B44EAF7FCE7155C3B0E984FDE16EC7B95DF",
+    "potential_file":  "dat/FCCS_XAm.info",
+    "potential_sha256_after":  "68B63AF554C7BE57298897799B334533B2B0FEC786BB2610480B9F05417222E5",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-03T15:28:24Z",
+    "end_utc":  "2026-10-03T15:29:59Z",
+    "elapsed_sec":  95.2,
+    "exit_code":  0
+}

@@ -1,0 +1,4 @@
+Material 024 final interpretation
+M=3.8712 P_DOS=0.786761 Tc_j=648.407 Tc_tc=651.809 P_sigma=0.816272 rho=118.62902
+Gap/exchange mechanism partially supported; composite electrode hypothesis not supported because current polarization and rho fail.
+One-point Fe/Cr/Co/Si branch stopping condition applied; no denser local grid.

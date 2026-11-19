@@ -1,0 +1,6 @@
+MATERIAL 072 - Fe0.80Si0.12Al0.08 B2
+Spec reload 2026-09-30T01:49:51Z; trend_review_020.
+1. Why: test the sp-content lever for Ms at B2 disorder after 071 showed Co fails. Rejected: Fe0.75Si0.155Al0.095 A2 (diminishing returns), Fe0.72Cr0.03Si0.155Al0.095 B2 (Ms loss), Fe0.80Si0.12Al0.08 D03 (low rho expected).
+2. E(a) min 5.385. Fe(A) 1.84, Fe(B) 2.59 muB; M 1.641 (+21% vs 070; ~183 emu/g 0 K); rho 55.7 (-13%); P_sigma 0.47; Tc_tc 1221 K.
+3. Supported. New best soft-magnet screening point (K1/lambda not calculated).
+

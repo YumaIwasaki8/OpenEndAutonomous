@@ -1,0 +1,5 @@
+list(material_id = "material_016", run_id = "run_001", frozen_at_utc = "2026-09-26T10:33:26Z", 
+    hypothesis = "The experimentally stable Type-1 CoFeMnSn arrangement will preserve a four-muB strongly spin-asymmetric state and raise calculated Tc relative to M015 toward the 560-660 K experimental range, while Sn expansion lowers conductivity.", 
+    criteria = "Supported if moment=3.5-4.5,P_DOS>0.60,P_sigma>0.80,rho<200,Tc_tc=450-750 and Tc exceeds M015; partially supported if spin asymmetry/moment hold but Tc or rho misses; refuted if both polarizations<0.5; inconclusive on stage failure.", 
+    settings = list(a_bohr = 11.336, occupancy = list(A = c(Sn = 1), 
+        B = c(Fe = 1), C = c(Mn = 1), D = c(Co = 1))))

@@ -1,0 +1,3 @@
+list(material_id = "material_061", run_id = "run_004", created_utc = "2026-09-27T08:13:51Z", 
+    dependency = "run_002 zero-field potential", purpose = "new negative-polarization Pareto trigger validation", 
+    settings = list(bzqlty = 45, ewidth = 1.4, fields = "all zero"))

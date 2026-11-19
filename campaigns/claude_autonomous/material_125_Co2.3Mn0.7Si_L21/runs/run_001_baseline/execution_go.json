@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "13089CBB1A8ECEE908D180E7E20D5E090C137732AF90344E1079DDD118C1687D",
+    "output_sha256":  "CBCF8CF300696C31950DFA206109D5E8247F3B3EAFD040F57A4329B4E7B67829",
+    "potential_file":  "dat/CMSCo30_L21.info",
+    "potential_sha256_after":  "7EB0E3518FD2CB3949913ED531B368AB197B69A70F97EE4799B22488529DF202",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-04T00:47:52Z",
+    "end_utc":  "2026-10-04T00:55:32Z",
+    "elapsed_sec":  459.4,
+    "exit_code":  0
+}

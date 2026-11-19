@@ -1,0 +1,6 @@
+list(material_id = "material_211", frozen_at_utc = "2026-09-30T18:41:38Z", 
+    formula = "Rh2MnSn", material_key = "Mn0.25000000Rh0.50000000Sn0.25000000|L21", 
+    a_bohr = 11.8130559502606, a_ang = 6.2512, site_occupancy = list(
+        `8c` = list(Rh = 1), `4a` = list(Sn = 1), `4b` = list(
+            Mn = 1)), source_ids = c("S0363", "S0364"), hypothesis = "Experimental-lattice Rh2MnSn reproduces its 3-4muB ferromagnetic moment and 400-500K scale while 4d Rh hybridization yields a distinct direct-current polarization from Cu2MnAl.", 
+    criteria = "Supported:M2.7-4.2,Tc300-600,rho<=200,absP>=.20.Partial:any three including M.Refute:M<1.5,Tc<150,rho>600 or absP<.05.")

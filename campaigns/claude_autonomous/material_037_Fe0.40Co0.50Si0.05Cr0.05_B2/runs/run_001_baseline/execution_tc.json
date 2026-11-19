@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "889E13E3741CB8E110B251984F4F1DEB25B7191BE51EB29A6E9FEE365662D9A8",
+    "output_sha256":  "D83B746A9FFB1CEF4359182CB03D31760260318FECF8DA0DD0B12E73E2B0CFC6",
+    "potential_file":  "dat/Fe40Co50Si5Cr5_B2.info",
+    "potential_sha256_after":  "1184C7A2C44DD4255DE7A819C08D96D960E69D36A8E1B7AC790DC613BFBE6123",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-29T00:46:33Z",
+    "end_utc":  "2026-09-29T00:48:08Z",
+    "elapsed_sec":  94.7,
+    "exit_code":  0
+}

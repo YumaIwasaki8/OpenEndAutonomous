@@ -1,0 +1,4 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_positive_seed","complete_seed_excluded",0,"2026-09-28T08:56:49Z","2026-09-28T09:23:51Z","material_111_Co2FeAl_L21/runs/run_001_seed","seed excluded"
+"run_002","production_zero_field","complete_valid_properties",0,"2026-09-28T08:58:48Z","2026-09-28T09:23:51Z","material_111_Co2FeAl_L21/runs/run_002_zero_field","mandatory release"
+"run_003","cnd_mesh_validation_bz45","complete_valid_extreme_confirmation",0,"2026-09-28T09:09:56Z","2026-09-28T09:23:51Z","material_111_Co2FeAl_L21/runs/run_003_cnd_bz45","extreme P trigger"

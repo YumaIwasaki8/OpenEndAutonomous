@@ -1,0 +1,1 @@
+{"run_id":"run_001_baseline","purpose":"scan centre (a=10.62), Co2(Mn0.7Co0.3)Si","hypothesis":"P_DOS < 0, P_sigma < 0.90, M <= 5.00","acceptance_and_stopping":"3-point scan; one extension if the minimum is at an end point","settings":"as 124 (fcc 4-site, go 8, dos 12, j/tc 8, cnd 35)","scf_file":"output_go.out","retry_count":0,"depends_on":"none","notes":""}

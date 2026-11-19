@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q118_01","2026-09-28T11:50:15Z","exact","web_primary_publishers","CoFeVSb exact","all","exact family verified","S0257","experiment differs from ordered model"
+"Q118_02","2026-09-28T11:50:15Z","structure","web_primary_publishers","CoFeVSb Wyckoff positions","all","ordered assignment verified","S0038","single theoretical convention"
+"Q118_03","2026-09-28T11:50:15Z","disorder","web_primary_publishers","CoFeVSb DO3 disorder occupancy","2020-2026","partial disorder verified but fraction unresolved","S0256;S0257","no defensible CPA fraction"
+"Q118_04","2026-09-28T11:50:15Z","recent","web_primary_publishers","2026 CoFeVSb spin valve","2024-2026","new multiprobe evidence verified","S0256","abstract-level occupancy detail"
+"Q118_05","2026-09-28T11:50:15Z","transport","web_primary_publishers","CoFeVSb anomalous Nernst transport","2020-2026","Tc/moment/ANE verified","S0254","SOC/Berry effects outside solver"
+"Q118_06","2026-09-28T11:50:15Z","alternative","web_primary_publishers","CoMnCrGa polarization","2020-2026","alternative retained","S0255","thermal scale weaker"
+"Q118_07","2026-09-28T11:50:15Z","mechanism","web_primary_publishers","ordered CoFeVSb Curie temperature","all","ordered a/M/Tc verified","S0038","PBE method differs"

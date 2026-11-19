@@ -1,0 +1,8 @@
+{
+  "stage": "go",
+  "started_utc": "2026-09-26T03:18:02.0559498Z",
+  "completed_utc": "2026-09-26T03:19:41.2679384Z",
+  "exit_code": 0,
+  "input": "input_go.in",
+  "output": "output_go.out"
+}

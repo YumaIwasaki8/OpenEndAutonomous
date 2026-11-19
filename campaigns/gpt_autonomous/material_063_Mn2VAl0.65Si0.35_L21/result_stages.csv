@@ -1,0 +1,6 @@
+"stage","status","reason","source_file","source_line"
+"go","converged","valid","campaigns/gpt_autonomous/material_063_Mn2VAl0.65Si0.35_L21/runs/run_002_zero_field/output_go.out",9
+"dos","unparsed","two_spin_DOS_at_EF_required","campaigns/gpt_autonomous/material_063_Mn2VAl0.65Si0.35_L21/runs/run_002_zero_field/output_dos.out",9
+"j","calculated","fixed_potential:explicit_SCF_dependency","campaigns/gpt_autonomous/material_063_Mn2VAl0.65Si0.35_L21/runs/run_002_zero_field/output_j.out",9
+"tc","calculated","fixed_potential:explicit_SCF_dependency","campaigns/gpt_autonomous/material_063_Mn2VAl0.65Si0.35_L21/runs/run_002_zero_field/output_tc.out",9
+"cnd","calculated","fixed_potential:explicit_SCF_dependency","campaigns/gpt_autonomous/material_063_Mn2VAl0.65Si0.35_L21/runs/run_002_zero_field/output_cnd.out",9

@@ -1,0 +1,6 @@
+MATERIAL 086 - Co48Mn27Si25 L21 (X Co0.96Mn0.04)
+Spec reload 2026-09-30T15:06:40Z (second-half read deduplicated by host, logged); trend_review_023. Commit retried after duplicate-DOI rejection (S0006, S0001 reused).
+1. Why: test the 2025 experimental optimum (S0006) in the validated Co2MnSi host after Fe(X) failed in CFGG (085). Rejected: Co0.475Ni0.025Mn0.25Si0.25 (no anchor), Co0.50Mn0.20Fe0.05Si0.25 (interpolation), Co0.4375Ru0.0625Mn0.25Si0.25 (cost).
+2. a 10.70 bracketed; Mn(X) -0.86 antiparallel; M 4.835/f.u. (SP); dn 1.00; P_sigma 0.9996; rho 39.8; Tc 871 K.
+3. Partially supported: gap deepened as in experiment, but rho x5.5 and Tc -88 K.
+

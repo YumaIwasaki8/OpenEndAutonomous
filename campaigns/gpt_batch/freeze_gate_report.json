@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "checked_at_utc": "2026-10-08T07:58:30Z",
+  "exact_count": 300,
+  "distinct_material_ids": 300,
+  "distinct_material_keys": 300,
+  "queue_positions_complete": true,
+  "occupancies_and_compositions_valid": true,
+  "element_constraints_valid": true,
+  "required_artifacts_present": true,
+  "material_folders_complete": true,
+  "campaign_solver_outputs_before_freeze": 0,
+  "manifest_sha256": "ac95dbe46d390952aed7b00b492429321f075159c6616b4d92bf21c0515c4a46"
+}

@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q181_01","2026-09-30T04:29:28Z","exact","web_primary_publishers","Cr2MnAl inverse Heusler half metal DOI","all","primary survey located","S0320","computational survey"
+"Q181_02","2026-09-30T04:29:28Z","lattice","web_primary_publishers","Cr2MnAl lattice5.831","all","a=5.831A verified","S0320","calculated"
+"Q181_03","2026-09-30T04:29:28Z","magnetism","web_primary_publishers","Cr2MnAl moment gap","all","M=-2muB gap0.204eV","S0320","theory only"
+"Q181_04","2026-09-30T04:29:28Z","experiment_nanoparticle","web_primary_publishers","Cr2MnAl nanoparticle Tc","all","nanoparticle Tc25K conflict","S0329","size/order effects"
+"Q181_05","2026-09-30T04:29:28Z","experiment_bulk","web_primary_publishers","Cr2MnAl solid state inverse XA","all","phase-pure low-temperature ferrimagnet","S0330","no high-Tc bulk evidence"
+"Q181_06","2026-09-30T04:29:28Z","alternatives","web_primary_publishers","Cr2MnAl Cr2MnGa Mn2FeSi Mn2FeGe Cr2NiAl","all","five alternatives compared","S0320;S0329;S0330","mixed"

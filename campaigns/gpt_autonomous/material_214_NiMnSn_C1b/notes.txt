@@ -1,0 +1,5 @@
+Material214 final
+Qualified-lattice C1b NiMnSn gives M3.6985muB,Tc322.7K,P_DOS-0.3286,P_sigma0.943952 and rho5.70.It is a low-resistivity,strong-current-asymmetry ferromagnet but not a DOS half-metal in this workflow.
+Versus M033 NiMnSb,M4.0000->3.6985,Tc981.2->322.7K,P_DOS0.8805->-0.3286,P_sigma0.999968->0.943952 and rho6.30->5.70.Sn substitution lowers moment,exchange and DOS polarization while retaining favorable current asymmetry.
+S0369 reports a ferromagnetic transition near386-388K for experimental NiMnSn;calculated mean-field Tc322.7K is lower by about64.3K.S0370 supports a ferromagnetic C1b computational branch.The calculated M3.6985 and noninteger/moderate P_DOS are consistent with loss of ideal NiMnSb-like half-metallicity.
+Close NiMnSn as a supported qualified C1b benchmark.Do not extend this same Sn half-Heusler branch immediately;after full reload choose a distinct experimentally anchored compliant composition.

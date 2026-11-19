@@ -1,0 +1,7 @@
+"property","run_id","stage","settings","source_file","status","unit","normalization"
+"SCF_energy_moment","run_002b","go","bz8 zero-field","runs/run_002b_zero_field_retry/output_go.out","calculated_valid","mixed","four-atom NiAs cell_two_formula_units_or_intensive"
+"P_DOS","run_002b","dos","bz12","runs/run_002b_zero_field_retry/output_dos.out","calculated_valid","fraction","four-atom NiAs cell_two_formula_units_or_intensive"
+"Tc_j_K","run_002b","j","bz12 finite range","runs/run_002b_zero_field_retry/output_j.out","calculated_valid","K","four-atom NiAs cell_two_formula_units_or_intensive"
+"Tc_tc_K","run_002b","tc","bz12 tc mode","runs/run_002b_zero_field_retry/output_tc.out","calculated_valid","K","four-atom NiAs cell_two_formula_units_or_intensive"
+"P_sigma","run_002b","cnd","bz35 baseline no trigger","runs/run_002b_zero_field_retry/output_cnd.out","calculated_valid","fraction","four-atom NiAs cell_two_formula_units_or_intensive"
+"rho","run_002b","cnd","bz35 baseline no trigger","runs/run_002b_zero_field_retry/output_cnd.out","calculated_valid","micro_ohm_cm","four-atom NiAs cell_two_formula_units_or_intensive"

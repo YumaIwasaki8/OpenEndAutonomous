@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "cnd",
+    "tag":  "",
+    "input":  "input_cnd.in",
+    "output":  "output_cnd.out",
+    "input_sha256":  "116697EAD41FF3F34658F95767238E72B28ECAF443EE357B50F080B9BCF33163",
+    "output_sha256":  "02B4A3BD6C5EA798FDD2595021B132A4774B2B5D708FA5453E111037A817B3E5",
+    "potential_file":  "dat/MNN_E21w.info",
+    "potential_sha256_after":  "710031C3B4FFC6F5ABC7A4004A5838DA096DFF820131B13CED6B9DD0EFE83AEC",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-03T18:41:24Z",
+    "end_utc":  "2026-10-03T19:02:55Z",
+    "elapsed_sec":  1290.9,
+    "exit_code":  0
+}

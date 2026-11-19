@@ -1,0 +1,7 @@
+MATERIAL 056 - Fe0.45Co0.50Al0.05 B2 (A Fe0.9Al0.1 | B Co1.0)
+Spec reload 2026-09-29T12:23:13Z; trend_review_015 (new). Before decision: lattice validations of 032 (min 10.759 bohr) and 028 (min 5.395 bohr) passed.
+1. Why: extend the apparent B-site-antisite trend (040 -> 028) to 0% antisites. Rejected: Fe0.50Co0.45Ga0.05 (size lever weak), Co0.50Fe0.30Mn0.10Ge0.10 L21 (lattice-only), Fe0.47Co0.50Al0.03 (less B2 stabilization).
+2. Result: dn 10.00 (028 5.56), P_sigma 0.966, rho 9.32, Tc_tc 1729 K; Fe 2.87, Co 1.68.
+3. Not supported: the N(E_F) minimum is set by electron count; 028 is near it. Earlier antisite interpretation corrected.
+Procedural: props chained without an intermediate go check; go verified converged post hoc.
+

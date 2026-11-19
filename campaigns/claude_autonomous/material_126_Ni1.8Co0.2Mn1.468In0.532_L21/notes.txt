@@ -1,0 +1,6 @@
+MATERIAL 126 - Ni45Co5Mn36.7In13.3 = (Ni0.9Co0.1)2Mn(In0.532Mn0.468) L21 austenite
+Spec reload 2026-10-04T01:34:30Z (post-compaction full read); trend_review_038 (T33 closed; T34 opened).
+1. Why: new family after T33, using the 105/106-calibrated Ni-Mn Heusler protocol on the Kainuma metamagnetic composition (S0181, S0182) to test the Co-Mn exchange lever (S0183). Rejected: Ni0.37Co0.13Mn0.34Ti0.16 (unverified B2 occupancy), Ni0.43Co0.07Mn0.39Sn0.11 (phase segregation, S0186), Co0.5375Mn0.2125Ge0.25 (closed T33).
+2. Scan fit 11.38 bohr (parallel). Order test: antiparallel Mn(Z) +2.44 mRy/cell at 11.40, higher at 11.20. Parallel: Mn(Y) 3.69, Mn(Z) 3.86, Co 1.22, Ni 0.50; M 6.56 muB/f.u.; J Mn(Y)-Co 13.7, Mn(Y)-Ni 6.7, Mn(Z)-Co 12.5, Mn(Z)-Ni 6.5, Mn(Y)-Mn(Z) -5.9 meV; Tc_tc 432 K (Tc_j 460); P_DOS -0.36; P_sigma 0.79; rho 10.2.
+3. Partially supported: Co lever confirmed (x2 exchange), Tc near room temperature, but no ferrimagnetic ground state in collinear CPA.
+

@@ -1,0 +1,6 @@
+MATERIAL 102 - CoFeMnGe Y-type (Ge 4a / Co 4c / Mn 4b / Fe 4d)
+Spec reload 2026-10-01T04:58:17Z; trend_review_027.
+1. Why: calibrate the EQH class against a measured record (S0004: Tc 711 K, PCAR 0.70, D03 disorder); 007 lacked a comparator. Rejected: Co0.25Fe0.25Mn0.25Si0.25 Y ordered (internal run of 007), Co0.25Fe0.25Cr0.25Al0.25 Y, Mn0.50V0.25Al0.10Ga0.10Si0.05 L21.
+2. Minimum 10.82. M 4.06/f.u. (Fe 0.34); Tc_tc 424 K; P_sigma 0.55; rho 46. run_004 25% Fe/Mn: +0.22 eV/pair, Tc 562 K, P_sigma 0.20. run_005 Fe on 4b: +0.33 eV/f.u., Tc 657 K, P_sigma 0.52.
+3. Inconsistent benchmark: Tc underestimated (Fe moment quenched); EQH class with tetrahedral Fe closed for design.
+

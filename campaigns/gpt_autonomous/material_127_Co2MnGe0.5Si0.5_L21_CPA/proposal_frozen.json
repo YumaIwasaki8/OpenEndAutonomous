@@ -1,0 +1,4 @@
+list(material_id = "material_127", frozen_at_utc = "2026-09-28T14:57:08Z", 
+    formula = "Co2MnGe0.5Si0.5", site_occupancy = "{\"4a\":{\"Mn\":1},\"4b\":{\"Ge\":0.5,\"Si\":0.5},\"4c\":{\"Co\":1},\"4d\":{\"Co\":1}}", 
+    a_bohr = 10.7241957572512, hypothesis = "Because Si and Ge are isovalent,the nominal Slater-Pauling count and near5muB moment should persist;the test is whether Z-site size/hybridization disorder preserves the Co2MnSi-like spin-selective channel while adding tolerable CPA resistivity.", 
+    criteria = "Support:P_sigma>=.98,Tc_tc>=800K,rho<=35,M4.8-5.2. Partial:any three including P_sigma>=.95. Refute:P_sigma<.90 or rho>70 or Tc<700. P_sigma>=.95 triggers exactly one bz45 cnd validation.")

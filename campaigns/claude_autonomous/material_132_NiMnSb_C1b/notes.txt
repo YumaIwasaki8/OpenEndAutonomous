@@ -1,0 +1,6 @@
+MATERIAL 132 - NiMnSb C1b (benchmark)
+Spec reload 2026-10-04T08:18:34Z; trend_review_041 (C1b, re-checked).
+1. Why: no stoichiometric reference for the C1b front's mean-field Tc (045-131). Rejected: Ni0.3333Mn0.30Cr0.0333Sb0.3333 (uncalibrated small gain), Co0.50Mn0.125Cr0.125Al0.25 (leaves calibration gap), Co0.50Fe0.25Al0.125Si0.125 (known bias).
+2. M 3.997; Mn 3.85, Ni 0.20; minority gap -0.007..+0.017 Ry (E_F inside, near lower edge); Tc_tc 983 K, Tc_j 1082 K; f = 1.35 vs 730 K. Calibrated C1b Tc: 045 ~650, 060 ~730, 061 ~770, 062 ~710, 047 ~930, 131 ~415 K.
+3. Supported. Next: calibrate the L21 front (Co2MnSi) similarly or resume discovery with calibrated targets.
+

@@ -1,0 +1,7 @@
+MATERIAL 262 - B2 Co50Fe50 at S = 0.8 (undoped reference of the B2 FeCo-X front)
+Spec reload 2026-10-08T22:35:37Z; trend_review_098.
+1. Why: no undoped B2 reference; the fully ordered binary would be broadening-limited (132 precedent), so the binary is computed at the same S = 0.8 and settings as 185 run_005. Rejected: Co0.50Fe0.50 B2 S = 1 (broadening-limited), Co0.55Fe0.45 A2 (A2 closed), Co0.50Fe0.225Cu0.025Ga0.025Ge0.225 L21 swap (internal run).
+2. Scan min 5.38 (vertex 5.386). P 0.948, rho 4.50, Tc 1831 K; sigma_up 9.42, sigma_dn 0.253.
+3. Partially supported (2/3); H-dopant-essential; T129: order S 0 -> 0.8 gives 0.897 -> 0.948; Cu/Zn add +0.034 at S = 0.8 (185 run_005 0.982).
+4. Next: CoFe benchmarks complete; order robustness of L21 low-rho points (190) or a new mechanism/family.
+

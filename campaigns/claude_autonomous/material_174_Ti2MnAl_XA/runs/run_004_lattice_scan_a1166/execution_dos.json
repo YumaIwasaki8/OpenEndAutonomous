@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "71AF4991C0C171A9CA3B41994273277644E188553A22FF0FEC48FF6C6B2F0C95",
+    "output_sha256":  "5F8542C52669F865FF4D8EC8B3FA55A281B139DA953B715FAF238DC6BE96FD49",
+    "potential_file":  "dat/Ti2MnAl_XA.info",
+    "potential_sha256_after":  "FA897E8C41BAC241B3341BC851827DE6233A27A5373247ED726D086EC2742581",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-05T20:19:03Z",
+    "end_utc":  "2026-10-05T20:19:59Z",
+    "elapsed_sec":  56.3,
+    "exit_code":  0
+}

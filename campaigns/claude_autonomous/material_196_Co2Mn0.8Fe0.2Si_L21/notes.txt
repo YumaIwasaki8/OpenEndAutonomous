@@ -1,0 +1,7 @@
+MATERIAL 196 - L21 Co2(Mn0.8Fe0.2)Si
+Spec reload 2026-10-06T18:08:48Z; trend_review_067 (family change).
+1. Why: fill the uncomputed x = 0.2 window between 010 (0.99983 / 959 K) and 134 (0.994 / 1076 K); test whether P >= 0.999 and Tc >= 1000 K coexist. Rejected: Ni0.3333Mn0.3333Sb0.30Si0.0333 (interpolation in saturated family), Co0.50Mn0.20Ti0.05Si0.25 (130 Ti/Mn failure), Mn0.50V0.25Al0.225Si0.025 (Mn2VZ class mapped), Co0.50Fe0.45Cu0.025Zn0.025 partial order (internal run of 185).
+2. Fit 10.694; cnd 45 P_sigma 0.99755, rho 8.36; Tc 1011 K; M 5.15 muB/f.u.; minority DOS at E_F 3.81 (010: 1.63).
+3. Not supported: H-early-edge; T64 x_c ~0.15 in PBE/CPA.
+4. Family mapped; next: gap-widening mechanism or final-ranking robustness checks.
+

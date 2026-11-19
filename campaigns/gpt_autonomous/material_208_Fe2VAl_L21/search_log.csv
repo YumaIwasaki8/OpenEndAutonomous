@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q208_01","2026-09-30T17:43:17Z","exact","primary_full_text_and_publisher","Fe2VAl experiment theory","all","exact primary study","S0359","one exact integrated study"
+"Q208_02","2026-09-30T17:43:17Z","structure","primary_full_text_and_publisher","Fe2VAl L21","all","single-phase L21","S0359","real order imperfect"
+"Q208_03","2026-09-30T17:43:17Z","lattice","primary_full_text_and_publisher","Fe2VAl lattice 5.76","all","a=5.76A","S0359","bulk XRD"
+"Q208_04","2026-09-30T17:43:17Z","magnetism","primary_full_text_and_publisher","Fe2VAl ferromagnetic ordering","all","absence of ferromagnetic order","S0359","defect-sensitive magnetism"
+"Q208_05","2026-09-30T17:43:17Z","electronic","primary_full_text_and_publisher","Fe2VAl pseudogap semimetal","all","pseudogap semimetal","S0359","PBE/LSDA sensitive"
+"Q208_06","2026-09-30T17:43:17Z","alternatives","primary_full_text_and_publisher","Fe2VGa Fe2TiSn alternatives","all","bounded alternatives","S0359","not fully opened"

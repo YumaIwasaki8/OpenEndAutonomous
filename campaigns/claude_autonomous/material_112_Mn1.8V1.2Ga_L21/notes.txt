@@ -1,0 +1,6 @@
+MATERIAL 112 - Mn1.8V1.2Ga L21 (X Mn0.9V0.1 / Y V / Z Ga)
+Spec reload 2026-10-03T07:21:54Z; trend_review_030.
+1. Why: isolate V_Mn (the S0144 Mn-poor defect) to decompose the 111 swap. Rejected: Mn0.50V0.25Al0.25 L21 (ordered), Mn0.50V0.25Ga0.25 B2 (Tc focus), leaving T27 (map incomplete).
+2. a0 about 11.08; V(X) +0.96 parallel; M 2.25; P_DOS -0.60, P_sigma -0.836, sigma_up 0.062, rho 57.5, Tc 581 K.
+3. Partially supported: V_Mn degrades DOS but not transport; Mn_V (110) is the transport-killing defect. T27 closed.
+

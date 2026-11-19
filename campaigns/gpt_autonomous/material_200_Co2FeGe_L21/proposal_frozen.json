@@ -1,0 +1,6 @@
+list(material_id = "material_200", frozen_at_utc = "2026-09-30T14:09:20Z", 
+    formula = "Co2FeGe", material_key = "Co0.50000000Fe0.25000000Ge0.25000000|L21", 
+    a_bohr = 10.8092334328594, a_ang = 5.72, site_occupancy = list(
+        `8c` = list(Co = 1), `4a` = list(Ge = 1), `4b` = list(
+            Fe = 1)), source_ids = "S0053", hypothesis = "Measured-lattice ordered Co2FeGe retains its experimental high moment and high Tc and gives strong direct current polarization in the same workflow that favored ordered Co2FeAl.", 
+    criteria = "Supported:M5.5-6.5,Tc>=900,rho<=100,absP>=.80.Partial:any three including M and Tc.Refute:M<4.5,Tc<600,rho>300 or absP<.40.")

@@ -1,0 +1,6 @@
+MATERIAL 146 - Co0.35Fe0.60Ni0.05 B2 (Fe-rich ordered)
+Spec reload 2026-10-04T18:52:17Z; trend_review_047.
+1. Why: higher M at front transport; test the S0035 order-gap window vs S0034 Fe-rich minority branch. Rejected: Co0.50Fe0.45Mn0.05 B2 (Mn scatters), Co0.50Fe0.45Ga0.05 B2 (rho trade-off), Co0.45Fe0.45Ni0.10 B2 (bracketed).
+2. Fit 5.394; M 2.235; P_sigma 0.917; rho 4.68; Tc_tc 1794 K; no minority gap.
+3. Partially supported; optimum near equiatomic Co/Fe confirmed.
+

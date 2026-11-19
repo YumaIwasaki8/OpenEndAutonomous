@@ -1,0 +1,7 @@
+MATERIAL 219 - B2 Fe30Co40Mn15Al15 (Co-rich Mn-poor MPEA soft magnet)
+Spec reload 2026-10-07T06:42:13Z; trend_review_077.
+1. Why: 218 B-site Mn frustrated (-8.2 meV) with a 1:1 Co:Mn shell; Co is Mn's FM partner; S0309 reports this single-phase B2 alloy (Ms 162, Tc 1081, rho 230; U0169). Rejected: Co4Fe2Al1.5Mn1.5 (B2 in D03), Mn-reduced 218 variant (no anchor), CoFeMnAl (Mn 25%).
+2. Fit 5.419; M 1.722; Tc_tc 1244 K; rho 47.0; P_sigma 0.73; Mn fields +38.8 / +38.8 meV.
+3. Supported; T86: Co:Mn shell ratio controls Mn stability; Fe neutral.
+4. Next: probe the Co:Mn boundary, lower Al, or compare with campaign soft-magnet references.
+

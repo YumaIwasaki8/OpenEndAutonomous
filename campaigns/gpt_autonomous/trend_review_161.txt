@@ -1,0 +1,5 @@
+2026-10-01T21:35:31Z
+trend_review_161
+M252 isolated a static-PBE false-positive control.
+Decision:ordered L12 Ni3Mn neutron-anchored ferromagnetic calibration.
+Sources:S0452;S0453;S0454

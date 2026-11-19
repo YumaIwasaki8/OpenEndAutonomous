@@ -1,0 +1,20 @@
+{
+ "material_id": "material_239",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "Moment per atom tracks the average VEC (Slater-Pauling), non-magnetic/antiparallel solutes reduce it super-linearly, and CPA residual resistivity rises with solute contrast; permalloy members keep mu_atom ~0.8-1.1 muB with rho 5-25 muOhm cm.",
+ "planned_comparators": "material_238;material_240;material_009; literature: S015 (permalloy KKR-CPA)",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 10,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T14:56:41Z"
+}

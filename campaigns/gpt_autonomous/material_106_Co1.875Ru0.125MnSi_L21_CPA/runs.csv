@@ -1,0 +1,4 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_positive_seed","complete_seed_excluded",0,"2026-09-28T07:00:45Z","2026-09-28T07:31:18Z","material_106_Co1.875Ru0.125MnSi_L21_CPA/runs/run_001_seed","seed excluded;ewidth1.6 informed by M105"
+"run_002","production_zero_field","complete_valid_supported",0,"2026-09-28T07:04:22Z","2026-09-28T07:31:18Z","material_106_Co1.875Ru0.125MnSi_L21_CPA/runs/run_002_zero_field","mandatory exact-potential release"
+"run_003","cnd_mesh_validation_bz45","complete_valid_bz45",0,"2026-09-28T07:18:54Z","2026-09-28T07:31:18Z","material_106_Co1.875Ru0.125MnSi_L21_CPA/runs/run_003_cnd_bz45","extreme P trigger;explicit SCF dependency"

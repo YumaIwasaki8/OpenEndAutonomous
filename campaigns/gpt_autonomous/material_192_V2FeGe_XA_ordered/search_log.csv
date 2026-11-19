@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q192_01","2026-09-30T10:45:37Z","exact","web_primary_publishers","V2FeGe inverse Heusler","all","two primary calculations","S0320;S0338","theory only"
+"Q192_02","2026-09-30T10:45:37Z","lattice","web_primary_publishers","V2FeGe lattice constant5.891","all","S0320 a5.891A","S0320","calculated"
+"Q192_03","2026-09-30T10:45:37Z","moment","web_primary_publishers","V2FeGe moment1.98","all","S0320 M1.98 near-half-metal","S0320","theory only"
+"Q192_04","2026-09-30T10:45:37Z","independent","web_primary_publishers","V2FeGe high temperature half metallic","all","S0338 XA half-metal prediction","S0338","abstract-level"
+"Q192_05","2026-09-30T10:45:37Z","experiment","web_primary_publishers","V2FeGe synthesis Curie","all","no phase-matched experiment verified","S0320;S0338","negative search cannot prove absence"
+"Q192_06","2026-09-30T10:45:37Z","alternatives","web_primary_publishers","V2FeGe Cr2NiGe V2FeSi","all","four alternatives compared","S0320;S0338","theory dominated"

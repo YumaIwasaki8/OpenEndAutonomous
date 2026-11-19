@@ -1,0 +1,9 @@
+MATERIAL 005 - Co2Mn0.75Fe0.25Si0.5Ge0.5 L21 (Fe on Y to raise Tc of material_004)
+Spec reload 2026-09-28T11:20:37Z.
+1. Why: material_004 Pareto leader but Tc 851 K (Co-Mn J 13.0 meV). Fe adds Co-Fe exchange; Mn/Fe and Si/Ge are weak scatterers. Rejected: Co2MnSi0.75Ge0.25 (marginal Tc), Ga-compensated sextenary (valence-contrast confound), antisite validation (deferred).
+2. Results: M 5.195 (SP 5.25); Mn 3.17, Fe 2.99, Co 1.09. DOS up 14.35 / dn 4.20 -> P_DOS 0.547; minority 1.96 at -0.01 Ry, 15.0 at +0.01 Ry (E_F at gap upper edge). sigma up 4.836 / dn 0.0068 -> P_sigma 0.9972; rho 8.98. Tc_tc 991 K (Tc_j 995); Co-Mn 15.0, Co-Fe 20.3 meV.
+3. Partially supported (P_DOS<0.6).
+4. e-count map: 29.0/29.25/29.5 e -> Tc 851/991/1099 K; P_DOS 0.87/0.55/0.17; P_sigma >0.99 throughout.
+5. Application: CPP-GMR/STO layer design intent, supported_bulk_screen.
+6. Next: restore ~29.0-29.1 e while keeping Fe (low-fraction compensation) or smaller Fe fraction.
+

@@ -1,0 +1,2 @@
+list(material_id = "material_122", run_id = "run_004", frozen_at_utc = "2026-09-28T13:16:46Z", 
+    dependency = "exact ferrimagnetic seed potential", selection_rule = "compare zero-field energy with run002;lower energy wins")

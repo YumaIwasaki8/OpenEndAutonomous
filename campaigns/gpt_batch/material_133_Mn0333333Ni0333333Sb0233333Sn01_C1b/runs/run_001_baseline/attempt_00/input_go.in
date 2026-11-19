@@ -1,0 +1,25 @@
+c----------------------go----------------------------------
+     go   dat/potential
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     fcc     11.214800 , 1.0000, , , , ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      init
+c   outtyp    bzqlty   maxitr   pmix
+    update      7        500    0.005ch
+c    ntyp
+      4
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    X_4a        1       0      0.0     3   28    1.0000000000
+    Y_4c        1       0      0.0     3   25    1.0000000000
+    Vc_4b       1       0      0.0     0    0    1.0000000000
+    Z_4d        2       0      0.0     3   51    0.7000000000
+                                                   50    0.3000000000
+c   natm
+      4
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     X_4a
+      0.250000    0.250000    0.250000     Y_4c
+      0.500000    0.500000    0.500000     Vc_4b
+      0.750000    0.750000    0.750000     Z_4d
+c------------------------------------------------------------
+end

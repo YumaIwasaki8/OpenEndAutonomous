@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q206_01","2026-09-30T16:37:33Z","exact","primary_publishers","Co2VGa","all","exact","S0356;S0357","disordered samples"
+"Q206_02","2026-09-30T16:37:33Z","structure","primary_publishers","Co2VGa L21","all","nanocrystalline L21","S0356","nano"
+"Q206_03","2026-09-30T16:37:33Z","moment","primary_publishers","Co2VGa moment","all","1.62-2.0 versus2.96","S0356;S0357","phase separation"
+"Q206_04","2026-09-30T16:37:33Z","Tc","primary_publishers","Co2VGa Tc","all","305K","S0357","sample dependent"
+"Q206_05","2026-09-30T16:37:33Z","alternatives","primary_publishers","Co2CrGa Co2VAl","all","bounded","S0356","not opened"

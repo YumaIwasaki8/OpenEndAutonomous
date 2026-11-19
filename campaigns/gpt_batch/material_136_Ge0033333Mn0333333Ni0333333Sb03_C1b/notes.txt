@@ -1,0 +1,20 @@
+Material: material_136 — Ge0.033333Mn0.333333Ni0.333333Sb0.3 (C1b)
+
+1. Frozen proposal rationale
+Ge0.033333Mn0.333333Ni0.333333Sb0.3 is the C1b_NiMnSb_Ge_q1 contrast point. The Sb->Ge substitution q=0.10 changes valence count around the C1b minority gap while retaining the explicit vacant sublattice.
+Comparator(s): material_137;SRC001. Original hypothesis: The Sb->Ge substitution q=0.10 changes valence count around the C1b minority gap while retaining the explicit vacant sublattice. The hypothesis is supported only if validated AkaiKKR observables improve against within_group:C1b_NiMnSb_Ge without an offsetting collapse in magnetic order or transport.
+
+2. Result meaning
+Valid SCF gives M=1.3046 muB/atom, tc-mode Tc=993.319 K, P_DOS=0.721868, P_sigma=0.997468, and rho=11.76 micro-ohm cm. Against the frozen thresholds, the hypothesis is supported; missing values remain inconclusive and no source value was transferred to the candidate.
+Site moments and stage provenance are retained in result sidecars. A small net moment would not by itself establish a paramagnet; here the branch was selected from the parser-normalized real-atom moment.
+
+3. Frozen-candidate and literature comparison
+Frozen comparator material_137 resolved: M=1.3046 vs 1.2881 muB/atom (delta 0.016467); Tc=993.32 vs 934 K (delta 59.315); |P_DOS|=0.72187 vs 0.20359 (delta 0.51828); |P_sigma|=0.99747 vs 0.95128 (delta 0.04619); rho=11.76 vs 15.443 micro-ohm cm (delta -3.6826). No verified quantitative comparator was identified in the inspected sources for this exact composition/prototype/settings. Family context is limited to SRC004;SRC001; comparisons are qualitative because experiment, disorder, temperature, and normalization differ.
+4. Device/component assessment
+Design intent: MTJ electrode or spin-orbit-torque active-layer bulk screen. The present result is a bulk-screening proxy only. Interface tunneling, anisotropy, damping, switching, thermal stability and fabrication compatibility are missing, so no working-device claim is made.
+
+5. Synthesis plausibility
+Unknown for this exact composition. Half-metallicity is defect/interface sensitive; vacancy treatment, Z disorder and lattice error may close the gap, and phase stability is uncalculated. The estimated lattice is not an equilibrium calculation and competing phases/order must be checked experimentally or with a separately authorized stability workflow.
+
+6. Future work (not authorized in this campaign)
+After this fixed campaign, consider formation-energy/phonon/order studies and direct interface/finite-temperature experiments only if the validated bulk trade-off remains competitive. No additional composition is added here.

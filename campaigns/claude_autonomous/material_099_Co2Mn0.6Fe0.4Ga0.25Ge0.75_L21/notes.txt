@@ -1,0 +1,6 @@
+MATERIAL 099 - Co2(Mn0.6Fe0.4)(Ga0.25Ge0.75) L21
+Spec reload 2026-10-01T02:26:07Z; trend_review_026.
+1. Why: exploit 098 by moving E_F off the minority conduction edge with Ga (S0125). Rejected: Co0.50Mn0.125Fe0.125Ge0.25 L21, Co0.50Mn0.15Fe0.10Si0.125Ge0.125 L21, Co0.50Mn0.20Fe0.05Ge0.25 L21.
+2. Minimum 10.95. M 1.289; P_DOS 0.54; P_sigma 0.942 (sigma_dn x9); Tc_tc 947 K; rho 13.4.
+3. Not supported: narrow minority gap; valence-edge minority states conduct; 098 remains the optimum.
+

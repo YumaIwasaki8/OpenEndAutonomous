@@ -1,0 +1,7 @@
+MATERIAL 255 - fcc Co85Fe10Zn5 (Zn sp-impurity filter transferred from B2 FeCo to the fcc Co90Fe10 GMR ferromagnet)
+Spec reload 2026-10-08T20:01:50Z; trend_review_097 (re-entry addendum for the A1 transfer).
+1. Why: the best low-rho B2 filter is order-fragile (T121); fcc random alloys have no long-range order to lose; Al already raised fcc P to 0.62 (026); Zn is the best B2 filter. Rejected: Cu in fcc (immiscible, weaker), Al+Zn (two variables), Co80Fe15Zn5 (non-standard base), Y-type CoFeMnAl (low Tc).
+2. Scan min 6.71 (vertex 6.717). P_sigma 0.716, rho 5.09, Tc 1427 K; sigma_up 7.34, sigma_dn 1.21 (232: 9.36/3.56).
+3. Supported (3/3); T122: Zn is a selective fcc minority filter, dominating Al; no order requirement.
+4. Next: local follow-ups (Zn dose, Fe content, Cu+Zn).
+

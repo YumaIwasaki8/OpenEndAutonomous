@@ -1,0 +1,7 @@
+MATERIAL 220 - B2 Fe35Co35Mn21Al9 (Mn-threshold test, S0311 series)
+Spec reload 2026-10-07T07:17:14Z; trend_review_077.
+1. Why: test the T86 Co:Mn threshold (predicted about 1.4 from 219 J's) at Co:Mn 1.67 with more Mn and less Al. Rejected: Fe35Co35Mn15Al15 (deep stable), CoFeMn0.5Al0.25 (ratio 2.0), Fe25Co30Mn30Al15 (unanchored, repeats 218).
+2. Fit 5.420; M 1.958; Tc_tc 1276 K; rho 57.5; P_sigma 0.65; Mn fields A +2.5, B -2.7 meV; Mn-Mn -33.3 meV.
+3. Partially supported (b, c met; a failed). T87: Al content changes Mn couplings; threshold depends on Co:Mn and Al jointly.
+4. Next: trend refresh due; likely leave the Mn-HEA B2 family.
+

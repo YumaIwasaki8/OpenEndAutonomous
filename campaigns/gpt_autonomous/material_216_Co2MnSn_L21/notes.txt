@@ -1,0 +1,5 @@
+Material216 final
+Experimental-lattice Co2MnSn gives M5.0834muB,Tc742.6K,P_DOS0.5814,P_sigma0.916407 and rho6.38.It restores high moment/exchange and excellent conductivity while remaining below ideal polarization.
+Versus M147 Co2MnSi,M4.9959->5.0834,Tc897.5->742.6K,P_DOS0.8833->0.5814,P_sigma0.999940->0.916407 and rho6.26->6.38.Sn preserves the moment but lowers exchange and polarization.
+S0372 reports a6.00A,M5.08muB/f.u. and Tc829K.Calculated M5.0834 agrees essentially exactly while Tc742.6K is lower by86.4K;moderate P_DOS0.5814 agrees qualitatively with correlation-reduced polarization.
+Close Co2MnSn as a supported high-moment nonideal-polarization benchmark.After full reload,pivot to a distinct family;do not extend Co2MnZ immediately.

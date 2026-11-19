@@ -1,0 +1,7 @@
+MATERIAL 232 - A1 Co90Fe10 (device-standard CoFe benchmark)
+Spec reload 2026-10-08T03:14:10Z; trend_review_085.
+1. Why: calibrate the campaign P_sigma ranking against the standard CPP electrode after the low-Ms Cr line closed (T98). Rejected: Co-Fe-Cu A1 (needs baseline), Co2FeAl0.75Si0.25 (mapped), Ni80Fe20 (148 close).
+2. Scan min 6.69 (vertex 6.702). M 1.74; P_sigma 0.449; rho 3.37; Tc 1494 K.
+3. Supported; T99: method reproduces bcc>fcc CoFe spin-asymmetry trend; B2 Co-Fe(Cu,Zn) gain over Co90Fe10 is large at equal rho.
+4. Next: return to discovery.
+

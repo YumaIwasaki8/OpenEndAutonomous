@@ -1,0 +1,5 @@
+Material178 final
+Ordered cubic Cr2CoGa releases to a near-compensated branch (M=-0.0790muB/cell;-0.01975muB/real atom) with P_DOS 0.9111,P_sigma 0.4901 and rho 33.80. Tc/J files are excluded because the per-real-atom moment is below0.05.
+Versus M177 Cr2CoAl,absM 0.0344->0.0790 remains low,P_sigma 0.8302->0.4901 drops below target,and rho 38.96->33.80 remains low;both Tc values are unavailable by the same policy.
+S0325 bulk reports M0.26muB and Tc320K with disorder;S0326 ordered films report Tc>400K;S0327 predicts about95% polarization. The ideal AkaiKKR branch is more compensated but gives P_sigma 0.4901,showing method/order sensitivity and not validating experimental Tc.
+Retain Cr2CoGa as an informative order-sensitive partial result,not a validated high-polarization candidate. After full reload move to a distinct composition rather than extending this local pair.

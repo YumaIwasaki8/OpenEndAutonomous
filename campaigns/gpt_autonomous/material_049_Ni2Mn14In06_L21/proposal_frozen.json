@@ -1,0 +1,4 @@
+list(material_id = "material_049", iteration_id = "iteration_049", 
+    frozen_at_utc = "2026-09-27T03:54:32Z", formula = "Ni2Mn1.4In0.6", 
+    prototype = "L21", a_bohr = 11.3837101747456, hypothesis = "Cubic Ni2Mn1.4In0.6 retains a large 5.5-6.8 muB/f.u. ferromagnetic moment and a mean-field transition scale near 316 K because excess Mn on the In sublattice couples sufficiently ferromagnetically to Mn/Ni,providing a zero-hysteresis thermomagnetic working point.", 
+    criteria = "Supported if M=5.5-6.8,Tc_tc=250-450 and rho=10-300; partially supported if M=3-8,Tc=180-650 and rho<1000; refuted if M<1,Tc<100 or rho>3000. Validate if |P_sigma|>=.95,new Pareto point,or mechanistic surprise.")

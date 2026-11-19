@@ -1,0 +1,1 @@
+{"depends_on":"none","hypothesis":"D217 H-Co3Al-like-FM vs H-Mn-frustrated","purpose":"B2 (MnFeCoNiCu)75Al25 a=5.45","retry_count":0,"notes":"ferromagnetic start","scf_file":"output_go.out","acceptance_and_stopping":"scan 5.41/5.45/5.49; single extension if minimum at end point","run_id":"run_001_baseline","settings":"sc 2-site B2, go 10, dos 13, j/tc 10, cnd 44"}

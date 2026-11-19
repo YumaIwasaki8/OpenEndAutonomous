@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q191_01","2026-09-30T10:18:38Z","exact","web_primary_publishers","Mn2FeAl ideal L21B","all","S0337 structure table","S0337","theory model"
+"Q191_02","2026-09-30T10:18:38Z","L21B","web_primary_publishers","Mn2FeAl Mn A Fe C disorder","all","A/C equal sharing","S0337","average CPA occupancy"
+"Q191_03","2026-09-30T10:18:38Z","partial_B2","web_primary_publishers","Mn2FeAl 33 percent B D disorder","all","measured model distinguished","S0337","one film"
+"Q191_04","2026-09-30T10:18:38Z","electronic","web_primary_publishers","Mn2FeAl L21B DOS","all","ideal L21B comparator reported","S0337","DOS not Kubo"
+"Q191_05","2026-09-30T10:18:38Z","experiment","web_primary_publishers","Mn2FeAl AXRD AMR","all","experimental order/electronic constraint","S0336;S0337","different observables"
+"Q191_06","2026-09-30T10:18:38Z","alternatives","web_primary_publishers","Cr2NiGe V2FeGe Mn2FeGa","all","four pivots compared","S0320","theory dominated"

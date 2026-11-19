@@ -1,0 +1,6 @@
+MATERIAL 070 - Fe0.75Si0.155Al0.095 B2 (Sendust composition, B2 order)
+Spec reload 2026-09-30T00:15:48Z; trend_review_020.
+1. Why: 069 showed Z-site chemistry is weak; test Fe-sublattice disorder via B2 order at fixed composition. Rejected: Fe0.72Cr0.03Si0.155Al0.095 (confounded), Fe0.75Si0.155Al0.095 A2 (less representative), Fe0.75Si0.155Al0.07Ge0.025 (weak lever).
+2. E(a) min 5.37 bohr; D03 lower by ~31 meV/atom. Fe(A) 1.50, Fe(B) 2.63 muB; M 1.357 (-4.3%); rho 64.0 (x5.4); P_sigma 0.30; Tc_tc 992 K.
+3. Supported. Exploitation interrupt triggered: map rho vs D03 order (internal 068 run) and B2 local composition tuning.
+

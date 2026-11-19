@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q168_01","2026-09-29T16:19:39Z","exact","web_primary_publishers","Mn2CoSn exact transport","all","primary full text","S0312;S0313","near-stoichiometric sample"
+"Q168_02","2026-09-29T16:19:39Z","structure","web_primary_publishers","Mn2CoSn F-43m a6.083","all","measured cubic phase","S0312;S0313","minor bulk impurity"
+"Q168_03","2026-09-29T16:19:39Z","magnetism","web_primary_publishers","Mn2CoSn moment Tc602","all","M2.76-3,Tc602-610","S0312;S0313","sample dependent"
+"Q168_04","2026-09-29T16:19:39Z","transport","web_primary_publishers","Mn2CoSn rho half-metal","all","rho300RT/420at80K","S0312;S0313","finite-temperature transport"
+"Q168_05","2026-09-29T16:19:39Z","alternatives","web_primary_publishers","Mn2CoGe Mn2CoSb Mn2FeSi Mn2NiAl","all","four alternatives compared","S0312;S0313","mixed evidence"

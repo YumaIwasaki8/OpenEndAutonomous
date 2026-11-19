@@ -1,0 +1,10 @@
+Material273 frozen
+M272 revealed only fragile CoTi magnetism(M0.216/fu,Tc below7K),so M273 deliberately escalates to the compact four-atom L21 Ni2MnSn reference with direct moment,Tc and PCAR evidence. This tests whether the pipeline reproduces a robust room-temperature Heusler magnet and whether its transport polarization approaches the mandatory bz45 trigger.
+Ordered L21 Ni2MnSn at a6.05A retains about4muB/fu with exchange-derived Tc in the few-hundred-K range and moderate-to-high spin polarization.
+Support if released moment is robust and Tc is hundreds K with finite polarization.Partial if Tc or P underestimated.Refute if moment collapses.
+Ideal ordered L21 bulk,PBE/SRA,no antisites,phonons,SOC,domains,finite-temperature scattering,interfaces or PCAR contact physics;mean-field Tc and fixed-broadening rho are screening values.
+Material273 final
+Ordered L21 Ni2MnSn retained 4.0678muB/fu(1.0170/atom) after mandatory zero-field release.Sequential j/tc stages yielded 310.8K and 378.1K,bracketing the experimental room-temperature ferromagnetic scale.The metal has P_DOS -0.144,P_sigma 0.778 and ideal rho 4.51 micro-ohm-cm.The baseline current polarization is strong but below0.95,so exactly zero bz45 runs were made.
+Ni2MnSn is a robust magnetic calibration versus fragile CoTi(M272,M0.2158/fu,Tc below7K).Against Co2TiSn(M207,M1.469/fu),Mn raises the moment to4.068/fu and produces much larger exchange scales,while rho remains low at4.51.
+S0509 reports moment4.08muB/fu and Tc344K;the release moment4.068 matches nearly exactly,while Tc_j310.8 and Tc_tc378.1 bracket344K.S0509 PCAR polarization40-70 percent is comparable in scale to computed P_sigma77.8 percent but contact and definition differ.S0510 supports the exchange/Tc framework and disorder sensitivity;S0511 provides modern SQUID-VSM validation.
+Retain Ni2MnSn as a successful robust-magnet calibration with strong but non-triggering transport polarization.Do not run bz45 because abs(P35)=0.778.Next test a chemically distinct compact magnet rather than another immediate L21 analogue.

@@ -1,0 +1,34 @@
+MATERIAL material_251 - Ni3Fe0.75Mn0.25 (L12) - queue 251 - key Fe0.18750000Mn0.06250000Ni0.75000000|L12
+Updated 2026-10-08T17:09:11Z (final cross-material pass)
+
+14.1 Why proposed (frozen Phase A rationale, unchanged)
+L12-ordered Ni3(Fe0.75Mn0.25): ordered Ni3Fe-type permalloy derivative (L12 ordering of Ni3Fe is reported below ~500-600 C, search lead). Probes how B-site (corner) substitution controls moment and residual resistivity in an ordered matrix.
+Hypothesis: Moment per atom decreases with non-magnetic B-site substitution (Al) roughly in proportion to the Fe removed, while ordered L12 resistivity stays below that of disordered permalloy members.
+Test criteria: supported if the converged moment per atom / Tc(tc) / resistivity satisfy the stated direction relative to the comparator; partially_supported if one of two criteria holds; not_supported if none; inconclusive if missing
+Planned comparators: material_250;material_252; literature: No verified quantitative comparator was identified in the inspected sources
+Evidence status at freeze: theory_only (S015: An ab-initio theoretical investigation of the soft-magnetic properties of permalloys (S. Ostanin, J. B. Staunton, S. S. A. Razee, B. Ginatempo, E. Bruno, 2005) doi:10.1016/j.jmmm.2005.01.005 [abstract_only])
+
+14.2 What the results mean
+Calculation: converged; attempts: baseline: status=converged valid=valid err=-6.014
+Stages: go=converged(valid); dos=calculated(fixed_potential:explicit_SCF_dependency); j=calculated(fixed_potential:explicit_SCF_dependency); tc=calculated(fixed_potential:explicit_SCF_dependency); cnd=calculated(fixed_potential:explicit_SCF_dependency)
+Converged SCF (runs/run_001_baseline, 0 retries). M_cell=4.848 muB (1.212 muB/real atom; Zt=37.75, VEC=9.438). DOS(EF) up/down=8.11/38.58 states/Ry/cell -> P_DOS=-0.652; Kubo-Greenwood P_sigma=0.548, rho=4.68 muOhm cm; mean-field Tc(tc)=794 K (Tc(j,1.5a)=732 K); J1 status multiple_inequivalent_nearest_bonds:see_nearest_exchange_pairs. Site moments: B:Fe x=0.750 m=+2.994; B:Mn x=0.250 m=+3.315; A:Ni x=1.000 m=+0.626. Hypothesis test: L12 rho=4.68 vs median disordered permalloy rho=5.38 muOhm cm (n=10); mu_atom=1.212. Mean-field Tc is an upper-bound-type estimate (S002, S006, S011). Parser validation: valid; issues: none.
+Hypothesis outcome: supported
+
+14.3 Comparison with frozen candidates and literature
+Cross-material (complete): permalloy reference median rho 5.38 muOhm cm from 10 resolved A1 permalloy members | planned comparator material_250 (Co0.6Ni2.4Fe L12): M_cell=5.268 muB, mu_atom=1.317, P_DOS=-0.560, P_sigma=0.867, rho=3.83 muOhm cm, Tc(tc)=1039 K | planned comparator material_252 (Ni3Fe0.5Mn0.5 L12): M_cell=4.856 muB, mu_atom=1.214, P_DOS=-0.500, P_sigma=0.464, rho=4.94 muOhm cm, Tc(tc)=786 K
+Literature: No verified quantitative comparator was identified in the inspected sources.
+(Spin-polarization convention: (up-down)/(up+down) with AkaiKKR spin 1 = up; P_DOS and P_sigma are not PCAR or TMR values.)
+
+14.4 Possible use
+Sensor free layer / soft film (hypothesis): mu_atom=1.212 muB, rho=4.68 muOhm cm; anisotropy and magnetostriction not computed [application_confidence=hypothesis_only]
+Rationale: high-Bs screen not met or not applicable
+Missing evidence: magnetocrystalline anisotropy and magnetostriction (not computed), coercivity, permeability spectrum, finite-temperature magnetization, mechanical properties
+
+14.5 Synthesis plausibility
+L12 ordering of Ni3Fe-type phases is slow (search lead: below ~500-600 C); order-disorder energetics not computed. Raw total energies of different compositions were not used for stability claims.
+Recommended next validation: Total-energy/lattice relaxation and a k-mesh/broadening check of P_DOS/P_sigma; DLM or finite-temperature treatment for Tc; for electrodes, interface/tunneling calculations
+
+14.6 Future work (recommendation only; not executed in this campaign)
+Future (not authorized here): MAE/magnetostriction with SOC; SRO/ordering energetics
+
+Limitations: Estimated (unrelaxed) lattice; collinear scalar-relativistic PBE single-site CPA; no SRO/SOC; fixed-potential property stages; mesh/broadening sensitivity not tested (no internal sensitivity runs planned). 

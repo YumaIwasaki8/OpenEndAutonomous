@@ -1,0 +1,5 @@
+2026-10-02T23:44:37Z
+trend_review_182
+M274 retains strong ideal CoNi magnetism but misses literature Tc and faces order sensitivity.
+Decision:orthorhombic beta-MnB stable binary diversification.
+Sources:S0515;S0516;S0517

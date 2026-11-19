@@ -1,0 +1,19 @@
+c---------------------- go ----------------------
+     go   dat/Fe70Co27Zn3_A2
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     bcc     5.4100 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      12        500    0.005ch
+c    ntyp
+      1
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    FCZ     3       0      0.000     3   26    0.700000
+                                            27    0.270000
+                                            30    0.030000
+c   natm
+     1
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     FCZ
+c------------------------------------------------------------

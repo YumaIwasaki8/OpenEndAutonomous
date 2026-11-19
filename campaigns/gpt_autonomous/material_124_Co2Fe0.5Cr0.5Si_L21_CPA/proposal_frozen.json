@@ -1,0 +1,4 @@
+list(material_id = "material_124", frozen_at_utc = "2026-09-28T13:55:26Z", 
+    formula = "Co2Fe0.5Cr0.5Si", site_occupancy = "{\"4a\":{\"Fe\":0.5,\"Cr\":0.5},\"4b\":{\"Si\":1},\"4c\":{\"Co\":1},\"4d\":{\"Co\":1}}", 
+    a_bohr = 10.6958498653819, hypothesis = "Replacing half of Fe by Cr removes one d electron per substitution and moves EF away from Co2FeSi's minority conduction edge toward the gap center,so high positive P_sigma survives while Co-mediated exchange retains Tc above900K;CPA broadening and omitted Fe/Cr-Si antisites are the counter-mechanism.", 
+    criteria = "Support:M4.5-5.5,P_sigma>=.90,Tc_tc>=900K,rho<=50. Partial:any three with positive P_sigma>=.70 and Tc>=700. Refute:P_sigma<.50 or Tc<600 or rho>150. P_sigma>=.95 triggers exactly one bz45 validation.")

@@ -1,0 +1,20 @@
+{
+ "material_id": "material_191",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "Moment per atom stays >= 2.0 muB and resistivity remains below 15 muOhm cm (weak Ni scattering in the majority channel).",
+ "planned_comparators": "material_208;material_190;material_192;material_008; literature: No verified quantitative comparator was identified in the inspected sources",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 10,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T14:32:58Z"
+}

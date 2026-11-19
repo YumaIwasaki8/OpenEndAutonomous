@@ -1,0 +1,6 @@
+MATERIAL 062 - Ni0.9Cu0.1MnSb0.9Sn0.1 C1b
+Spec reload 2026-09-29T16:39:35Z; trend_review_017.
+1. Why: restore 061's gap margin with a benign Cu donor at 22.0 e; test e-count vs Sn chemistry. Rejected: NiMnSb0.95Sn0.05, Ni0.95Cu0.05MnSb0.9Sn0.1, NiMnSb0.8Sn0.2.
+2. M 4.00/f.u.; Tc_tc 960 K (Tc_j 1059); P_sigma 0.99994; rho 13.2; gap -0.003..+0.013 Ry (margin 0.003); DOS NA (parser).
+3. Partially supported. Tc linear in e-count (880/960/1035 at 22.1/22.0/21.9 e).
+

@@ -1,0 +1,5 @@
+Material 025 final interpretation
+M=5.3241 P_DOS=0.089178 Tc_j=1214.672 Tc_tc=1212.879 P_sigma=0.962397 rho=10.49944
+Frozen hypothesis supported: weak total DOS polarization coexists with strong current polarization, low rho and high exchange.
+No bz45 check: P_sigma is strong but not extreme versus prior campaign values; no fine ranking claim.
+Promising-result interrupt applied: next gate must include at least two local Al/Sn alternatives and normally select one neighbor.

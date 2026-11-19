@@ -1,0 +1,4 @@
+Material 046 final interpretation
+M=4.4144 P_DOS=-0.489627 Tc_j=1731.088 Tc_tc=1799.096 P_sigma_bz35=0.398197206 P_sigma_bz45=0.334628821 rho_bz35=24.93161 rho_bz45=24.07148
+Mesh dP=-0.063568 relative drho=-3.45%; select dense result and report range.
+Frozen high-P hypothesis not supported; V-induced polarization collapse confirmed qualitatively; branch stopped.

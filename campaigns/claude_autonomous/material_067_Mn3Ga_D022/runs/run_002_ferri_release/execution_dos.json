@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "F6B44DFF0306BA5CDD651A9442E25A9D07C2D1D82E32E72186B749047CE7779A",
+    "output_sha256":  "228A50E993406E1FC24DEAF2D5BF16E047F4C7CB03B65B9393BA1EDD8C8D69D6",
+    "potential_file":  "dat/Mn3Ga_D022f.info",
+    "potential_sha256_after":  "2D4B0371D334A073DDADFAC028FCF7F8625BCCE2996720869ED86E24F7AA2027",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-29T22:21:57Z",
+    "end_utc":  "2026-09-29T22:24:03Z",
+    "elapsed_sec":  125.7,
+    "exit_code":  0
+}

@@ -1,0 +1,6 @@
+MATERIAL 127 - Ni50Mn35In15 = Ni2Mn(In0.6Mn0.4) L21 (Co-free benchmark)
+Spec reload 2026-10-04T03:05:36Z; trend_review_038 (T34).
+1. Why: separate the Co effect from a method limit after 126 (parallel Mn(Z) with Co); direct Tc anchor (S0185). Rejected: Ni0.40Co0.10Mn0.367In0.133 (predictable), Ni0.45Co0.05Mn0.367In0.133 B2 (order, not Co), Ni0.37Co0.13Mn0.34Ti0.16 (unverified occupancy).
+2. Fit 11.43. E(anti)-E(par) +0.63 mRy/cell (126: +2.44). J Ni-Mn(Y) 6.07, Ni-Mn(Z) 5.86, Mn(Y)-Mn(Z) -5.86 meV. M 6.11 muB/f.u.; Tc_tc 370 K (exp 324); P_DOS -0.33; P_sigma 0.69; rho 8.9.
+3. Partially supported: Tc benchmark +14%; Co not the switch but stiffens the parallel state fourfold.
+

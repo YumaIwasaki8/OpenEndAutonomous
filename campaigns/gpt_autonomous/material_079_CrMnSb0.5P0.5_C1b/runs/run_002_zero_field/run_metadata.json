@@ -1,0 +1,4 @@
+list(material_id = "material_079", run_id = "run_002", frozen_at_utc = "2026-09-27T15:54:13Z", 
+    dependency = "run_001_seed/dat copied after converged opposed Cr/Mn diagnostic", 
+    settings = list(fields = "all zero", prototype = "gamma-C1b", 
+        a_bohr = 10.7279752095005))

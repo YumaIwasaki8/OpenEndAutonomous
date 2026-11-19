@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "53BCA4801411BCF32027DA1E0C35EB27C5C7D18D1F4A4B8BDB86F8A68754E3D2",
+    "output_sha256":  "091256358A098CE9D09D85BA4E4AF1EDC653349DEE5FAE2D9D6B4A29A567AD68",
+    "potential_file":  "dat/Co2FeSi_DO3swap.info",
+    "potential_sha256_after":  "2E3B1EEEDD46683EA0322BA7D0AC2DC79B4ED70003B2408CF3AECC43065EA714",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-05T15:25:48Z",
+    "end_utc":  "2026-10-05T15:28:03Z",
+    "elapsed_sec":  134.7,
+    "exit_code":  0
+}

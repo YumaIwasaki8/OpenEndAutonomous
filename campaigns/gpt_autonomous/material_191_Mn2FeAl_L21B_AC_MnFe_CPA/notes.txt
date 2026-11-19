@@ -1,0 +1,5 @@
+Material191 final
+Ideal L21B Mn2FeAl converges at absM 1.0404muB,Tc 371.235K,P_DOS 0.9020,P_sigma 0.285279 and rho 148.89.Removing B/D mixing restores Tc and P_DOS but collapses current polarization while leaving rho essentially unchanged;no bz45 is triggered.
+Versus measured-occupancy M190,Tc 259.627->371.235K and P_DOS 0.8320->0.9020 improve,rho 147.46->148.89 is unchanged,but absP_sigma 0.906193->0.285279 collapses.Versus ideal XA M189,absM stays near1 but Tc,rho and current polarization are all worse.
+S0337's structure table defines this ideal-L21B A/C-disordered control and its measured partial-B2 extension.The calculations show that A/C Mn-Fe disorder alone yields weak P_sigma 0.285279,whereas adding the measured B/D exchange raises it to 0.906193 despite reported positive AMR.This non-monotonicity underscores the observable and disorder-model limitations.
+Close the Mn2FeAl order branch:ideal XA is the balanced computational ceiling;A/C disorder destroys current polarization;added B/D mixing partly restores P_sigma but sacrifices Tc/P_DOS without lowering rho.After full reload,pivot to a distinct composition rather than subdividing disorder further.

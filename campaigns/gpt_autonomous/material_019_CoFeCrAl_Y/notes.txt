@@ -1,0 +1,4 @@
+Material 019 final interpretation
+M=1.9708 P_DOS=0.662654 Tc_j=392.485 Tc_tc=389.898
+Transport not run: frozen P_DOS<0.70 refutation gate met.
+Hypothesis not supported: magnetic endpoint reproduced, ideal half-metallicity rejected.

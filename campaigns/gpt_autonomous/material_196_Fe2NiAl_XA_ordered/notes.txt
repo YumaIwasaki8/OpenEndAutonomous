@@ -1,0 +1,5 @@
+Material196 final
+Ordered inverse Fe2NiAl is a supported high-exchange strongly current-polarized metal:M 4.8149muB,Tc 817.527K,P_DOS -0.1202,P_sigma 0.932132 and rho 5.99.It remains metallic in DOS and below the bz45 trigger.
+Versus M195 Fe2NiGa,M 4.9737->4.8149,Tc 719.224->817.527K,absP 0.945665->0.932132 and rho 5.55->5.99.Al raises the calculated exchange scale by 98.3K while slightly reducing current polarization,consistent with a covalency/exchange tradeoff rather than a joint improvement.
+S0343 reports ordered Hg2CuTi a5.778A,Mexp4.46,Mcalc4.71 and Tc691C.AkaiKKR gives M4.8149 and Tc817.5K,matching the moment scale while underestimating experimental Tc;P_sigma0.932132/rho5.99 add a strong metallic-current result absent from the source.
+Retain Fe2NiAl as a supported high-exchange low-rho metallic comparator,but close the Al/Ga pair because polarization falls and neither triggers validation.After full reload,pivot to a distinct exact composition.

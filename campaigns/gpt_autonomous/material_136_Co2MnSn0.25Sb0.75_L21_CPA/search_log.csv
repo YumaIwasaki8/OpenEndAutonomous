@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q136_01","2026-09-28T19:21:55Z","exact","web_primary_publishers_and_repositories","Co2MnSn0.25Sb0.75 phase magnetic transport","all","exact alloy has low-intensity secondary peaks","S0283","no exact Kubo/Tc"
+"Q136_02","2026-09-28T19:21:55Z","alternative","web_primary_publishers_and_repositories","Co2MnSb structure stability","all","endpoint stronger instability","S0283","endpoint not selected"
+"Q136_03","2026-09-28T19:21:55Z","mechanism","web_primary_publishers_and_repositories","Co2MnSn1-xSbx x0.75 Fermi tuning","all","predicted EF tuning across exact grid","S0064","different method"
+"Q136_04","2026-09-28T19:21:55Z","recent","web_primary_publishers_and_repositories","2024 2025 Sb doped Co2MnSn","2024-2026","recent functional sensitivity retained","S0061","abstract/method dependent"
+"Q136_05","2026-09-28T19:21:55Z","phase","web_primary_publishers_and_repositories","Co2MnSnxSb1-x MnSb secondary phase","all","phase risk verified","S0283","no phase fraction"
+"Q136_06","2026-09-28T19:21:55Z","device","web_primary_publishers_and_repositories","2024 Co2MnSb magnetic tunnel junction","2024-2026","endpoint junction application only","S0065","not exact candidate"

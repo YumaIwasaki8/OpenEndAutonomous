@@ -1,0 +1,24 @@
+c------------------------------------------------------------
+     go   dat/material_144
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     fcc     11.2311 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      init
+c   outtyp    bzqlty   maxitr   pmix
+    update      7        500    0.005ch
+c    ntyp
+      4
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    X       1       0      0.0     3    28    1.000000
+    Y       2       0      0.0     3    25    0.750000
+                                             23    0.250000
+    Vc      1       0      0.0     0    0    1.000000
+    Z       1       0      0.0     3    51    1.000000
+c   natm
+     4
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     X
+      0.250000    0.250000    0.250000     Y
+      0.500000    0.500000    0.500000     Vc
+      0.750000    0.750000    0.750000     Z
+c------------------------------------------------------------

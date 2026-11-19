@@ -1,0 +1,5 @@
+2026-10-01T12:49:46Z
+trend_review_142
+M233 moment-only agreement but correlated/helix model failure;branch closed.
+Decision:phase-specific ordered B2 FeRh FM metallic benchmark.
+Sources:S0403;S0404

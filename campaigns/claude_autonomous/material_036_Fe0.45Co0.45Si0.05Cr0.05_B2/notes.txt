@@ -1,0 +1,7 @@
+MATERIAL 036 - Fe0.45Co0.45Si0.05Cr0.05 B2 (A: Fe0.80Si0.10Cr0.10 | B: Co0.90Fe0.10)
+Spec reload 2026-09-29T00:19:50Z; trend_review_010.
+1. Why: transfer Cr decoupling to high-Tc B2 host. Rejected: L21 tuning (less Si / more Cr), V in B2.
+2. Results: M 2.045 (Fe_A 2.86, Cr 1.80, Si -0.10, Co 1.63, Fe_B 2.21). DOS up 8.28 / dn 5.34 -> P_DOS +0.22. sigma up 0.5059 / dn 0.0148 -> P_sigma 0.943; rho 83.49. Tc_tc 1572 K.
+3. Partially supported (P_sigma 0.943). Mechanism transferable.
+4. Next: minority reinforcement at low Tc cost (A-site Mn, Co-rich B, less Cr).
+

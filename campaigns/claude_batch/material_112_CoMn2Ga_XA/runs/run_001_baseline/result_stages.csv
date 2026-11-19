@@ -1,0 +1,6 @@
+"stage","status","reason","source_file","source_line"
+"go","converged","valid","campaigns/claude_batch/material_112_CoMn2Ga_XA/runs/run_001_baseline/output_go.out",9
+"dos","calculated","fixed_potential:explicit_SCF_dependency","campaigns/claude_batch/material_112_CoMn2Ga_XA/runs/run_001_baseline/output_dos.out",9
+"j","calculated","fixed_potential:explicit_SCF_dependency","campaigns/claude_batch/material_112_CoMn2Ga_XA/runs/run_001_baseline/output_j.out",9
+"tc","calculated","fixed_potential:explicit_SCF_dependency","campaigns/claude_batch/material_112_CoMn2Ga_XA/runs/run_001_baseline/output_tc.out",9
+"cnd","calculated","fixed_potential:explicit_SCF_dependency","campaigns/claude_batch/material_112_CoMn2Ga_XA/runs/run_001_baseline/output_cnd.out",9

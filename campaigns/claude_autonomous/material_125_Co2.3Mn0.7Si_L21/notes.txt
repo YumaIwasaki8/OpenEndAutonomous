@@ -1,0 +1,6 @@
+MATERIAL 125 - Co2(Mn0.7Co0.3)Si = Co2.3Mn0.7Si L21
+Spec reload 2026-10-04T00:47:20Z (after 124 re-closure); trend_review_037 (T33, third and final).
+1. Why: concentration step after the validated 124 interrupt; matches the Co2Mn0.69Si photoemission composition (S0180). Rejected: Co0.5375Mn0.2125Ge0.25 (Ge analogue), Co0.5375Mn0.175Fe0.0375Si0.25 (confounded), Mn0.76Cu0.04N0.20 (method-limited).
+2. Fit 10.668. M 4.69 (SP 5.60); minority DOS 27.3 at E_F; P_DOS -0.27; P_sigma 0.992 (sigma_dn 0.021); rho 8.1; Tc_tc 944 K.
+3. Partially supported (H-localised): DOS/tunneling polarization reversed, bulk transport polarization preserved. T33 closed.
+

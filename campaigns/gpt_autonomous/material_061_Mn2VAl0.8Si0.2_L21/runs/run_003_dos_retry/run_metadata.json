@@ -1,0 +1,3 @@
+list(material_id = "material_061", run_id = "run_003", created_utc = "2026-09-27T08:13:51Z", 
+    dependency = "run_002 zero-field potential", purpose = "single bounded DOS retry", 
+    settings = list(bzqlty = 16, ewidth = 2, fields = "all zero"))

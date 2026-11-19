@@ -1,0 +1,9 @@
+Material286 frozen
+M285 established diamond Si as spin-balanced while showing that valid fixed-broadening cnd is not intrinsic semiconductor transport. M286 uses isostructural Ge to test the narrower-gap group-14 endpoint and preserve the same no-carrier-activation interpretation.
+Ideal diamond Ge releases below0.05muB/atom and is an indirect-gap semiconductor;fixed-broadening cnd is not intrinsic transport.
+Fixed-cell PBE/SRA,no quantitative indirect gap,full SOC,phonons,carrier activation,doping,temperature or defects;fixed broadening controls cnd.
+Material286 final
+Ideal diamond Ge released to M=0;mandatory j/tc skipping applies.P_DOS and P_sigma are zero;the bz35 fixed-broadening scalar rho 36.77 micro-ohm-cm is not intrinsic semiconductor transport because carrier activation,temperature and quantitative gap physics are absent.The trigger was false,so exactly zero bz45 runs were made.
+Ge and M285 Si are both spin-balanced diamond semiconductors;Ge fixed-broadening rho 36.77 versus Si 85.59 micro-ohm-cm is a model comparison only,not the experimental intrinsic-conductivity ratio.
+S0544 fixes Ge a=5.657820A.S0545 establishes diamond Ge bands/effective masses.S0547 demonstrates strong temperature and carrier dependence of intrinsic Ge conductivity/Hall response.The calculated 36.77 value omits those mechanisms.
+Retain Ge with Si as semiconductor fixed-broadening controls.After full reload diversify prototype;do not interpret cnd as intrinsic transport.

@@ -1,0 +1,24 @@
+c------------------------------------------------------------
+     cnd   dat/material_116
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     fcc     10.9226 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    quit      35        1    0.005ch
+c    ntyp
+      4
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    X1      1       0      0.0     3    25    1.000000
+    X2      1       0      0.0     3    25    1.000000
+    Y       1       0      0.0     3    27    1.000000
+    Z       2       0      0.0     3    13    0.750000
+                                             14    0.250000
+c   natm
+     4
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     X1
+      0.250000    0.250000    0.250000     X2
+      0.500000    0.500000    0.500000     Y
+      0.750000    0.750000    0.750000     Z
+c------------------------------------------------------------

@@ -1,0 +1,4 @@
+list(material_id = "material_078", run_id = "run_001", frozen_at_utc = "2026-09-27T15:19:01Z", 
+    settings = list(a_bohr = 6.5119962254604, c_over_a = 1.66656993615786, 
+        fields = "common metal-type +.02 diagnostic;component signs inspected", 
+        prototype = "NiAs"))

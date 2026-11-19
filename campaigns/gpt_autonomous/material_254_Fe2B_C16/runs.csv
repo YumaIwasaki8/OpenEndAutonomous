@@ -1,0 +1,5 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_seed","complete_seed_excluded_after_retry",1,"2026-10-01T22:18:42Z","2026-10-01T23:17:29Z","material_254_Fe2B_C16/runs/run_001_seed","attempt1 shared-type mapping failed; six-type retry seed excluded"
+"run_002","production_zero_field_six_type","complete_superseded_after_transport_failures",6,"2026-10-01T23:17:29Z","2026-10-02T04:18:20Z","material_254_Fe2B_C16/runs/run_002_zero_field","mandatory release converged and produced valid j/tc/DOS, but six-type cnd had memory failures and segfaults; superseded without selection"
+"run_003","symmetry_restored_seed","complete_seed_excluded",0,"2026-10-02T04:18:25Z","2026-10-02T04:33:22Z","material_254_Fe2B_C16/runs/run_003_symmetry_seed","two B types and one symmetry-equivalent Fe type; seed excluded"
+"run_004","production_zero_field_symmetry_restored","complete_valid_no_bz45_trigger",0,"2026-10-02T04:47:14Z","2026-10-02T06:17:45Z","material_254_Fe2B_C16/runs/run_004_symmetry_zero_field","mandatory zero-field release and sequential j/tc/dos/cnd valid; bounded transport threads; no bz45 trigger"

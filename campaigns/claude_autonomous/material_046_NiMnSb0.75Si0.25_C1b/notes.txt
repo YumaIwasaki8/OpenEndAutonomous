@@ -1,0 +1,9 @@
+MATERIAL 046 - NiMnSb0.75Si0.25 C1b (Mn 4a | Ni 4c | Sb0.75Si0.25 4b | Vac 4d)
+Spec reload 2026-09-29T04:48:31Z; trend_review_012.
+1. Why: exploit 045 (P 0.99997, Tc 880 K); Si raises Tc and widens the gap (S0062). Rejected: Ge (weaker lever), Cu0.2 (AFM tendency, S0060), Co on Ni (lower Tc).
+2. Results: M 3.757/f.u. (SP 3.75; Mn 3.70, Ni 0.18, Sb -0.10, Si -0.20). DOS up 10.84 / dn 0.71 per cell -> P_DOS 0.878. sigma up 3.130 / dn 1.3e-4 -> P_sigma 0.99992; rho 13.89 (cnd 45). Tc_tc 1127 K (Tc_j 1215 K).
+3. Partially supported (dn 0.71 vs 0.5); new Pareto point P~1 with Tc > 1100 K.
+4. Next: Si fraction series; antisite internal run.
+5. Reopened: run_002 5% Mn/Ni antisite -> dn 7.86, P_sigma 0.944, rho 44.1, Tc 1015 K, M 3.50/f.u. (Mn on 4c -2.33 muB). Acceptance failed -> order-limited claim.
+6. Antisite energy: +0.01074 Ry/cell for 5% exchange (~2.9 eV/pair, CPA, unrelaxed) -> ordering strongly favoured.
+

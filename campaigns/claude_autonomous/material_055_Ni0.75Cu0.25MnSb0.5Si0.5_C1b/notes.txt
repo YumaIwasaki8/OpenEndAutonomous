@@ -1,0 +1,7 @@
+MATERIAL 055 - Ni0.75Cu0.25MnSb0.5Si0.5 C1b (Mn 4a | Ni0.75Cu0.25 4c | Sb0.5Si0.5 4b | Vc 4d)
+Spec reload 2026-09-29T11:05:36Z; trend_review_014. Before decision: 047 reopened for lattice validation (E(a) minimum ~11.05 bohr; at 10.98 Tc 905 K, P 0.9458, dn 7.71) -> Pareto claim downgraded.
+1. Why: restore E_F into the gap at a lattice-consistent geometry with +0.25 e (Cu). Rejected: NiMnSb0.8Si0.2 (near-duplicate of 046), Ni0.6Cu0.4MnSb0.5Si0.5 (moment-loss threshold, S0070), Sb0.5Si0.25P0.25 (P risk).
+2. E(a): 11.00 +0.00180, 11.15 0, 11.30 +0.00155 Ry/cell -> min 11.156 bohr.
+3. At 11.15: M 3.82/f.u. (> SP 3.75), dn 5.84, gap 0.009-0.025 Ry above E_F, P_DOS 0.29, P_sigma 0.9265, rho 25.5, Tc_tc 907 K.
+4. Partially supported. Cu electrons go partly into majority; half-metallicity is lattice-conditional in this family.
+

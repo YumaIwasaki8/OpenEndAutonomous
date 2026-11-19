@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q190_01","2026-09-30T09:42:59Z","exact","web_primary_publishers","Mn2FeAl L21B partial B2 disorder","all","exact primary paper","S0337","one film"
+"Q190_02","2026-09-30T09:42:59Z","occupancy","web_primary_publishers","Mn2FeAl 33 percent Mn B Al D occupancy","all","four-sublattice stoichiometry extracted","S0337","CPA maps average occupancy"
+"Q190_03","2026-09-30T09:42:59Z","order_parameter","web_primary_publishers","Mn2FeAl SXA SB2","all","SXA0.29 SB20.86","S0337","order parameters have uncertainty"
+"Q190_04","2026-09-30T09:42:59Z","electronic","web_primary_publishers","Mn2FeAl disordered DOS","all","disorder removes half-metallicity","S0336;S0337","DOS not direct Kubo transport"
+"Q190_05","2026-09-30T09:42:59Z","epitaxy","web_primary_publishers","Mn2FeAl B2 epitaxial","all","cubic disordered film realizable","S0336","film strain differs"
+"Q190_06","2026-09-30T09:42:59Z","alternatives","web_primary_publishers","Mn2FeAl Cr2NiGe V2FeGe","all","four alternatives compared","S0320;S0336;S0337","mixed evidence"

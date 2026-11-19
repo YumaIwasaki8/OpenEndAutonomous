@@ -1,0 +1,1 @@
+{"run_id":"run_003_lattice_scan_a546","purpose":"B2 Co50Ni20Ga30 a=5.46","hypothesis":"D222 H-Ga-weakens-JCoCo vs H-T88-transfers","depends_on":"none","settings":"sc 2-site B2, go 10, dos 13, j/tc 10, cnd 44","acceptance_and_stopping":"scan 5.38/5.42/5.46; single extension if minimum at end point","retry_count":0,"notes":"ferromagnetic start","scf_file":"output_go.out"}

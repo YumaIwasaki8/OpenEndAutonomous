@@ -1,0 +1,6 @@
+MATERIAL 159 - B2 Co0.45Fe0.50Ni0.05 (A Co0.9Fe0.1 / B Fe0.9Ni0.1)
+Spec reload 2026-10-05T02:29:54Z; trend_review_051.
+1. Why: isolate whether 028's high P_sigma comes from the composition/antisite arrangement or from Al. Rejected: 028 site-swap (internal), Co0.475Fe0.475Ni0.05 B2 (small step), Co0.40Fe0.55Ni0.05 B2 (overshoot), Co0.45Fe0.50Cu0.05 B2 (confounded).
+2. Fit 5.385; P_DOS -0.42; sigma_dn 0.171; P_sigma 0.964; rho 4.52 (cnd 44) / 4.58 (cnd 60); M 2.168; Tc_tc 1781 K.
+3. Partially supported (P_sigma fails). Al essential for 028; front unchanged (145 and 028).
+

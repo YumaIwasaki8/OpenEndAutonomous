@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "j",
+    "tag":  "",
+    "input":  "input_j.in",
+    "output":  "output_j.out",
+    "input_sha256":  "4E19BED80AF055DB6F6599ACC08C5ADC12F6F393E0F883D3DF3AB993A613BA68",
+    "output_sha256":  "288D86CE467A9B2EE2CF981B4D481D5FF05C09D4C4B0D347B67D63FD6E09D235",
+    "potential_file":  "dat/Co2FeGe_DO3swap.info",
+    "potential_sha256_after":  "82FB2C52689CE2634751347595D162636D70842A5D9047688F41741DDC9F7952",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-05T18:30:42Z",
+    "end_utc":  "2026-10-05T18:32:16Z",
+    "elapsed_sec":  94.1,
+    "exit_code":  0
+}

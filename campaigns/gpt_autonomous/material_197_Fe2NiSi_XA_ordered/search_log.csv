@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q197_01","2026-09-30T12:56:50Z","exact","primary_publishers","Fe2NiSi PhysicaB420","all","exact systematic study","S0343","one systematic study"
+"Q197_02","2026-09-30T12:56:50Z","structure","primary_publishers","Fe2NiSi ordered Hg2CuTi","all","high chemical order","S0343","XRD order sensitivity"
+"Q197_03","2026-09-30T12:56:50Z","lattice","primary_publishers","Fe2NiSi a5.671","all","measured","S0343","room temperature"
+"Q197_04","2026-09-30T12:56:50Z","moment","primary_publishers","Fe2NiSi moment4.10","all","measured4.10 calculated4.46","S0343","bulk"
+"Q197_05","2026-09-30T12:56:50Z","Curie","primary_publishers","Fe2NiSi Tc484C","all","measured","S0343","experimental Celsius"
+"Q197_06","2026-09-30T12:56:50Z","mechanism","primary_publishers","Fe2NiZ group IV covalency","all","stronger p-d covalency lowers splitting","S0343","no direct P_sigma"

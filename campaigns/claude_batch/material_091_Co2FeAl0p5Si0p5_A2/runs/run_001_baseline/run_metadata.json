@@ -1,0 +1,20 @@
+{
+ "material_id": "material_091",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "Full A2 disorder closes the half-metallic gap: P_DOS(A2) < P_DOS(B2) and resistivity(A2) > resistivity(B2) for the same composition.",
+ "planned_comparators": "material_024;material_076;material_090; literature: No verified quantitative comparator was identified in the inspected sources",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 10,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T12:37:02Z"
+}

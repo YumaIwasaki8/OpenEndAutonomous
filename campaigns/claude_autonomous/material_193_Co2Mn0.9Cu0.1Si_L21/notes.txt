@@ -1,0 +1,7 @@
+MATERIAL 193 - L21 Co2(Mn0.9Cu0.1)Si
+Spec reload 2026-10-06T15:48:31Z; trend_review_065 (low-Ms STT target).
+1. Why: closed-shell Cu on the Mn site of the true half-metal Co2MnSi to lower M at high P (S0282 low-Ms trend); counting test. Rejected: Co0.50Mn0.20Cu0.05Si0.25 (less diagnostic), Co0.50Mn0.225Cu0.025Si0.20Al0.05 (over-compensation risk), Mn0.475Co0.25Cu0.025Al0.225Si0.025 (XA rho-limited).
+2. Fit 10.692; P_sigma 0.9859; rho 9.61; M 1.123 (4.49/f.u.); Tc 771 K; Cu minority DOS 7.0 at E_F; minority DOS minimum 2.79 at +0.01 Ry.
+3. Not supported: H-gap-state; dilution-like M (not SP). T62.
+4. Next: donor-compensated Co2(Mn0.8Fe0.1Cu0.1)Si.
+

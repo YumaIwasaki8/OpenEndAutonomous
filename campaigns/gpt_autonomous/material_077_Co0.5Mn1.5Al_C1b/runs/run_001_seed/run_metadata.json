@@ -1,0 +1,3 @@
+list(material_id = "material_077", run_id = "run_001", frozen_at_utc = "2026-09-27T14:59:21Z", 
+    settings = list(a_bohr = 10.3934936854417, fields = "X(Co/Mn) -.02;Y(Mn) +.02;diagnostic only", 
+        prototype = "C1b alpha"))

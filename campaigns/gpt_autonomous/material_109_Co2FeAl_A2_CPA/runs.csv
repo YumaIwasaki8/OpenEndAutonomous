@@ -1,0 +1,4 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_positive_seed","failed_invalid_crystallographic_scaling",1,"2026-09-28T08:31:05Z","2026-09-28T08:34:58Z","material_109_Co2FeAl_A2_CPA/runs/run_001_seed","invalid:not converged;full-Heusler lattice was not reduced to A2 bcc subcell"
+"run_002","production_zero_field","complete_valid_supported",0,"2026-09-28T08:35:56Z","2026-09-28T08:40:05Z","material_109_Co2FeAl_A2_CPA/runs/run_002_zero_field","mandatory release"
+"run_001b","diagnostic_positive_seed_crystallographic_retry","complete_seed_excluded",1,"2026-09-28T08:34:58Z","2026-09-28T08:35:56Z","material_109_Co2FeAl_A2_CPA/runs/run_001b_seed_crystallographic_retry","seed excluded;correct A2 a=2.86A"

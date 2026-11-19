@@ -1,0 +1,5 @@
+list(material_id = "material_098", iteration_id = "iteration_098", 
+    frozen_at_utc = "2026-09-28T01:53:04Z", formula = "V2FeAl", 
+    prototype = "TETRAGONAL_XA", site_occupancy = "{\"4a\":{\"Al\":1},\"4b\":{\"Fe\":0.75,\"V\":0.25},\"4c\":{\"Fe\":0.25,\"V\":0.75},\"4d\":{\"V\":1}}", 
+    a_bohr = 7.95796634584932, c_over_a = 1.38526676810674, hypothesis = "At the measured tetragonal film lattice,the 25%XA Fe/V exchange state releases with Fe-rich4b positive and V-rich4c plus V4d negative,retaining a low net moment and a finite spin-selective metallic channel;complete A2 collapse should be avoided by residual order.", 
+    criteria = "Support:valid bct geometry,nonzero Fe and V local moments with dominant opposition,|M|<.10/atom and either |P_DOS|>.40 or |P_sigma|>.40 with rho<1000. Partial:correct low-net topology but weak polarization,or M<.25/atom with strong polarization. Refute:nonmagnetic collapse,parallel state or |M|>.25/atom. Seed excluded;small-net skips j/tc;P_sigma>=.95 triggers bz45.")

@@ -1,0 +1,21 @@
+     cnd   dat/Co2.02Mn0.98Si_release
+c brvtyp a c/a b/a alpha beta gamma
+     fcc 10.68451151, 1.000000,      ,      ,       ,      ,
+c edelt ewidth reltyp sdftyp magtyp record
+    0.001 1.400 sra pbe mag 2nd
+c outtyp bzqlty maxitr pmix
+    update 45 400 0.005ch
+c ntyp
+ 3
+c type ncmp rmt field mxl anclr conc
+ Si 1 0  0.000 3 14 1.00000000
+ YM 2 0  0.000 3 25 0.98000000
+                 27 0.02000000
+ Co 1 0  0.000 3 27 1.00000000
+c natm
+ 4
+c atmicx atmtyp
+ 0.000000 0.000000 0.000000 Si
+ 0.250000 0.250000 0.250000 Co
+ 0.500000 0.500000 0.500000 YM
+ 0.750000 0.750000 0.750000 Co

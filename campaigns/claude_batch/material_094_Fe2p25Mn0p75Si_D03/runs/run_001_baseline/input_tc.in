@@ -1,0 +1,23 @@
+c------------------------------------------------------------
+     tc   dat/material_094
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     fcc     10.7919 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    quit      6        1    0.005ch
+c    ntyp
+      3
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    A4a     2       0      0.0     3    25    0.750000
+                                             26    0.250000
+    A8c     1       0      0.0     3    26    1.000000
+    B4b     1       0      0.0     3    14    1.000000
+c   natm
+     4
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     A4a
+      0.250000    0.250000    0.250000     A8c
+      0.500000    0.500000    0.500000     B4b
+      0.750000    0.750000    0.750000     A8c
+c------------------------------------------------------------

@@ -1,0 +1,1 @@
+{"potential_name":"FCA_B2t","brvtyp":"sc","a":5.4,"c_over_a":1.0,"sdftyp":"pbe","magtyp":"mag","reltyp":"sra","types":[{"name":"A","comps":[[26,0.925],[13,0.075]]},{"name":"B","comps":[[27,0.9],[26,0.1]]}],"atoms":[[0,0,0,"A"],[0.5,0.5,0.5,"B"]],"stage":{"go":{"bzqlty":10},"dos":{"bzqlty":13},"j":{"bzqlty":10},"tc":{"bzqlty":10},"cnd":{"bzqlty":44}}}

@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "B59389EBFCB630D5DBAA9B377FAFDCE0AC99D3F2F173905F0CE774926434E4C7",
+    "output_sha256":  "6ECEC9A63F2E43E5DD1B0F71457983E33837B18BC068839CEA24812FBD99F10B",
+    "potential_file":  "dat/NiMnSb9Sn1_C1b.info",
+    "potential_sha256_after":  "224DE0A6B9607BB71F367A156C6E805C470CE47E2498CDC47B6FCCB3F7030B17",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-29T15:51:33Z",
+    "end_utc":  "2026-09-29T15:52:24Z",
+    "elapsed_sec":  50.7,
+    "exit_code":  0
+}

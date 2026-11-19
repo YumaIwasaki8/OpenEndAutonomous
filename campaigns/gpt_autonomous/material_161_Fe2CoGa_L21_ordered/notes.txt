@@ -1,0 +1,5 @@
+Material161 final
+Regular L21 Fe2CoGa increases the ideal moment to6.0565 and Tc to1166.5K,while retaining P_sigma0.5508/rho4.29. It therefore worsens agreement with the L21-indexed bulk M4.76 and does not reconcile the phase conflict. P_DOS-0.7290 is strongly negative.
+Versus XA M160,M 5.6537->6.0565,Tc 1082.9->1166.5K,rho 5.52->4.29,P_sigma 0.7422->0.5508,P_DOS -0.5173->-0.7290. L21 raises exchange and conductivity but reduces current polarization and worsens moment agreement.
+S0304 labels annealed bulk L21 with M4.76,Tc1011K,rho60. The controlled L21 result M6.0565/Tc1166.5K/rho4.29 reproduces high exchange/conductivity but not moment. Together with S0303 XA evidence,the result indicates real disorder/morphology rather than ideal prototype alone controls M.
+Close the ideal-prototype phase-discrimination branch:neither XA nor L21 reproduces experimental moment. Do not invent B2 occupancy. After full reload return to a distinct exact composition or use a quantitatively refined occupancy only if literature supplies it.

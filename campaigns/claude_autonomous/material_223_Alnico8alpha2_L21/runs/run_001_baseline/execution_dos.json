@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "F430058EC735B4647ECECBB79784BAEEE4E40977129226F1E934DCC3D912E0E9",
+    "output_sha256":  "C20831F20DCEF573A3892F1BB114697D3D5632336FD329241668104EA7677969",
+    "potential_file":  "dat/L21_alnico8_alpha2.info",
+    "potential_sha256_after":  "A56BDBD16EB2B7D0E3B52F245AC88F5599BAFD15954AC27E3BBF036F4DD71326",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-07T09:35:52Z",
+    "end_utc":  "2026-10-07T09:37:15Z",
+    "elapsed_sec":  83.2,
+    "exit_code":  0
+}

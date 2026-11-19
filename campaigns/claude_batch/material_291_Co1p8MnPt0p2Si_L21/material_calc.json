@@ -1,0 +1,58 @@
+{
+ "material_id": "material_291",
+ "attempts": [
+  {
+   "run_dir": "runs/run_001_baseline",
+   "label": "baseline",
+   "ewidth": 1.0,
+   "pmix": "0.005ch",
+   "parse_rc": 0,
+   "status": "not_converged",
+   "validation": "invalid",
+   "eligible": "FALSE",
+   "moment_atom": "NA",
+   "last_err": "-2.794",
+   "issues": "SCF_not_converged_or_invalid_geometry/inventory"
+  },
+  {
+   "run_dir": "runs/run_002_scf_retry1",
+   "label": "scf_retry1",
+   "ewidth": 1.1,
+   "pmix": "0.010ch",
+   "parse_rc": 0,
+   "status": "converged",
+   "validation": "valid",
+   "eligible": "TRUE",
+   "moment_atom": "1.2659",
+   "last_err": "-6.013",
+   "issues": ""
+  }
+ ],
+ "retry_count": 1,
+ "selected_run": "runs/run_002_scf_retry1",
+ "stages": {
+  "dos": {
+   "status": "complete",
+   "exit_code": 0
+  },
+  "j": {
+   "status": "complete",
+   "exit_code": 0
+  },
+  "tc": {
+   "status": "complete",
+   "exit_code": 0
+  },
+  "cnd": {
+   "status": "complete",
+   "exit_code": 0
+  }
+ },
+ "calc_closed": true,
+ "calculation_status": "converged",
+ "magnetic_branch_driver": "finite_net_moment",
+ "parse_rc": 0,
+ "parse_message": "",
+ "solver_invocations_this_process": 6,
+ "closed_utc": "2026-10-08T16:56:22Z"
+}

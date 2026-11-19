@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q200_01","2026-09-30T14:09:20Z","exact","primary_full_text","Co2FeGe experiment theory","all","exact primary source","S0053","single exact study"
+"Q200_02","2026-09-30T14:09:20Z","structure","primary_full_text","Co2FeGe L21 inverse energy","all","L21 favored over inverse","S0053","XRD disorder ambiguity"
+"Q200_03","2026-09-30T14:09:20Z","lattice","primary_full_text","Co2FeGe experimental lattice","all","experimental a=5.72A","S0053","bulk polycrystal"
+"Q200_04","2026-09-30T14:09:20Z","magnetism","primary_full_text","Co2FeGe moment Curie","all","Ms6.1 Tc1073K","S0053","finite-T experiment"
+"Q200_05","2026-09-30T14:09:20Z","electronic","primary_full_text","Co2FeGe spin polarization GGA","all","method-sensitive GGA/GGA+U","S0053","GGA correlation sensitivity"
+"Q200_06","2026-09-30T14:09:20Z","alternatives","primary_full_text","Co2FeGa Co2FeSn alternatives","all","bounded alternatives","S0053","not fully opened"

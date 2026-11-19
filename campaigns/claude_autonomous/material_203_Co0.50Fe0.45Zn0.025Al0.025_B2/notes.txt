@@ -1,0 +1,7 @@
+MATERIAL 203 - B2 Co50Fe45Zn2.5Al2.5
+Spec reload 2026-10-06T22:18:10Z; trend_review_072 (order robustness).
+1. Why: test whether a strong B2 former (Al) makes the B2 front order-tolerant. Rejected: Co0.85Fe0.10Cu0.05 A1 (Cu insoluble in fcc Co), Co0.50Fe0.45Zn0.05 host-antisite run (internal), Co0.50Fe0.25Ti0.125Mn0.125 (speculative).
+2. Ideal: P 0.9896 / rho 7.69 / Tc 1756 K / M 2.089. Swap: P 0.9683 (-0.021), swap energy 1.11 eV/exchange.
+3. Not supported (H-no-gain); T70: host Co antisites control the order sensitivity.
+4. Fe-Co family closed; change family.
+

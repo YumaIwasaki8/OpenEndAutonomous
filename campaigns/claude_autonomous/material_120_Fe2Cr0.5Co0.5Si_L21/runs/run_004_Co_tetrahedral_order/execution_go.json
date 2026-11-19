@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "EA17440DD5F3E28C1B2D42E037990B036D0BDE85D8045CA07DE914B7C22C9DEB",
+    "output_sha256":  "44CA826238DDF2A806FD78005861413A39E05056900FB38C79524E2DC7B25B9B",
+    "potential_file":  "dat/FCCS_XAm.info",
+    "potential_sha256_after":  "71C6B938448F6B953E1B1870EDC7F24215E26C0430264F1E252B3E0EE55C3F60",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-03T15:18:40Z",
+    "end_utc":  "2026-10-03T15:26:40Z",
+    "elapsed_sec":  479.8,
+    "exit_code":  0
+}

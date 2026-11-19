@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "j",
+    "tag":  "",
+    "input":  "input_j.in",
+    "output":  "output_j.out",
+    "input_sha256":  "1AF5754CF9B0882FC9EE9F65B2E0A0111956F2C8D72C52E47CEE347E5AED138C",
+    "output_sha256":  "93E567B88A6B9D1BA69C377E858F080C3A03EBAF175AA7F3088AFC0AD7F54F9F",
+    "potential_file":  "dat/L21_alnico9_alpha2.info",
+    "potential_sha256_after":  "F64B3A93EF79E9FE05F7B9D08A9FFF043CB72A2E6B952BAF12B853FCCE89BADA",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-07T10:34:59Z",
+    "end_utc":  "2026-10-07T10:37:50Z",
+    "elapsed_sec":  171,
+    "exit_code":  0
+}

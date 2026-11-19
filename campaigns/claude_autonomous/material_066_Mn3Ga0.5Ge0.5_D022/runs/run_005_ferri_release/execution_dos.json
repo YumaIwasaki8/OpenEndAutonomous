@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "80A9B7DAEF981BB131C67F074AE247FECEAFE101769560E68A431E0BEA4FC948",
+    "output_sha256":  "68EA31E5ED3539CD290BAB898D058DCF0815C43BF683E8A49B85EE3C07EBD3BA",
+    "potential_file":  "dat/Mn3GaGe_D022f_a72944.info",
+    "potential_sha256_after":  "560C3E387DA6592BC7F6B9F7BBA7D8F07BCBECACA66930BAD9A64473D5135446",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-29T21:13:47Z",
+    "end_utc":  "2026-09-29T21:16:48Z",
+    "elapsed_sec":  181.4,
+    "exit_code":  0
+}

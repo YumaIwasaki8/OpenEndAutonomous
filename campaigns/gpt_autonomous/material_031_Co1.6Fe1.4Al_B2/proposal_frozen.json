@@ -1,0 +1,5 @@
+list(material_id = "material_031", iteration_id = "iteration_031", 
+    frozen_at_utc = "2026-09-27T00:00:05Z", formula = "Co1.6Fe1.4Al", 
+    prototype = "B2", a_bohr = 5.361153, normalization = "2 x cP2 cell = four-atom formula", 
+    hypothesis = "Replacing 0.2 Co by Fe per four-atom formula preserves the B2 ferromagnetic exchange network and high current polarization, while modestly increasing disorder scattering relative to M030.", 
+    criteria = "Supported if M4=4.5-5.6,P_sigma>.85,rho<75 and Tc_tc>750 K; partially supported if P_sigma>.7,rho<120 and Tc_tc>500; refuted if Tc_tc<300,rho>150 or P_sigma<.5. Validate if P_sigma>=.95 or new Pareto trade-off; stop local branch after this point regardless.")

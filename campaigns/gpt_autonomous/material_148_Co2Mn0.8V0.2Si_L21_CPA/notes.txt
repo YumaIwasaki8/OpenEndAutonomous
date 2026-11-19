@@ -1,0 +1,5 @@
+Material148 final
+Co2Mn0.8V0.2Si retains strong spin selectivity and ferromagnetism:P_DOS0.8264,P_sigma0.995766,Tc837.9K,M4.5671. However validated rho96.89 is nearly four times the target25 and above the refutation threshold80, so low-dose V is not a low-resistivity route.
+Versus ordered M147,P_DOS 0.8833->0.8264,P_sigma 0.999940->0.995766,rho 6.26->96.89,Tc 897.5->837.9K,M 4.9959->4.5671. V disorder preserves polarization but raises resistivity by 15.5x and lowers Tc/moment;dose escalation is not justified for the active transport objective.
+S0291 reports decreasing moment and Tc with V substitution and metallic low-dose behavior, qualitatively consistent with M4.5671 and Tc837.9K; exact experimental values and residual rho are unavailable in accessible evidence.
+Close V-dose escalation for the low-resistivity objective:the smallest exact nonzero dose already breaches rho refutation. After full reload choose a distinct synthesis-supported family or an order-preserving substitution rather than xV=.3/.4.

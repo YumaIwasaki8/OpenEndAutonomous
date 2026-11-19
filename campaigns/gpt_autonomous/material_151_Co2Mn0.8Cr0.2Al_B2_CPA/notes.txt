@@ -1,0 +1,5 @@
+Material151 final
+Explicit B2 Co2Mn0.8Cr0.2Al retains high spin selectivity(P_DOS0.8541,P_sigma0.9326) and target M3.8309,but chemical disorder yields rho121.00 and low Tc381.6K. The hybridization gain does not overcome localization/magnetic-order costs.
+Versus L21 Si analogue M149,P_DOS 0.9052->0.8541 remains useful,but P_sigma 0.9996->0.9326,rho 35.09->121.00 and Tc 819.4->381.6K degrade sharply. The B2 Al/local-disorder state is not a competitive continuation of the Cr frontier.
+S0295 reports half-metal enhancement together with a localization crossover. Calculated P_DOS0.8541 supports the former,while rho121.00 and Tc381.6K quantify the latter cost in the random B2 model.
+Close xCr=.2 B2 Co2MnAl as a spin-electrode route:high rho and Tc<500 defeat partial support. Do not dose-subdivide automatically because the selected endpoint was intended to maximize hybridization;after full reload choose a distinct exact family with less severe disorder.

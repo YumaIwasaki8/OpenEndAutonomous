@@ -1,0 +1,7 @@
+MATERIAL 187 - B2 Co50Fe45Cu2.5Ga2.5 (A Co / B Fe0.9Cu0.05Ga0.05)
+Spec reload 2026-10-06T09:09:27Z; trend_review_063 + T57.
+1. Why: donor control for the 185 synergy (generic E_F shift vs Zn-specific); Ga is non-volatile and present in CFGG. Rejected: Co0.50Fe0.475Cu0.0125Zn0.0125 (incremental), Co0.50Fe0.45Cu0.025Zn0.025 A2 (anticipated), Mn0.50Ru0.25Ga0.25 XA (deferred re-broadening).
+2. Fit 5.394; cnd 60: P_sigma 0.9945, rho 7.37; M 2.086; Tc 1749 K; sigma_dn 0.0161 (= 185); sigma_up 5.89; Cu minority DOS at E_F 1.60.
+3. Not supported as a material (rho, P_sigma), but mechanism: generic donor clears Cu resonance; sigma_dn floor about 0.016; P_sigma limited by donor majority scattering (Cu < Zn < Ga). T58.
+4. Cu/Zn front stands; consider lower dose or re-broadening (refresh due by 194).
+

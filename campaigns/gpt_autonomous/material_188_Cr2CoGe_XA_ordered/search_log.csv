@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q188_01","2026-09-30T08:54:34Z","exact","web_primary_publishers","Cr2CoGe inverse Heusler DOI","all","primary theory","S0320","theory only"
+"Q188_02","2026-09-30T08:54:34Z","lattice","web_primary_publishers","Cr2CoGe lattice constant","all","S0320 a5.792A","S0320","calculated"
+"Q188_03","2026-09-30T08:54:34Z","magnetism","web_primary_publishers","Cr2CoGe magnetic moment","all","S0320 M1.0225muB","S0320","theory only"
+"Q188_04","2026-09-30T08:54:34Z","electronic","web_primary_publishers","Cr2CoGe near half metal","all","near-half-metal versus conventional-metal conflict","S0320","method conflict"
+"Q188_05","2026-09-30T08:54:34Z","experiment","web_primary_publishers","Cr2CoGe synthesis","all","no phase-matched experiment verified","none","unverified"
+"Q188_06","2026-09-30T08:54:34Z","alternatives","web_primary_publishers","Cr2CoGe Mn2FeAl Cr2NiGe","all","three finalists checked","S0320","theory dominated"

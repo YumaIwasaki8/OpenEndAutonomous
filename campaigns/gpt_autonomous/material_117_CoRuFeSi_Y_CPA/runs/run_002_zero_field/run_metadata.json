@@ -1,0 +1,2 @@
+list(material_id = "material_117", run_id = "run_002", frozen_at_utc = "2026-09-28T11:31:51Z", 
+    dependency = "exact seed potential", normalization = "four real atoms;50% reciprocal Co-Ru CPA")

@@ -1,0 +1,4 @@
+list(material_id = "material_064", iteration_id = "iteration_064", 
+    frozen_at_utc = "2026-09-27T09:41:21Z", formula = "Mn2VAl0.55Si0.45", 
+    prototype = "L21", a_bohr = 11.306231403636, hypothesis = "Zero-field Mn2VAl0.55Si0.45 recovers Tc to620-720 K relative to x=.5 while retaining P_sigma below-.92,rho below120 and Mn/V opposition.", 
+    criteria = "Supported if released Mn*V<0,M1.4-1.9,Tc620-720,P_sigma<-.92,rho<120;partial if opposition,M1-2.2,Tc450-850,P_sigma<-.70,rho<250;refuted if opposition lost,Tc<200,|P_sigma|<.3 or rho>1000. Validate |P_sigma|>=.95,new Pareto,or surprise.")

@@ -1,0 +1,4 @@
+list(material_id = "material_108", frozen_at_utc = "2026-09-28T08:07:20Z", 
+    formula = "Co1.5Ru0.5MnSi", site_occupancy = "{\"4a\":{\"Si\":1},\"4b\":{\"Mn\":1},\"4c\":{\"Co\":0.75,\"Ru\":0.25},\"4d\":{\"Co\":0.75,\"Ru\":0.25}}", 
+    a_bohr = 10.8016745283609, hypothesis = "Increasing Ru from x=.25 to.5 weakens exchange and raises disorder/localization scattering but does not yet reproduce the x=1 collapse;P_sigma should remain>=.8,Tc>=700K,rho<70 and P_DOS>=.85.", 
+    criteria = "Support:all P_sigma>=.8,Tc>=700,rho<70,P_DOS>=.85,M4.4-4.8. Partial:monotonic midpoint for at least three observables with P_sigma>=.5 and Tc>=600. Refute:x=.5 already matches/exceeds x=1 collapse. P_sigma>=.95 triggers bz45.")

@@ -1,0 +1,4 @@
+list(material_id = "material_040", iteration_id = "iteration_040", 
+    frozen_at_utc = "2026-09-27T01:23:29Z", formula = "Fe4N", 
+    prototype = "antiperovskite", a_bohr = 7.1715106429548, hypothesis = "N 2p-Fe 3d hybridization in ordered Fe4N suppresses majority-spin carrier velocity at EF,producing strong negative current polarization distinct from its moderately negative DOS polarization while retaining metallic conductivity and useful Tc.", 
+    criteria = "Supported if M=8.5-10,P_DOS=-0.4 to -0.8,P_sigma<-0.8,rho<100 and Tc_tc>600; partially supported if M/Tc pass and P_sigma<-.5 with rho<300; refuted if Tc<300,|P_sigma|<.3 or rho>1000. Validate if |P_sigma|>=.95,new Pareto tradeoff,or other mechanistic surprise.")

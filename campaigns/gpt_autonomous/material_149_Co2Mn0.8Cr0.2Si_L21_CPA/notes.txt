@@ -1,0 +1,5 @@
+Material149 final
+Co2Mn0.8Cr0.2Si is a balanced supported screen:P_DOS0.9052,P_sigma0.999645,rho35.09,Tc819.4K,M4.7936. The exactly-one bz45 check changes rho by only0.29%.
+Versus isoconcentration V M148,P_DOS 0.8264->0.9052,P_sigma 0.995766->0.999645,rho 96.89->35.09,Tc 837.9->819.4K,M 4.5671->4.7936. Cr cuts rho by63.8% while improving P_DOS and moment,with only a modest Tc decrease;versus ordered M147,the alloy pays disorder rho but retains near-unity current polarization.
+S0292/S0293 place xCr=.2 at the experimental half-metal/SP boundary; calculated P_DOS0.9052,P_sigma0.999645 and M4.7936 agree qualitatively, while finite rho35.09 reflects their reported increasing-disorder trend.
+The exact xCr=.2 boundary is supported and materially improves on V. Do not subdivide immediately because all targets pass and literature warns of degradation above.2;after full reload seek a distinct exact family, retaining M149 as a balanced frontier comparator.

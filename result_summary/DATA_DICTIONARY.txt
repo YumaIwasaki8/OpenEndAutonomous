@@ -1,0 +1,101 @@
+Analysis table and original records
+
+campaign: GPT_closed, Claude_closed, GPT_oneshot or Claude_oneshot; mapping is in README.txt.
+row_order: order within the final campaign table. This is not a count of independent repetitions.
+material_id / iteration_id: recorded identifiers; see analysis_candidates.csv and original summary.csv.
+formula, elements: composition identifiers. Complete occupancies and lattice parameters are in original metadata/summary and the AkaiKKR inputs.
+structure_family / structure_refined: classifications retained from the quantitative analysis input, not new classifications created in this export.
+source_file / source_row_1based: original campaign summary reference and row number, with public relative paths.
+result_source_path / result_source_row_1based: candidate result record used in the existing analysis.
+calculation_status / parser_validation_status / parser_stage_status: recorded validity/status fields.
+total_moment_atom / total_moment_cell: spin magnetic moment in Bohr magnetons per recorded atom or cell, respectively; consult the original parser/normalization metadata.
+natm_real: number of real atoms used for the real-atom normalization; vacancies are not real atoms.
+abs_M_muB_real_atom: absolute cell moment divided by the real-atom count, in Bohr magnetons per real atom, as retained from the final analysis.
+curie_temp_K, Tc_j_K, Tc_tc_K: recorded mean-field Curie-temperature estimates and stage-specific values, in kelvin.
+P_DOS: spin polarization of the density of states at the Fermi level, dimensionless.
+P_sigma: conductivity spin polarization, dimensionless.
+resistivity_micro_ohm_cm: calculated residual resistivity, in micro-ohm centimetres.
+abs_P_DOS / abs_P_sigma: magnitudes retained in the existing analysis.
+*_valid and scf_valid: the existing analysis validity flags. A failed/missing value must not be replaced by zero.
+numeric_source and moment_normalization_check: provenance and normalization checks retained from the existing quantitative table.
+
+Scientific numeric values and status flags were not regenerated for this export.
+The original campaign summary schemas, when present, give their native units,
+selection rules and field definitions. A lattice parameter appearing in a solver
+input can use the solver's unit; do not assume that every raw lattice value is in angstrom.
+
+Original research descriptions and literature records
+
+The following columns are copied verbatim from the corresponding campaign
+summary.csv record identified by source_file and source_row_1based (header=1).
+Field names, language, timestamps, blanks and literal NA values are preserved.
+Fields absent from a campaign's schema are blank. The original 38 columns,
+candidate order and numerical values have not been changed.
+
+Candidate context:
+candidate_dir: package-relative candidate directory.
+candidate_role: recorded role of the candidate in the exploration.
+parent_iteration_ids: earlier iterations motivating this candidate.
+comparison_group_id / planned_comparator_ids: recorded comparison group and planned comparators.
+structure / site_occupancy: original structural description and site occupancies.
+lattice_a_bohr / lattice_estimation_basis: proposed lattice parameter in bohr and its estimation basis.
+
+Proposal and hypotheses:
+target_properties: properties and objectives selected for the candidate.
+proposal_rationale: original reason for selecting the candidate.
+physical_hypothesis / hypothesis_test_criteria: physical prediction and recorded evaluation criteria.
+previous_result_feedback / feedback_signals: earlier results informing the proposal.
+search_mode / decision_question: recorded exploration mode and question being addressed.
+alternatives_considered / why_selected_over_alternatives: alternative choices and selection reasoning.
+exploitation_trigger_assessment / decision_confidence: original assessment of follow-up exploration and decision confidence.
+selection_evidence_summary: evidence used for the proposal.
+theoretical_assumptions / initial_magnetic_model: recorded physical assumptions and starting magnetic model.
+expected_benefit / main_risks / intended_application: expected advantages, risks and intended use.
+
+Literature research and novelty:
+literature_search_timestamp_utc / literature_search_status / literature_search_scope: autonomous literature-search timing, status and scope.
+internet_research_policy / internet_research_performed / research_mode / evidence_status: recorded research policy, execution mode and evidence status.
+web_research_scope / local_evidence_scope: online and local research scope.
+web_research_reviewed_at_utc / local_evidence_reviewed_at_utc / evidence_cutoff_utc: original evidence-review and cutoff timestamps.
+research_review_id: associated research review identifier.
+key_references: original reference text, which may contain IDs or abbreviated citations.
+evidence_to_decision / evidence_to_proposal: recorded connection between evidence and candidate selection.
+novelty_assessment / novelty_confidence / novelty_status: original novelty assessment and its stated confidence/status.
+nearest_prior_art: recorded closest prior work.
+research_trend_summary / trend_review_id / trend_source_ids: research-trend description and associated records.
+research_limitations: recorded limitations of the literature evidence.
+
+Interpretation and follow-up:
+analysis_status / comparison_status: recorded analysis and comparison status.
+hypothesis_outcome / result_analysis: original hypothesis assessment and interpretation of the results.
+prior_iteration_comparison / cross_material_comparison: comparison with earlier iterations or other candidates.
+literature_comparison / comparison_source_ids: original literature comparison and source IDs.
+scientific_limitations: stated limits of the scientific interpretation.
+next_iteration_guidance / future_work_recommendation: original follow-up recommendations.
+device_applications / application_rationale: proposed applications and their physical basis.
+device_requirements_missing: application requirements not established by the calculations.
+synthesis_feasibility / recommended_validation / application_confidence: original synthesis assessment, proposed validation and application confidence.
+evidence_files: evidence-file references retained from the original summary.
+
+Additional original records:
+notes_text_original: complete candidate notes.txt text, including any later addenda.
+candidate_decision_records_json: all rows of candidate_decision.csv, including alternatives where available.
+literature_records_json: all rows of the candidate's literature.csv, including source-specific claims and limitations.
+literature_comparison_records_json: all rows of literature_comparisons.csv, including comparison conditions and qualifications.
+reference_records_json: original campaign source_registry.csv records linked by source IDs appearing in the candidate's summary, notes or evidence tables. Unambiguous ascending ID ranges are expanded only when the intervening IDs exist in that registry.
+narrative_source_files_json: package-relative source files for these added records and the original summary row number.
+
+Each *_records_json cell is a JSON array of objects. Original source column
+names and string values are preserved, in source row order. An empty array []
+means that the source has no records or no registry entries were linked; a
+blank cell means the candidate evidence file is absent. Source IDs are local
+to each campaign. Candidate bibliography and registry entries are retained
+separately, including any differences in URLs, DOI fields or access status.
+first_author means the recorded first author, not a complete author list.
+This consolidation adds no inferred bibliographic details and does not
+re-verify the recorded citations.
+
+The prose and notes are historical AI-generated records. They can discuss
+earlier or additional runs and do not replace the consolidated numerical
+columns. JSON serialization and CSV quoting are used only to package the
+original content; descriptions have not been paraphrased or translated.

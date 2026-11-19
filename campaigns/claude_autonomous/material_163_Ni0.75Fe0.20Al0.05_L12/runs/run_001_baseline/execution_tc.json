@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "62A4B4D2C42BD1847D4261EF906B35899C54AB1581A863742066DBDAEA5BB163",
+    "output_sha256":  "1F527BDED6FFA582CBAA577E55F888F218CD6293ACBF8C2B245EACFC1FA9BB16",
+    "potential_file":  "dat/NiFeAl_L12.info",
+    "potential_sha256_after":  "727B51F2BA262699FA0C0B1398A6320549B880962FE2BD0167C36E081F49A5C0",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-05T06:18:00Z",
+    "end_utc":  "2026-10-05T06:19:25Z",
+    "elapsed_sec":  84.7,
+    "exit_code":  0
+}

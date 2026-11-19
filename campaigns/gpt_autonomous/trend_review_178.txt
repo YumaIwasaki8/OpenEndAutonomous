@@ -1,0 +1,5 @@
+2026-10-02T22:23:52Z
+trend_review_178
+M269 closes spin-balanced B2 FeTi endpoint.
+Decision:B1 VN compact d-electron nitride comparator.
+Sources:S0500;S0501;S0502

@@ -1,0 +1,10 @@
+Material259 frozen
+M258 reproduced stoichiometric ZrFe2 moment almost exactly but retained a mean-field Tc overestimate and weak current polarization. M259 returns to the independently evidenced Co2B endpoint only after intervening L12,B2,and C15 families,using the symmetry-safe C16 representation learned from M254 Fe2B to test Co filling and magnetovolume-sensitive weak ferromagnetism.
+At experimental C16 a4.997A,c4.213A,u0.168,Co2B releases ferromagnetic with M1.2-2.4muB/f.u.,Tc300-650K,rho<100 and non-half-metallic transport.
+Support if M1.2-2.4,Tc300-650,rho<100.Partial if ferromagnetic metal outside one bound.Refute if zero-field nonmagnetic or incompatible branch.
+Fixed ideal C16 geometry,PBE/SRA,no SOC anisotropy,pressure,thermal expansion,phonons,spin disorder or defects;mean-field Tc and zero-T Kubo;known Co overmoment bias.
+Material259 final
+Symmetry-safe C16 Co2B releases to a ferromagnetic metal with M4.0830muB per primitive cell=2.0415muB/f.u.,Tc_j/tc 442.2/446.8K,P_DOS -0.6160,P_sigma 0.5486 and rho 8.06 micro-ohm-cm.All frozen screening bounds pass.The moment is 34.3% above the experimental1.52muB/f.u. implied by0.76muB/Co,matching S0468's explicit PBE overmoment warning;Tc is only17.8K above the about429K literature scale.
+Against M254 Fe2B in the same C16 topology,Co substitution changes M/f.u. 3.8708->2.0415,Tc 1159.1->446.8K,P_sigma 0.7702->0.5486 and rho 8.15->8.06.The endpoint comparison reproduces the much lower Co2B exchange scale while increasing current polarization without approaching the bz45 threshold.Against M258 ZrFe2,Co2B has lower Tc and similarly low resistivity.
+S0455/S0468 report C16 Co2B with experimental0.76muB/Co and known PBE values near1.1muB/Co;AkaiKKR gives 1.0208muB/Co,consistent with that method bias.The calculated Tc446.8K is close to the about429K scale.S0467 supports strong pressure sensitivity of Tc,which the fixed cell omits.
+Retain Co2B as a supported low-Tc C16 endpoint and method-bias calibration.Do not run bz45 because abs(P_sigma)<.95.Close the boride endpoint comparison and diversify to another prototype after full reload.

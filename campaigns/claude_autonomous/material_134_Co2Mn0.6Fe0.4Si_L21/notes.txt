@@ -1,0 +1,6 @@
+MATERIAL 134 - Co2(Mn0.6Fe0.4)Si (CFMS) L21
+Spec reload 2026-10-04T09:25:20Z; trend_review_042.
+1. Why: device-standard composition between front points 010 and 001 after the L21 calibration (133). Rejected: Co0.50Mn0.1875Fe0.0625Si0.25 (confirms 010), Co0.50Mn0.15Fe0.10Ge0.25 (= 098), Co0.50Mn0.15Fe0.10Si0.2375Al0.0125 (Z disorder before parent).
+2. Fit 10.687. Mn 3.14, Fe 2.94, Co 1.15; M 5.24 (SP 5.40); minority DOS 7.2 at E_F (conduction edge); P_DOS 0.29; P_sigma 0.994; rho 8.9; Tc_tc 1076 K (cal. about 1170); Mn-Co 16.9, Fe-Co 20.8 meV.
+3. Not supported by predicates (P_sigma 0.9940 vs 0.995; M deficit), but a calibrated front member at the device composition.
+

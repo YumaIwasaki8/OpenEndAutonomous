@@ -1,0 +1,10 @@
+Material269 frozen
+M268 closed the expensive eight-atom B20 sequence as spin-balanced CoSi with semimetal-scale rho. M269 deliberately returns to a compact two-site B2 cell and tests FeTi,a nonmagnetic pseudogap intermetallic with direct bulk spectroscopy,as a high-throughput itinerant baseline before exploring more complex magnets.
+At a2.976A,B2 FeTi releases to abs(M)<.05muB/atom,j/tc are skipped,and its pseudogap produces spin-balanced finite conductivity with no bz45.
+Support if release is sub-threshold and spin-balanced with finite conductivity.Partial if transport unavailable.Refute if robust collinear FM develops.
+Ideal stoichiometric B2 bulk,PBE/SRA,no disorder,hydrogen,phonons,finite-temperature scattering,grain boundaries or surfaces;fixed broadening controls Kubo rho.
+Material269 final
+Ordered B2 FeTi released exactly to M=0,so mandatory j/tc skipping applies.DOS and current polarizations are zero,and bz35 ideal-bulk resistivity is 14.67 micro-ohm-cm.The trigger was false,so exactly zero bz45 runs were made.This supports the proposed spin-balanced conducting intermetallic endpoint;the fixed-broadening scalar-relativistic calculation does not quantify experimental disorder or temperature scattering.
+FeTi is spin-balanced like B2 NiAl (M261) and CoAl (M256).Its rho 14.67 micro-ohm-cm exceeds NiAl 2.94 and CoAl 9.89 in the same screening protocol,consistent with a more resistive pseudogap-bearing B2 metal.
+S0497 establishes finite-temperature structural and thermodynamic behavior of B2 FeTi;S0498 supplies bulk photoelectron spectroscopy of its valence electronic structure;S0499 assesses magnetism and stability among bcc-derived Fe intermetallics.The calculated M=0 and finite rho 14.67 are compatible with a nonmagnetic metallic B2 phase,while direct spectral and finite-temperature comparisons remain outside this calculation.
+Retain FeTi as the spin-balanced moderately resistive B2 comparator against NiAl and CoAl.Do not run bz45 because P_sigma=0.Next select a distinct compact nitride/carbide or itinerant magnetic mechanism.

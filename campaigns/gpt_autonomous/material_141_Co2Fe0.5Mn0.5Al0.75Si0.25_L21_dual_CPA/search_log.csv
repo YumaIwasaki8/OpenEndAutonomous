@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q141_01","2026-09-29T01:50:14Z","exact","web_primary_publishers","Co2Fe0.5Mn0.5Al0.75Si0.25","all","no exact verified report","S0012","bounded"
+"Q141_02","2026-09-29T01:50:14Z","series","web_primary_publishers","Co2Fe0.5Mn0.5Al1-xSix","all","parent grids and campaign bracket","S0023","not exact quinary"
+"Q141_03","2026-09-29T01:50:14Z","mechanism","web_primary_publishers","Co2FeMnSi disorder spin polarization","all","Co-sublattice disorder strongly detrimental","S0012","different disorder"
+"Q141_04","2026-09-29T01:50:14Z","recent","web_primary_publishers","2024 2025 Heusler surface depolarization","2024-2026","surface thermal depolarization caveat","S0069;S0271","surface not bulk"
+"Q141_05","2026-09-29T01:50:14Z","alternative","web_primary_publishers","Co2Fe0.5Mn0.5Ga0.25Ge0.75","all","near M021 weaker branch","S0012","no exact ratio"

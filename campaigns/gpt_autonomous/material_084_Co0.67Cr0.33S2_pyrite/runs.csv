@@ -1,0 +1,4 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_uniform_metal_seed","failed_invalid_geometry_mapping_excluded",0,"2026-09-27T17:55:50Z","2026-09-27T17:57:44Z","material_084_Co0.67Cr0.33S2_pyrite/runs/run_001_seed","Seed diagnostic excluded;component signs inspected"
+"run_002","production_zero_field","complete_valid_small_net",0,"2026-09-27T18:39:20Z","2026-09-27T20:02:03Z","material_084_Co0.67Cr0.33S2_pyrite/runs/run_002_zero_field","Restart from corrected converged seed;all fields exactly zero"
+"run_001_retry1","diagnostic_uniform_metal_seed_corrected_8c","complete_diagnostic_seed_only_excluded",1,"2026-09-27T17:57:44Z","2026-09-27T18:39:20Z","material_084_Co0.67Cr0.33S2_pyrite/runs/run_001_seed_retry1","Corrected S coordinate .12,.62,.88;original failed attempt preserved"

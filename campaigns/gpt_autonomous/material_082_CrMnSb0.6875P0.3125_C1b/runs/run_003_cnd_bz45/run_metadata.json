@@ -1,0 +1,4 @@
+list(material_id = "material_082", run_id = "run_003", frozen_at_utc = "2026-09-27T17:01:51Z", 
+    role = "bounded_transport_mesh_validation", uncertainty = "bz35 P_sigma=.999274", 
+    comparator = "run_002", acceptance = "same sign;abs(P_sigma)>=.95;rho change<=50 percent", 
+    stopping_condition = "one bz45 cnd", scf_dependency = "../run_002_zero_field/output_go.out")

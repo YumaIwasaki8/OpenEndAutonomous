@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q112_01","2026-09-28T09:32:12Z","exact","web_primary_records","Co2.2Fe0.8Al damping","all","S0072 exact x=+.2 film composition","S0072","no direct transport scalar"
+"Q112_02","2026-09-28T09:32:12Z","mechanism","web_primary_records","Co2+xFe1-xAl x .2 film","all","S0072 composition-dependent damping series","S0072","damping not calculated by AkaiKKR"
+"Q112_03","2026-09-28T09:32:12Z","recent","web_primary_records","2026 B2 Co Fe Al nanoparticles","2024-2026","S0071 current related B2 synthesis evidence","S0071","series stops at stoichiometric Co2FeAl"
+"Q112_04","2026-09-28T09:32:12Z","device","web_primary_records","Co2.2Fe0.8Al spintronics","all","S0072 supplies device-dynamics context","S0072","moving away from damping optimum"
+"Q112_05","2026-09-28T09:32:12Z","alternative","web_primary_records","Co1.8Fe1.2Al campaign duplicate","campaign","material030 exact duplicate quantified","material_030","local evidence only"

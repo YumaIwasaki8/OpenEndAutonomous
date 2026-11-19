@@ -1,0 +1,20 @@
+{
+ "material_id": "material_197",
+ "run_id": "run_002",
+ "run_label": "scf_retry1",
+ "purpose": "bounded SCF retry 1/5 (frozen schedule)",
+ "pre_calculation_hypothesis": "B2 Fe50Co46Mn4 has moment per atom >= the A2 Fe49Co49Mn2 partner and lower resistivity than the A2 Fe47Co47Mn6 partner (ordering reduces scattering).",
+ "planned_comparators": "material_196;material_198; literature: S018 (CPA, order effects in Fe-Co)",
+ "settings": {
+  "ewidth": 1.1,
+  "pmix": "0.010ch",
+  "maxitr": 500,
+  "bzqlty": 8,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "previous SCF attempt not converged/invalid",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T14:37:52Z"
+}

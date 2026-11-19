@@ -1,0 +1,5 @@
+Material233 final
+Collinear cubic PBE BaFeO3 gives M3.4954muB/f.u.,Tc891.4K,P_DOS-0.1600,P_sigma0.7764 and rho17.55.The moment resembles field-induced bulk saturation,but the roughly8x excessive ordering scale and ordinary metallic transport demonstrate failure to capture the helical/negative-charge-transfer insulating ground state.
+Versus M228 SrRuO3,M2.0335->3.4954,Tc265.9->891.4K,P_sigma0.2166->0.7764 and rho20.51->17.55.BaFeO3 appears far more strongly magnetic in static PBE,but unlike SrRuO3 its calculated metallic state conflicts directly with spectroscopy.
+S0401 reports a3.97A,A-type helix below111K and field-induced M3.5muB;calculated M3.4954 agrees with the field-polarized moment but Tc891.4K does not.S0402 reports a1.8eV negative-charge-transfer insulator;calculated rho17.55 and DOS(EF)17.95 incorrectly give a metal.
+Treat BaFeO3 as a method-failure control,not a supported metallic spin source.Close immediate cubic Fe4+ perovskite exploitation;future work requires noncollinear correlated/charge-transfer treatment and is outside this campaign model.

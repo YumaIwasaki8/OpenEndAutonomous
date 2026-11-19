@@ -1,0 +1,5 @@
+Material147 final
+Ordered Co2MnSi validates the endpoint as a high-current-polarization,low-broadening-resistivity state:P_DOS0.8833,P_sigma0.999940,rho6.26,Tc897.5K,M4.9959. It misses only the deliberately strict P_DOS.90 target.
+Versus M146,P_DOS 0.8940->0.8833,P_sigma 0.999596->0.999940,rho 11.72->6.26,Tc 805.2->897.5K,M 4.7607->4.9959. The endpoint improves rho,Tc and moment while P_DOS is unchanged within.011;no fractional xSi subdivision is justified. It nearly reproduces M138's Ge/Si frontier but with similar Tc.
+S0002 reports90-93% room-temperature polarization for well-annealed Co2MnSi,qualitatively consistent with P_DOS0.8833 and P_sigma0.999940. S0271 shows strong surface thermal depolarization omitted here.
+Close the Co2MnAl/Si endpoint sequence:M147 bounds M146 and offers no P_DOS gain warranting subdivision. After full reload select a distinct synthesis-supported disorder-controlled family rather than xSi=.875 or another Co2MnSi interpolation.

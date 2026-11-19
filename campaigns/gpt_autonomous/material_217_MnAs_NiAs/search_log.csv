@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q217_01","2026-09-30T20:24:02Z","exact","primary_full_text","MnAs exact","all","phase-pure exact study","S0373","298K near transition"
+"Q217_02","2026-09-30T20:24:02Z","structure","primary_full_text","MnAs NiAs P63/mmc","all","hexagonal alpha phase","S0373","average structure"
+"Q217_03","2026-09-30T20:24:02Z","lattice","primary_full_text","MnAs lattice 298K","all","a3.72132 c5.70548","S0373","local deviations"
+"Q217_04","2026-09-30T20:24:02Z","moment","primary_full_text","MnAs moment","all","3.4muB/Mn","S0373","ambient-pressure"
+"Q217_05","2026-09-30T20:24:02Z","transition","primary_full_text","MnAs Tc318","all","first-order318K","S0373","not a simple Heisenberg Tc"
+"Q217_06","2026-09-30T20:24:02Z","theory","primary_full_text","MnAs magnetostructural DFT","all","volume/distortion-sensitive exchange","S0374","theory method differs"
+"Q217_07","2026-09-30T20:24:02Z","alternatives","primary_full_text","CrTe MnP substituted MnAs","all","bounded alternatives","S0373;S0374","not frozen"

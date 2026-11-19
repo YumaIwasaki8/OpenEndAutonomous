@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "189069CE39D57D6E2411998D5E42408F907565017FEC630A6AB120A00F5A5345",
+    "output_sha256":  "84211697FCD4D8FCB9AE5C3823DDA10ED5738B0EC846D12C11D65FD56209CD90",
+    "potential_file":  "dat/CoMnFeSiGe_MnrichL21.info",
+    "potential_sha256_after":  "8D63988198EB5E1135E1109949F4717441EB959BC4B8B95FF371FEBEBA4B04DC",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-28T12:03:23Z",
+    "end_utc":  "2026-09-28T12:04:38Z",
+    "elapsed_sec":  74.9,
+    "exit_code":  0
+}

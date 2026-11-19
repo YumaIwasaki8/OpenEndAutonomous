@@ -1,0 +1,2 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","baseline","complete_valid_after_retry",1,"2026-09-27T02:40:06Z","2026-09-27T02:43:34Z","material_043_Co38Fe285Ni285Al02Mn03_A1/runs/run_001_baseline","attempt_001 interrupted by command runner at SCF itr149 and preserved; identical-input retry and all properties valid; no mesh trigger"

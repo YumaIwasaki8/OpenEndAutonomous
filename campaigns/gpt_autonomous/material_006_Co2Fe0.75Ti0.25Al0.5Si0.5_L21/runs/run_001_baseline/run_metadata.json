@@ -1,0 +1,6 @@
+list(material_id = "material_006", run_id = "run_001", frozen_at_utc = "2026-09-26T05:58:46Z", 
+    hypothesis = "Ti-for-Fe will move the minority conduction edge away from EF and improve positive DOS/transport polarization, as in Si-only S0013, but lower valence count and exchange may reduce moment and Tc; transfer to simultaneous Al/Si CPA disorder is explicitly uncertain.", 
+    criteria = "Supported if P_DOS exceeds iteration_001 (0.1798), P_sigma>=0.96, rho<=16 and Tc_tc>=1000 K; partially supported if polarization improves but one transport/exchange threshold misses; refuted if neither polarization improves or Tc collapses below 1000 K; inconclusive if required stages fail.", 
+    settings = list(a_bohr = 10.77, occupancy = list(X = c(Co = 1), 
+        Y = c(Fe = 0.75, Ti = 0.25), Z = c(Al = 0.5, Si = 0.5
+        ))))

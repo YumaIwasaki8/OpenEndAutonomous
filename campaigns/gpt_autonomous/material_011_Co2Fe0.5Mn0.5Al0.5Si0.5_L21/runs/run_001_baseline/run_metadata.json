@@ -1,0 +1,5 @@
+list(material_id = "material_011", run_id = "run_001", frozen_at_utc = "2026-09-26T08:04:43Z", 
+    hypothesis = "Increasing Y-site Mn to 0.5 will continue the DOS-polarization gain beyond material_003 through electron-count/minority-gap tuning while keeping P_sigma>=0.95, rho<=22 and Tc>=1000 K; S0012/S0014 support the family but S0016 warns of interface segregation.", 
+    criteria = "Supported if P_DOS>0.3220, P_sigma>=0.95, rho<=22 and Tc_tc>=1000; partially supported if P_DOS rises with moderate transport/Tc penalty; refuted if P_DOS fails to exceed 0.3220 or P_sigma<0.93 or rho>30; inconclusive if required stages fail.", 
+    settings = list(a_bohr = 10.77, occupancy = list(X = c(Co = 1), 
+        Y = c(Fe = 0.5, Mn = 0.5), Z = c(Al = 0.5, Si = 0.5))))

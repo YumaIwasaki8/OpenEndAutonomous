@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q110_01","2026-09-28T08:43:02Z","exact","web_primary_records","Co2FeAl B2 film spin polarization lattice","all","S0001 exact B2 film,5.70A,58+/-7% at300K","S0001","ARPES surface versus bulk Kubo"
+"Q110_02","2026-09-28T08:43:02Z","mechanism","web_primary_records","Co2FeAl B2 Fe Al disorder versus A2 polarization","all","S0001 explicit Fe/Al mixing;M109 supplies A2 endpoint","S0001;S0235","B2 order parameter not quantified"
+"Q110_03","2026-09-28T08:43:02Z","recent","web_primary_records","2026 B2 Fe Co Al nanoparticles Co2FeAl","2024-2026","S0071 exact recent B2 series and80.48% calculated P_DOS","S0071","nanoparticles/secondary phases"
+"Q110_04","2026-09-28T08:43:02Z","device","web_primary_records","Co2FeAl B2 MTJ spintronics thickness","all","S0001 shows thickness/interface limits","S0001","no direct MTJ result in selected record"
+"Q110_05","2026-09-28T08:43:02Z","alternative","web_primary_records","Co2-xFexAl B2 A2 disorder","2026","S0071 supplies composition-series alternative but secondary phases","S0071","composition and phase quality co-vary"

@@ -1,0 +1,6 @@
+MATERIAL 118 - CoFeCr(Al0.5Si0.5) Y-type (type I: Z 4a, Co 4c, Cr 4b, Fe 4d)
+Spec reload 2026-10-03T12:36:00Z; trend_review_033 (T29 closed; T30 opened).
+1. Why: low-Ms half-metal for STT free layers (S0002) with an experimentally blamed antisite (Cr-Fe, S0163) testable by CPA transport; experimental anchor S0162. Rejected: CoFeCrGa Y (SGS, broadening-limited), CoMnCrAl Y (compensated, Tc unreliable), Mn3Ge D022 (binary, method-limited).
+2. Minimum 10.723 (after one extension). Ordered: M 2.49 muB/f.u.; P_DOS 0.955; P_sigma 0.999; rho 60.0; Tc_tc 478 K; Co-Cr J 10.1 meV. 10% Cr-Fe swap: +0.35 eV/pair; Cr(4d) -1.07, Fe(4b) 2.91 muB; P_sigma 0.919; rho 138; Tc 510 K.
+3. Partially supported: half-metal at 2.5 muB/f.u. confirmed; Cr-Fe swap is resistivity-killing, not polarization-killing, in bulk. Exploitation interrupt triggered (new low-Ms Pareto point).
+

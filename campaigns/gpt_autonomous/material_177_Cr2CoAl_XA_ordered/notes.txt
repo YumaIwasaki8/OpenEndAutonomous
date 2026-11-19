@@ -1,0 +1,5 @@
+Material 177 final
+Ideal cubic inverse-XA Cr2CoAl releases to a compensated ferrimagnet (M=-0.0344 muB/cell; Cr moments -1.6658/+1.6632) with P_DOS 0.9391, P_sigma 0.8302 and rho 38.96. J/Tc were correctly skipped, not assigned zero.
+Versus M176 Mn2FeP, absM 2.8968->0.0344 reaches compensation while P_sigma 0.9260->0.8302 remains useful and rho 34.18->38.96 remains low. Tc cannot be numerically compared because M177 follows the mandatory small-moment skip.
+S0198 reports an ordered low-moment Cr2CoAl phase with antiparallel moments and Tc about750K; S0324 predicts robust compensated half-metallicity. AkaiKKR supports compensation and strong but nonideal polarization (P_sigma 0.8302), while protocol prevents a calculated Tc comparison. B2-disordered low-Tc samples remain a critical order caveat.
+Retain cubic Cr2CoAl as an order-sensitive compensated transport candidate, not as a calculation-validated high-Tc claim. After full reload choose a distinct composition; do not automatically convert the cubic/tetragonal or disorder variants into duplicate identities.

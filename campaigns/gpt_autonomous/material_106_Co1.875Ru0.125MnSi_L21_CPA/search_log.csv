@@ -1,0 +1,5 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q106_01","2026-09-28T07:00:45Z","exact","web_primary_records","Co2-xRuxMnSi x=0.125","all","No exact x=.125 primary report identified","S0233","bounded search;off-grid interpolation"
+"Q106_02","2026-09-28T07:00:45Z","series","web_primary_records","Co2-xRuxMnSi x=.25 .5 half metal transport","all","S0233 exact grid and continuous tuning evidence","S0233","no experimental P_sigma"
+"Q106_03","2026-09-28T07:00:45Z","endpoint","web_primary_records","CoRuMnSi localization disorder","all","S0232 endpoint comparator","S0232","different Ru dose"
+"Q106_04","2026-09-28T07:00:45Z","device","web_primary_records","Co2MnSi direct half-metal experiment","all","S0002 direct Co2MnSi half-metal evidence","S0002","undoped endpoint,not CPA alloy"

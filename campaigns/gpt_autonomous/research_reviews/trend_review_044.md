@@ -1,0 +1,9 @@
+# Trend review 044
+
+Material 120 closed the one-material PCAR-transfer benchmark. Corrected ordered CoFeMnGe reproduced the moment (4.0567 muB/f.u.) and low calculated resistivity (48.88 microohm cm), but its Kubo polarization was only 0.5043 and its mean-field tc-mode scale was 420.25 K. Together with material 119 (P_DOS 0.7984 but P_sigma 0.1226), this shows that neither a DOS-only half-metal label nor a PCAR value should be transferred directly into the campaign Kubo metric.
+
+The next high-information direction is a source-quantified disorder state with independent magnetic and transport measurements. FeCrRhGe and FeCrRhSi meet that constraint: both are reported in the LiMgPdSn-derived cubic structure with Ge/Si at 4a, Cr at 4b, and an exact 50:50 Fe/Rh mixture on both tetrahedral 4c and 4d sites. The 2025 comparative study reports FeCrRhGe as the stronger finalist, with 2.9 muB/f.u., a transition near 550 K, and lower residual resistivity than FeCrRhSi (2.0 muB/f.u. and fitted Tc about 458 K). The 2019 FeRhCrGe study additionally reports spin-semimetal/Weyl-semimetal band character, while the 2020 calculation predicts a 3 muB half-metallic reference state.
+
+This is exploration, not an exploitation interrupt: material 120 did not reach the frozen polarization or transition targets and is not a Pareto improvement. FeCrRhGe is selected to test whether experimentally quantified Fe/Rh disorder preserves positive current polarization while retaining the measured above-room-temperature magnetic scale. Rh cost, strong experimental scattering, single-site CPA, and omitted SOC are explicit limitations. The branch stopping condition is one selected material unless its calculated P_sigma and Tc jointly improve on material 120 or reveal a validation-worthy extreme.
+
+Sources: S0261, S0262, S0263, with FeCrRhSi comparison S0264.

@@ -1,0 +1,25 @@
+c---------------------- tc ----------------------
+     tc   dat/NiMn105Sb5Si5_C1b
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     fcc     10.6800 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.000      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      8        300    0.005ch
+c    ntyp
+      4
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    Mn      1       0      0.000     3   25    1.000000
+    Ni      1       0      0.000     3   28    1.000000
+    Z       2       0      0.000     3   51    0.500000
+                                            14    0.500000
+    E       2       0      0.000     3   25    0.050000
+                                            0    0.950000
+c   natm
+     4
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     Mn
+      0.250000    0.250000    0.250000     Ni
+      0.500000    0.500000    0.500000     Z
+      0.750000    0.750000    0.750000     E
+c------------------------------------------------------------

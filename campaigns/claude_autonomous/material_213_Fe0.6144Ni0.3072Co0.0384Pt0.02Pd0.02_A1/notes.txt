@@ -1,0 +1,7 @@
+MATERIAL 213 - A1 (Fe64Ni32Co4)96Pt2Pd2
+Spec reload 2026-10-07T02:50:57Z; trend_review_075.
+1. Why: same-method difference test of Pt/Pd high-entropy doping (S0302, +89 K low-CTE range). Rejected: Cu3 and Cr2 dopants (no experimental difference), closing family (one decisive test left).
+2. FM fit 6.888, NM fit 6.669 (both about 1.2-1.5% larger than 212; caveat); omega_s 9.85%; Tc_tc 1008 K (+35); J(Fe-Fe) 11.98 (+9%); E_NM-E_FM 195 meV/atom.
+3. Supported (narrow Tc margin); T80.
+4. Next: one earth-abundant dopant or close family.
+

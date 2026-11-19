@@ -1,0 +1,7 @@
+MATERIAL 029 - Fe0.50Co0.45Si0.05 B2 (A: Fe0.90Si0.10 | B: Co0.90Fe0.10)
+Spec reload 2026-09-28T20:06:51Z; trend_review_008 written (mechanism change after 028).
+1. Why: raise rho at fixed B2 order by Al -> Si. Rejected: Fe0.50Co0.40Al0.10 B2 (antisites), Fe0.45Co0.50Al0.05 B2 (rho falls), Fe0.50Co0.45Si0.05 A2 (reference only).
+2. Results: M 2.117 (Fe_A 2.86, Si -0.09, Co_B 1.68, Fe_B 2.31). DOS up 4.96 / dn 7.88 -> P_DOS -0.23. sigma up 2.081 / dn 0.0332 -> P_sigma 0.969; rho 20.57. Tc_tc 1715 K, Tc_j 1638 K.
+3. Supported: sp atom tunes rho (majority), order keeps minority blocked.
+4. Next: push rho further (more Si / Ge / Al+Si), site-preference control; trend refresh after 030.
+

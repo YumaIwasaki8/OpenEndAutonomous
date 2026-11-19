@@ -1,0 +1,10 @@
+Material272 frozen
+M271 completed a short B1 sequence with spin-balanced TiC and high ideal rho. M272 obeys the non-B1 guidance by returning to a two-site B2 titanide,testing ordered CoTi as a compact nonmagnetic intermetallic while preserving disorder-induced magnetism as an explicit limitation.
+At a2.987A,ordered B2 CoTi releases below0.05muB/atom and remains a spin-balanced metal with finite rho and no bz45.
+Support if ordered release is sub-threshold and metallic.Partial if weak moment remains.Refute if robust ideal-order FM;do not generalize to disordered films.
+Ideal stoichiometric ordered B2 bulk,PBE/SRA,no antisites,Co clustering,phonons,temperature,deformation,grain boundaries or surfaces;fixed broadening controls Kubo rho.
+Material272 final
+Ordered B2 CoTi retained a small spontaneous zero-field moment of 0.1079muB/atom,above the mandatory threshold,so sequential j/tc stages were required and valid.The exchange estimates are very low(Tc_j 6.85K,Tc_tc 2.53K),while P_DOS 0.0395,P_sigma 0.0692 and rho 4.92 micro-ohm-cm describe a weakly polarized good metal.The baseline polarization did not trigger refinement,so exactly zero bz45 runs were made.The strict nonmagnetic hypothesis is refuted,but the result is a fragile itinerant state rather than a robust ferromagnet.
+B2 CoTi differs from B2 FeTi(M269,M=0,rho14.67) and CoAl(M256,M=0,rho9.89) by retaining 0.1079muB/atom,while its rho4.92 is lower than both.This isolates a Co-Ti band-filling instability near the magnetic threshold.
+S0506 provides the ideal B2 CoTi electronic/elastic benchmark;the calculated weak moment adds a PBE/SRA zero-field prediction that should not be overgeneralized.S0507-S0508 establish ordered CoTi single crystals and homogenized B2 microstructures,but are mechanical studies rather than direct low-temperature magnetometry.The tiny 2.53-6.85K exchange scales make experimental order/disorder and impurity effects decisive.
+Treat CoTi as a fragile weak-itinerant B2 endpoint,not a practical spin filter.Do not run bz45 because abs(P35)=0.069.Next test a stronger compact magnetic reference or a disorder-sensitive composition with clear experimental magnetometry.

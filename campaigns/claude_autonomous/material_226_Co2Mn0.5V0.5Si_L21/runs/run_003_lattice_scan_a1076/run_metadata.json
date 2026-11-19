@@ -1,0 +1,1 @@
+{"run_id":"run_003_lattice_scan_a1076","purpose":"L21 Co2Mn0.5V0.5Si a=10.76","hypothesis":"D226 H-V-clean-gap vs H-gap-edge","depends_on":"none","settings":"fcc 4-site L21, go 8, dos 12, j/tc 8, cnd 35","acceptance_and_stopping":"scan 10.60/10.68/10.76; single extension if minimum at end point","retry_count":0,"notes":"ferromagnetic start","scf_file":"output_go.out"}

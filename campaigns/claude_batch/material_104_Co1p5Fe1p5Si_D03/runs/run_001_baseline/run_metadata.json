@@ -1,0 +1,20 @@
+{
+ "material_id": "material_104",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "Moment and mean-field Tc increase monotonically with x toward Co2FeSi, and P_DOS changes sign from negative (Fe3Si-like) to positive.",
+ "planned_comparators": "material_103; literature: S006 (Fe3Si), S013 (Co2FeSi)",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 6,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T12:44:50Z"
+}

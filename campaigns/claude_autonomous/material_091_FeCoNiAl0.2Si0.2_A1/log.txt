@@ -1,0 +1,1 @@
+CORRECTION (pre-close): application_confidence 'partial_bulk_screen' rejected by validator (not an allowed value); set to 'hypothesis_only' per spec L478; interpretation.json rewritten after an in-place edit truncated it. No calculated values changed.

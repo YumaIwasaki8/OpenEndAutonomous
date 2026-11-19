@@ -1,0 +1,4 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_seed","complete_seed_excluded",0,"2026-09-28T18:46:51Z","2026-09-28T18:50:27Z","material_135_Co2MnSn0.75Sb0.25_L21_CPA/runs/run_001_seed","seed excluded"
+"run_002","production_zero_field","complete_valid_baseline",0,"2026-09-28T18:50:27Z","2026-09-28T19:06:38Z","material_135_Co2MnSn0.75Sb0.25_L21_CPA/runs/run_002_zero_field","mandatory release"
+"run_003","cnd_mesh_validation_bz45","complete_validated_selected",0,"2026-09-28T19:06:38Z","2026-09-28T19:19:23Z","material_135_Co2MnSn0.75Sb0.25_L21_CPA/runs/run_003_cnd_bz45","mandatory trigger;exactly one check"

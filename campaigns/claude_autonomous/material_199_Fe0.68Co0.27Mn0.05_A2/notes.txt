@@ -1,0 +1,9 @@
+MATERIAL 199 - A2 Fe0.68Co0.27Mn0.05
+Spec reload 2026-10-06T21:15:11Z; trend_review_070 (application change: high-Bs soft magnets).
+1. Why: test whether parallel Mn (198: +3.13) raises Fe-rich Fe-Co above the campaign ceiling (079: 2.306). Rejected: Fe0.68Co0.27V0.05 (V antiparallel), Co0.50Fe0.425Mn0.075 (equiatomic host below maximum), Fe0.70Co0.28Mn0.02 (signal too small).
+2. Fit 5.408; M 2.359; Mn +2.66; Tc 1731 K; rho 9.26; J Mn-Co 23.7, Mn-Fe 2.2, Mn-Mn -37.2 meV.
+3. Supported by frozen criteria; Mn-specific gain vs Al-free binary only ~+0.01-0.02 (estimated) -> T67 dose-limited.
+4. Next: binary benchmark or leave the high-Bs question.
+
+CORRECTION 2026-10-06: benchmark 200 (binary M 2.3666) shows Mn gain negative; frozen label retained with correction note.
+

@@ -1,0 +1,7 @@
+MATERIAL 209 - A1 Fe0.340Co0.248Ni0.177Cr0.152Cu0.083 (benchmark, 420 K composition of S0297)
+Spec reload 2026-10-07T01:11:39Z; trend_review_074.
+1. Why: third calibration point at high Tc. Rejected: FeCoCr0.5Ni (no readable Tc), CoCrFeNiPd0.10 (no exact Tc), Fe0.30Co0.25Ni0.25Cr0.10Cu0.10 (premature design).
+2. Fit 6.760; M 0.934; Fe 2.29, Co 1.39, Cr -1.59; Tc_tc 671 K (ratio 1.60); rho 50.4.
+3. Supported; T76: offset of about 300 K rather than constant ratio; 300 K target maps to Tc_tc 550-650 K.
+4. Next: design a room-temperature composition with larger net moment.
+

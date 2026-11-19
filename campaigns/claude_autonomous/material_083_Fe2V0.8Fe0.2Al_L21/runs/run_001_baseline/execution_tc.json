@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "tc",
+    "tag":  "",
+    "input":  "input_tc.in",
+    "output":  "output_tc.out",
+    "input_sha256":  "B78E8839725B967F6071262C4DD7D71502EC184E6E70406D787731FBC8F7A4C2",
+    "output_sha256":  "E860CB2BFAA11DA188C24F9AE65F0D183D13A455A6D6E60DDB12BB539524FABB",
+    "potential_file":  "dat/Fe22V08Al_L21.info",
+    "potential_sha256_after":  "951274B0A4BC9E02A6CDDD2B8482F87ECEC78CE3A959F305CE0A1D114DF5C398",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-30T13:00:07Z",
+    "end_utc":  "2026-09-30T13:01:27Z",
+    "elapsed_sec":  79.5,
+    "exit_code":  0
+}

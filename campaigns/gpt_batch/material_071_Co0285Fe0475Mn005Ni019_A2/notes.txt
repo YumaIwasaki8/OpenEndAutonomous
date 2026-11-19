@@ -1,0 +1,20 @@
+Material: material_071 — Co0.285Fe0.475Mn0.05Ni0.19 (A2)
+
+1. Frozen proposal rationale
+Co0.285Fe0.475Mn0.05Ni0.19 is the A2_FeCoNi_Mn_x1 contrast point. A predeclared Mn fraction of 0.05 probes band filling and disorder scattering in a A2 Fe-Co-Ni matrix; the ladder separates magnetic dilution from possible resistivity gain.
+Comparator(s): material_072;SRC007. Original hypothesis: A predeclared Mn fraction of 0.05 probes band filling and disorder scattering in a A2 Fe-Co-Ni matrix; the ladder separates magnetic dilution from possible resistivity gain. The hypothesis is supported only if validated AkaiKKR observables improve against within_group:A2_FeCoNi_Mn without an offsetting collapse in magnetic order or transport.
+
+2. Result meaning
+Valid SCF gives M=2.0593 muB/atom, tc-mode Tc=1486.71 K, P_DOS=-0.804508, P_sigma=0.857027, and rho=7.77926 micro-ohm cm. Against the frozen thresholds, the hypothesis is supported; missing values remain inconclusive and no source value was transferred to the candidate.
+Site moments and stage provenance are retained in result sidecars. A small net moment would not by itself establish a paramagnet; here the branch was selected from the parser-normalized real-atom moment.
+
+3. Frozen-candidate and literature comparison
+Frozen comparator material_072 resolved: M=2.0593 vs 2.1249 muB/atom (delta -0.0656); Tc=1486.7 vs 1445.2 K (delta 41.483); |P_DOS|=0.80451 vs 0.77289 (delta 0.031615); |P_sigma|=0.85703 vs 0.84277 (delta 0.014257); rho=7.7793 vs 8.7468 micro-ohm cm (delta -0.96749). No verified quantitative comparator was identified in the inspected sources for this exact composition/prototype/settings. Family context is limited to SRC005;SRC006;SRC007; comparisons are qualitative because experiment, disorder, temperature, and normalization differ.
+4. Device/component assessment
+Design intent: high-temperature soft-magnetic conductor or sensor magnetic layer. The present result is a bulk-screening proxy only. Interface tunneling, anisotropy, damping, switching, thermal stability and fabrication compatibility are missing, so no working-device claim is made.
+
+5. Synthesis plausibility
+Unknown for this exact composition. A2 may be metastable; Mn can reduce moment or promote phase separation; CPA omits short-range order. The estimated lattice is not an equilibrium calculation and competing phases/order must be checked experimentally or with a separately authorized stability workflow.
+
+6. Future work (not authorized in this campaign)
+After this fixed campaign, consider formation-energy/phonon/order studies and direct interface/finite-temperature experiments only if the validated bulk trade-off remains competitive. No additional composition is added here.

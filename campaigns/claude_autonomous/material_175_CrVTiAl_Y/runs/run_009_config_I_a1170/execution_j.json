@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "j",
+    "tag":  "",
+    "input":  "input_j.in",
+    "output":  "output_j.out",
+    "input_sha256":  "F774D17D7C88A947CFE3991006FD45D7C42BFADD5A0B2727FFC5E9A4E5754372",
+    "output_sha256":  "8963C6AF36DB692E2369C6A980E6DFAFBDF66DA4325ACC7D24C92C820302EF9B",
+    "potential_file":  "dat/CrVTiAl_cfgI.info",
+    "potential_sha256_after":  "8E40278CB8970513C4D4C3D19DC030F1D49EDB9315D14F1C893D4942F5014CC3",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-05T22:55:20Z",
+    "end_utc":  "2026-10-05T22:56:53Z",
+    "elapsed_sec":  93,
+    "exit_code":  0
+}

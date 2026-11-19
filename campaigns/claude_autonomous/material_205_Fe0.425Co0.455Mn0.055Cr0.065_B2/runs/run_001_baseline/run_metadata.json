@@ -1,0 +1,1 @@
+{"run_id":"run_001_baseline","purpose":"B2 Fe0.425Co0.455Mn0.055Cr0.065 baseline 5.40","hypothesis":"D205 H-B2-parallel-Cr vs H-Cr-AF-persists","acceptance_and_stopping":"scan 5.36/5.40/5.44","settings":"sc 2-site B2, go 10","scf_file":"output_go.out","retry_count":0,"depends_on":"none","notes":"ferromagnetic start"}

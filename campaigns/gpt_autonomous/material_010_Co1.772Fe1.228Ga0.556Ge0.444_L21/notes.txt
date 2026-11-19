@@ -1,0 +1,6 @@
+Material 010 final interpretation
+P_DOS=0.033598 P_sigma=0.931282 rho=11.32012 Tc_tc=1163.436 Tc_j=1089.203 M_cell=5.1605
+Hypothesis outcome: not supported.
+The exact experimental overall composition was mapped to dual-X Fe-on-Co CPA disorder, but its predicted DOS-polarization gain was not reproduced.
+Material_009 dominates it on P_DOS, P_sigma, rho and Tc, so no favorable extreme justified a bz45 run.
+The explicit dual-X antisite route meets its leaving criterion; the literature disagreement remains unresolved because order and site occupancy differ.

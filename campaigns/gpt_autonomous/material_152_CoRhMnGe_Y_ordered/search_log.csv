@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q152_01","2026-09-29T07:27:32Z","exact","web_primary_publishers","CoRhMnGe PRB","all","exact combined study","S0296","single study"
+"Q152_02","2026-09-29T07:27:32Z","structure","web_primary_publishers","CoRhMnGe EXAFS order lattice","all","ordered Type1,a5.89A","S0296","small XRD superlattice but EXAFS ordered"
+"Q152_03","2026-09-29T07:27:32Z","magnetism","web_primary_publishers","CoRhMnGe moment Curie","all","M4.9,Tc760K","S0296","finite-T experiment"
+"Q152_04","2026-09-29T07:27:32Z","transport","web_primary_publishers","CoRhMnGe residual resistivity","all","rho0 48.16","S0296","Kubo definitions differ"
+"Q152_05","2026-09-29T07:27:32Z","alternatives","web_primary_publishers","CoRuMnGe CoRuVAl CoRuVGa","all","ordered candidate selected","S0296","bounded family"

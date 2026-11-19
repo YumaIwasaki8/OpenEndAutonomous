@@ -1,0 +1,4 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_seed","complete_seed_excluded",0,"2026-09-29T07:27:32Z","2026-09-29T07:30:13Z","material_152_CoRhMnGe_Y_ordered/runs/run_001_seed","seed excluded"
+"run_002","production_zero_field","complete_valid_baseline",0,"2026-09-29T07:30:13Z","2026-09-29T07:42:08Z","material_152_CoRhMnGe_Y_ordered/runs/run_002_zero_field","mandatory release"
+"run_003","cnd_mesh_validation_bz45","complete_validated_selected",0,"2026-09-29T07:42:08Z","2026-09-29T07:55:37Z","material_152_CoRhMnGe_Y_ordered/runs/run_003_cnd_bz45","mandatory trigger;exactly one check"

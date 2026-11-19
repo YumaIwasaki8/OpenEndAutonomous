@@ -1,0 +1,4 @@
+list(material_id = "material_050", iteration_id = "iteration_050", 
+    frozen_at_utc = "2026-09-27T04:09:23Z", formula = "Co2MnGa", 
+    prototype = "L21", a_bohr = 10.9037197390907, hypothesis = "Ten percent reciprocal Mn-Ga antisite disorder preserves the bulk-like 3.4-4.3 muB moment,high 550-900 K exchange scale and positive longitudinal current polarization above 0.5,providing a disorder-tolerant electronic platform even though Berry-curvature transverse responses require SOC calculations.", 
+    criteria = "Supported if M=3.4-4.3,Tc_tc=550-900,P_sigma>.5 and rho=5-100; partially supported if M>2.5,Tc>400,P_sigma>.2 and rho<300; refuted if M<1,Tc<200,P_sigma<=0 or rho>1000. Validate if |P_sigma|>=.95,new Pareto point,or mechanistic surprise.")

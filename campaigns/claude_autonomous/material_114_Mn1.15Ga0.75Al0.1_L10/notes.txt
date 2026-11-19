@@ -1,0 +1,6 @@
+MATERIAL 114 - Mn(Ga0.75Al0.10Mn0.15) L1_0 (st, c/a 1.28)
+Spec reload 2026-10-03T09:34:59Z; trend_review_031 (T28).
+1. Why: a one-variable Al->Ga test of the in-plane AFM superexchange that limited Tc in 113. Rejected: Mn0.575Al0.30Ga0.125 L10 (c/a internal run), Mn0.55Ga0.40Al0.05 L10 (confounded), Mn0.50Fe0.075Ga0.35Al0.075 L10 (MAE target).
+2. Default: parallel Mn(B); seed +/-0.05 with pmix 0.003 -> release: Mn(B) -3.36, 29.9 meV/atom lower; minimum 5.22. M 2.00 (S0150 2.02, -1%); Mn(A) 2.57 (S0149 2.45). In-plane J -7.96 meV (113 -3.65); Tc_tc 129 K (113 245 K); P_sigma +0.68; rho 45.4.
+3. Partially supported: moments and Ms reproduced; the Ga lever lowers Tc (hypothesis refuted); Tc failure is method-level.
+

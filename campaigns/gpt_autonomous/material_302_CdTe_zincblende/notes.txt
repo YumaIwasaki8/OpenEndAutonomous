@@ -1,0 +1,9 @@
+Material295 frozen
+M301 zincblende ZnTe was spin balanced with an invalid scalar cnd stage. M302 selects zincblende CdTe to close the CdS-to-CdTe and ZnSe-to-CdTe II-VI chemical trends using independent phonon,optical and thermal-expansion evidence,while preserving the scalar-transport limitation.
+Ideal zincblende CdTe releases below0.05muB/atom and is spin balanced;fixed-broadening cnd cannot quantitatively reproduce optical,phonon or thermal observables.
+Fixed-cell PBE/SRA,no quantitative gap,excitons,optical spectra,phonons,Raman/IR,nanoplatelet surfaces,temperature,thermal expansion or lattice thermal transport;fixed broadening controls cnd.
+Material295 final
+Ideal zincblende CdTe released to M=0,so mandatory j/tc skipping applies.P_sigma=0 and P_DOS=0.The bz35 fixed-broadening scalar rho 15705.78 micro-ohm-cm is neither measured carrier mobility nor lattice thermal conductivity.The trigger was false,so exactly zero bz45 runs were made.
+CdTe gives a finite fixed-broadening scalar response whereas CdS,ZnSe and ZnTe returned invalid cnd results;this difference is a solver-model outcome and cannot rank carrier mobility or thermal transport.
+S0590 reports single-crystal x-ray thermal parameters and a6.482A for zincblende CdTe.S0591 combines DFT phonons with experimental terahertz reflectivity and dielectric response.S0592 compares CdTe,ZnTe and MgTe electronic structures and B3/B4/B8 phase stability.The present intrinsic fixed-broadening scalar cnd contains none of the phonon,optical,nanoplatelet-surface or thermal-expansion physics and cannot reproduce those observables.
+Retain CdTe as a spin-balanced II-VI optical/phonon model-limitation benchmark.After full reload select a distinct exact material;do not infer mobility,optical response or thermal properties from scalar cnd.

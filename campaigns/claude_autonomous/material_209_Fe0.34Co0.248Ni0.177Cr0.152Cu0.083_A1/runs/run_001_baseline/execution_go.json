@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "CC69B7661C37D556B1526584F5EB1ED4350C84B768DBDA811AFA820B10F1A774",
+    "output_sha256":  "E65D280C565F630DB7CE949EBD329F0203E9D7E1D30527A883F82F54C332598D",
+    "potential_file":  "dat/FeCoNiCrCu_rich_A1.info",
+    "potential_sha256_after":  "2CEA558CFC6F7E049D87CA77D3D9F93CA0045C61D4BBAA704D4996E245B0B8A3",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-07T01:13:43Z",
+    "end_utc":  "2026-10-07T01:16:48Z",
+    "elapsed_sec":  184.3,
+    "exit_code":  0
+}

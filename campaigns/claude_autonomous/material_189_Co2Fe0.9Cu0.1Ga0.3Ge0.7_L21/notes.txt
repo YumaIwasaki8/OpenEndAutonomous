@@ -1,0 +1,7 @@
+MATERIAL 189 - L21 Co2(Fe0.9Cu0.1)(Ga0.3Ge0.7), nominal 30 e
+Spec reload 2026-10-06T10:48:11Z; trend_review_064.
+1. Why: transfer T55 (Cu in all-Co shell) to the 30-e Heusler front with exact Ga compensation; device-native (CuZn spacers with CFGG). Rejected: Co0.50Fe0.225Cu0.025Si0.175Al0.075 (less device-relevant), Co0.50Fe0.25Ga0.075Ge0.175 (not count-matched), Co0.50Fe0.475Cu0.025 B2 (duplicate of 181).
+2. Fit 10.882; cnd 45: P_sigma 0.9784, rho 9.05; M 1.211; Tc 1072 K; Cu -0.05 muB; Cu minority DOS 3.2 at E_F; E_F 0.015 Ry below the minority edge. Swap: 0.964 / 9.87 / 991 K.
+3. Partially supported by predicates; H-Y-clean refuted; T60: nominal counting over-compensates for closed-shell solutes.
+4. Next: one Ge-richer compensation point or leave the transfer.
+

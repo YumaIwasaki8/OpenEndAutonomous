@@ -1,0 +1,7 @@
+MATERIAL 300 - B2 Co45Fe50Zn2.5Al2.5, Cu-free pair of the two site-robust solutes (final material)
+Spec reload 2026-10-10T07:03:46Z; trend_review_103.
+1. Why: T166 left Zn and Al as the site-robust solutes, both working at Co45; test additivity there. Rejected: Co0.475Fe0.50Ga0.025 (predicted by T166), Co0.45Fe0.50Mg0.025Zn0.025 (Mg insoluble), Co0.425Fe0.525Zn0.025Al0.025 (T161).
+2. Scan bracketed (vertex 5.394). P_sigma 0.9914, rho 8.33, Tc 1750 K, M 2.086; cnd 60 +1.2% rho.
+3. Not supported; H-non-additive (sigma_dn equals Al3.75 alone).
+4. T167: position-additive, not depth-additive; Zn-only Co50 points stay the site-robust B2 optimum.
+

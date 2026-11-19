@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q227_01","2026-10-01T07:31:12Z","exact","primary_full_text","FeAl exact","all","high-quality single crystal","S0391","SOC transverse claims outside SRA"
+"Q227_02","2026-10-01T07:31:12Z","structure","primary_full_text","FeAl B2","all","B2 verified","S0391","SOC transverse claims outside SRA"
+"Q227_03","2026-10-01T07:31:12Z","lattice","primary_full_text","FeAl lattice","all","a2.909A","S0391","SOC transverse claims outside SRA"
+"Q227_04","2026-10-01T07:31:12Z","moment","primary_full_text","FeAl moment","all","6.27muB/f.u.","S0391","SOC transverse claims outside SRA"
+"Q227_05","2026-10-01T07:31:12Z","transition","primary_full_text","FeAl Tc","all",">800K","S0391","SOC transverse claims outside SRA"
+"Q227_06","2026-10-01T07:31:12Z","transport","primary_full_text","FeAl magnetoresistivity","all","RRR5 plus topological transverse response","S0391","SOC transverse claims outside SRA"
+"Q227_07","2026-10-01T07:31:12Z","disorder","primary_full_text","FeAl disorder stability","all","perfect-order instability","S0392","different model"

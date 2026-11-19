@@ -1,0 +1,4 @@
+list(material_id = "material_126", frozen_at_utc = "2026-09-28T14:39:11Z", 
+    formula = "Co2Fe0.9Cr0.1Si", site_occupancy = "{\"4a\":{\"Fe\":0.9,\"Cr\":0.1},\"4b\":{\"Si\":1},\"4c\":{\"Co\":1},\"4d\":{\"Co\":1}}", 
+    a_bohr = 10.6769526041356, hypothesis = "Lowering Cr from0.3 to0.1 further reduces transition-metal CPA scattering and raises exchange toward Co2FeSi,while the minority-gap edge may sharply reduce polarization;the experiment's lower survival temperature makes that counter-hypothesis explicit.", 
+    criteria = "Support:P_sigma>=.93,Tc_tc>1012.41K,rho<51.47,M5.3-5.9. Partial:any three including P_sigma>=.90. Refute:P_sigma<.85 or neither Tc nor rho improves. P_sigma>=.95 triggers exactly one bz45 validation.")

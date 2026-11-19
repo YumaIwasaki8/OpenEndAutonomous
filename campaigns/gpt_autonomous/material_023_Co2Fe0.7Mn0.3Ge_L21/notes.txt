@@ -1,0 +1,4 @@
+Material 023 final interpretation
+M=5.4028 P_DOS=-0.025657 Tc_j=931.802 Tc_tc=1080.411 P_sigma_bz45=0.990619 rho_bz45=8.02287
+bz45 validation passed: dP=+0.000540 relative drho=-0.0544
+Frozen hypothesis refuted by P_DOS below M022 and sign reversal. Local Fe/Mn-Ge exploitation stops.

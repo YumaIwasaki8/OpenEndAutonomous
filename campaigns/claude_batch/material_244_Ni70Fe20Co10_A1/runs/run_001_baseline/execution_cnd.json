@@ -1,0 +1,14 @@
+{
+ "stage": "cnd",
+ "input": "input_cnd.in",
+ "input_sha256": "07dfc3100c252402e79e0ba29582f5bf45386fb6d5e3c6160975be788fa1956c",
+ "output": "output_cnd.out",
+ "started_utc": "2026-10-08T15:00:39Z",
+ "binary": "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+ "cwd": "material_244_Ni70Fe20Co10_A1/runs/run_001_baseline",
+ "potential_sha256_before": "57fb08987d42935c25e924d3facfa5007f36aca6d9dba7dd98c46572f682c686",
+ "pid": 40961,
+ "completed_utc": "2026-10-08T15:01:44Z",
+ "exit_code": 0,
+ "potential_sha256_after": "57fb08987d42935c25e924d3facfa5007f36aca6d9dba7dd98c46572f682c686"
+}

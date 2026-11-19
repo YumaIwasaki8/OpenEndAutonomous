@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q135_01","2026-09-28T18:46:51Z","exact","web_primary_publishers_and_repositories","Co2MnSn0.75Sb0.25","all","exact phase,lattice,moment verified","S0283","no Kubo P"
+"Q135_02","2026-09-28T18:46:51Z","alternative","web_primary_publishers_and_repositories","Co2MnSn0.25Sb0.75","all","secondary-phase warning","S0283","phase risk"
+"Q135_03","2026-09-28T18:46:51Z","mechanism","web_primary_publishers_and_repositories","Co2MnSn1-xSbx Fermi tuning","all","Sb polarization mechanism retained","S0064","older theory"
+"Q135_04","2026-09-28T18:46:51Z","recent","web_primary_publishers_and_repositories","2025 Sb doped Co2MnSn","2024-2026","functional sensitivity retained","S0061","method differs"
+"Q135_05","2026-09-28T18:46:51Z","endpoint","web_primary_publishers_and_repositories","Co2MnSn photoemission","all","parent finite-EF DOS","S0284","parent only"
+"Q135_06","2026-09-28T18:46:51Z","device","web_primary_publishers_and_repositories","Co2MnSb junction","2024-2026","different endpoint/interface","S0065","not exact candidate"

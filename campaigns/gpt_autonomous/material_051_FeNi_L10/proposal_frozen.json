@@ -1,0 +1,5 @@
+list(material_id = "material_051", iteration_id = "iteration_051", 
+    frozen_at_utc = "2026-09-27T04:39:56Z", formula = "FeNi", 
+    prototype = "L10", a_bohr = 4.78640507947818, c_over_a = 1.42408384128413, 
+    hypothesis = "Perfect L10 chemical order in equiatomic FeNi produces a high-moment,high-exchange metallic ferromagnet with at least moderate velocity-weighted longitudinal spin polarization and low intrinsic residual resistivity; this tests the electronic prerequisites of tetrataenite but not its SOC-driven coercivity or energy product.", 
+    criteria = "Supported if M=2.8-3.8,Tc_tc=700-1200,|P_sigma|>.3 and rho<50; partially supported if M=2.3-4.2,Tc>550 and rho<150 with either |P_sigma|>.15 or |P_DOS|>.25; refuted if M<1.5,Tc<400 or rho>500. Validate if |P_sigma|>=.95,new Pareto point,or mechanistic surprise.")

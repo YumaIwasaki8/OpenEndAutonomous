@@ -1,0 +1,7 @@
+MATERIAL 210 - A1 Fe0.30Co0.20Ni0.30Cr0.08Cu0.12 (design)
+Spec reload 2026-10-07T01:31:49Z; trend_review_074.
+1. Why: replace moment-costly Cr by Ni/Cu dilution to reach Tc_tc about 600 K at higher M. Rejected: Fe25Co25Ni25Cr15Cu10 (on-line), Ni55Cu25Fe20 (uncalibrated), FeCoNiCu (too high Tc).
+2. Fit 6.765 (extension run_004); M 1.009; Cr -2.22; Tc_tc 861 K; rho 43.7; P_sigma +0.16.
+3. Partially supported (Tc too high); T77: Cr dominates Tc reduction; no moment gain at matched Tc.
+4. Next: different Tc reducer (Mn/V) or close family.
+

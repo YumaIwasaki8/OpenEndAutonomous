@@ -1,0 +1,5 @@
+Material200 final
+Measured-lattice ordered Co2FeGe is a high-Tc,low-resistivity,strong-current-polarization ferromagnet in this workflow:M5.4029muB,Tc1058.9K,P_DOS-0.5025,P_sigma0.978740,rho4.54.The transport polarization is robust to bz45,while the DOS polarization is moderate and opposite-signed.
+Versus ordered Co2FeAl M111,M 4.8916->5.4029,Tc 1288.7->1058.9K,P_DOS 0.4003->-0.5025,P_sigma 0.974230->0.978740,rho 5.51->4.54.Ge raises moment but lowers Tc and DOS polarization while retaining robust current polarization.
+S0053 reports experimental M6.1muB and Tc1073K at a5.72A;AkaiKKR gives M5.4029 and Tc1058.9K.The Tc agreement is close while moment is lower by0.6971muB;the paper's correlation-sensitive electronic result is consistent with the split P_DOS/P_sigma metrics.
+Co2FeGe validates the high-moment/high-Tc Co2Fe pivot but not a DOS half-metal claim.After full reload,test one experimentally anchored structural/disorder contrast or move to a distinct high-Tc family;do not reopen Co2ZrSn/HfSn.

@@ -1,0 +1,5 @@
+2026-10-01T12:24:06Z
+trend_review_141
+M232 intrinsic semiconductor supported and branch closed.
+Decision:exact cubic BaFeO3 correlated-oxide stress test.
+Sources:S0401;S0402

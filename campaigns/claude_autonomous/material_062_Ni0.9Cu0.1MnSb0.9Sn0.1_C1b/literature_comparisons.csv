@@ -1,0 +1,2 @@
+"comparison_id","source_id","source_locator","reference_material","reference_structure_or_disorder","property","candidate_value","reference_value","unit","normalization","reference_conditions","candidate_conditions","comparability","difference","interpretation_or_limitation"
+"C062-1","S0070","abstract (search snippet)","CuxNi1-xMnSb","C1b bulk, experiment","Tc change with Cu","-75 K relative to 061 (10% Cu added)","Tc decreases with Cu","qualitative","none","bulk","0 K CPA mean field, Sn co-doped, a=11.205 bohr","qualitative_only","NA","consistent direction"

@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "DF89D4B9584F049540931C1FF33C61A7941086329F1545D5AAAE088F3C1FADA8",
+    "output_sha256":  "76EE8CB1F8A91431714722E8F85F73E29B5C4BB29C30E52A52C35184664606EB",
+    "potential_file":  "dat/Co2FeGa75Ge25_L21.info",
+    "potential_sha256_after":  "6FE7FC1F438CB303CBAD964EC6092FC44604A1ADA5B4231EA14DA68C468B2BB8",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-29T03:17:21Z",
+    "end_utc":  "2026-09-29T03:18:42Z",
+    "elapsed_sec":  80.3,
+    "exit_code":  0
+}

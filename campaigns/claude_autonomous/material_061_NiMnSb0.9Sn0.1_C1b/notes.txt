@@ -1,0 +1,7 @@
+MATERIAL 061 - NiMnSb0.9Sn0.1 C1b (Mn 4a | Ni 4c | Sb0.9Sn0.1 4b | Vc 4d)
+Spec reload 2026-09-29T15:44:45Z; trend_review_017.
+1. Why: sp-site hole doping without a d-moment dopant (060 Fe raised rho to 62). Rejected: Ni0.9Co0.1MnSb, Ni0.95Fe0.05MnSb, Ni0.9Cu0.1MnSb0.8Sn0.2.
+2. run_001 (11.17): M 3.90/f.u.; Tc_tc 1035 K (Tc_j 1135); P_sigma 0.99993; rho 10.7; E_F 0.001 Ry above minority VBM; DOS NA (parser).
+   run_002 (11.28, sensitivity): Tc 959 K, P 0.9888, rho 11.4, E_F 0.005 Ry below gap.
+3. Supported at anchored lattice; exploitation trigger (new Pareto point) with thin gap margin.
+

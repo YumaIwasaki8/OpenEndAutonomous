@@ -1,0 +1,4 @@
+list(material_id = "material_035", iteration_id = "iteration_035", 
+    frozen_at_utc = "2026-09-27T00:46:07Z", formula = "Fe3Si", 
+    prototype = "D03", a_bohr = 10.6769526041356, hypothesis = "The two inequivalent Fe environments create a robust high-Tc metallic ferromagnet with low resistivity and moderate positive DOS/current polarization,providing a realized soft-magnetic electrode baseline rather than a half-metal.", 
+    criteria = "Supported if M=4.3-5.2,Tc_tc>700,P_DOS>.25,P_sigma>.4 and rho<50; partially supported if M/Tc/rho pass and either polarization positive; refuted if Tc<400,rho>150 or both polarizations<0. Validate only if P_sigma>=.95 or new Pareto trade-off.")

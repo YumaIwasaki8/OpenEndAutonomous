@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q068_01","2026-09-27T11:21:20Z","exact","web_search","Mn2VAl0.9Ga0.1","all","no exact verified record","S0176;S0177","novelty bounded"
+"Q068_02","2026-09-27T11:21:20Z","series","web_search","Mn2VAl1-xGax","all","no verified series","S0176;S0177","phase range unknown"
+"Q068_03","2026-09-27T11:21:20Z","mechanism","web_search","Mn2VAl Mn2VGa isovalent substitution","all","endpoint evidence only","S0176;S0177","no mixed quantitative data"
+"Q068_04","2026-09-27T11:21:20Z","al_endpoint","web_search","Mn2VAl spectroscopy","all","S0178/S0185","S0178;S0185","pure endpoint"
+"Q068_05","2026-09-27T11:21:20Z","ga_endpoint","web_search","Mn2VGa disorder","all","S0182-S0184","S0182;S0183;S0184","pure endpoint/order dependent"
+"Q068_06","2026-09-27T11:21:20Z","current_order","web_search","Mn2VAl negative polarization 2024","2024-2026","S0178","S0178","films differ"
+"Q068_07","2026-09-27T11:21:20Z","alternative","web_search","Mn2.2V0.6Al1.2","2024-2026","S0178","S0178","occupancy mapping unresolved"

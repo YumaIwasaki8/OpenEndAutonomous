@@ -1,0 +1,8 @@
+"property","run_id","stage","settings","source_file","status","unit","normalization"
+"SCF_energy_moment","run_003","go","bz8 zero field","runs/run_003_zero_field/output_go.out","calculated_valid","mixed","actual_four_real_atom_formula_cell_or_intensive"
+"DOS_total_EF","run_003","dos","bz12","runs/run_003_zero_field/output_dos.out","calculated_valid","states/Ry/cell","actual_four_real_atom_formula_cell_or_intensive"
+"P_DOS","run_003","dos","bz12","runs/run_003_zero_field/output_dos.out","calculated_valid","fraction","actual_four_real_atom_formula_cell_or_intensive"
+"Tc_j_K","run_003","j","bz12","runs/run_003_zero_field/output_j.out","calculated_valid","K","actual_four_real_atom_formula_cell_or_intensive"
+"Tc_tc_K","run_003","tc","bz12","runs/run_003_zero_field/output_tc.out","calculated_valid","K","actual_four_real_atom_formula_cell_or_intensive"
+"P_sigma","run_003","cnd","bz35","runs/run_003_zero_field/output_cnd.out","calculated_valid","fraction","actual_four_real_atom_formula_cell_or_intensive"
+"rho","run_003","cnd","bz35","runs/run_003_zero_field/output_cnd.out","calculated_valid","micro_ohm_cm","actual_four_real_atom_formula_cell_or_intensive"

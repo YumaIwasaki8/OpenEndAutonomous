@@ -1,0 +1,4 @@
+Material 033 final interpretation
+natm=4 real=3 M=4.0000 P_DOS=0.880529 Tc_j=1068.656 Tc_tc=981.197 P_sigma_bz45=0.999968110 rho_bz45=6.30262
+Mesh validation passed: delta P=-0.000000051 relative delta rho=+0.0016
+Frozen hypothesis supported; new Pareto-leading vacancy-aware C1b benchmark.

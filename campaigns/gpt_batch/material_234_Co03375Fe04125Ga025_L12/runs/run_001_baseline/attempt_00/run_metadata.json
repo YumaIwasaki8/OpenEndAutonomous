@@ -1,0 +1,13 @@
+{
+  "campaign_id": "akaikkr_web300_20261008",
+  "candidate_set_id": "web300_fixed_v1",
+  "material_id": "material_234",
+  "run_id": "run_001_baseline",
+  "attempt": 0,
+  "frozen_proposal_sha256": "7fd01c977241d0d2b9b981c925f64d3d6333cd753b52d703c48b624cdedd3866",
+  "hypothesis": "The L12 face-sublattice mixture Co/Fe=0.45/0.55 probes moment retention versus chemical-disorder resistivity around an ordered Ga corner. The hypothesis is supported only if validated AkaiKKR observables improve against within_group:L12_CoFe3Ga without an offsetting collapse in magnetic order or transport.",
+  "comparator": "material_231;SRC005",
+  "settings": "edelt=0.001 Ry; ewidth=1.0 Ry; sra; pbe; mag; bzqlty from prototype template; maxitr=500; pmix=0.005ch",
+  "prepared_utc": "2026-10-08T08:00:10Z",
+  "status": "prepared"
+}

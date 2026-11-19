@@ -1,0 +1,7 @@
+MATERIAL 041 - Fe0.50Co0.45V0.05 B2 (A: Fe0.90V0.10 | B: Co0.90Fe0.10)
+Spec reload 2026-09-29T02:13:46Z; trend_review_011.
+1. Why: test the S0053 V mechanism (lower N(E_F)) in the lowest-N host 028 via an Al->V swap; competing hypothesis from 014. Rejected: purer-order Al4 (small step), Mn (no damping evidence), Ni on B (037 precedent).
+2. Results: M 2.111 (Fe_A 2.86, V -0.55, Co 1.71, Fe_B 2.32). DOS up 7.13 / dn 11.93 per cell -> N 9.53/atom. sigma up 0.537 / dn 0.329 -> P_sigma 0.241; rho 50.18. Tc_tc 1680 K.
+3. Not supported: V d resonance at E_F in the FeCo host; the V effect is host-specific.
+4. Next: switch the damping proxy to minority N(E_F) in half-metallic Heusler hosts, or a final sp-additive bcc test.
+

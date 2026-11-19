@@ -1,0 +1,2 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","baseline","complete_valid_baseline",0,"2026-09-26T14:59:08Z","2026-09-26T15:06:12Z","material_029_Fe1.5Co0.5MnAl_L21/runs/run_001_baseline","all baseline stages valid; high rho/low Tc preclude sensitivity run"

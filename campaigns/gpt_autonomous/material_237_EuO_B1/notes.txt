@@ -1,0 +1,5 @@
+Material237 final
+After three failed retries and convergence on retry4,the mandatory zero-field B1 EuO state collapses to M0.0005muB/f.u.;DOS(EF)=0.09387 states/Ry-cell with P_DOS-0.0176.J/Tc were correctly skipped and bz35 conductivity was invalid/missing,so no resistivity or P_sigma claim is made.The plain-PBE/SRA no-U model fails before a meaningful Eu2+ 4f semiconductor test.
+M236 Rh2NiGe retained M0.8469 and Tc77.9K;M237 EuO collapses to M0.0005 despite experimental local-moment physics.This is a method-class change,not a chemical trend.
+S0411 reports about7muB/Eu and Tc70+/-1K;calculated zero-field M0.0005 is qualitatively wrong.S0409 establishes semiconductor spectroscopy,but a single low DOS(EF) scalar cannot validate a gap.S0410's explicit 4f-p-d and strain sensitivity explains why no-U fixed-volume PBE is inadequate.
+Close EuO as a documented plain-PBE method failure.Do not extend the 4f monoxide family under the same no-U setup;return to itinerant or moderately correlated transition-metal compounds compatible with this solver.

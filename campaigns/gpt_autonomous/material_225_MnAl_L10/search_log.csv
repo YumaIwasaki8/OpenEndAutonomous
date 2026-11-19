@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q225_01","2026-10-01T05:47:25Z","exact","primary_full_text","MnAl exact","all","high-quality single crystal","S0387","SOC transverse claims outside SRA"
+"Q225_02","2026-10-01T05:47:25Z","structure","primary_full_text","MnAl L10","all","L10 verified","S0387","SOC transverse claims outside SRA"
+"Q225_03","2026-10-01T05:47:25Z","lattice","primary_full_text","MnAl lattice","all","a2.778A","S0387","SOC transverse claims outside SRA"
+"Q225_04","2026-10-01T05:47:25Z","moment","primary_full_text","MnAl moment","all","6.27muB/f.u.","S0387","SOC transverse claims outside SRA"
+"Q225_05","2026-10-01T05:47:25Z","transition","primary_full_text","MnAl Tc","all",">800K","S0387","SOC transverse claims outside SRA"
+"Q225_06","2026-10-01T05:47:25Z","transport","primary_full_text","MnAl magnetoresistivity","all","RRR5 plus topological transverse response","S0387","SOC transverse claims outside SRA"
+"Q225_07","2026-10-01T05:47:25Z","disorder","primary_full_text","MnAl disorder stability","all","perfect-order instability","S0388","different model"

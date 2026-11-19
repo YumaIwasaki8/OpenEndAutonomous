@@ -1,0 +1,5 @@
+Material137 final
+Low-dose Si retains high Tc1303.2K and P_DOS0.3318,but bz45 P_sigma0.963732,rho8.33 and M4.9815 show that even12.5percent Z-site CPA disorder loses the M111 low-rho/high-current-polarization frontier. The degradation is already clear before xSi=.25,so further subdivision has low information gain.
+Versus M111,P_DOS 0.4003->0.3318,P_sigma 0.974230->0.963732,rho 5.51->8.33,Tc 1288.7->1303.2K. M137 is better than M005 in P_DOS(0.3318 vs0.1610),P_sigma(0.963732 vs0.958300) and rho(8.33 vs9.94),but the monotonic penalty begins immediately and M111 remains dominant on the targeted frontier.
+S0009 supports Si-driven EF tuning but provides no exact x=.125 Kubo benchmark. S0001 reports58+/-7percent room-temperature surface polarization for B2 Co2FeAl,which is not directly comparable to P_sigma0.963732. S0235 reinforces that disorder can strongly reduce polarization despite high Tc.
+Close the narrow Co2FeAl-Si interpolation:even xSi=.125 loses the M111 frontier and further subdivision is not justified. After a fresh full-spec reload,prefer a distinct mechanism/family with stronger information gain while retaining M111 as a Pareto comparator.

@@ -1,0 +1,8 @@
+MATERIAL 274 - B2 Co0.45Fe0.475Ni0.025Zn0.05 (184 count with 5% Co replaced by Fe2.5Ni2.5)
+Spec reload 2026-10-09T08:05:27Z; trend_review_099.
+1. Why: test count-neutral Ni (A2 majority lever, T126) in the Zn filter and a Co-poor (Fe_A) defect. Rejected: Co0.50Fe0.425Ni0.025Zn0.05 (count overshoot), Fe0.60Co0.30Al0.05Si0.05 A2 (application change), 184 at S = 0.9 (internal run).
+2. Scan bracketed (vertex 5.391). P_sigma 0.9801, rho 6.55, sigma_dn 0.066, sigma_up 6.58, Tc_tc 1711 K, M 2.031.
+3. Not supported. Component DOS: Ni(B) minority 24.3 at E_F (resonance), Fe(A) 6.3 (benign). Also 273 S = 0.8: Co(B) 25.2 (resonance), Fe(A) 5.5.
+4. T141: late-TM atoms on the Fe sublattice (Co_B, Ni_B) destroy the B2 filter; Fe_A is benign. Unifies T134 window asymmetry, S = 0.8 losses and 225/274 Ni failures. 225 had already shown the Ni penalty (missed in the decision record - noted honestly).
+5. Next: test order tolerance of the Co-poor host 266 (internal S = 0.8 run); trend refresh due after 279.
+

@@ -1,0 +1,6 @@
+MATERIAL 105 - Ni2MnGa L21 benchmark (X Ni / Y Mn / Z Ga)
+Spec reload 2026-10-01T09:51:09Z; trend_review_028.
+1. Why: calibrate the Cu slope after 104 passed the absolute Tc window. Rejected: Ni0.50Mn0.1875Fe0.0625Ga0.25 L21 and Ni0.50Mn0.1875Cu0.0625Ga0.1875Ge0.0625 L21 (predictive levers that need calibration first), Ni0.45Co0.05Mn0.1875Cu0.0625Ga0.25 L21 (confounded).
+2. a0 11.06; M 4.12 muB/f.u.; Mn 3.56, Ni 0.32; J(Mn-Ni) 4.72 meV; Tc_tc 367.6 K (exp 376), Tc_j 387.8 K. rho/P_sigma are broadening-limited (ordered), not physical.
+3. Supported; slope 1.7x steep (tc mode). T25 can use Tc shifts predictively for sign and rough size; benchmark stop rule met.
+

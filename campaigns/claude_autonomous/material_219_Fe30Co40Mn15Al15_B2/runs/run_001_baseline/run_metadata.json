@@ -1,0 +1,1 @@
+{"run_id":"run_001_baseline","purpose":"B2 Fe30Co40Mn15Al15 a=5.42","hypothesis":"D219 H-Co-rich-stabilizes-Mn vs H-Fe-Mn-weak","depends_on":"none","settings":"sc 2-site B2, go 10, dos 13, j/tc 10, cnd 44","acceptance_and_stopping":"scan 5.38/5.42/5.46; single extension if minimum at end point","retry_count":0,"notes":"ferromagnetic start","scf_file":"output_go.out"}

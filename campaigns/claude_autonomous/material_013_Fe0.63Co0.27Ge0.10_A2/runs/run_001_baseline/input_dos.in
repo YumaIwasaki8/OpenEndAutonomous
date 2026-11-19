@@ -1,0 +1,19 @@
+c---------------------- dos ----------------------
+     dos   dat/Fe63Co27Ge10_A2
+c   brvtyp     a        c/a   b/a   alpha   beta   gamma
+     bcc     5.4220 ,    1.0000,      ,      ,       ,      ,
+c   edelt    ewidth    reltyp   sdftyp   magtyp   record
+    0.001    1.200      sra      pbe      mag      2nd
+c   outtyp    bzqlty   maxitr   pmix
+    update      16        300    0.005ch
+c    ntyp
+      1
+c   type    ncmp    rmt    field   mxl  anclr   conc
+    FCG     3       0      0.000     3   26    0.630000
+                                            27    0.270000
+                                            32    0.100000
+c   natm
+     1
+c   atmicx                        atmtyp
+      0.000000    0.000000    0.000000     FCG
+c------------------------------------------------------------

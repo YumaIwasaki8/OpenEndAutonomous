@@ -1,0 +1,1 @@
+{"potential_name":"CoNiFe_A2","brvtyp":"bcc","a":5.36,"c_over_a":1.0,"sdftyp":"pbe","magtyp":"mag","reltyp":"sra","types":[{"name":"CNF","comps":[[27,0.65],[28,0.12],[26,0.23]]}],"atoms":[[0,0,0,"CNF"]],"stage":{"go":{"bzqlty":12},"dos":{"bzqlty":16},"j":{"bzqlty":12},"tc":{"bzqlty":12},"cnd":{"bzqlty":40}}}

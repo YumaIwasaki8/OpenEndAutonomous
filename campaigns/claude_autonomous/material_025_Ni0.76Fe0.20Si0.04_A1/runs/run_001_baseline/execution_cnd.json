@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "cnd",
+    "tag":  "",
+    "input":  "input_cnd.in",
+    "output":  "output_cnd.out",
+    "input_sha256":  "8ADD37462096733D3C2731F468C583FD6BA77B2D06FCB63D5408EBDD946B74F2",
+    "output_sha256":  "759E7DAEA3C500516CC73B3AFCCBA9F25A9C110F1BEEE1D4328D2A93973A8B5C",
+    "potential_file":  "dat/Ni76Fe20Si4_A1.info",
+    "potential_sha256_after":  "EFC4B6DC4C98BA02D1DE0137397AA40E100145B2A7D6D1ABA65394C61EE277F2",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-09-28T18:49:00Z",
+    "end_utc":  "2026-09-28T18:51:03Z",
+    "elapsed_sec":  122.7,
+    "exit_code":  0
+}

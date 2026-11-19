@@ -1,0 +1,4 @@
+list(material_id = "material_048", iteration_id = "iteration_048", 
+    frozen_at_utc = "2026-09-27T03:43:31Z", formula = "Fe0.30Co0.40Mn0.15Al0.15", 
+    prototype = "B2", a_bohr = 5.44241123892222, hypothesis = "B2 partitioning of Fe/Mn/Co versus Co/Al preserves about 1.5 muB/atom and high Curie temperature while two chemically disordered sublattices generate substantially higher intrinsic residual resistivity than binary FeCo,without requiring a high transport-spin-polarization claim.", 
+    criteria = "Supported if M=2.6-3.4,Tc_tc=850-1400,rho=30-300 and |P_sigma|>.35; partially supported if M>2,Tc>650,rho=10-500 and |P_sigma|>.15; refuted if M<1,Tc<400,rho<5 or >2000. Validate if |P_sigma|>=.95,new Pareto point,or mechanistic surprise.")

@@ -1,0 +1,20 @@
+{
+ "material_id": "material_293",
+ "run_id": "run_002",
+ "run_label": "scf_retry1",
+ "purpose": "bounded SCF retry 1/5 (frozen schedule)",
+ "pre_calculation_hypothesis": "Moment follows Zt-24=5.20 muB; P_DOS drops below the unsubstituted parent because Co-site substitution introduces minority gap states.",
+ "planned_comparators": "material_292; literature: S021 (Co-site impurity effect)",
+ "settings": {
+  "ewidth": 1.1,
+  "pmix": "0.010ch",
+  "maxitr": 500,
+  "bzqlty": 6,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "previous SCF attempt not converged/invalid",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T16:45:00Z"
+}

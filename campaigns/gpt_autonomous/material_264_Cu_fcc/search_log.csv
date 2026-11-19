@@ -1,0 +1,8 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q264_01","2026-10-02T19:18:37Z","exact","primary_web_and_registry","elemental Cu exact","all","three exact primaries","S0482;S0483;S0484","Static0K ideal bulk omits phonons,impurities,grain boundaries,surfaces and size effects"
+"Q264_02","2026-10-02T19:18:37Z","structure","primary_web_and_registry","Cu fcc A1","all","one-atom fcc","S0484","Static0K ideal bulk omits phonons,impurities,grain boundaries,surfaces and size effects"
+"Q264_03","2026-10-02T19:18:37Z","lattice","primary_web_and_registry","Cu a3.615A","all","freeze a3.615A","S0484","Static0K ideal bulk omits phonons,impurities,grain boundaries,surfaces and size effects"
+"Q264_04","2026-10-02T19:18:37Z","electronic","primary_web_and_registry","Cu metallic DFT","all","expect nonmagnetic metal","S0484","Static0K ideal bulk omits phonons,impurities,grain boundaries,surfaces and size effects"
+"Q264_05","2026-10-02T19:18:37Z","transport","primary_web_and_registry","Cu low temperature resistivity","all","quantitative rho context","S0482","Static0K ideal bulk omits phonons,impurities,grain boundaries,surfaces and size effects"
+"Q264_06","2026-10-02T19:18:37Z","microstructure","primary_web_and_registry","Cu single crystal grain boundary","all","explicit scattering caveat","S0483","Static0K ideal bulk omits phonons,impurities,grain boundaries,surfaces and size effects"
+"Q264_07","2026-10-02T19:18:37Z","alternatives","primary_web_and_registry","Nb Mo Cr Zn","all","five alternatives compared","S0482;S0484","Static0K ideal bulk omits phonons,impurities,grain boundaries,surfaces and size effects"

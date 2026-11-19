@@ -1,0 +1,5 @@
+list(material_id = "material_078", iteration_id = "iteration_078", 
+    frozen_at_utc = "2026-09-27T15:19:01Z", formula = "Cr0.5Fe0.5S", 
+    prototype = "NiAs", site_occupancy = "{\"2a\":{\"Cr\":0.5,\"Fe\":0.5},\"2c\":{\"S\":1}}", 
+    a_bohr = 6.5119962254604, c_over_a = 1.66656993615786, hypothesis = "At equal Cr/Fe occupation,the average five d-electrons per magnetic ion drives antiparallel Cr and Fe component moments that cancel within the shared 2a CPA sublattice,while the minority DOS valley leaves one conducting spin channel. This should restore near-zero M and raise both polarizations relative to M077 without M076's spin symmetry.", 
+    criteria = "Supported if released |M_cell|<.10 with nonzero opposed Cr/Fe components,|P_DOS|>.90,|P_sigma|>.90 and rho<200;partial if |M_cell|<.20 and either |P|>.70;refuted if |M_cell|>.20,Cr/Fe do not oppose,or both |P|<.70. Under |M_atom|<.05 skip j/tc;validate cnd if |P_sigma|>=.95.")

@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "j",
+    "tag":  "",
+    "input":  "input_j.in",
+    "output":  "output_j.out",
+    "input_sha256":  "A2F0ADC11FB5DD1FC69B98233D5606A88034B8961BCF4BA6E8647564D7CDED6C",
+    "output_sha256":  "99187855A05EDA7E1AB0B73188E948C806BABF167475DB6DAEFCB5FFCC3A5066",
+    "potential_file":  "dat/CoCrFeNiCu_A1.info",
+    "potential_sha256_after":  "6F6BF02D2AEEF025F03875E9A4EB7E436409993E4CAFE6655F0B6FDCE562C134",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-07T01:03:11Z",
+    "end_utc":  "2026-10-07T01:03:22Z",
+    "elapsed_sec":  11.6,
+    "exit_code":  0
+}

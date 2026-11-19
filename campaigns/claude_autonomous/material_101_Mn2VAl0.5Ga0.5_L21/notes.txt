@@ -1,0 +1,6 @@
+MATERIAL 101 - Mn2V(Al0.5Ga0.5) L21 (X Mn / Y V / Z Al0.5Ga0.5)
+Spec reload 2026-10-01T04:04:16Z (first half deduplicated; NOTE logged); trend_review_027.
+1. Why: low-Ms electrode with lower rho than 096; negative-P Mn2VZ class (S0128 2024, S0045 2025). Rejected: Mn0.50V0.25Ga0.25 L21, Mn0.50V0.25Al0.25 L21, Mn0.50Co0.25Al0.25 XA.
+2. Minimum 11.05. M 1.98 muB/f.u. (Mn +1.48, V -0.96); P_DOS -0.92; P_sigma -0.84; rho 33.8; Tc_tc 622 K.
+3. Partially supported: |P_sigma| 0.84 < 0.90; metallic rho 11x below 096.
+

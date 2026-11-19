@@ -1,0 +1,1 @@
+{"run_id":"run_004_lattice_scan_a1166","purpose":"registered scan extension 1 (a = 11.66 bohr): E decreased monotonically 12.02 -> 11.78 (unbracketed)","hypothesis":"as run_001","acceptance_and_stopping":"bracket if E(11.66) > E(11.78); otherwise one more extension to 11.54","settings":"as run_001","scf_file":"output_go.out","retry_count":0,"depends_on":"none","notes":""}

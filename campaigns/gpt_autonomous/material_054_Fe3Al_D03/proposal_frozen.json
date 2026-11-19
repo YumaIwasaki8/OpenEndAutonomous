@@ -1,0 +1,4 @@
+list(material_id = "material_054", iteration_id = "iteration_054", 
+    frozen_at_utc = "2026-09-27T05:14:34Z", formula = "Fe3Al", 
+    prototype = "D03", a_bohr = 10.9415142615832, hypothesis = "Fully ordered stoichiometric D03 Fe3Al retains 4-7 muB/f.u. and a 600-1100 K exchange scale while providing at least modest velocity-weighted current polarization and moderate intrinsic residual resistivity,forming a clean electronic parent for partially ordered nanopowder and off-stoichiometric magnetocaloric states.", 
+    criteria = "Supported if M=4-7,Tc_tc=600-1100,|P_sigma|>.2 and rho=5-150;partially supported if M=3-8,Tc>450 and rho<300 with either |P_sigma|>.1 or |P_DOS|>.2;refuted if M<1,Tc<250 or rho>1000. Validate if |P_sigma|>=.95,new Pareto point,or mechanistic surprise.")

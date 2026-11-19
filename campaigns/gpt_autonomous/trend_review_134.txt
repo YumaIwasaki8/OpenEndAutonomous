@@ -1,0 +1,5 @@
+2026-10-01T06:31:14Z
+trend_review_134
+M225 supported intrinsic MnAl parent but stability/anisotropy dominate application.
+Decision:pivot to exact disorder-sensitive Co2VAl low-moment Heusler benchmark.
+Sources:S0389;S0390

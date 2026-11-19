@@ -1,0 +1,20 @@
+Material: material_036 — Co0.285Fe0.38Ga0.05Ni0.285 (A1)
+
+1. Frozen proposal rationale
+Co0.285Fe0.38Ga0.05Ni0.285 is the A1_FeCoNi_Ga_x1 contrast point. A predeclared Ga fraction of 0.05 probes band filling and disorder scattering in a A1 Fe-Co-Ni matrix; the ladder separates magnetic dilution from possible resistivity gain.
+Comparator(s): material_037;SRC007. Original hypothesis: A predeclared Ga fraction of 0.05 probes band filling and disorder scattering in a A1 Fe-Co-Ni matrix; the ladder separates magnetic dilution from possible resistivity gain. The hypothesis is supported only if validated AkaiKKR observables improve against within_group:A1_FeCoNi_Ga without an offsetting collapse in magnetic order or transport.
+
+2. Result meaning
+Valid SCF gives M=1.5831 muB/atom, tc-mode Tc=1093.61 K, P_DOS=-0.627963, P_sigma=0.7916, and rho=9.97927 micro-ohm cm. Against the frozen thresholds, the hypothesis is supported; missing values remain inconclusive and no source value was transferred to the candidate.
+Site moments and stage provenance are retained in result sidecars. A small net moment would not by itself establish a paramagnet; here the branch was selected from the parser-normalized real-atom moment.
+
+3. Frozen-candidate and literature comparison
+Frozen comparator material_037 resolved: M=1.5831 vs 1.4678 muB/atom (delta 0.1153); Tc=1093.6 vs 1041.5 K (delta 52.1); |P_DOS|=0.62796 vs 0.58482 (delta 0.043147); |P_sigma|=0.7916 vs 0.73098 (delta 0.060619); rho=9.9793 vs 15.117 micro-ohm cm (delta -5.1381). No verified quantitative comparator was identified in the inspected sources for this exact composition/prototype/settings. Family context is limited to SRC005;SRC006;SRC007; comparisons are qualitative because experiment, disorder, temperature, and normalization differ.
+4. Device/component assessment
+Design intent: high-frequency soft-magnetic core or sensor magnetic layer. The present result is a bulk-screening proxy only. Interface tunneling, anisotropy, damping, switching, thermal stability and fabrication compatibility are missing, so no working-device claim is made.
+
+5. Synthesis plausibility
+Unknown for this exact composition. A1 may be metastable; Ga can reduce moment or promote phase separation; CPA omits short-range order. The estimated lattice is not an equilibrium calculation and competing phases/order must be checked experimentally or with a separately authorized stability workflow.
+
+6. Future work (not authorized in this campaign)
+After this fixed campaign, consider formation-energy/phonon/order studies and direct interface/finite-temperature experiments only if the validated bulk trade-off remains competitive. No additional composition is added here.

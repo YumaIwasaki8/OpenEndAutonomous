@@ -1,0 +1,5 @@
+2026-10-02T16:44:37Z
+trend_review_170
+M261 closes the low-rho ordered B2 null.
+Decision:B20 MnSi weak-itinerant magnetic endpoint.
+Sources:S0469;S0475;S0476;S0477

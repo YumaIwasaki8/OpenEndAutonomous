@@ -1,0 +1,5 @@
+list(material_id = "material_220", frozen_at_utc = "2026-09-30T21:11:29Z", 
+    formula = "Mn1.1Sb", material_key = "Mn0.52380952Sb0.47619048|HCP", 
+    a_bohr = 7.80078944245518, c_over_a = 1.40237403100775, source_ids = c("S0377", 
+    "S0378"), hypothesis = "Mn1.1Sb should retain ferromagnetic metallic behavior but interstitial-Mn/vacancy CPA is expected to reduce net moment and alter Tc/current polarization relative to M219;the model directly tests the reported composition sensitivity.", 
+    criteria = "Supported:M6.0-7.2,Tc300-850,rho<=300 and a resolved change from M219.Partial:ferromagnetic metal but weak change.Refute:M<2,Tc<150 or release failure.")

@@ -1,0 +1,2119 @@
+{
+  "campaign_id": "akaikkr_web300_20261008",
+  "candidate_set_id": "web300_fixed_v1",
+  "specification_revision": "v4.4",
+  "specification_sha256": "237c649802d023884b4f8297f7c70208d379b19f156664975d5a94fefa579211",
+  "freeze_time_utc": "2026-10-08T07:58:30Z",
+  "evidence_cutoff_utc": "2026-10-08T07:58:20Z",
+  "exact_count": 300,
+  "ordered_materials": [
+    {
+      "material_id": "material_001",
+      "queue_position": 1,
+      "material_key": "Al0.05Co0.285Fe0.38Ni0.285|A1",
+      "candidate_dir": "material_001_Al005Co0285Fe038Ni0285_A1",
+      "proposal_sha256": "7d29a64f7d072954d815bceccc02870eaaca8238cea8928990a00681245e6fda"
+    },
+    {
+      "material_id": "material_002",
+      "queue_position": 2,
+      "material_key": "Al0.1Co0.27Fe0.36Ni0.27|A1",
+      "candidate_dir": "material_002_Al01Co027Fe036Ni027_A1",
+      "proposal_sha256": "3fa20973761bd3bd71bbeaa7e1d62ef9337d5f5fb987dc6ac2a1237b0576e8f0"
+    },
+    {
+      "material_id": "material_003",
+      "queue_position": 3,
+      "material_key": "Al0.15Co0.255Fe0.34Ni0.255|A1",
+      "candidate_dir": "material_003_Al015Co0255Fe034Ni0255_A1",
+      "proposal_sha256": "2252f1261859f7e0458c89ee850ddf7f8d38a2e0d0cf2c0ad9f2b4f984d64818"
+    },
+    {
+      "material_id": "material_004",
+      "queue_position": 4,
+      "material_key": "Al0.2Co0.24Fe0.32Ni0.24|A1",
+      "candidate_dir": "material_004_Al02Co024Fe032Ni024_A1",
+      "proposal_sha256": "158232923f9eb5a9e94c0e4850ce23cf5f9dc665a38133dbf9310f360abd1f39"
+    },
+    {
+      "material_id": "material_005",
+      "queue_position": 5,
+      "material_key": "Al0.25Co0.225Fe0.3Ni0.225|A1",
+      "candidate_dir": "material_005_Al025Co0225Fe03Ni0225_A1",
+      "proposal_sha256": "01680b7f520a34c75e2e0337a71fb33aec28bebd9a01e71ec4af0c9240316837"
+    },
+    {
+      "material_id": "material_006",
+      "queue_position": 6,
+      "material_key": "Co0.285Fe0.38Ni0.285Si0.05|A1",
+      "candidate_dir": "material_006_Co0285Fe038Ni0285Si005_A1",
+      "proposal_sha256": "2216cddcaa4613beb05eee4c01a4d70ddadd851b50feb76c2d96b838854a0666"
+    },
+    {
+      "material_id": "material_007",
+      "queue_position": 7,
+      "material_key": "Co0.27Fe0.36Ni0.27Si0.1|A1",
+      "candidate_dir": "material_007_Co027Fe036Ni027Si01_A1",
+      "proposal_sha256": "a0c4911de47202d41008345cb099750f62ffc1d81180dd442df593298db69646"
+    },
+    {
+      "material_id": "material_008",
+      "queue_position": 8,
+      "material_key": "Co0.255Fe0.34Ni0.255Si0.15|A1",
+      "candidate_dir": "material_008_Co0255Fe034Ni0255Si015_A1",
+      "proposal_sha256": "86bd05aee7a942c4d624898d7c1132252d34f173c7161dc5ca7b40b63bc09ca9"
+    },
+    {
+      "material_id": "material_009",
+      "queue_position": 9,
+      "material_key": "Co0.24Fe0.32Ni0.24Si0.2|A1",
+      "candidate_dir": "material_009_Co024Fe032Ni024Si02_A1",
+      "proposal_sha256": "19969e5f4fa97c3465b284fec00879a676aaab840777937df7f5dbd304f448c2"
+    },
+    {
+      "material_id": "material_010",
+      "queue_position": 10,
+      "material_key": "Co0.225Fe0.3Ni0.225Si0.25|A1",
+      "candidate_dir": "material_010_Co0225Fe03Ni0225Si025_A1",
+      "proposal_sha256": "93faa0dc2c7cdb30e329daf6bf2cb23d123d9a6a0f1400772ecdc0444f048b69"
+    },
+    {
+      "material_id": "material_011",
+      "queue_position": 11,
+      "material_key": "Co0.285Fe0.38Ni0.285Ti0.05|A1",
+      "candidate_dir": "material_011_Co0285Fe038Ni0285Ti005_A1",
+      "proposal_sha256": "a3c3d8fef50e260c166eee6e4f4dbd81fcdbbc6cac19f0e81371ed3ba7a4a608"
+    },
+    {
+      "material_id": "material_012",
+      "queue_position": 12,
+      "material_key": "Co0.27Fe0.36Ni0.27Ti0.1|A1",
+      "candidate_dir": "material_012_Co027Fe036Ni027Ti01_A1",
+      "proposal_sha256": "3753a94b50afce67efee674e3ed76588e00a80a22493fd55f068a3235f95819d"
+    },
+    {
+      "material_id": "material_013",
+      "queue_position": 13,
+      "material_key": "Co0.255Fe0.34Ni0.255Ti0.15|A1",
+      "candidate_dir": "material_013_Co0255Fe034Ni0255Ti015_A1",
+      "proposal_sha256": "632081850e5b6017764b52b297a8fd6c96e24a163cac06672ef61118d4c3cdc9"
+    },
+    {
+      "material_id": "material_014",
+      "queue_position": 14,
+      "material_key": "Co0.24Fe0.32Ni0.24Ti0.2|A1",
+      "candidate_dir": "material_014_Co024Fe032Ni024Ti02_A1",
+      "proposal_sha256": "c067f3451fd83e14ae405858f417665dff7ec3248e513290eecce964b6f45026"
+    },
+    {
+      "material_id": "material_015",
+      "queue_position": 15,
+      "material_key": "Co0.225Fe0.3Ni0.225Ti0.25|A1",
+      "candidate_dir": "material_015_Co0225Fe03Ni0225Ti025_A1",
+      "proposal_sha256": "2e5c95b0a51cf3de65b78be2d3e6a184a79a6ee1bde1dc65e0bbcff553ec65da"
+    },
+    {
+      "material_id": "material_016",
+      "queue_position": 16,
+      "material_key": "Co0.285Fe0.38Ni0.285V0.05|A1",
+      "candidate_dir": "material_016_Co0285Fe038Ni0285V005_A1",
+      "proposal_sha256": "604cca5225baed98bdc4978599006b2149cc84da4904ad7fdaaa9133ab4116f6"
+    },
+    {
+      "material_id": "material_017",
+      "queue_position": 17,
+      "material_key": "Co0.27Fe0.36Ni0.27V0.1|A1",
+      "candidate_dir": "material_017_Co027Fe036Ni027V01_A1",
+      "proposal_sha256": "88ef83a7043a069c56221ec54115fce3678ada4de7a39bbd01a3b8806755547c"
+    },
+    {
+      "material_id": "material_018",
+      "queue_position": 18,
+      "material_key": "Co0.255Fe0.34Ni0.255V0.15|A1",
+      "candidate_dir": "material_018_Co0255Fe034Ni0255V015_A1",
+      "proposal_sha256": "a790fc87f9476bb770d764f1b439e91a4f11e9bfec203c46d89ff796a2230b9e"
+    },
+    {
+      "material_id": "material_019",
+      "queue_position": 19,
+      "material_key": "Co0.24Fe0.32Ni0.24V0.2|A1",
+      "candidate_dir": "material_019_Co024Fe032Ni024V02_A1",
+      "proposal_sha256": "2af841810dd6b05b3b1603fa0e48a40e8928bdedbfbfa60cdc855a0d47c9a038"
+    },
+    {
+      "material_id": "material_020",
+      "queue_position": 20,
+      "material_key": "Co0.225Fe0.3Ni0.225V0.25|A1",
+      "candidate_dir": "material_020_Co0225Fe03Ni0225V025_A1",
+      "proposal_sha256": "72307331d1bf8943504d49f3a4b1e12d325f2b1ab0cc8406ec3afc0481e4afcc"
+    },
+    {
+      "material_id": "material_021",
+      "queue_position": 21,
+      "material_key": "Co0.285Cr0.05Fe0.38Ni0.285|A1",
+      "candidate_dir": "material_021_Co0285Cr005Fe038Ni0285_A1",
+      "proposal_sha256": "85fa095c627658367429c04b1204452949e9ff31cc59830a6950da7ba35a0308"
+    },
+    {
+      "material_id": "material_022",
+      "queue_position": 22,
+      "material_key": "Co0.27Cr0.1Fe0.36Ni0.27|A1",
+      "candidate_dir": "material_022_Co027Cr01Fe036Ni027_A1",
+      "proposal_sha256": "ea7d8b75222e76571dd5d2f62829a37a95660187abb5bd99114d4282be2d567a"
+    },
+    {
+      "material_id": "material_023",
+      "queue_position": 23,
+      "material_key": "Co0.255Cr0.15Fe0.34Ni0.255|A1",
+      "candidate_dir": "material_023_Co0255Cr015Fe034Ni0255_A1",
+      "proposal_sha256": "17cd977c4f1ed52376ff2f5753bab081f583ba84382ac5cae23208531452157f"
+    },
+    {
+      "material_id": "material_024",
+      "queue_position": 24,
+      "material_key": "Co0.24Cr0.2Fe0.32Ni0.24|A1",
+      "candidate_dir": "material_024_Co024Cr02Fe032Ni024_A1",
+      "proposal_sha256": "43fa2ce32a7ac64becda73da65c32e8457862420d1cb430d55e86a53bd7f9db5"
+    },
+    {
+      "material_id": "material_025",
+      "queue_position": 25,
+      "material_key": "Co0.225Cr0.25Fe0.3Ni0.225|A1",
+      "candidate_dir": "material_025_Co0225Cr025Fe03Ni0225_A1",
+      "proposal_sha256": "b84ed0369e4819c9428167ba3ab8f98009002819162a5edad08415d4c3a9b1dd"
+    },
+    {
+      "material_id": "material_026",
+      "queue_position": 26,
+      "material_key": "Co0.285Fe0.38Mn0.05Ni0.285|A1",
+      "candidate_dir": "material_026_Co0285Fe038Mn005Ni0285_A1",
+      "proposal_sha256": "f918cfa8e23ca58cbfe7f878117eea83e4cf908ef07ba13e8be55a5c0414515e"
+    },
+    {
+      "material_id": "material_027",
+      "queue_position": 27,
+      "material_key": "Co0.27Fe0.36Mn0.1Ni0.27|A1",
+      "candidate_dir": "material_027_Co027Fe036Mn01Ni027_A1",
+      "proposal_sha256": "f30a3990dfec001e25c8d5d063c324fece9491c00e483e82f6df6cb73ecbe40a"
+    },
+    {
+      "material_id": "material_028",
+      "queue_position": 28,
+      "material_key": "Co0.255Fe0.34Mn0.15Ni0.255|A1",
+      "candidate_dir": "material_028_Co0255Fe034Mn015Ni0255_A1",
+      "proposal_sha256": "705df7b852169ad0111d5376bf0c86205873cc137c326ea081f54f2b41d8d32f"
+    },
+    {
+      "material_id": "material_029",
+      "queue_position": 29,
+      "material_key": "Co0.24Fe0.32Mn0.2Ni0.24|A1",
+      "candidate_dir": "material_029_Co024Fe032Mn02Ni024_A1",
+      "proposal_sha256": "d03f05b6b92301841d2f8047d2a2bc155b9d2e81b52787703c5c9cdbf72b6dd4"
+    },
+    {
+      "material_id": "material_030",
+      "queue_position": 30,
+      "material_key": "Co0.225Fe0.3Mn0.25Ni0.225|A1",
+      "candidate_dir": "material_030_Co0225Fe03Mn025Ni0225_A1",
+      "proposal_sha256": "147b83a1a6ac73f9bbde9125946c2d1d155ca2e29d1fdab8f96f7067da0df37f"
+    },
+    {
+      "material_id": "material_031",
+      "queue_position": 31,
+      "material_key": "Co0.285Cu0.05Fe0.38Ni0.285|A1",
+      "candidate_dir": "material_031_Co0285Cu005Fe038Ni0285_A1",
+      "proposal_sha256": "495711264bb68178f491d02421a4fefc0c42085a0fac1da7c7d8dff339e450fb"
+    },
+    {
+      "material_id": "material_032",
+      "queue_position": 32,
+      "material_key": "Co0.27Cu0.1Fe0.36Ni0.27|A1",
+      "candidate_dir": "material_032_Co027Cu01Fe036Ni027_A1",
+      "proposal_sha256": "905c4b68b84d93d0ad57bf2cf736ee46a1475c0f32381afb424005069cbfa607"
+    },
+    {
+      "material_id": "material_033",
+      "queue_position": 33,
+      "material_key": "Co0.255Cu0.15Fe0.34Ni0.255|A1",
+      "candidate_dir": "material_033_Co0255Cu015Fe034Ni0255_A1",
+      "proposal_sha256": "78e80de39dc48f23dcc2cdef382c8c54b2a7371356225d95f465d5bf2aea216b"
+    },
+    {
+      "material_id": "material_034",
+      "queue_position": 34,
+      "material_key": "Co0.24Cu0.2Fe0.32Ni0.24|A1",
+      "candidate_dir": "material_034_Co024Cu02Fe032Ni024_A1",
+      "proposal_sha256": "2167b9e5f14982221a9906ff5d40f40fe16206d09d989a865a0fc406596a5781"
+    },
+    {
+      "material_id": "material_035",
+      "queue_position": 35,
+      "material_key": "Co0.225Cu0.25Fe0.3Ni0.225|A1",
+      "candidate_dir": "material_035_Co0225Cu025Fe03Ni0225_A1",
+      "proposal_sha256": "d2233db45d0949d544034d1ea46e13ce236a321cb845b45e1dd32587d15167b1"
+    },
+    {
+      "material_id": "material_036",
+      "queue_position": 36,
+      "material_key": "Co0.285Fe0.38Ga0.05Ni0.285|A1",
+      "candidate_dir": "material_036_Co0285Fe038Ga005Ni0285_A1",
+      "proposal_sha256": "c9a2799b127b6feb118ab39b6084badee934fa5b14857d3db7839d7303ad7f4d"
+    },
+    {
+      "material_id": "material_037",
+      "queue_position": 37,
+      "material_key": "Co0.27Fe0.36Ga0.1Ni0.27|A1",
+      "candidate_dir": "material_037_Co027Fe036Ga01Ni027_A1",
+      "proposal_sha256": "e6dde4eefbc9bc3b22cbaa551c57d42596a871f6324f2fe8eabca93c64cfe563"
+    },
+    {
+      "material_id": "material_038",
+      "queue_position": 38,
+      "material_key": "Co0.255Fe0.34Ga0.15Ni0.255|A1",
+      "candidate_dir": "material_038_Co0255Fe034Ga015Ni0255_A1",
+      "proposal_sha256": "818243a09006128e4d768cfff1fc6eafbd207904c2b2a51d3572c56fbd0d3638"
+    },
+    {
+      "material_id": "material_039",
+      "queue_position": 39,
+      "material_key": "Co0.24Fe0.32Ga0.2Ni0.24|A1",
+      "candidate_dir": "material_039_Co024Fe032Ga02Ni024_A1",
+      "proposal_sha256": "7335286c6b9758300f3ab145584a4b1b6a61b3552fdec40e13d2d1252238fe66"
+    },
+    {
+      "material_id": "material_040",
+      "queue_position": 40,
+      "material_key": "Co0.225Fe0.3Ga0.25Ni0.225|A1",
+      "candidate_dir": "material_040_Co0225Fe03Ga025Ni0225_A1",
+      "proposal_sha256": "72017092b5f78c51ad5748065899038e5a80359e020a971ca60de0dc3f0a0808"
+    },
+    {
+      "material_id": "material_041",
+      "queue_position": 41,
+      "material_key": "Co0.285Fe0.38Ge0.05Ni0.285|A1",
+      "candidate_dir": "material_041_Co0285Fe038Ge005Ni0285_A1",
+      "proposal_sha256": "e767f1f0935535f1c23e0db0adbe940708c46a9683bc8ad9c870605a1239cb54"
+    },
+    {
+      "material_id": "material_042",
+      "queue_position": 42,
+      "material_key": "Co0.27Fe0.36Ge0.1Ni0.27|A1",
+      "candidate_dir": "material_042_Co027Fe036Ge01Ni027_A1",
+      "proposal_sha256": "4dfea2dd1f60f32ab91798041c69c1101ba03861983a83bb45e82e83dabb6ee8"
+    },
+    {
+      "material_id": "material_043",
+      "queue_position": 43,
+      "material_key": "Co0.255Fe0.34Ge0.15Ni0.255|A1",
+      "candidate_dir": "material_043_Co0255Fe034Ge015Ni0255_A1",
+      "proposal_sha256": "464a51e001fd68c91d01d4cb118c01ab357f0c55b12242c5639630ab0bf498bd"
+    },
+    {
+      "material_id": "material_044",
+      "queue_position": 44,
+      "material_key": "Co0.24Fe0.32Ge0.2Ni0.24|A1",
+      "candidate_dir": "material_044_Co024Fe032Ge02Ni024_A1",
+      "proposal_sha256": "51dd9cc85e332f8560d961f27a718cc7399798c934d8b44a097a338652d2ca14"
+    },
+    {
+      "material_id": "material_045",
+      "queue_position": 45,
+      "material_key": "Co0.225Fe0.3Ge0.25Ni0.225|A1",
+      "candidate_dir": "material_045_Co0225Fe03Ge025Ni0225_A1",
+      "proposal_sha256": "b489e8b091c5bd66d1756c71ba77bc187e97bf6941747f6773389f96bf8ab134"
+    },
+    {
+      "material_id": "material_046",
+      "queue_position": 46,
+      "material_key": "Al0.05Co0.285Fe0.475Ni0.19|A2",
+      "candidate_dir": "material_046_Al005Co0285Fe0475Ni019_A2",
+      "proposal_sha256": "22dfe8e46f248e7c9b125cc66f3f6c8f6e6a4456bfb6e6cd511ae721b4f1fc61"
+    },
+    {
+      "material_id": "material_047",
+      "queue_position": 47,
+      "material_key": "Al0.1Co0.27Fe0.45Ni0.18|A2",
+      "candidate_dir": "material_047_Al01Co027Fe045Ni018_A2",
+      "proposal_sha256": "3e458d50526d4fd55d464410030bbc1e538ca8f66baf521a4d46dab0ec37510c"
+    },
+    {
+      "material_id": "material_048",
+      "queue_position": 48,
+      "material_key": "Al0.15Co0.255Fe0.425Ni0.17|A2",
+      "candidate_dir": "material_048_Al015Co0255Fe0425Ni017_A2",
+      "proposal_sha256": "59a95bcc7b33d4eb1ad1c89f6be9f0beb7d332fc73483bd8e44fbba2cd7e9ba2"
+    },
+    {
+      "material_id": "material_049",
+      "queue_position": 49,
+      "material_key": "Al0.2Co0.24Fe0.4Ni0.16|A2",
+      "candidate_dir": "material_049_Al02Co024Fe04Ni016_A2",
+      "proposal_sha256": "666536c67b11ef5ad44d6f63cc3d4d85e0c4d611c101eedfe820a3ab2ec8070a"
+    },
+    {
+      "material_id": "material_050",
+      "queue_position": 50,
+      "material_key": "Al0.25Co0.225Fe0.375Ni0.15|A2",
+      "candidate_dir": "material_050_Al025Co0225Fe0375Ni015_A2",
+      "proposal_sha256": "2078786ebd8f2d3c47232fd9cca3d00b53a7dc4d3d718441cfca09daaaf379df"
+    },
+    {
+      "material_id": "material_051",
+      "queue_position": 51,
+      "material_key": "Co0.285Fe0.475Ni0.19Si0.05|A2",
+      "candidate_dir": "material_051_Co0285Fe0475Ni019Si005_A2",
+      "proposal_sha256": "68c03bac49ace0bfee782bfedd4b8d2238e7d0122c450349bb0e90f3aa503204"
+    },
+    {
+      "material_id": "material_052",
+      "queue_position": 52,
+      "material_key": "Co0.27Fe0.45Ni0.18Si0.1|A2",
+      "candidate_dir": "material_052_Co027Fe045Ni018Si01_A2",
+      "proposal_sha256": "3cd1d26c97ac51ae5138c721fd1aaf0a38683772009d2db6aea38c07b3494d40"
+    },
+    {
+      "material_id": "material_053",
+      "queue_position": 53,
+      "material_key": "Co0.255Fe0.425Ni0.17Si0.15|A2",
+      "candidate_dir": "material_053_Co0255Fe0425Ni017Si015_A2",
+      "proposal_sha256": "da5e5e8ac9505bc178b00c0f396fe6fcd35fa4a8508db9737f59bc932d09db60"
+    },
+    {
+      "material_id": "material_054",
+      "queue_position": 54,
+      "material_key": "Co0.24Fe0.4Ni0.16Si0.2|A2",
+      "candidate_dir": "material_054_Co024Fe04Ni016Si02_A2",
+      "proposal_sha256": "9f513ec330179ea669d0e82d143587f2733475ecd221c5bdea79fffe7821f716"
+    },
+    {
+      "material_id": "material_055",
+      "queue_position": 55,
+      "material_key": "Co0.225Fe0.375Ni0.15Si0.25|A2",
+      "candidate_dir": "material_055_Co0225Fe0375Ni015Si025_A2",
+      "proposal_sha256": "9a26def14fe03bf4cefeeabf30cd258cfd216a7ff63f2566457093b3adf653ed"
+    },
+    {
+      "material_id": "material_056",
+      "queue_position": 56,
+      "material_key": "Co0.285Fe0.475Ni0.19Ti0.05|A2",
+      "candidate_dir": "material_056_Co0285Fe0475Ni019Ti005_A2",
+      "proposal_sha256": "0fc6758a7bc54e102eb36692cbc345c00814fa2b534a407f8ec31ffbbb487cab"
+    },
+    {
+      "material_id": "material_057",
+      "queue_position": 57,
+      "material_key": "Co0.27Fe0.45Ni0.18Ti0.1|A2",
+      "candidate_dir": "material_057_Co027Fe045Ni018Ti01_A2",
+      "proposal_sha256": "8ff3353afd8aac27fd9c3b98d9f53323c78c5e6590e2ea112d74240b7ca7f031"
+    },
+    {
+      "material_id": "material_058",
+      "queue_position": 58,
+      "material_key": "Co0.255Fe0.425Ni0.17Ti0.15|A2",
+      "candidate_dir": "material_058_Co0255Fe0425Ni017Ti015_A2",
+      "proposal_sha256": "43398055d0e7a4575dfd7c9018593f948efe0503727f2983180e690a5c06a0df"
+    },
+    {
+      "material_id": "material_059",
+      "queue_position": 59,
+      "material_key": "Co0.24Fe0.4Ni0.16Ti0.2|A2",
+      "candidate_dir": "material_059_Co024Fe04Ni016Ti02_A2",
+      "proposal_sha256": "09d69ad453dd5412c5051313eaee9e76fa019b0d7eeac369df8e536c31fabdc3"
+    },
+    {
+      "material_id": "material_060",
+      "queue_position": 60,
+      "material_key": "Co0.225Fe0.375Ni0.15Ti0.25|A2",
+      "candidate_dir": "material_060_Co0225Fe0375Ni015Ti025_A2",
+      "proposal_sha256": "f38f08b43f9b3dab81d6a9d3ba7538419ed5680249d3086f5bc61270e484b99b"
+    },
+    {
+      "material_id": "material_061",
+      "queue_position": 61,
+      "material_key": "Co0.285Fe0.475Ni0.19V0.05|A2",
+      "candidate_dir": "material_061_Co0285Fe0475Ni019V005_A2",
+      "proposal_sha256": "182f0676bb55ba3d494caaa01926ddd722990a66a55f5db9d819ee1358f99e23"
+    },
+    {
+      "material_id": "material_062",
+      "queue_position": 62,
+      "material_key": "Co0.27Fe0.45Ni0.18V0.1|A2",
+      "candidate_dir": "material_062_Co027Fe045Ni018V01_A2",
+      "proposal_sha256": "5afcb8320e97e2003a07c39a88039507871c002d43f57f5a450071af1dc27174"
+    },
+    {
+      "material_id": "material_063",
+      "queue_position": 63,
+      "material_key": "Co0.255Fe0.425Ni0.17V0.15|A2",
+      "candidate_dir": "material_063_Co0255Fe0425Ni017V015_A2",
+      "proposal_sha256": "3bed296af2e49ec2b173daba28b8c136ccf20d74246a4f8a555398438720fbc5"
+    },
+    {
+      "material_id": "material_064",
+      "queue_position": 64,
+      "material_key": "Co0.24Fe0.4Ni0.16V0.2|A2",
+      "candidate_dir": "material_064_Co024Fe04Ni016V02_A2",
+      "proposal_sha256": "dc9ba41e46187ce8d3972448d937e2953337271b6de27564300a563d5dca96ab"
+    },
+    {
+      "material_id": "material_065",
+      "queue_position": 65,
+      "material_key": "Co0.225Fe0.375Ni0.15V0.25|A2",
+      "candidate_dir": "material_065_Co0225Fe0375Ni015V025_A2",
+      "proposal_sha256": "718159fa9068a8f086454cc4a5916497b96d7eda807389aa51fddb5695482e54"
+    },
+    {
+      "material_id": "material_066",
+      "queue_position": 66,
+      "material_key": "Co0.285Cr0.05Fe0.475Ni0.19|A2",
+      "candidate_dir": "material_066_Co0285Cr005Fe0475Ni019_A2",
+      "proposal_sha256": "897c4ffdead4b5448ba748a31baf74a7f1f80482e0a70b063f1995d14043ca5f"
+    },
+    {
+      "material_id": "material_067",
+      "queue_position": 67,
+      "material_key": "Co0.27Cr0.1Fe0.45Ni0.18|A2",
+      "candidate_dir": "material_067_Co027Cr01Fe045Ni018_A2",
+      "proposal_sha256": "cf7fdc0188992bb75f51941ed77c4f77f99948fbfa69074b22ec7c64e0490ac7"
+    },
+    {
+      "material_id": "material_068",
+      "queue_position": 68,
+      "material_key": "Co0.255Cr0.15Fe0.425Ni0.17|A2",
+      "candidate_dir": "material_068_Co0255Cr015Fe0425Ni017_A2",
+      "proposal_sha256": "83069c1cc8e7020d794a86a30dd0fcbc80057365eebda449498a53f4d04e19bb"
+    },
+    {
+      "material_id": "material_069",
+      "queue_position": 69,
+      "material_key": "Co0.24Cr0.2Fe0.4Ni0.16|A2",
+      "candidate_dir": "material_069_Co024Cr02Fe04Ni016_A2",
+      "proposal_sha256": "aad53571880ad7e51c98fbd69ddc845236549c2fa73c4e7c7e26ff19bcf01706"
+    },
+    {
+      "material_id": "material_070",
+      "queue_position": 70,
+      "material_key": "Co0.225Cr0.25Fe0.375Ni0.15|A2",
+      "candidate_dir": "material_070_Co0225Cr025Fe0375Ni015_A2",
+      "proposal_sha256": "3257e70e91e880ddca17d5994b29a84269b6a8d071e2e05669f5422c2a46feb7"
+    },
+    {
+      "material_id": "material_071",
+      "queue_position": 71,
+      "material_key": "Co0.285Fe0.475Mn0.05Ni0.19|A2",
+      "candidate_dir": "material_071_Co0285Fe0475Mn005Ni019_A2",
+      "proposal_sha256": "28293c29e5f95c38770bd22fb3ca652a28b3fbd6264cafe5ab25eff178696d64"
+    },
+    {
+      "material_id": "material_072",
+      "queue_position": 72,
+      "material_key": "Co0.27Fe0.45Mn0.1Ni0.18|A2",
+      "candidate_dir": "material_072_Co027Fe045Mn01Ni018_A2",
+      "proposal_sha256": "88e60ee13d62b0a99b9396120c6eedf2ddfece55d7db12274e2cabb4f2546b02"
+    },
+    {
+      "material_id": "material_073",
+      "queue_position": 73,
+      "material_key": "Co0.255Fe0.425Mn0.15Ni0.17|A2",
+      "candidate_dir": "material_073_Co0255Fe0425Mn015Ni017_A2",
+      "proposal_sha256": "385e011445315c38de55a700df4ee313d2b255a7bcf50b8aef019ce4e1755a37"
+    },
+    {
+      "material_id": "material_074",
+      "queue_position": 74,
+      "material_key": "Co0.24Fe0.4Mn0.2Ni0.16|A2",
+      "candidate_dir": "material_074_Co024Fe04Mn02Ni016_A2",
+      "proposal_sha256": "c2c9d10df5b8db18e3dbe3413014529132f2ce768e7b057efbda05606ff177b8"
+    },
+    {
+      "material_id": "material_075",
+      "queue_position": 75,
+      "material_key": "Co0.225Fe0.375Mn0.25Ni0.15|A2",
+      "candidate_dir": "material_075_Co0225Fe0375Mn025Ni015_A2",
+      "proposal_sha256": "7468923e7995bf24b371715b0437791de10c4c4bf77c9dc6cfba6a24ef87946c"
+    },
+    {
+      "material_id": "material_076",
+      "queue_position": 76,
+      "material_key": "Co0.285Cu0.05Fe0.475Ni0.19|A2",
+      "candidate_dir": "material_076_Co0285Cu005Fe0475Ni019_A2",
+      "proposal_sha256": "e9cb3d3f9fb944aa96aaed264fedd1bac0e9da9048e4bc5cd4b0c0c467dbfc3f"
+    },
+    {
+      "material_id": "material_077",
+      "queue_position": 77,
+      "material_key": "Co0.27Cu0.1Fe0.45Ni0.18|A2",
+      "candidate_dir": "material_077_Co027Cu01Fe045Ni018_A2",
+      "proposal_sha256": "e59752e622db5c3299ef5460d293b9b6ee749ee3ea1437e8d919db25724b096e"
+    },
+    {
+      "material_id": "material_078",
+      "queue_position": 78,
+      "material_key": "Co0.255Cu0.15Fe0.425Ni0.17|A2",
+      "candidate_dir": "material_078_Co0255Cu015Fe0425Ni017_A2",
+      "proposal_sha256": "59c2a953eb417fba09e41faeb371676ecdf49acd08e74bb45d08827d11630eb5"
+    },
+    {
+      "material_id": "material_079",
+      "queue_position": 79,
+      "material_key": "Co0.24Cu0.2Fe0.4Ni0.16|A2",
+      "candidate_dir": "material_079_Co024Cu02Fe04Ni016_A2",
+      "proposal_sha256": "7b960d03881ecb6f520a89141c1978482e9500de6ffd950c0df3a14a5746a5cc"
+    },
+    {
+      "material_id": "material_080",
+      "queue_position": 80,
+      "material_key": "Co0.225Cu0.25Fe0.375Ni0.15|A2",
+      "candidate_dir": "material_080_Co0225Cu025Fe0375Ni015_A2",
+      "proposal_sha256": "0448ca63da454eb4ea3c9ff287279d0d3b92ea29eafe2e41708017c93428c2a8"
+    },
+    {
+      "material_id": "material_081",
+      "queue_position": 81,
+      "material_key": "Co0.285Fe0.475Ga0.05Ni0.19|A2",
+      "candidate_dir": "material_081_Co0285Fe0475Ga005Ni019_A2",
+      "proposal_sha256": "44c83bde12a4ec982d815ea6cf0982906df07045407df27edf3048106966b290"
+    },
+    {
+      "material_id": "material_082",
+      "queue_position": 82,
+      "material_key": "Co0.27Fe0.45Ga0.1Ni0.18|A2",
+      "candidate_dir": "material_082_Co027Fe045Ga01Ni018_A2",
+      "proposal_sha256": "03660cd935d93db917b1ff6629884dec4c024232f7b5995eef44b6382014b342"
+    },
+    {
+      "material_id": "material_083",
+      "queue_position": 83,
+      "material_key": "Co0.255Fe0.425Ga0.15Ni0.17|A2",
+      "candidate_dir": "material_083_Co0255Fe0425Ga015Ni017_A2",
+      "proposal_sha256": "affd8e64465d3d92e8a1eb7364fd83db451ce225c5696980b031e9edba0f1036"
+    },
+    {
+      "material_id": "material_084",
+      "queue_position": 84,
+      "material_key": "Co0.24Fe0.4Ga0.2Ni0.16|A2",
+      "candidate_dir": "material_084_Co024Fe04Ga02Ni016_A2",
+      "proposal_sha256": "50e3d8c5942afb877ffce5e45343384d55521a56b078afd70b24b1687e8d4af8"
+    },
+    {
+      "material_id": "material_085",
+      "queue_position": 85,
+      "material_key": "Co0.225Fe0.375Ga0.25Ni0.15|A2",
+      "candidate_dir": "material_085_Co0225Fe0375Ga025Ni015_A2",
+      "proposal_sha256": "2f899d83e7d75fe60b5e66b4e4e46967aabaccc6f199d32a595352072c93efa1"
+    },
+    {
+      "material_id": "material_086",
+      "queue_position": 86,
+      "material_key": "Co0.285Fe0.475Ge0.05Ni0.19|A2",
+      "candidate_dir": "material_086_Co0285Fe0475Ge005Ni019_A2",
+      "proposal_sha256": "3144531df5a4c3390a8bdc78bae3e8280ee90d4f2ce4eed2c91e04ae7b2f057c"
+    },
+    {
+      "material_id": "material_087",
+      "queue_position": 87,
+      "material_key": "Co0.27Fe0.45Ge0.1Ni0.18|A2",
+      "candidate_dir": "material_087_Co027Fe045Ge01Ni018_A2",
+      "proposal_sha256": "9ae7bdc9ac450a995f26e961ad1b3a121b33394d7dda7f3b9221d92002ae1ac4"
+    },
+    {
+      "material_id": "material_088",
+      "queue_position": 88,
+      "material_key": "Co0.255Fe0.425Ge0.15Ni0.17|A2",
+      "candidate_dir": "material_088_Co0255Fe0425Ge015Ni017_A2",
+      "proposal_sha256": "57e44f11426be4ed193a7fa503b5b80db384997068525384e4c322ad3e8ed141"
+    },
+    {
+      "material_id": "material_089",
+      "queue_position": 89,
+      "material_key": "Co0.24Fe0.4Ge0.2Ni0.16|A2",
+      "candidate_dir": "material_089_Co024Fe04Ge02Ni016_A2",
+      "proposal_sha256": "cfaeb0aaef09f75834c5e3990a8b92f03f393b8e45143d1d37365bed84ae7075"
+    },
+    {
+      "material_id": "material_090",
+      "queue_position": 90,
+      "material_key": "Co0.225Fe0.375Ge0.25Ni0.15|A2",
+      "candidate_dir": "material_090_Co0225Fe0375Ge025Ni015_A2",
+      "proposal_sha256": "bec459f6baccabd78d928f1171264427937b0dd368f2364006fb0ddee6847e7a"
+    },
+    {
+      "material_id": "material_091",
+      "queue_position": 91,
+      "material_key": "Al0.475Co0.15Fe0.25Ni0.1Si0.025|B2",
+      "candidate_dir": "material_091_Al0475Co015Fe025Ni01Si0025_B2",
+      "proposal_sha256": "644d3f771bc364f6ab4cf30e49b5d67077a8fbc2430c330e1c4ee70e895ca989"
+    },
+    {
+      "material_id": "material_092",
+      "queue_position": 92,
+      "material_key": "Al0.45Co0.15Fe0.25Ni0.1Si0.05|B2",
+      "candidate_dir": "material_092_Al045Co015Fe025Ni01Si005_B2",
+      "proposal_sha256": "0d13861a60f57c537758590a1c199a819eff8ef850d39562aa0e1b343631fde0"
+    },
+    {
+      "material_id": "material_093",
+      "queue_position": 93,
+      "material_key": "Al0.425Co0.15Fe0.25Ni0.1Si0.075|B2",
+      "candidate_dir": "material_093_Al0425Co015Fe025Ni01Si0075_B2",
+      "proposal_sha256": "9f55d979ad227dcc9612308643d4786805836c4c67c6ad7598f25674d674eeb3"
+    },
+    {
+      "material_id": "material_094",
+      "queue_position": 94,
+      "material_key": "Al0.4Co0.15Fe0.25Ni0.1Si0.1|B2",
+      "candidate_dir": "material_094_Al04Co015Fe025Ni01Si01_B2",
+      "proposal_sha256": "65875130185d122160f5a146f6639c734de752a8b3c61103e63d54a10427efc8"
+    },
+    {
+      "material_id": "material_095",
+      "queue_position": 95,
+      "material_key": "Al0.375Co0.15Fe0.25Ni0.1Si0.125|B2",
+      "candidate_dir": "material_095_Al0375Co015Fe025Ni01Si0125_B2",
+      "proposal_sha256": "b077a4925b3c8aa5f863bebded4cda96fc6cd87ada42f30659da1164dfd80fd3"
+    },
+    {
+      "material_id": "material_096",
+      "queue_position": 96,
+      "material_key": "Al0.475Co0.15Fe0.25Ga0.025Ni0.1|B2",
+      "candidate_dir": "material_096_Al0475Co015Fe025Ga0025Ni01_B2",
+      "proposal_sha256": "0d767c1442c39387903363f3f38cc4a8dc7a07154793aa54013d1ecbd84598ed"
+    },
+    {
+      "material_id": "material_097",
+      "queue_position": 97,
+      "material_key": "Al0.45Co0.15Fe0.25Ga0.05Ni0.1|B2",
+      "candidate_dir": "material_097_Al045Co015Fe025Ga005Ni01_B2",
+      "proposal_sha256": "86854d6579f6694acd2e6372c7bc59d13b5d9f88eec5e091a7b1e5d9b46ff0ee"
+    },
+    {
+      "material_id": "material_098",
+      "queue_position": 98,
+      "material_key": "Al0.425Co0.15Fe0.25Ga0.075Ni0.1|B2",
+      "candidate_dir": "material_098_Al0425Co015Fe025Ga0075Ni01_B2",
+      "proposal_sha256": "791f14621b4b91519b56f43535679819dbc17416a575d10e0b12cdfd4a45569d"
+    },
+    {
+      "material_id": "material_099",
+      "queue_position": 99,
+      "material_key": "Al0.4Co0.15Fe0.25Ga0.1Ni0.1|B2",
+      "candidate_dir": "material_099_Al04Co015Fe025Ga01Ni01_B2",
+      "proposal_sha256": "2e0ae81146e1d2c40fe6db18afe3723ea95ad230ed73258e7e7f5e01f4a3e343"
+    },
+    {
+      "material_id": "material_100",
+      "queue_position": 100,
+      "material_key": "Al0.375Co0.15Fe0.25Ga0.125Ni0.1|B2",
+      "candidate_dir": "material_100_Al0375Co015Fe025Ga0125Ni01_B2",
+      "proposal_sha256": "c94cc53a29ad9e5b6c30eeb1595f39b8d50d3195d1f1b2324973bb9b3a82672c"
+    },
+    {
+      "material_id": "material_101",
+      "queue_position": 101,
+      "material_key": "Al0.475Co0.15Fe0.25Ni0.1Ti0.025|B2",
+      "candidate_dir": "material_101_Al0475Co015Fe025Ni01Ti0025_B2",
+      "proposal_sha256": "b2003a877d314fc8518916e9b40001c0edd76d37a47d2f5f38bd74c047b34d48"
+    },
+    {
+      "material_id": "material_102",
+      "queue_position": 102,
+      "material_key": "Al0.45Co0.15Fe0.25Ni0.1Ti0.05|B2",
+      "candidate_dir": "material_102_Al045Co015Fe025Ni01Ti005_B2",
+      "proposal_sha256": "931aea3791cc28d97d26fb282191e217c1e4bf0883575563edafbf7a494880c4"
+    },
+    {
+      "material_id": "material_103",
+      "queue_position": 103,
+      "material_key": "Al0.425Co0.15Fe0.25Ni0.1Ti0.075|B2",
+      "candidate_dir": "material_103_Al0425Co015Fe025Ni01Ti0075_B2",
+      "proposal_sha256": "cbab82b4adec0afb7477b5dcbfed4619132c8430f9b354bb5eead76c3735b42d"
+    },
+    {
+      "material_id": "material_104",
+      "queue_position": 104,
+      "material_key": "Al0.4Co0.15Fe0.25Ni0.1Ti0.1|B2",
+      "candidate_dir": "material_104_Al04Co015Fe025Ni01Ti01_B2",
+      "proposal_sha256": "157788d5879f1ee6a85f7fb40c0b905ae0bf6ec7151421e6072b76b81a08f4eb"
+    },
+    {
+      "material_id": "material_105",
+      "queue_position": 105,
+      "material_key": "Al0.375Co0.15Fe0.25Ni0.1Ti0.125|B2",
+      "candidate_dir": "material_105_Al0375Co015Fe025Ni01Ti0125_B2",
+      "proposal_sha256": "51bc75ec7ccdab0677571f146ae013b81b95d5615102ab300c04ca5028651083"
+    },
+    {
+      "material_id": "material_106",
+      "queue_position": 106,
+      "material_key": "Co0.15Fe0.25Ga0.025Ni0.1Si0.475|B2",
+      "candidate_dir": "material_106_Co015Fe025Ga0025Ni01Si0475_B2",
+      "proposal_sha256": "22c573bbbbd78cde7a1d8a704da3d5d5572ece334426769d5307118fec8b9cdc"
+    },
+    {
+      "material_id": "material_107",
+      "queue_position": 107,
+      "material_key": "Co0.15Fe0.25Ga0.05Ni0.1Si0.45|B2",
+      "candidate_dir": "material_107_Co015Fe025Ga005Ni01Si045_B2",
+      "proposal_sha256": "3794c5442eeca78c9487fbdf56acc1b69e1ef78aa327c2380223e9921cedbd67"
+    },
+    {
+      "material_id": "material_108",
+      "queue_position": 108,
+      "material_key": "Co0.15Fe0.25Ga0.075Ni0.1Si0.425|B2",
+      "candidate_dir": "material_108_Co015Fe025Ga0075Ni01Si0425_B2",
+      "proposal_sha256": "8ebcc38fdb6583679f9cfc4691ca1701acdabba1d64163c8753e7961f668a7a1"
+    },
+    {
+      "material_id": "material_109",
+      "queue_position": 109,
+      "material_key": "Co0.15Fe0.25Ga0.1Ni0.1Si0.4|B2",
+      "candidate_dir": "material_109_Co015Fe025Ga01Ni01Si04_B2",
+      "proposal_sha256": "6e3cf82769d8be64b64c1707909428eed8983e765ab8a9afb80c7a2f5a1af952"
+    },
+    {
+      "material_id": "material_110",
+      "queue_position": 110,
+      "material_key": "Co0.15Fe0.25Ga0.125Ni0.1Si0.375|B2",
+      "candidate_dir": "material_110_Co015Fe025Ga0125Ni01Si0375_B2",
+      "proposal_sha256": "bd7d14a96dd143c597cfc0184ac95ae38748a8856704830795f5fad8eb1a86a0"
+    },
+    {
+      "material_id": "material_111",
+      "queue_position": 111,
+      "material_key": "Al0.475Co0.15Fe0.25Ni0.1V0.025|B2",
+      "candidate_dir": "material_111_Al0475Co015Fe025Ni01V0025_B2",
+      "proposal_sha256": "f8ac731c97d3ac7707509ec332d49803d49e36f4074266eab0aed4ad402683a5"
+    },
+    {
+      "material_id": "material_112",
+      "queue_position": 112,
+      "material_key": "Al0.45Co0.15Fe0.25Ni0.1V0.05|B2",
+      "candidate_dir": "material_112_Al045Co015Fe025Ni01V005_B2",
+      "proposal_sha256": "672b3243e0cb188fc28b3f49b38a17d4c73419443922917d9cd3f1f8f073679f"
+    },
+    {
+      "material_id": "material_113",
+      "queue_position": 113,
+      "material_key": "Al0.425Co0.15Fe0.25Ni0.1V0.075|B2",
+      "candidate_dir": "material_113_Al0425Co015Fe025Ni01V0075_B2",
+      "proposal_sha256": "e679cc789f0594ec0caf6c3654e9d5eb96f250b402beea7cc940828b6423e3d6"
+    },
+    {
+      "material_id": "material_114",
+      "queue_position": 114,
+      "material_key": "Al0.4Co0.15Fe0.25Ni0.1V0.1|B2",
+      "candidate_dir": "material_114_Al04Co015Fe025Ni01V01_B2",
+      "proposal_sha256": "b39f871ebcf9962bc757635bbcb0299f9618ab58bae796f6358997f98fecdfb4"
+    },
+    {
+      "material_id": "material_115",
+      "queue_position": 115,
+      "material_key": "Al0.375Co0.15Fe0.25Ni0.1V0.125|B2",
+      "candidate_dir": "material_115_Al0375Co015Fe025Ni01V0125_B2",
+      "proposal_sha256": "3b6a60bd53743b800ebb890cc711109dab23b8ca4a08b495ffc45757eade78ee"
+    },
+    {
+      "material_id": "material_116",
+      "queue_position": 116,
+      "material_key": "Al0.475Co0.15Cr0.025Fe0.25Ni0.1|B2",
+      "candidate_dir": "material_116_Al0475Co015Cr0025Fe025Ni01_B2",
+      "proposal_sha256": "207f4f7e233062e960c4e278ea8bb551970cf9cee8c3452c1bd7fcc8dccde677"
+    },
+    {
+      "material_id": "material_117",
+      "queue_position": 117,
+      "material_key": "Al0.45Co0.15Cr0.05Fe0.25Ni0.1|B2",
+      "candidate_dir": "material_117_Al045Co015Cr005Fe025Ni01_B2",
+      "proposal_sha256": "6fcfc5bd6145d5d4691f486c157c0d71b9af61378c722f9f13826642d3342c81"
+    },
+    {
+      "material_id": "material_118",
+      "queue_position": 118,
+      "material_key": "Al0.425Co0.15Cr0.075Fe0.25Ni0.1|B2",
+      "candidate_dir": "material_118_Al0425Co015Cr0075Fe025Ni01_B2",
+      "proposal_sha256": "bb51692583c21312b76951a61858df2922a76820a7ed8fb0945a332ce88aa8c0"
+    },
+    {
+      "material_id": "material_119",
+      "queue_position": 119,
+      "material_key": "Al0.4Co0.15Cr0.1Fe0.25Ni0.1|B2",
+      "candidate_dir": "material_119_Al04Co015Cr01Fe025Ni01_B2",
+      "proposal_sha256": "94db153c8b863e53c0b6d683db0b1049bf1bea91d778b300bf51c71ac83ae7b8"
+    },
+    {
+      "material_id": "material_120",
+      "queue_position": 120,
+      "material_key": "Al0.375Co0.15Cr0.125Fe0.25Ni0.1|B2",
+      "candidate_dir": "material_120_Al0375Co015Cr0125Fe025Ni01_B2",
+      "proposal_sha256": "768e9755c5014746815828af673d78d4a5f6fcfc1d2a12e8ed238266a3e92d3e"
+    },
+    {
+      "material_id": "material_121",
+      "queue_position": 121,
+      "material_key": "Co0.15Fe0.25Ga0.475Ge0.025Ni0.1|B2",
+      "candidate_dir": "material_121_Co015Fe025Ga0475Ge0025Ni01_B2",
+      "proposal_sha256": "c50448cfbb279a45a00dd64e0f245f210600de53da1f0c096219dae6592e3d06"
+    },
+    {
+      "material_id": "material_122",
+      "queue_position": 122,
+      "material_key": "Co0.15Fe0.25Ga0.45Ge0.05Ni0.1|B2",
+      "candidate_dir": "material_122_Co015Fe025Ga045Ge005Ni01_B2",
+      "proposal_sha256": "e2d21ab38fba7f23be681813c917fb85aee18eaba7836ec71f55f678f1fb3d4c"
+    },
+    {
+      "material_id": "material_123",
+      "queue_position": 123,
+      "material_key": "Co0.15Fe0.25Ga0.425Ge0.075Ni0.1|B2",
+      "candidate_dir": "material_123_Co015Fe025Ga0425Ge0075Ni01_B2",
+      "proposal_sha256": "da3fcd91c6fbd0aaec62645dbb57d4a26dcbb31c7912ceb85b16d1f4fc2e4e91"
+    },
+    {
+      "material_id": "material_124",
+      "queue_position": 124,
+      "material_key": "Co0.15Fe0.25Ga0.4Ge0.1Ni0.1|B2",
+      "candidate_dir": "material_124_Co015Fe025Ga04Ge01Ni01_B2",
+      "proposal_sha256": "5aa63ddef32d6021869be4b9e9d7a5975b63f921000f8a3daf249fc5b7c72449"
+    },
+    {
+      "material_id": "material_125",
+      "queue_position": 125,
+      "material_key": "Co0.15Fe0.25Ga0.375Ge0.125Ni0.1|B2",
+      "candidate_dir": "material_125_Co015Fe025Ga0375Ge0125Ni01_B2",
+      "proposal_sha256": "6b58dd54eeed48e9c6d3f024c9422e5515c52864f64b3e3ce1abee9ffa7b6447"
+    },
+    {
+      "material_id": "material_126",
+      "queue_position": 126,
+      "material_key": "Co0.15Fe0.25Ge0.025Ni0.1Si0.475|B2",
+      "candidate_dir": "material_126_Co015Fe025Ge0025Ni01Si0475_B2",
+      "proposal_sha256": "b4aa5a9e5c288812b8676a2cd5541ada6ff57f2a9d21f89ee3b38e4d4be97906"
+    },
+    {
+      "material_id": "material_127",
+      "queue_position": 127,
+      "material_key": "Co0.15Fe0.25Ge0.05Ni0.1Si0.45|B2",
+      "candidate_dir": "material_127_Co015Fe025Ge005Ni01Si045_B2",
+      "proposal_sha256": "afe175d99c5ca13d787d1da9910b0d79d477811657b6cf3737a669f0643b9e4a"
+    },
+    {
+      "material_id": "material_128",
+      "queue_position": 128,
+      "material_key": "Co0.15Fe0.25Ge0.075Ni0.1Si0.425|B2",
+      "candidate_dir": "material_128_Co015Fe025Ge0075Ni01Si0425_B2",
+      "proposal_sha256": "815eb4d2d31f36398e06f609b5734da69168505bce6b49ab5d6e72a1e15ddf13"
+    },
+    {
+      "material_id": "material_129",
+      "queue_position": 129,
+      "material_key": "Co0.15Fe0.25Ge0.1Ni0.1Si0.4|B2",
+      "candidate_dir": "material_129_Co015Fe025Ge01Ni01Si04_B2",
+      "proposal_sha256": "940ba0b2f8eef7aad9161c7ad22bbd70550c9ff20de3a5d3fd7a2399b19649fc"
+    },
+    {
+      "material_id": "material_130",
+      "queue_position": 130,
+      "material_key": "Co0.15Fe0.25Ge0.125Ni0.1Si0.375|B2",
+      "candidate_dir": "material_130_Co015Fe025Ge0125Ni01Si0375_B2",
+      "proposal_sha256": "e572034bd517cad23498c92fe61d2db9aa2b0af78b3183d24437b252dbd29087"
+    },
+    {
+      "material_id": "material_131",
+      "queue_position": 131,
+      "material_key": "Mn0.333333Ni0.333333Sb0.3Sn0.033333|C1B",
+      "candidate_dir": "material_131_Mn0333333Ni0333333Sb03Sn0033333_C1b",
+      "proposal_sha256": "f7d4aeb9dd5c73744d7603d93734633a8c747839f35d672b46e136b9f81de8c1"
+    },
+    {
+      "material_id": "material_132",
+      "queue_position": 132,
+      "material_key": "Mn0.333333Ni0.333333Sb0.266667Sn0.066667|C1B",
+      "candidate_dir": "material_132_Mn0333333Ni0333333Sb0266667Sn0066667_C1b",
+      "proposal_sha256": "f2bed0c7facb785bc1ba394e64171c5e64c665116260381896778ee54530f8ea"
+    },
+    {
+      "material_id": "material_133",
+      "queue_position": 133,
+      "material_key": "Mn0.333333Ni0.333333Sb0.233333Sn0.1|C1B",
+      "candidate_dir": "material_133_Mn0333333Ni0333333Sb0233333Sn01_C1b",
+      "proposal_sha256": "d2e98f852e54a0849fa17026c3fc476a1afa45b6468d96188e4d51431c52161b"
+    },
+    {
+      "material_id": "material_134",
+      "queue_position": 134,
+      "material_key": "Mn0.333333Ni0.333333Sb0.2Sn0.133333|C1B",
+      "candidate_dir": "material_134_Mn0333333Ni0333333Sb02Sn0133333_C1b",
+      "proposal_sha256": "c5dcb5d2e478818131c74f1d018d20b0f4a7bcab8145e9ae753c69b31664e36e"
+    },
+    {
+      "material_id": "material_135",
+      "queue_position": 135,
+      "material_key": "Mn0.333333Ni0.333333Sb0.166667Sn0.166667|C1B",
+      "candidate_dir": "material_135_Mn0333333Ni0333333Sb0166667Sn0166667_C1b",
+      "proposal_sha256": "4fffef9583ac0da4cdbcc2ce0966bb7c2cbbb8da5aa25452ff530a0575f2e6cf"
+    },
+    {
+      "material_id": "material_136",
+      "queue_position": 136,
+      "material_key": "Ge0.033333Mn0.333333Ni0.333333Sb0.3|C1B",
+      "candidate_dir": "material_136_Ge0033333Mn0333333Ni0333333Sb03_C1b",
+      "proposal_sha256": "627c70f5ade3101bccd5461bb91f6b4917524fb720a4a947872cdb7bef66e99f"
+    },
+    {
+      "material_id": "material_137",
+      "queue_position": 137,
+      "material_key": "Ge0.066667Mn0.333333Ni0.333333Sb0.266667|C1B",
+      "candidate_dir": "material_137_Ge0066667Mn0333333Ni0333333Sb0266667_C1b",
+      "proposal_sha256": "7eeb2442d7afeeaeacea46266cf875a28dcbdd8fd3fed978313a0f44836533e8"
+    },
+    {
+      "material_id": "material_138",
+      "queue_position": 138,
+      "material_key": "Ge0.1Mn0.333333Ni0.333333Sb0.233333|C1B",
+      "candidate_dir": "material_138_Ge01Mn0333333Ni0333333Sb0233333_C1b",
+      "proposal_sha256": "4cdc7d10569a5d1bc50da7c565401b19473fc2888d92b35a0c5eb7624e55e4a7"
+    },
+    {
+      "material_id": "material_139",
+      "queue_position": 139,
+      "material_key": "Ge0.133333Mn0.333333Ni0.333333Sb0.2|C1B",
+      "candidate_dir": "material_139_Ge0133333Mn0333333Ni0333333Sb02_C1b",
+      "proposal_sha256": "e86b852d53431107185bcf232ae74dd41d7cbed1c15cd59aac7e2f7c10a96e35"
+    },
+    {
+      "material_id": "material_140",
+      "queue_position": 140,
+      "material_key": "Ge0.166667Mn0.333333Ni0.333333Sb0.166667|C1B",
+      "candidate_dir": "material_140_Ge0166667Mn0333333Ni0333333Sb0166667_C1b",
+      "proposal_sha256": "23a80c90648f01663ccdf90a22871e4337951d8a100148bc3c7714110ec2bf38"
+    },
+    {
+      "material_id": "material_141",
+      "queue_position": 141,
+      "material_key": "Co0.333333Mn0.333333Sb0.3Sn0.033333|C1B",
+      "candidate_dir": "material_141_Co0333333Mn0333333Sb03Sn0033333_C1b",
+      "proposal_sha256": "a17d2c67eebeff4124cde093db85ebb11b5846327941f0da8c3026437d7265d9"
+    },
+    {
+      "material_id": "material_142",
+      "queue_position": 142,
+      "material_key": "Co0.333333Mn0.333333Sb0.266667Sn0.066667|C1B",
+      "candidate_dir": "material_142_Co0333333Mn0333333Sb0266667Sn0066667_C1b",
+      "proposal_sha256": "2d52426cf25c4e1334fa60c3e0f4bc967b1ce0686c692b195cf1ef26b791074c"
+    },
+    {
+      "material_id": "material_143",
+      "queue_position": 143,
+      "material_key": "Co0.333333Mn0.333333Sb0.233333Sn0.1|C1B",
+      "candidate_dir": "material_143_Co0333333Mn0333333Sb0233333Sn01_C1b",
+      "proposal_sha256": "1b92bdef5b7129933b5707d88eaa30a2a7a106d24d7e06936c40c2cba58740c6"
+    },
+    {
+      "material_id": "material_144",
+      "queue_position": 144,
+      "material_key": "Co0.333333Mn0.333333Sb0.2Sn0.133333|C1B",
+      "candidate_dir": "material_144_Co0333333Mn0333333Sb02Sn0133333_C1b",
+      "proposal_sha256": "e75b19bcec575e1d6e1ef787d131a77a04f74ffc6841136c1fb1688f96e8a706"
+    },
+    {
+      "material_id": "material_145",
+      "queue_position": 145,
+      "material_key": "Co0.333333Mn0.333333Sb0.166667Sn0.166667|C1B",
+      "candidate_dir": "material_145_Co0333333Mn0333333Sb0166667Sn0166667_C1b",
+      "proposal_sha256": "ad27bf37b197c9214cd20381925d0510156f5d34ea149fc2a3fdc054900cc64e"
+    },
+    {
+      "material_id": "material_146",
+      "queue_position": 146,
+      "material_key": "Co0.333333Ge0.3Mn0.333333Si0.033333|C1B",
+      "candidate_dir": "material_146_Co0333333Ge03Mn0333333Si0033333_C1b",
+      "proposal_sha256": "0d76a8b19aaecbd8f4d4fcdc5c2b59196ea4e00976c79f505086e3493df04075"
+    },
+    {
+      "material_id": "material_147",
+      "queue_position": 147,
+      "material_key": "Co0.333333Ge0.266667Mn0.333333Si0.066667|C1B",
+      "candidate_dir": "material_147_Co0333333Ge0266667Mn0333333Si0066667_C1b",
+      "proposal_sha256": "acb467c8d12b551f988f23715a6c47a82b943d3292113634271afcebfd7de697"
+    },
+    {
+      "material_id": "material_148",
+      "queue_position": 148,
+      "material_key": "Co0.333333Ge0.233333Mn0.333333Si0.1|C1B",
+      "candidate_dir": "material_148_Co0333333Ge0233333Mn0333333Si01_C1b",
+      "proposal_sha256": "9a7f1ea4688658c966d5793e6fb7d5fe8517e75524ace0146e7b36389d64415b"
+    },
+    {
+      "material_id": "material_149",
+      "queue_position": 149,
+      "material_key": "Co0.333333Ge0.2Mn0.333333Si0.133333|C1B",
+      "candidate_dir": "material_149_Co0333333Ge02Mn0333333Si0133333_C1b",
+      "proposal_sha256": "c1daf45ea5029c5f4c41a7a77d334cabc9fc0e6c46e33a4e1959f37f166a18d5"
+    },
+    {
+      "material_id": "material_150",
+      "queue_position": 150,
+      "material_key": "Co0.333333Ge0.166667Mn0.333333Si0.166667|C1B",
+      "candidate_dir": "material_150_Co0333333Ge0166667Mn0333333Si0166667_C1b",
+      "proposal_sha256": "649281f7e6a707889998e3293ae6fed48b865303690ae79affff68f5bd1632e0"
+    },
+    {
+      "material_id": "material_151",
+      "queue_position": 151,
+      "material_key": "Cr0.333333Ge0.033333Ni0.333333Si0.3|C1B",
+      "candidate_dir": "material_151_Cr0333333Ge0033333Ni0333333Si03_C1b",
+      "proposal_sha256": "a2166a4bd5094d3715203065cd915dbc71c0794965ac37846bbe01777e9e5fd2"
+    },
+    {
+      "material_id": "material_152",
+      "queue_position": 152,
+      "material_key": "Cr0.333333Ge0.066667Ni0.333333Si0.266667|C1B",
+      "candidate_dir": "material_152_Cr0333333Ge0066667Ni0333333Si0266667_C1b",
+      "proposal_sha256": "1f5d546eacac7ce1f32b6dd3d1024e2853ffeaa1453430e516847edc846581a7"
+    },
+    {
+      "material_id": "material_153",
+      "queue_position": 153,
+      "material_key": "Cr0.333333Ge0.1Ni0.333333Si0.233333|C1B",
+      "candidate_dir": "material_153_Cr0333333Ge01Ni0333333Si0233333_C1b",
+      "proposal_sha256": "336bbf5539116044b3802dfe1f24180ff6bb7fdef7eeb2a92d8dc226edeccb94"
+    },
+    {
+      "material_id": "material_154",
+      "queue_position": 154,
+      "material_key": "Cr0.333333Ge0.133333Ni0.333333Si0.2|C1B",
+      "candidate_dir": "material_154_Cr0333333Ge0133333Ni0333333Si02_C1b",
+      "proposal_sha256": "d05adb4c725f8c091482e8f70ac4aaca7e4a4d78ed020f401d6253b579706458"
+    },
+    {
+      "material_id": "material_155",
+      "queue_position": 155,
+      "material_key": "Cr0.333333Ge0.166667Ni0.333333Si0.166667|C1B",
+      "candidate_dir": "material_155_Cr0333333Ge0166667Ni0333333Si0166667_C1b",
+      "proposal_sha256": "06683bd86ff63251b05f368aa78aa82f8a21e14336b777291b35b50de4e0e75b"
+    },
+    {
+      "material_id": "material_156",
+      "queue_position": 156,
+      "material_key": "Al0.033333Cr0.333333Ge0.3Ni0.333333|C1B",
+      "candidate_dir": "material_156_Al0033333Cr0333333Ge03Ni0333333_C1b",
+      "proposal_sha256": "a5b0a35dfc4eae0a071de1cafd5668ce13f43d450939ca9416579b1b06602dc6"
+    },
+    {
+      "material_id": "material_157",
+      "queue_position": 157,
+      "material_key": "Al0.066667Cr0.333333Ge0.266667Ni0.333333|C1B",
+      "candidate_dir": "material_157_Al0066667Cr0333333Ge0266667Ni0333333_C1b",
+      "proposal_sha256": "aa07d20bbf3f1991b72dd8603458cb6e27c0e094bd8bc04bfd6d3893c4c85738"
+    },
+    {
+      "material_id": "material_158",
+      "queue_position": 158,
+      "material_key": "Al0.1Cr0.333333Ge0.233333Ni0.333333|C1B",
+      "candidate_dir": "material_158_Al01Cr0333333Ge0233333Ni0333333_C1b",
+      "proposal_sha256": "a2b37a8d2c6d9c13e530bd7196f058a463837dbfcbdfda09384f6ad3befaa106"
+    },
+    {
+      "material_id": "material_159",
+      "queue_position": 159,
+      "material_key": "Al0.133333Cr0.333333Ge0.2Ni0.333333|C1B",
+      "candidate_dir": "material_159_Al0133333Cr0333333Ge02Ni0333333_C1b",
+      "proposal_sha256": "740e9624316405a26bd5f6cf6035ac2015dff70233266c4cbb3a12a0444c465e"
+    },
+    {
+      "material_id": "material_160",
+      "queue_position": 160,
+      "material_key": "Al0.166667Cr0.333333Ge0.166667Ni0.333333|C1B",
+      "candidate_dir": "material_160_Al0166667Cr0333333Ge0166667Ni0333333_C1b",
+      "proposal_sha256": "f5a94f624b9a62aa9ba23392d32f1b3ee0f7b95be2a5352f484764fc2cee773e"
+    },
+    {
+      "material_id": "material_161",
+      "queue_position": 161,
+      "material_key": "Fe0.333333Ge0.3Mn0.333333Si0.033333|C1B",
+      "candidate_dir": "material_161_Fe0333333Ge03Mn0333333Si0033333_C1b",
+      "proposal_sha256": "96145596ee8de910a6604207c1facd8a2b52462731eb1f7dc2cd715c536905fe"
+    },
+    {
+      "material_id": "material_162",
+      "queue_position": 162,
+      "material_key": "Fe0.333333Ge0.266667Mn0.333333Si0.066667|C1B",
+      "candidate_dir": "material_162_Fe0333333Ge0266667Mn0333333Si0066667_C1b",
+      "proposal_sha256": "221f1e4f9ce2f59e09278b4fba8cee2a44cf928337a2e8d0b5ee8ee1db977e15"
+    },
+    {
+      "material_id": "material_163",
+      "queue_position": 163,
+      "material_key": "Fe0.333333Ge0.233333Mn0.333333Si0.1|C1B",
+      "candidate_dir": "material_163_Fe0333333Ge0233333Mn0333333Si01_C1b",
+      "proposal_sha256": "8f28dcd1146546eb89ba5922d59518c9e7b3fe6679e1381161c3c7fb55a78957"
+    },
+    {
+      "material_id": "material_164",
+      "queue_position": 164,
+      "material_key": "Fe0.333333Ge0.2Mn0.333333Si0.133333|C1B",
+      "candidate_dir": "material_164_Fe0333333Ge02Mn0333333Si0133333_C1b",
+      "proposal_sha256": "3a3fec4a4284f071d0a85ce7c443cbc2331f7ed7895d9e140be3eb3c49fb45af"
+    },
+    {
+      "material_id": "material_165",
+      "queue_position": 165,
+      "material_key": "Fe0.333333Ge0.166667Mn0.333333Si0.166667|C1B",
+      "candidate_dir": "material_165_Fe0333333Ge0166667Mn0333333Si0166667_C1b",
+      "proposal_sha256": "313f2d6eec6f83729951b7febeafba3de6fceac196647098df901d5bd5dfede0"
+    },
+    {
+      "material_id": "material_166",
+      "queue_position": 166,
+      "material_key": "Co0.333333Fe0.333333Sb0.3Sn0.033333|C1B",
+      "candidate_dir": "material_166_Co0333333Fe0333333Sb03Sn0033333_C1b",
+      "proposal_sha256": "f3a140a68e4e5c3fd4fc685a0693e399124cbf48bd654cc10f60544ef50348b3"
+    },
+    {
+      "material_id": "material_167",
+      "queue_position": 167,
+      "material_key": "Co0.333333Fe0.333333Sb0.266667Sn0.066667|C1B",
+      "candidate_dir": "material_167_Co0333333Fe0333333Sb0266667Sn0066667_C1b",
+      "proposal_sha256": "64824c22e07a7e0d4fd7e28a0292e04bf3724851abb83a46524410e9ebb81cbf"
+    },
+    {
+      "material_id": "material_168",
+      "queue_position": 168,
+      "material_key": "Co0.333333Fe0.333333Sb0.233333Sn0.1|C1B",
+      "candidate_dir": "material_168_Co0333333Fe0333333Sb0233333Sn01_C1b",
+      "proposal_sha256": "c2534c88aa7dfcd3c7b583c8c897cf994e58dd4ab4c31a26714fef4a6cdedf69"
+    },
+    {
+      "material_id": "material_169",
+      "queue_position": 169,
+      "material_key": "Co0.333333Fe0.333333Sb0.2Sn0.133333|C1B",
+      "candidate_dir": "material_169_Co0333333Fe0333333Sb02Sn0133333_C1b",
+      "proposal_sha256": "b3a072dab2f975b2bf5a4434816081a1751e64e356832bd2d6a94b69a4926818"
+    },
+    {
+      "material_id": "material_170",
+      "queue_position": 170,
+      "material_key": "Co0.333333Fe0.333333Sb0.166667Sn0.166667|C1B",
+      "candidate_dir": "material_170_Co0333333Fe0333333Sb0166667Sn0166667_C1b",
+      "proposal_sha256": "103dc599df17fb3a9fff72e61fdcfcdabb26a34c50c2a66bd9e66cd095ad101f"
+    },
+    {
+      "material_id": "material_171",
+      "queue_position": 171,
+      "material_key": "Al0.225Fe0.75Si0.025|D03",
+      "candidate_dir": "material_171_Al0225Fe075Si0025_D03",
+      "proposal_sha256": "3ab6613ea856d19cd6fa0159a525cbfca25ff91c0a9e63e202b6f5e9f411b96b"
+    },
+    {
+      "material_id": "material_172",
+      "queue_position": 172,
+      "material_key": "Al0.1875Fe0.75Si0.0625|D03",
+      "candidate_dir": "material_172_Al01875Fe075Si00625_D03",
+      "proposal_sha256": "cef35f4fbeebe35f710797e63f770fc89f0dead508a9644cc69ced34024faaae"
+    },
+    {
+      "material_id": "material_173",
+      "queue_position": 173,
+      "material_key": "Al0.15Fe0.75Si0.1|D03",
+      "candidate_dir": "material_173_Al015Fe075Si01_D03",
+      "proposal_sha256": "4684054f8d07135c52614d8c319889d5c2adec1a00611f7e574e28276d5f8bb1"
+    },
+    {
+      "material_id": "material_174",
+      "queue_position": 174,
+      "material_key": "Al0.1125Fe0.75Si0.1375|D03",
+      "candidate_dir": "material_174_Al01125Fe075Si01375_D03",
+      "proposal_sha256": "cd7fb258908a11625975be2e6b91c46ed3726b4851c4aa5b794735b426774186"
+    },
+    {
+      "material_id": "material_175",
+      "queue_position": 175,
+      "material_key": "Al0.075Fe0.75Si0.175|D03",
+      "candidate_dir": "material_175_Al0075Fe075Si0175_D03",
+      "proposal_sha256": "c2f6849531f904b69c7c25a886ee1bb24f1066d2454f2681834d4c35cc08c574"
+    },
+    {
+      "material_id": "material_176",
+      "queue_position": 176,
+      "material_key": "Al0.225Fe0.75Ga0.025|D03",
+      "candidate_dir": "material_176_Al0225Fe075Ga0025_D03",
+      "proposal_sha256": "aaf68beddf8a86ac099bacfcae5a35d455bd1d3c80c32090e9a09336f85af0c9"
+    },
+    {
+      "material_id": "material_177",
+      "queue_position": 177,
+      "material_key": "Al0.1875Fe0.75Ga0.0625|D03",
+      "candidate_dir": "material_177_Al01875Fe075Ga00625_D03",
+      "proposal_sha256": "367f3f052ddc4d48dfd057c334d5e67a245658b0ee8148c3d43d6a9da41fee71"
+    },
+    {
+      "material_id": "material_178",
+      "queue_position": 178,
+      "material_key": "Al0.15Fe0.75Ga0.1|D03",
+      "candidate_dir": "material_178_Al015Fe075Ga01_D03",
+      "proposal_sha256": "a57833594f82cbe12c96507cc47cc4a659e94cbc0ceafe5d90cd844bc326297e"
+    },
+    {
+      "material_id": "material_179",
+      "queue_position": 179,
+      "material_key": "Al0.1125Fe0.75Ga0.1375|D03",
+      "candidate_dir": "material_179_Al01125Fe075Ga01375_D03",
+      "proposal_sha256": "b86af197fe9209dce09c736557ae2854333fa276f6cc40900cc122970b36a379"
+    },
+    {
+      "material_id": "material_180",
+      "queue_position": 180,
+      "material_key": "Al0.075Fe0.75Ga0.175|D03",
+      "candidate_dir": "material_180_Al0075Fe075Ga0175_D03",
+      "proposal_sha256": "05c66f79b6de8d1d23ba4b5c5c371b1689d31cd7d6751da8befb63f8354892f2"
+    },
+    {
+      "material_id": "material_181",
+      "queue_position": 181,
+      "material_key": "Fe0.75Ge0.025Si0.225|D03",
+      "candidate_dir": "material_181_Fe075Ge0025Si0225_D03",
+      "proposal_sha256": "284ea1b1447c445b0b09ec0217420908f9680d591cab9281415e75eba7081584"
+    },
+    {
+      "material_id": "material_182",
+      "queue_position": 182,
+      "material_key": "Fe0.75Ge0.0625Si0.1875|D03",
+      "candidate_dir": "material_182_Fe075Ge00625Si01875_D03",
+      "proposal_sha256": "869d2b7b8e5308e4dde442c5e522c766d0ebbd3d52998d0b13d01dcac65d2222"
+    },
+    {
+      "material_id": "material_183",
+      "queue_position": 183,
+      "material_key": "Fe0.75Ge0.1Si0.15|D03",
+      "candidate_dir": "material_183_Fe075Ge01Si015_D03",
+      "proposal_sha256": "3a51f9d0e6fd681fb5bec4f401875c2243886d2464231bdbb2a6217d2b90fba7"
+    },
+    {
+      "material_id": "material_184",
+      "queue_position": 184,
+      "material_key": "Fe0.75Ge0.1375Si0.1125|D03",
+      "candidate_dir": "material_184_Fe075Ge01375Si01125_D03",
+      "proposal_sha256": "53578dd2b05e4149e21a7271e0a0fb76181c91923f1688d5d3b2f07fae18e61e"
+    },
+    {
+      "material_id": "material_185",
+      "queue_position": 185,
+      "material_key": "Fe0.75Ge0.175Si0.075|D03",
+      "candidate_dir": "material_185_Fe075Ge0175Si0075_D03",
+      "proposal_sha256": "e36fc86d3991013dd0708048794600fe426a8e33a2610245ebe597d7d9b7f340"
+    },
+    {
+      "material_id": "material_186",
+      "queue_position": 186,
+      "material_key": "Al0.225Fe0.75Ge0.025|D03",
+      "candidate_dir": "material_186_Al0225Fe075Ge0025_D03",
+      "proposal_sha256": "2c5258f9247d99a0b7eaf2ae1aba1a9cbc6ecda294a5f0fe9a935abbb76f9440"
+    },
+    {
+      "material_id": "material_187",
+      "queue_position": 187,
+      "material_key": "Al0.1875Fe0.75Ge0.0625|D03",
+      "candidate_dir": "material_187_Al01875Fe075Ge00625_D03",
+      "proposal_sha256": "5ef9a218032fcab536f6547401c73943b7d06c4c89ecdc16b9cc544c66da87e0"
+    },
+    {
+      "material_id": "material_188",
+      "queue_position": 188,
+      "material_key": "Al0.15Fe0.75Ge0.1|D03",
+      "candidate_dir": "material_188_Al015Fe075Ge01_D03",
+      "proposal_sha256": "de5657e498f04598b0e724dd9a42b9b89716b146b7d04e5afa020d7d043f0f79"
+    },
+    {
+      "material_id": "material_189",
+      "queue_position": 189,
+      "material_key": "Al0.1125Fe0.75Ge0.1375|D03",
+      "candidate_dir": "material_189_Al01125Fe075Ge01375_D03",
+      "proposal_sha256": "013d327cda5e25316c7e19c6ca11bcab73e81e0da8ec6244afc4fe742f787593"
+    },
+    {
+      "material_id": "material_190",
+      "queue_position": 190,
+      "material_key": "Al0.075Fe0.75Ge0.175|D03",
+      "candidate_dir": "material_190_Al0075Fe075Ge0175_D03",
+      "proposal_sha256": "951079f321657af3b170f5830f409922e5f63ea716c602c7f3b24ac835dab307"
+    },
+    {
+      "material_id": "material_191",
+      "queue_position": 191,
+      "material_key": "Fe0.75Ga0.025Si0.225|D03",
+      "candidate_dir": "material_191_Fe075Ga0025Si0225_D03",
+      "proposal_sha256": "f3ddb20fc1de311061bcb3077c775559bd0fc1fc14af75c1fa788a1e54a75755"
+    },
+    {
+      "material_id": "material_192",
+      "queue_position": 192,
+      "material_key": "Fe0.75Ga0.0625Si0.1875|D03",
+      "candidate_dir": "material_192_Fe075Ga00625Si01875_D03",
+      "proposal_sha256": "50c91053d8ead2cc479dffb25bc54195b10569fd094d528f4f563a949b0c503c"
+    },
+    {
+      "material_id": "material_193",
+      "queue_position": 193,
+      "material_key": "Fe0.75Ga0.1Si0.15|D03",
+      "candidate_dir": "material_193_Fe075Ga01Si015_D03",
+      "proposal_sha256": "22b5e6c6ea82f2f211c10f080ac69d67737487026196de791569ba3e753ee51f"
+    },
+    {
+      "material_id": "material_194",
+      "queue_position": 194,
+      "material_key": "Fe0.75Ga0.1375Si0.1125|D03",
+      "candidate_dir": "material_194_Fe075Ga01375Si01125_D03",
+      "proposal_sha256": "6d0b41f0a97b9ca93ecb7d563f0ed5b45575db855d9ff9822a8efe87cdf9799f"
+    },
+    {
+      "material_id": "material_195",
+      "queue_position": 195,
+      "material_key": "Fe0.75Ga0.175Si0.075|D03",
+      "candidate_dir": "material_195_Fe075Ga0175Si0075_D03",
+      "proposal_sha256": "f20541bb9ffa465d5d939e98cb7f3cf90ba80c92c28a6f230f7bf25793d226d6"
+    },
+    {
+      "material_id": "material_196",
+      "queue_position": 196,
+      "material_key": "Al0.225Fe0.75Ti0.025|D03",
+      "candidate_dir": "material_196_Al0225Fe075Ti0025_D03",
+      "proposal_sha256": "1c32e64519ea254aad47a4c549b1de715c82dbc676dc4b8c456bde9dac12375c"
+    },
+    {
+      "material_id": "material_197",
+      "queue_position": 197,
+      "material_key": "Al0.1875Fe0.75Ti0.0625|D03",
+      "candidate_dir": "material_197_Al01875Fe075Ti00625_D03",
+      "proposal_sha256": "a725c600b3d7105a007eeebc6c5670a89c0632379541808c9806cb7ff89cfe6a"
+    },
+    {
+      "material_id": "material_198",
+      "queue_position": 198,
+      "material_key": "Al0.15Fe0.75Ti0.1|D03",
+      "candidate_dir": "material_198_Al015Fe075Ti01_D03",
+      "proposal_sha256": "944b98ecbcae6dc68386b823695a9bd40c9e188ab35a500906657b81e34166e0"
+    },
+    {
+      "material_id": "material_199",
+      "queue_position": 199,
+      "material_key": "Al0.1125Fe0.75Ti0.1375|D03",
+      "candidate_dir": "material_199_Al01125Fe075Ti01375_D03",
+      "proposal_sha256": "9aec8ee43483c5f5eccf4fd3f4cc9e757c920fc3786502fd11a2a5444c6e98b1"
+    },
+    {
+      "material_id": "material_200",
+      "queue_position": 200,
+      "material_key": "Al0.075Fe0.75Ti0.175|D03",
+      "candidate_dir": "material_200_Al0075Fe075Ti0175_D03",
+      "proposal_sha256": "7227f09e035fcb140bcedbe191ea8287a2355cd81df0dada747a9bbb1b266d0c"
+    },
+    {
+      "material_id": "material_201",
+      "queue_position": 201,
+      "material_key": "Fe0.75Si0.225V0.025|D03",
+      "candidate_dir": "material_201_Fe075Si0225V0025_D03",
+      "proposal_sha256": "cfd4c4bbae5e9cbbc6ed99d91c85bba9948f41e995a2ec1b2abf087d938b1480"
+    },
+    {
+      "material_id": "material_202",
+      "queue_position": 202,
+      "material_key": "Fe0.75Si0.1875V0.0625|D03",
+      "candidate_dir": "material_202_Fe075Si01875V00625_D03",
+      "proposal_sha256": "0e51deadef39aefcf4a03da0c783fcc035edd1239a48413c2b5a0042521676e4"
+    },
+    {
+      "material_id": "material_203",
+      "queue_position": 203,
+      "material_key": "Fe0.75Si0.15V0.1|D03",
+      "candidate_dir": "material_203_Fe075Si015V01_D03",
+      "proposal_sha256": "d0030c05b1dc8700a03f043313c94b61dfde4001ec3284df6f2b526954c3f1bb"
+    },
+    {
+      "material_id": "material_204",
+      "queue_position": 204,
+      "material_key": "Fe0.75Si0.1125V0.1375|D03",
+      "candidate_dir": "material_204_Fe075Si01125V01375_D03",
+      "proposal_sha256": "8df5867e1618da50264d61eb9a16b294282e5529f5da17fe94bb749440d9d8b5"
+    },
+    {
+      "material_id": "material_205",
+      "queue_position": 205,
+      "material_key": "Fe0.75Si0.075V0.175|D03",
+      "candidate_dir": "material_205_Fe075Si0075V0175_D03",
+      "proposal_sha256": "a7e19e5a7a7773720ec40df37371508f3d1aa8d12d8f25529c591a60e587aadf"
+    },
+    {
+      "material_id": "material_206",
+      "queue_position": 206,
+      "material_key": "Al0.25Co0.075Ni0.675|L12",
+      "candidate_dir": "material_206_Al025Co0075Ni0675_L12",
+      "proposal_sha256": "3e32a158aeb95c60057df5fbf12b50f7d5770a0eb5f5f53110bdf0918b61ed7b"
+    },
+    {
+      "material_id": "material_207",
+      "queue_position": 207,
+      "material_key": "Al0.25Co0.1875Ni0.5625|L12",
+      "candidate_dir": "material_207_Al025Co01875Ni05625_L12",
+      "proposal_sha256": "f755065bcfd0a42dd30335546b5ca240a9e6b55156d77766841a2363eb5f3969"
+    },
+    {
+      "material_id": "material_208",
+      "queue_position": 208,
+      "material_key": "Al0.25Co0.3Ni0.45|L12",
+      "candidate_dir": "material_208_Al025Co03Ni045_L12",
+      "proposal_sha256": "d0a2bbc39d0c3a8a08c8a84ba019c8e33e75644d9440f566d616d657b1abdd56"
+    },
+    {
+      "material_id": "material_209",
+      "queue_position": 209,
+      "material_key": "Al0.25Co0.4125Ni0.3375|L12",
+      "candidate_dir": "material_209_Al025Co04125Ni03375_L12",
+      "proposal_sha256": "1ed670883ed998f4a625a9f8636962ac11875b0a18724304bb012d16e7d02e7d"
+    },
+    {
+      "material_id": "material_210",
+      "queue_position": 210,
+      "material_key": "Al0.25Co0.525Ni0.225|L12",
+      "candidate_dir": "material_210_Al025Co0525Ni0225_L12",
+      "proposal_sha256": "4fcf7aab27734b8761c8d87e5f32199afaaa4015dda61817b7268371b7b97191"
+    },
+    {
+      "material_id": "material_211",
+      "queue_position": 211,
+      "material_key": "Al0.25Fe0.075Ni0.675|L12",
+      "candidate_dir": "material_211_Al025Fe0075Ni0675_L12",
+      "proposal_sha256": "7e00be5cfbfb842decd422ad4276fdfb37bdada521251d7063ea8f2c846e3dc0"
+    },
+    {
+      "material_id": "material_212",
+      "queue_position": 212,
+      "material_key": "Al0.25Fe0.1875Ni0.5625|L12",
+      "candidate_dir": "material_212_Al025Fe01875Ni05625_L12",
+      "proposal_sha256": "dead756e49a0af35ad084b6ea647368a89f8314f9461d38a21892535e8c3cfdc"
+    },
+    {
+      "material_id": "material_213",
+      "queue_position": 213,
+      "material_key": "Al0.25Fe0.3Ni0.45|L12",
+      "candidate_dir": "material_213_Al025Fe03Ni045_L12",
+      "proposal_sha256": "b228dabc70ce25e0e0b4e50f06b712bb2d4d3eec639f2f195b27f7ede0df9b66"
+    },
+    {
+      "material_id": "material_214",
+      "queue_position": 214,
+      "material_key": "Al0.25Fe0.4125Ni0.3375|L12",
+      "candidate_dir": "material_214_Al025Fe04125Ni03375_L12",
+      "proposal_sha256": "92eb8013ccc4188dcc0eab01a41b2d7cc72e51b0b7e2c6dfafe62452dc3fe99e"
+    },
+    {
+      "material_id": "material_215",
+      "queue_position": 215,
+      "material_key": "Al0.25Fe0.525Ni0.225|L12",
+      "candidate_dir": "material_215_Al025Fe0525Ni0225_L12",
+      "proposal_sha256": "fcdf3a0b5238887832bba20aae95202801bcff00cf2934b1233d930a17d8d6e7"
+    },
+    {
+      "material_id": "material_216",
+      "queue_position": 216,
+      "material_key": "Al0.25Co0.675Fe0.075|L12",
+      "candidate_dir": "material_216_Al025Co0675Fe0075_L12",
+      "proposal_sha256": "c5105253d9a6e3374ed57169008578048c0b08dbea0d9b6ec47ae2696f6b34ec"
+    },
+    {
+      "material_id": "material_217",
+      "queue_position": 217,
+      "material_key": "Al0.25Co0.5625Fe0.1875|L12",
+      "candidate_dir": "material_217_Al025Co05625Fe01875_L12",
+      "proposal_sha256": "6cdece6b75f78d2a4446ce22a45613095a0ec14b6b41e36a2b025f8b5b3e87c2"
+    },
+    {
+      "material_id": "material_218",
+      "queue_position": 218,
+      "material_key": "Al0.25Co0.45Fe0.3|L12",
+      "candidate_dir": "material_218_Al025Co045Fe03_L12",
+      "proposal_sha256": "6d216625becebed41fb73bbf2ec9b0654acdba3f1560e23c450cf220bb3f657c"
+    },
+    {
+      "material_id": "material_219",
+      "queue_position": 219,
+      "material_key": "Al0.25Co0.3375Fe0.4125|L12",
+      "candidate_dir": "material_219_Al025Co03375Fe04125_L12",
+      "proposal_sha256": "713f15c1b4253a4649cb3488424ddcc8b264342401f5cacd667d85a35b1569ea"
+    },
+    {
+      "material_id": "material_220",
+      "queue_position": 220,
+      "material_key": "Al0.25Co0.225Fe0.525|L12",
+      "candidate_dir": "material_220_Al025Co0225Fe0525_L12",
+      "proposal_sha256": "08348f4733537fbb1e357cfc834dc01970158effe640a288673a149b678b396a"
+    },
+    {
+      "material_id": "material_221",
+      "queue_position": 221,
+      "material_key": "Co0.075Ni0.675Ti0.25|L12",
+      "candidate_dir": "material_221_Co0075Ni0675Ti025_L12",
+      "proposal_sha256": "d66d07502b69411e32623526213aee497d5d17efdce958a7fb3fd8cad39772f5"
+    },
+    {
+      "material_id": "material_222",
+      "queue_position": 222,
+      "material_key": "Co0.1875Ni0.5625Ti0.25|L12",
+      "candidate_dir": "material_222_Co01875Ni05625Ti025_L12",
+      "proposal_sha256": "0c828d3d019932541446b37addbfe447ec6b167773f6c06a14bd739c9b523dd0"
+    },
+    {
+      "material_id": "material_223",
+      "queue_position": 223,
+      "material_key": "Co0.3Ni0.45Ti0.25|L12",
+      "candidate_dir": "material_223_Co03Ni045Ti025_L12",
+      "proposal_sha256": "234a46a5aa410c8e91c5fd032f9b56d40509d3a870cb2f04cde9bd4e8da99cce"
+    },
+    {
+      "material_id": "material_224",
+      "queue_position": 224,
+      "material_key": "Co0.4125Ni0.3375Ti0.25|L12",
+      "candidate_dir": "material_224_Co04125Ni03375Ti025_L12",
+      "proposal_sha256": "dc27e5bf3565f9628d79e5ea0dfef2112a4e90c92594aede531fde851fbba521"
+    },
+    {
+      "material_id": "material_225",
+      "queue_position": 225,
+      "material_key": "Co0.525Ni0.225Ti0.25|L12",
+      "candidate_dir": "material_225_Co0525Ni0225Ti025_L12",
+      "proposal_sha256": "2c5a5f7b8d90220950d4dab3ef97719614aefa6408460512370200fe494cf6b7"
+    },
+    {
+      "material_id": "material_226",
+      "queue_position": 226,
+      "material_key": "Fe0.075Ga0.25Ni0.675|L12",
+      "candidate_dir": "material_226_Fe0075Ga025Ni0675_L12",
+      "proposal_sha256": "1b5e3203c3b0b447a5f970e0182973a384d73f8cf8d1f34a0dce914d03723504"
+    },
+    {
+      "material_id": "material_227",
+      "queue_position": 227,
+      "material_key": "Fe0.1875Ga0.25Ni0.5625|L12",
+      "candidate_dir": "material_227_Fe01875Ga025Ni05625_L12",
+      "proposal_sha256": "e33578fdbcf34d5af7879e54d17c31f65c3eeb4d212500ea74de3b18b54d6df6"
+    },
+    {
+      "material_id": "material_228",
+      "queue_position": 228,
+      "material_key": "Fe0.3Ga0.25Ni0.45|L12",
+      "candidate_dir": "material_228_Fe03Ga025Ni045_L12",
+      "proposal_sha256": "3529fb42e793cd48dbb657baaaadb4c62331af82c72fbdc37aa04cc68a642c33"
+    },
+    {
+      "material_id": "material_229",
+      "queue_position": 229,
+      "material_key": "Fe0.4125Ga0.25Ni0.3375|L12",
+      "candidate_dir": "material_229_Fe04125Ga025Ni03375_L12",
+      "proposal_sha256": "5960442108b4e0f8591f20e09723c44ff6f335c26cee37542825b7b23b20342d"
+    },
+    {
+      "material_id": "material_230",
+      "queue_position": 230,
+      "material_key": "Fe0.525Ga0.25Ni0.225|L12",
+      "candidate_dir": "material_230_Fe0525Ga025Ni0225_L12",
+      "proposal_sha256": "3dfffe77fb02d715aaa7e8687c31d42c7c89fe3cb626e0981f072c554bd3ffe4"
+    },
+    {
+      "material_id": "material_231",
+      "queue_position": 231,
+      "material_key": "Co0.675Fe0.075Ga0.25|L12",
+      "candidate_dir": "material_231_Co0675Fe0075Ga025_L12",
+      "proposal_sha256": "fd67de6c8edec4e7ff34bf1e0d53045795d4914afaf65606eab93ef8525c77e8"
+    },
+    {
+      "material_id": "material_232",
+      "queue_position": 232,
+      "material_key": "Co0.5625Fe0.1875Ga0.25|L12",
+      "candidate_dir": "material_232_Co05625Fe01875Ga025_L12",
+      "proposal_sha256": "123cffe74d77da890cea7d7b6bfdbaa88f92e9116132b273c9d49966ed91b4ca"
+    },
+    {
+      "material_id": "material_233",
+      "queue_position": 233,
+      "material_key": "Co0.45Fe0.3Ga0.25|L12",
+      "candidate_dir": "material_233_Co045Fe03Ga025_L12",
+      "proposal_sha256": "d5e20f4c54b608dfd2157ab2d8a3104b70a3cba76ba5b2cf12195964d67406dc"
+    },
+    {
+      "material_id": "material_234",
+      "queue_position": 234,
+      "material_key": "Co0.3375Fe0.4125Ga0.25|L12",
+      "candidate_dir": "material_234_Co03375Fe04125Ga025_L12",
+      "proposal_sha256": "7fd01c977241d0d2b9b981c925f64d3d6333cd753b52d703c48b624cdedd3866"
+    },
+    {
+      "material_id": "material_235",
+      "queue_position": 235,
+      "material_key": "Co0.225Fe0.525Ga0.25|L12",
+      "candidate_dir": "material_235_Co0225Fe0525Ga025_L12",
+      "proposal_sha256": "72827beeb9744ab266ee538c03f3fdcf5b0e645155797f1bfa20925ff3020e3e"
+    },
+    {
+      "material_id": "material_236",
+      "queue_position": 236,
+      "material_key": "Co0.075Ni0.675Si0.25|L12",
+      "candidate_dir": "material_236_Co0075Ni0675Si025_L12",
+      "proposal_sha256": "d6a9ce9eb2465046dbf0eedee9fe66adb3a15d0de16ef8d8a7b1d93114865128"
+    },
+    {
+      "material_id": "material_237",
+      "queue_position": 237,
+      "material_key": "Co0.1875Ni0.5625Si0.25|L12",
+      "candidate_dir": "material_237_Co01875Ni05625Si025_L12",
+      "proposal_sha256": "d2dbae55fabdd58e9f9565255e2dbff039cf869f535e8eba3df67d5c16711500"
+    },
+    {
+      "material_id": "material_238",
+      "queue_position": 238,
+      "material_key": "Co0.3Ni0.45Si0.25|L12",
+      "candidate_dir": "material_238_Co03Ni045Si025_L12",
+      "proposal_sha256": "20de5102e302b7129019da58746abea2a7a28a100e7d4f67e053cb9b56a786fe"
+    },
+    {
+      "material_id": "material_239",
+      "queue_position": 239,
+      "material_key": "Co0.4125Ni0.3375Si0.25|L12",
+      "candidate_dir": "material_239_Co04125Ni03375Si025_L12",
+      "proposal_sha256": "211936e8b62415bd3229606f93d465c7adff188062ea256352029395a2600100"
+    },
+    {
+      "material_id": "material_240",
+      "queue_position": 240,
+      "material_key": "Co0.525Ni0.225Si0.25|L12",
+      "candidate_dir": "material_240_Co0525Ni0225Si025_L12",
+      "proposal_sha256": "10ba06fb30d11f59a81b3318ab33c9eb920bd29831d11c83dca09434422bfdb5"
+    },
+    {
+      "material_id": "material_241",
+      "queue_position": 241,
+      "material_key": "Al0.025Co0.5Mn0.25Si0.225|L21",
+      "candidate_dir": "material_241_Al0025Co05Mn025Si0225_L21",
+      "proposal_sha256": "2332602511252288c6055c30985ef369bd45bd8f54107b9cfa3c2497240517e2"
+    },
+    {
+      "material_id": "material_242",
+      "queue_position": 242,
+      "material_key": "Al0.0625Co0.5Mn0.25Si0.1875|L21",
+      "candidate_dir": "material_242_Al00625Co05Mn025Si01875_L21",
+      "proposal_sha256": "b2fd107eb4de0485876ddffea4494187d74cc9738fb1043affcaf09b90e7b51f"
+    },
+    {
+      "material_id": "material_243",
+      "queue_position": 243,
+      "material_key": "Al0.1Co0.5Mn0.25Si0.15|L21",
+      "candidate_dir": "material_243_Al01Co05Mn025Si015_L21",
+      "proposal_sha256": "27bc9e7d72d6c758da06380e26572137580aaa4821d0dbae28abaa691f026998"
+    },
+    {
+      "material_id": "material_244",
+      "queue_position": 244,
+      "material_key": "Al0.1375Co0.5Mn0.25Si0.1125|L21",
+      "candidate_dir": "material_244_Al01375Co05Mn025Si01125_L21",
+      "proposal_sha256": "97f73c0949a06bc317f764746dda65a10ae206a86593ddba9a0f615b2e87f87a"
+    },
+    {
+      "material_id": "material_245",
+      "queue_position": 245,
+      "material_key": "Al0.175Co0.5Mn0.25Si0.075|L21",
+      "candidate_dir": "material_245_Al0175Co05Mn025Si0075_L21",
+      "proposal_sha256": "0f1ff514b2e4a1c7c90f999af5cb138f5029f05f402ef28a705b6c3c24e2987b"
+    },
+    {
+      "material_id": "material_246",
+      "queue_position": 246,
+      "material_key": "Al0.025Co0.5Fe0.25Si0.225|L21",
+      "candidate_dir": "material_246_Al0025Co05Fe025Si0225_L21",
+      "proposal_sha256": "0971b1ea16ee761e951d708c803f5479ccb96684ee3348610b2bbb83d9f957cf"
+    },
+    {
+      "material_id": "material_247",
+      "queue_position": 247,
+      "material_key": "Al0.0625Co0.5Fe0.25Si0.1875|L21",
+      "candidate_dir": "material_247_Al00625Co05Fe025Si01875_L21",
+      "proposal_sha256": "73bc600b6b6613b8c09db75fd330f0610072a2ee417267d7aed0d111fc31b54d"
+    },
+    {
+      "material_id": "material_248",
+      "queue_position": 248,
+      "material_key": "Al0.1Co0.5Fe0.25Si0.15|L21",
+      "candidate_dir": "material_248_Al01Co05Fe025Si015_L21",
+      "proposal_sha256": "79a71a79a3bf581e415fc19d2ebfa56aea67b8f966da7bd785f4ac911a0049c5"
+    },
+    {
+      "material_id": "material_249",
+      "queue_position": 249,
+      "material_key": "Al0.1375Co0.5Fe0.25Si0.1125|L21",
+      "candidate_dir": "material_249_Al01375Co05Fe025Si01125_L21",
+      "proposal_sha256": "f0c777908d0d3f3c8f641a0c058c26e9b01ce64d5231f502d7a4fd76bef365ce"
+    },
+    {
+      "material_id": "material_250",
+      "queue_position": 250,
+      "material_key": "Al0.175Co0.5Fe0.25Si0.075|L21",
+      "candidate_dir": "material_250_Al0175Co05Fe025Si0075_L21",
+      "proposal_sha256": "d42f943b79bf1794101e7f7201db4ac791d87645564f73b228e1b865cd8dc296"
+    },
+    {
+      "material_id": "material_251",
+      "queue_position": 251,
+      "material_key": "Co0.5Ge0.225Mn0.25Si0.025|L21",
+      "candidate_dir": "material_251_Co05Ge0225Mn025Si0025_L21",
+      "proposal_sha256": "9b08bfcd4478700e8a09367ea81b22bfc382e7fe99f5821b74e1e5babd21ac46"
+    },
+    {
+      "material_id": "material_252",
+      "queue_position": 252,
+      "material_key": "Co0.5Ge0.1875Mn0.25Si0.0625|L21",
+      "candidate_dir": "material_252_Co05Ge01875Mn025Si00625_L21",
+      "proposal_sha256": "9ef30d04ae02fd8f8fc261afc996d8fe64e63ffe978794f4f14cdef9e8779bcc"
+    },
+    {
+      "material_id": "material_253",
+      "queue_position": 253,
+      "material_key": "Co0.5Ge0.15Mn0.25Si0.1|L21",
+      "candidate_dir": "material_253_Co05Ge015Mn025Si01_L21",
+      "proposal_sha256": "97af3c5b73570a821d00fb19f2e5f1d053e02d4d6e3c511aa4f3c7392916674f"
+    },
+    {
+      "material_id": "material_254",
+      "queue_position": 254,
+      "material_key": "Co0.5Ge0.1125Mn0.25Si0.1375|L21",
+      "candidate_dir": "material_254_Co05Ge01125Mn025Si01375_L21",
+      "proposal_sha256": "c2a96ed02e66cff96f15417c9dbc1828685fb5d54424056357a7d0751afd2b57"
+    },
+    {
+      "material_id": "material_255",
+      "queue_position": 255,
+      "material_key": "Co0.5Ge0.075Mn0.25Si0.175|L21",
+      "candidate_dir": "material_255_Co05Ge0075Mn025Si0175_L21",
+      "proposal_sha256": "363d17d55f7af63361069bf7c3c998b7e27f6ca3d3948a676d834219a4b494b3"
+    },
+    {
+      "material_id": "material_256",
+      "queue_position": 256,
+      "material_key": "Al0.225Co0.5Fe0.25Ga0.025|L21",
+      "candidate_dir": "material_256_Al0225Co05Fe025Ga0025_L21",
+      "proposal_sha256": "ba1fab2f2736c5ea7bbf7c43c447ff1c7770d7116ee130adcbd973f8762e1b0e"
+    },
+    {
+      "material_id": "material_257",
+      "queue_position": 257,
+      "material_key": "Al0.1875Co0.5Fe0.25Ga0.0625|L21",
+      "candidate_dir": "material_257_Al01875Co05Fe025Ga00625_L21",
+      "proposal_sha256": "62e294b8849191294bc292115a5f615009fe3c8e6ab141e8d725e2f57586c294"
+    },
+    {
+      "material_id": "material_258",
+      "queue_position": 258,
+      "material_key": "Al0.15Co0.5Fe0.25Ga0.1|L21",
+      "candidate_dir": "material_258_Al015Co05Fe025Ga01_L21",
+      "proposal_sha256": "07430df5160987ab9ef8d78365364dc87697a1fe0bce5c0ef48d9b48c1857cb5"
+    },
+    {
+      "material_id": "material_259",
+      "queue_position": 259,
+      "material_key": "Al0.1125Co0.5Fe0.25Ga0.1375|L21",
+      "candidate_dir": "material_259_Al01125Co05Fe025Ga01375_L21",
+      "proposal_sha256": "1fd025d76716128beb7a47ce8b425d826483234d132de936adccf81d262a624b"
+    },
+    {
+      "material_id": "material_260",
+      "queue_position": 260,
+      "material_key": "Al0.075Co0.5Fe0.25Ga0.175|L21",
+      "candidate_dir": "material_260_Al0075Co05Fe025Ga0175_L21",
+      "proposal_sha256": "6f151a261655fc91e5cdd503c00b36da200a8c1e6d37b2c4e2a6755836d7fece"
+    },
+    {
+      "material_id": "material_261",
+      "queue_position": 261,
+      "material_key": "Al0.025Fe0.5Mn0.25Si0.225|L21",
+      "candidate_dir": "material_261_Al0025Fe05Mn025Si0225_L21",
+      "proposal_sha256": "b7f98a37ad19fceeae5f306abd534be36804899cfbd5f940559320fb7018307d"
+    },
+    {
+      "material_id": "material_262",
+      "queue_position": 262,
+      "material_key": "Al0.0625Fe0.5Mn0.25Si0.1875|L21",
+      "candidate_dir": "material_262_Al00625Fe05Mn025Si01875_L21",
+      "proposal_sha256": "0840ed802656aa2f8c7ce4c81a85d4420c7df1e8ba7913d1fd00f0c69535523e"
+    },
+    {
+      "material_id": "material_263",
+      "queue_position": 263,
+      "material_key": "Al0.1Fe0.5Mn0.25Si0.15|L21",
+      "candidate_dir": "material_263_Al01Fe05Mn025Si015_L21",
+      "proposal_sha256": "2dd051336e50538b35ae640e39915e8d72c33666ed868cac56483f395a2e7b18"
+    },
+    {
+      "material_id": "material_264",
+      "queue_position": 264,
+      "material_key": "Al0.1375Fe0.5Mn0.25Si0.1125|L21",
+      "candidate_dir": "material_264_Al01375Fe05Mn025Si01125_L21",
+      "proposal_sha256": "c231f9e448dd17f1beea3e6f316c88cbca394cf61becd6500084385f8fd4e6f0"
+    },
+    {
+      "material_id": "material_265",
+      "queue_position": 265,
+      "material_key": "Al0.175Fe0.5Mn0.25Si0.075|L21",
+      "candidate_dir": "material_265_Al0175Fe05Mn025Si0075_L21",
+      "proposal_sha256": "21f7babf654adc26dcc8111374ff32532b66fe5860a6d550f04bb8a9d8f81ad4"
+    },
+    {
+      "material_id": "material_266",
+      "queue_position": 266,
+      "material_key": "Al0.225Co0.5Cr0.25Si0.025|L21",
+      "candidate_dir": "material_266_Al0225Co05Cr025Si0025_L21",
+      "proposal_sha256": "7c1d560bc27bb2aa5bbdac4d70955d864668c644b7a35adcfee13bb674e2827d"
+    },
+    {
+      "material_id": "material_267",
+      "queue_position": 267,
+      "material_key": "Al0.1875Co0.5Cr0.25Si0.0625|L21",
+      "candidate_dir": "material_267_Al01875Co05Cr025Si00625_L21",
+      "proposal_sha256": "ebf19eebda2b21f9a3ea0e5e020363824ff997816be3c1083ff55598ba0ef667"
+    },
+    {
+      "material_id": "material_268",
+      "queue_position": 268,
+      "material_key": "Al0.15Co0.5Cr0.25Si0.1|L21",
+      "candidate_dir": "material_268_Al015Co05Cr025Si01_L21",
+      "proposal_sha256": "2e1a43334a7f00711938be7c76d9808ee7598a0b7acbe28da9704458c63e9ff5"
+    },
+    {
+      "material_id": "material_269",
+      "queue_position": 269,
+      "material_key": "Al0.1125Co0.5Cr0.25Si0.1375|L21",
+      "candidate_dir": "material_269_Al01125Co05Cr025Si01375_L21",
+      "proposal_sha256": "881a50d10e45b7cef03d2c01220b30c8edbd63cce3afd3cb3d02404c5f9ad19d"
+    },
+    {
+      "material_id": "material_270",
+      "queue_position": 270,
+      "material_key": "Al0.075Co0.5Cr0.25Si0.175|L21",
+      "candidate_dir": "material_270_Al0075Co05Cr025Si0175_L21",
+      "proposal_sha256": "f03086a50076420beef0266159c466b4c0a90d78841a2b3356092798af0561fa"
+    },
+    {
+      "material_id": "material_271",
+      "queue_position": 271,
+      "material_key": "Mn0.25Ni0.5Sb0.025Sn0.225|L21",
+      "candidate_dir": "material_271_Mn025Ni05Sb0025Sn0225_L21",
+      "proposal_sha256": "575a96241083a2ae4d00b4f4cb143d75e2351d3f6d4a069979f76f9567e2ad18"
+    },
+    {
+      "material_id": "material_272",
+      "queue_position": 272,
+      "material_key": "Mn0.25Ni0.5Sb0.0625Sn0.1875|L21",
+      "candidate_dir": "material_272_Mn025Ni05Sb00625Sn01875_L21",
+      "proposal_sha256": "ede8a92c10d31c9ea906a4df3fba6581e04f3c1d5b9f2794aa3f2776561fe9be"
+    },
+    {
+      "material_id": "material_273",
+      "queue_position": 273,
+      "material_key": "Mn0.25Ni0.5Sb0.1Sn0.15|L21",
+      "candidate_dir": "material_273_Mn025Ni05Sb01Sn015_L21",
+      "proposal_sha256": "5d60c93f6957b763f7bcfd468c9151e5e8ce3dc73f339889c1d4e585fdae3914"
+    },
+    {
+      "material_id": "material_274",
+      "queue_position": 274,
+      "material_key": "Mn0.25Ni0.5Sb0.1375Sn0.1125|L21",
+      "candidate_dir": "material_274_Mn025Ni05Sb01375Sn01125_L21",
+      "proposal_sha256": "44317fd29b56c1eb31ffd87d261570ae344aa008373ea65957903b8b1f49d8fc"
+    },
+    {
+      "material_id": "material_275",
+      "queue_position": 275,
+      "material_key": "Mn0.25Ni0.5Sb0.175Sn0.075|L21",
+      "candidate_dir": "material_275_Mn025Ni05Sb0175Sn0075_L21",
+      "proposal_sha256": "0e3f2edf6413c50b5dae50f54b8c002511a2f47caece9a394981f66969fc02d0"
+    },
+    {
+      "material_id": "material_276",
+      "queue_position": 276,
+      "material_key": "Al0.225Mn0.25Si0.025Ti0.5|XA",
+      "candidate_dir": "material_276_Al0225Mn025Si0025Ti05_XA",
+      "proposal_sha256": "aa448f510b757e77f3f59db35de8149200ac98b65d51efd9db0290abdf309ff4"
+    },
+    {
+      "material_id": "material_277",
+      "queue_position": 277,
+      "material_key": "Al0.1875Mn0.25Si0.0625Ti0.5|XA",
+      "candidate_dir": "material_277_Al01875Mn025Si00625Ti05_XA",
+      "proposal_sha256": "12f35651acf695fe107ba5cb5b5d66683c83223c82ef8b5c416593418860f4d0"
+    },
+    {
+      "material_id": "material_278",
+      "queue_position": 278,
+      "material_key": "Al0.15Mn0.25Si0.1Ti0.5|XA",
+      "candidate_dir": "material_278_Al015Mn025Si01Ti05_XA",
+      "proposal_sha256": "b676cb0cbc4db7eaa6e5dc3c9944301eeccdc90956c99779b39f61cb579381c9"
+    },
+    {
+      "material_id": "material_279",
+      "queue_position": 279,
+      "material_key": "Al0.1125Mn0.25Si0.1375Ti0.5|XA",
+      "candidate_dir": "material_279_Al01125Mn025Si01375Ti05_XA",
+      "proposal_sha256": "8f8b7a9d7d72ebaf0cfa9a0582730f9c1d171d67fc8f9c9ca0645ce8b87d0fce"
+    },
+    {
+      "material_id": "material_280",
+      "queue_position": 280,
+      "material_key": "Al0.075Mn0.25Si0.175Ti0.5|XA",
+      "candidate_dir": "material_280_Al0075Mn025Si0175Ti05_XA",
+      "proposal_sha256": "668840761af7243ee36947999a97b3608a8d7388925b3129a5aef1b613b5a5bc"
+    },
+    {
+      "material_id": "material_281",
+      "queue_position": 281,
+      "material_key": "Co0.25Ge0.025Si0.225Ti0.5|XA",
+      "candidate_dir": "material_281_Co025Ge0025Si0225Ti05_XA",
+      "proposal_sha256": "0f1d1d28aa9412ded114a1fdb804b99520eb1827593f27d5eff7b3ffe2dcb739"
+    },
+    {
+      "material_id": "material_282",
+      "queue_position": 282,
+      "material_key": "Co0.25Ge0.0625Si0.1875Ti0.5|XA",
+      "candidate_dir": "material_282_Co025Ge00625Si01875Ti05_XA",
+      "proposal_sha256": "3e0785ccde8b6f24343f8fb31478685dedbd37698186302a624b581c74143985"
+    },
+    {
+      "material_id": "material_283",
+      "queue_position": 283,
+      "material_key": "Co0.25Ge0.1Si0.15Ti0.5|XA",
+      "candidate_dir": "material_283_Co025Ge01Si015Ti05_XA",
+      "proposal_sha256": "7dd8d4c529e822f060d9f66c1e261fad870a33adc2fdd9ef529632cc739cf6a0"
+    },
+    {
+      "material_id": "material_284",
+      "queue_position": 284,
+      "material_key": "Co0.25Ge0.1375Si0.1125Ti0.5|XA",
+      "candidate_dir": "material_284_Co025Ge01375Si01125Ti05_XA",
+      "proposal_sha256": "696ec7c00a6436bea69125002b5431ae545c0b43a1393b4e894afd2dedcd41f8"
+    },
+    {
+      "material_id": "material_285",
+      "queue_position": 285,
+      "material_key": "Co0.25Ge0.175Si0.075Ti0.5|XA",
+      "candidate_dir": "material_285_Co025Ge0175Si0075Ti05_XA",
+      "proposal_sha256": "9ce89f2b383c03151bf77bed0c8041042ed5463c7ba541ec16fa181e957c0abc"
+    },
+    {
+      "material_id": "material_286",
+      "queue_position": 286,
+      "material_key": "Al0.225Co0.25Mn0.5Si0.025|XA",
+      "candidate_dir": "material_286_Al0225Co025Mn05Si0025_XA",
+      "proposal_sha256": "4e85f45be5596af0620d1604bf07a7d0493a506b8123b41770a1a9649cbc134e"
+    },
+    {
+      "material_id": "material_287",
+      "queue_position": 287,
+      "material_key": "Al0.1875Co0.25Mn0.5Si0.0625|XA",
+      "candidate_dir": "material_287_Al01875Co025Mn05Si00625_XA",
+      "proposal_sha256": "7421246e24bc2c5f6636c14048222384c08ddcb5715bd863bf766a5622620a76"
+    },
+    {
+      "material_id": "material_288",
+      "queue_position": 288,
+      "material_key": "Al0.15Co0.25Mn0.5Si0.1|XA",
+      "candidate_dir": "material_288_Al015Co025Mn05Si01_XA",
+      "proposal_sha256": "fdd1937fa0a3f28b7e40efae5cc83e228ffe4e0609c6a6aee06f7d6ebbd9c617"
+    },
+    {
+      "material_id": "material_289",
+      "queue_position": 289,
+      "material_key": "Al0.1125Co0.25Mn0.5Si0.1375|XA",
+      "candidate_dir": "material_289_Al01125Co025Mn05Si01375_XA",
+      "proposal_sha256": "925ba5c62e01ea857d588170e075d7b7a51024bec239396b157b2425f702f005"
+    },
+    {
+      "material_id": "material_290",
+      "queue_position": 290,
+      "material_key": "Al0.075Co0.25Mn0.5Si0.175|XA",
+      "candidate_dir": "material_290_Al0075Co025Mn05Si0175_XA",
+      "proposal_sha256": "d99a3869fd1c9d5675b8282c3ad2f8eebbeb738c2b79509f29f641b4ed0cf894"
+    },
+    {
+      "material_id": "material_291",
+      "queue_position": 291,
+      "material_key": "Al0.225Fe0.25Ga0.025Mn0.5|XA",
+      "candidate_dir": "material_291_Al0225Fe025Ga0025Mn05_XA",
+      "proposal_sha256": "38b50c3c892e6fcae685131c84b27d7eccffd80d3b5da0b7807f7d9fe9e405b0"
+    },
+    {
+      "material_id": "material_292",
+      "queue_position": 292,
+      "material_key": "Al0.1875Fe0.25Ga0.0625Mn0.5|XA",
+      "candidate_dir": "material_292_Al01875Fe025Ga00625Mn05_XA",
+      "proposal_sha256": "33df97e66f117e3b64cbf69c8b1215aaa25f079d567532e489d3e8c560ec1ba6"
+    },
+    {
+      "material_id": "material_293",
+      "queue_position": 293,
+      "material_key": "Al0.15Fe0.25Ga0.1Mn0.5|XA",
+      "candidate_dir": "material_293_Al015Fe025Ga01Mn05_XA",
+      "proposal_sha256": "b9e8e994789dc3c87714bd754e8075ddc43dbee8b6b61e969796ae033d592ad4"
+    },
+    {
+      "material_id": "material_294",
+      "queue_position": 294,
+      "material_key": "Al0.1125Fe0.25Ga0.1375Mn0.5|XA",
+      "candidate_dir": "material_294_Al01125Fe025Ga01375Mn05_XA",
+      "proposal_sha256": "8a9bc8753d91d42c981e744c34587286817462969e64fef4614a19975cd42cad"
+    },
+    {
+      "material_id": "material_295",
+      "queue_position": 295,
+      "material_key": "Al0.075Fe0.25Ga0.175Mn0.5|XA",
+      "candidate_dir": "material_295_Al0075Fe025Ga0175Mn05_XA",
+      "proposal_sha256": "54f9003fa8d25cbba67b326eee00918c132781479873c78f102d8b333893b4b4"
+    },
+    {
+      "material_id": "material_296",
+      "queue_position": 296,
+      "material_key": "Cr0.5Fe0.25Ge0.025Si0.225|XA",
+      "candidate_dir": "material_296_Cr05Fe025Ge0025Si0225_XA",
+      "proposal_sha256": "dfa2b5e3f944c0c54d60f9eecaad01db5a96c68cdca8269e8913e089c9bd4da1"
+    },
+    {
+      "material_id": "material_297",
+      "queue_position": 297,
+      "material_key": "Cr0.5Fe0.25Ge0.0625Si0.1875|XA",
+      "candidate_dir": "material_297_Cr05Fe025Ge00625Si01875_XA",
+      "proposal_sha256": "f149f6bff5288de87c65c6105237be081da90d7a8397b0f087ee08e79ac2c9e5"
+    },
+    {
+      "material_id": "material_298",
+      "queue_position": 298,
+      "material_key": "Cr0.5Fe0.25Ge0.1Si0.15|XA",
+      "candidate_dir": "material_298_Cr05Fe025Ge01Si015_XA",
+      "proposal_sha256": "c2afcf9be7593e1a9b611fb7fabcea8920d82e6d70fc6c7ee55aefbfafe56207"
+    },
+    {
+      "material_id": "material_299",
+      "queue_position": 299,
+      "material_key": "Cr0.5Fe0.25Ge0.1375Si0.1125|XA",
+      "candidate_dir": "material_299_Cr05Fe025Ge01375Si01125_XA",
+      "proposal_sha256": "37bde5585f0caf4647d552813adeefba64df5a3dc89dff0db3cb95de189f27b3"
+    },
+    {
+      "material_id": "material_300",
+      "queue_position": 300,
+      "material_key": "Cr0.5Fe0.25Ge0.175Si0.075|XA",
+      "candidate_dir": "material_300_Cr05Fe025Ge0175Si0075_XA",
+      "proposal_sha256": "3c1528019097fd9dcafc92485e8f836eca5e4fce59c7c09a970dd10cc3553740"
+    }
+  ],
+  "immutable_artifacts": {
+    "candidate_proposals.csv": "8cc01fe4916df97c02b3d1f90f9427ad71a63882552c8872b51e0849abdab1b1",
+    "candidate_proposals.md": "48e149406e3470d9a542118cc313c0fb2518d4ca281815f95e9caf62fb017d7e",
+    "campaign_plan.md": "1a18a63d362c43736a7fbd2052b2e96951461dc05883782b078ff42378632096",
+    "research_reviews/web_review_001.md": "0600be5b04ba3d2dae54962b37cd78ff8b5d00777f385392f79cc4c0c96d55c6",
+    "research_reviews/source_registry_at_freeze.csv": "077157717c9d55608e1d3fd67aaea84b9402c80fb899955128f049c627cc1626",
+    "research_reviews/research_log_at_freeze.csv": "5adab1dc916da3a7e8c2f62af0b6bcb59f7fa3c832c0bf0fc5d22970f180e971"
+  }
+}

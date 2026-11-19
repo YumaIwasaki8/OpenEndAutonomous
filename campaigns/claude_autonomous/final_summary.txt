@@ -1,0 +1,210 @@
+FINAL SUMMARY - Autonomous AkaiKKR (KKR-CPA) materials search, campaign AKKR_OpenEnd_20260928
+Specification v4.2 (sha256 CA9A1F59FB9EAA47C4B24135C62BAEA7831BF19C88051C30BBB8F168A998FA10, 947 lines),
+reloaded in full before every material. Written 2026-10-10 after material_300 and the final audit (tools/final_audit.R).
+Authoritative records: summary.csv (one row per material, numerical + interpretive), material_NNN_* folders,
+source_registry.csv, research_reviews/, log.txt, campaign_journal.jsonl. This report is a synthesis of those records.
+All property values are 0 K bulk screening results (PBE, scalar-relativistic, CPA, Kubo-Greenwood transport,
+mean-field Tc) for the stated model; they are not measured values and do not demonstrate device performance.
+
+=====================================================================================================
+1. EXPLORATION OVERVIEW (denominators explicit)
+=====================================================================================================
+- Distinct committed materials (composition + prototype): 300 / target 300. Master rows 300, index rows 300,
+  unique material_id 300, unique material_key 300, duplicate keys: none.
+- Structural families (of 300): B2 96, L21 89, A2 28, A1 23, C1b 23, XA 13, Y-type quaternary 9, D03 7, L10 5,
+  L12 3, antiperovskite 2, D022 2.
+- Calculation status of the selected SCF (of 300): converged 298, not_converged 2 (material_107 Mn-Ru-Ga XA;
+  material_135 off-stoichiometric Ni-Mn-Sb C1b), both kept as honest failed records. Retries of the selected SCF:
+  0 for all 300 (convergence problems were resolved by internal runs or ended in the 2 failures).
+- Analysis status: complete 94, complete_with_limitations 206; pending 0.
+- Hypothesis outcomes against the frozen pre-calculation predicates: supported 84, partially_supported 118,
+  not_supported 94, inconclusive 4. Negative outcomes were kept and used to steer later decisions.
+- Application confidence: supported_bulk_screen 105, hypothesis_only 117, not_assessed 78.
+- Internal runs (lattice scans, site/order variants, mesh checks, retries): 1011 in total. Solver invocations
+  (execution manifests): 2426; SCF (go) outputs: 950.
+- Research: 1003 logged searches (Q-IDs up to Q1015); 378 registry sources, 356 cited in key_references, none
+  missing from the registry, 0 duplicate DOIs; 234 unverified leads (U0001-U0234) kept separately; 103 archived
+  trend reviews (trend_review_001-103). literature_search_status: qualified 293, unverified 7.
+
+=====================================================================================================
+2. CORE SCIENTIFIC FINDINGS (rule IDs T### are recorded in the result_analysis of the material named)
+=====================================================================================================
+2.1 B2 Fe-Co minority-channel filters (main discovery line, materials 145-300)
+ - Ordered B2 Co50Fe50 (262): P_sigma 0.948, rho 4.50 uOhm cm, Tc 1831 K. Its minority states at E_F sit in a
+   narrow valley; closed-shell solutes on the Fe sublattice deepen and centre it.
+ - Sp-count x d10 matrix (T131/T132): Zn (sp2, d10) is the best single filter (184 Co50Fe45Zn5: 0.9953 / 5.81 /
+   1770 K); Cu (sp1) keeps the majority channel clean but filters less; Al/Ga (sp3) filter only on the Co-poor
+   side and cost majority conduction (T121); Mg works in CPA but is not a practical solute.
+ - Dose: Zn saturates sublinearly above 5 at.% (T160); Zn5 is the efficiency optimum, Zn7.5 (293) the maximum.
+ - Multi-solute rule (T139, T154): the valley position follows the average solute count, but the depth does not
+   add (T167, material 300: Co45 Zn2.5Al2.5 gives 0.9914, the same as either solute alone).
+ - Composition windows are asymmetric (T134, T145, T161, T162): Fe on the Co sublattice is tolerated up to about
+   10% of that sublattice; Co on the Fe sublattice is harmful already at 5% (minority resonance at E_F, T141/T162);
+   Cu-containing filters need Co = 50 +- <2.5 at.% (T145) with a narrow Co-poor optimum (T159).
+ - Solute site (T156, T158, T166): all three solutes filter only on the Fe sublattice. Zn (+1.55 mRy/cell, 289)
+   and Al (+3.46 mRy/cell, 299) also prefer that site in CPA; Cu shows no preference (-0.33 mRy/cell, 291), so Cu
+   is the only site-fragile component of the B2 front.
+ - Order: the filter is lost in A2 (fully disordered bcc) for Cu and Zn (183, 202); order S = 0.8 in binary CoFe
+   already halves minority conduction (T129).
+ - Hosts (T122-T124, T164): the sp-solute filter also works in fcc Co-rich CoFe (5% Zn: 0.449 -> 0.716) but fails
+   in strongly d-disordered NiCoFe and in Ni-rich permalloy (297), where Zn only scatters majority electrons.
+2.2 L21 Co2(Mn,Fe)(Si,Al,...) half-metals
+ - Co2MnSi-type hosts keep E_F inside the minority gap with dilute Y-site Fe or Z-site Al/P (010, 238, 290). The
+   Tc gain of Y-site Fe and the narrowing of the conduction-side margin both come from Fe states (T157); there is
+   no independent count lever.
+ - Fe-rich end: E_F of Co2FeSi lies on a steep minority conduction peak in PBE-CPA (T163, T165); dilute Z-site Al
+   or Y-site Mn shifts it only about 0.002 Ry per 0.1 e, and P_sigma stays at or below 0.975 until x(Mn) is about
+   0.5 (001). This is a method limitation (PBE without U), see Section 7.
+ - DO3-type Fe/Co antisite exchange can raise P_sigma in Co2FeSi (170: 0.992) by localisation, at a rho cost.
+ - Z-site size and lattice, not the count, control the gap in the 29-e Co2MnZ family (T142).
+2.3 C1b NiMnSb-type half-Heuslers
+ - The gap width follows the lattice and the E_F position follows the count (T147, T148); the two levers add
+   linearly (T149). Isoelectronic P compresses the lattice and widens the window, best per unit rho at dilute
+   doses (T150). Interstitial Ni keeps half-metallic transport but raises rho (T143/T144).
+2.4 VEC and Slater-Pauling
+ - Ordered L21 Co2MnSi reproduces the Slater-Pauling moment (133: 4.995 muB/f.u.); Fe-rich L21 members fall below
+   it in PBE (Co2FeSi 5.3 vs 6 muB/f.u.), consistent with E_F in the conduction band.
+2.5 Curie temperature calibration (same method, tc mode, Tc_exp / Tc_calc)
+ - bcc Fe f = 1.02 and Ni2MnGa about 1.02 (T136); Co2MnSi about 1.08 (133: 908 K); NiMnSb 0.74 (132: 983 K vs
+   730 K reported in S0061). C1b Tc values should therefore be scaled down by about 26%; B2 Fe-Co values (about
+   1700-1830 K) are scale indicators only, because real near-equiatomic FeCo undergoes order-disorder and
+   structural transformations below these temperatures (S0113).
+
+=====================================================================================================
+3. TOP RECOMMENDED CANDIDATES (multi-objective: P_sigma, rho, Tc, site robustness, synthesis plausibility)
+=====================================================================================================
+Ranking method: transparent Pareto reasoning, not a numerical score. Differences below the mesh uncertainty
+(P_sigma about 0.001, rho up to about 12%) are not ranked. Uncalculated device properties are not scored.
+
+A. Strong validated screening evidence
+ 1. iteration_184  Co0.50Fe0.45Zn0.05, B2 (Zn on the Fe sublattice)
+    P_sigma 0.9953 (cnd 60: robust), rho 5.81 (cnd 60: 5.83) uOhm cm, Tc_tc 1770 K, M 2.084 muB/atom.
+    Why first: the best balance among site-robust points; Zn prefers its working site (289, T156); the dose
+    efficiency optimum (T160); tolerant to Fe excess (266: 0.9946 at Co47.5).
+    Proposal rationale (frozen): test which closed-shell route filters the minority channel of B2 FeCo
+    selectively (trend_review_063). Outcome: partially_supported (rho target 5.0 missed).
+    Sources: S0042, S0031, S0251, S0274, S0041, S0145.
+    Uncertainty: Zn volatility and limited solubility (S0287, S0355 for metastable Fe-Zn); Co excess is harmful.
+ 2. iteration_293  Co0.50Fe0.425Zn0.075, B2
+    P_sigma 0.9963 (cnd 60), rho 6.88 (cnd 60), Tc_tc 1696 K, M 1.97 muB/atom.
+    The maximum site-robust polarization, at a rho and Tc cost. Outcome: partially_supported.
+    Sources: S0382 (FeZn-Ag granular MR patent record), S0355, S0042. Uncertainty: higher Zn metastability risk.
+ 3. iteration_185  Co0.50Fe0.45Cu0.025Zn0.025, B2
+    P_sigma 0.9964 (cnd 60: 0.9962), rho 4.83 (cnd 60: 5.13), Tc_tc 1754 K - the best calculated
+    P_sigma/rho point of the campaign. Ranked third because Cu is site-fragile (T158: no CPA site preference,
+    12x sigma_dn when misplaced) and the composition window is narrow (T145).
+    Sources: S0276, S0269, S0274, S0042, S0041, S0145, S0044, S0275.
+ 4. iteration_133 / iteration_010  L21 Co2MnSi and Co2Mn0.9Fe0.1Si
+    133: P_sigma 0.9999, rho 6.25, Tc_tc 908 K (calibrated f 1.08), minority margin +0.011 Ry, Slater-Pauling
+    moment. 010: P_sigma 0.9998, rho 7.29, Tc_tc 959 K, margin only +0.003 Ry. Both are established compounds
+    (S0005, S0023, S0208, S0211, S0212); the calculation supports the known half-metallic electrodes and adds
+    the Fe-specific Tc-margin trade-off (T157). Thermal surface depolarisation remains the device issue (S0211).
+ 5. iteration_281  NiMnSb0.75P0.25, C1b
+    P_sigma 0.99998, rho 8.72, Tc_tc 980 K (calibrated about 725 K), the widest C1b minimum margin
+    (-0.017..+0.015 Ry). Outcome: supported. Sources: S0062, S0063, S0060, S0064, S0022, S0215, S0369.
+    Uncertainty: P incorporation in an Sb half-Heusler and phosphide competition are unverified (U0215).
+    The undoped benchmark 132 NiMnSb (P_sigma 1.0000, rho 6.06, window -0.007..+0.017 Ry) has lower rho but a
+    thinner valence-side margin.
+
+B. Conditional / exploratory value
+ - iteration_291 alpha Co0.475Fe0.50Cu0.025 B2: 0.9945 / 4.67 / 1823 K, a conditional Pareto point (low rho, high
+   Tc) that needs Cu to stay on the Fe sublattice, which CPA does not favour (hypothesis_only).
+ - iteration_287 Co0.50Fe0.45(Cu,Zn,Al)0.05 B2: 0.9949 / 6.50 / 1756 K; dilute multi-solute design for
+   solubility (T154/T155), with reduced Cu fragility.
+ - iteration_266 / iteration_289 Co-poor Zn points (0.9946 at Co47.5, 0.9909 at Co45): tolerance to Co deficit.
+ - iteration_300 Co0.45Fe0.50Zn0.025Al0.025: Cu-free, Co-reduced, site-robust, but 0.9914 / 8.33 / 1750 K.
+
+=====================================================================================================
+4. COMPARISON WITH PRIOR ART (same-method benchmarks and literature)
+=====================================================================================================
+ - Same scale: B2 Co50Fe50 (262) 0.948 / 4.50 / 1831 K; ordered Co2FeSi (170 control) 0.950 / 4.59 / 1105 K;
+   device-proven Co2FeAl0.5Si0.5 (064) 0.957 / 10.6 / 1274 K. The B2 Zn/Cu-Zn filters reach P_sigma 0.995-0.996
+   at rho below 7 uOhm cm, i.e. CFAS-like or better bulk asymmetry at about half the resistivity and higher
+   exchange - a bulk-scattering argument for CoFe-based CPP-GMR layers (S0106 2025, S0288 2023, S0274 2007).
+ - Kota et al. (S0042) attribute P_sigma in Fe-Co to minority s-d scattering; the campaign's filters act on that
+   channel (sigma_dn 0.016-0.018 a.u. versus 0.253 for ordered binary B2 CoFe, about x15 lower) and the site tests make the mechanism sublattice-resolved.
+ - L21 and C1b results agree in direction with Balke et al. (S0005), Baez Flores et al. (S0177) and Dinh et al.
+   (S0062); quantitative comparisons are mostly qualitative_only (different functionals, temperature, films).
+ - No verified quantitative comparator was found within the documented search scope for the B2 Fe-Co-Zn,
+   Fe-Co-Cu-Zn or Fe-Co-Zn-Al compositions; novelty statements are bounded to that scope.
+
+=====================================================================================================
+5. EXPERIMENTAL SYNTHESIS PROPOSALS
+=====================================================================================================
+ - Priority 1: Co50Fe45Zn5 and Co50Fe42.5Zn7.5 films by co-sputtering (CoFe target + Zn flux), B2 ordering anneal
+   with Zn-loss control (capping); bulk by arc melting is risky because of Zn volatility.
+ - Priority 2: Co50Fe45Cu2.5Zn2.5 to test whether the Cu fragility predicted by CPA is real after annealing.
+ - Reference: Co2MnSi / Co2Mn0.9Fe0.1Si L21 films (established route), NiMnSb0.75P0.25 by sputtering from an
+   alloy target (P handling risk).
+ Synthesis feasibility of the new B2 compositions is unverified; the screening only shows that they are
+ electronically attractive and that Zn/Al sit on the intended sublattice in CPA.
+
+=====================================================================================================
+6. RECOMMENDED EXPERIMENTAL VALIDATION
+=====================================================================================================
+ 1. XRD (B2 superlattice reflections) and TEM/APT for order and Zn retention.
+ 2. Site-resolved probes (ALCHEMI or anomalous diffraction) to test the predicted Zn/Al Fe-sublattice preference
+    and the lack of Cu preference.
+ 3. Resistivity vs temperature and CPP-GMR spin valves with Co50Fe45Zn5 vs Co50Fe50 layers (bulk asymmetry
+    parameter beta) - the decisive test of the predicted minority filtering.
+ 4. Point-contact or spin-resolved photoemission polarization for the L21/C1b references.
+ 5. Magnetometry for M and Tc (or the order-disorder temperature, which may come first in B2 FeCo).
+
+=====================================================================================================
+7. THEORETICAL LIMITATIONS AND UNCERTAINTIES
+=====================================================================================================
+ - CPA: no short-range order, no local relaxation; site energies are fixed-lattice CPA differences without
+   entropy. Raw total energies of different compositions were never used to claim stability.
+ - Transport is 0 K Kubo-Greenwood for disorder scattering only; no phonons, magnons or interfaces. Mesh caveat:
+   rho at the default cnd mesh (44 for B2) can differ from cnd 60 by up to about 12% in low-disorder B2 (291,
+   185); P_sigma changes were at most about 0.001. Mesh checks were run unconditionally from material 292.
+ - Mean-field Tc: calibration factors in Section 2.5; finite-temperature spin fluctuations and thermal
+   depolarisation (S0211) are not included.
+ - Fe-rich L21 (Co2FeSi side): PBE without U places E_F in the minority conduction band and underestimates the
+   moment, so the absolute polarization of that end is method-limited (296, 298; S0005, S0074).
+ - Nitride antiperovskites (122, 129): semicore (3p) leakage made the E(a) scans invalid, lattices were taken from
+   experiment or estimates, and exchange/Tc is likely inflated (129: 1400 K vs 668 K MC for Fe4N); collinear CPA.
+ - Lattices: 3-point E(a) scans with one registered extension; C1b KKR minima are biased by about +3%, so C1b
+   lattices were anchored to experiment where noted.
+ - Phase competition, solubility, anisotropy, damping and interface properties were not calculated.
+
+=====================================================================================================
+8. DEVICE APPLICATIONS (design intent unless stated otherwise)
+=====================================================================================================
+ - CPP-GMR read sensors and spin valves: B2 Co50Fe45Zn5 / Co50Fe42.5Zn7.5 / Co50Fe45Cu2.5Zn2.5 as
+   high-bulk-asymmetry, low-rho, high-Tc ferromagnetic layers (supported_bulk_screen; S0106, S0288, S0145).
+ - MTJ electrodes: Co2MnSi-type L21 (133/010) remain the half-metallic choice; NiMnSb0.75P0.25 as a C1b electrode
+   with a wider gap margin (interface half-metallicity not assessed, S0061).
+ - Soft-magnetic / permalloy layers: sp-solute alloying is not recommended (297, T164); use order or Co.
+ - Not supported: perpendicular MTJ, SOT and thermoelectric roles (anisotropy, spin Hall and Seebeck properties
+   were not calculated).
+
+=====================================================================================================
+9. RESEARCH COVERAGE AND TREND EVOLUTION
+=====================================================================================================
+ - Searches 2026-09-28 to 2026-10-10 (WebSearch, WebFetch of arXiv/publisher/DOI pages, patent records, NIMS MDR
+   record S0376); 103 trend reviews; recent-work coverage mainly 2023-2026 (e.g. S0106 2025, S0145 2026,
+   S0211 2025, S0369, S0376 2025, S0377 2023).
+ - Trajectory: Heusler half-metals (L21/C1b, 001-140) -> CPP-GMR bulk-asymmetry focus and B2 FeCo filters
+   (from about 145) -> composition windows, solute sites and host selectivity (180-300).
+ - Access gaps: many records could not be opened ("certificate not yet valid" at OSTI, NTRS, JAXA, OUCI, istina,
+   INIS, Elsevier Pure, wulixb); after two alternatives the gap was recorded and the work continued. Key unverified
+   leads: BFS site-occupancy study of additions to CoFe (U0226/U0228), ALCHEMI FeAl site data (U0227).
+ - Registry caveats: S0120 (journal version, PRB 111, 214424) and S0339 (arXiv 2409.14802 preprint) are the same
+   work with different DOIs - flagged, not merged. S0023 (PRB 93, 134403) has a placeholder first author ("not
+   displayed in fetched abstract"); its DOI and title are verified.
+ - Working-directory note: an empty directory LOCAL_DRIVE/t was created by mistake outside the campaign root during
+   material 282 (see log.txt); nothing was written into it and no campaign file depends on it.
+
+=====================================================================================================
+10. TRACEABLE RECOMMENDATION RECORDS
+=====================================================================================================
+ For each candidate in Section 3 the summary.csv row (by iteration_id) holds the frozen proposal rationale,
+ hypothesis, test criteria, calculated evidence, hypothesis outcome, literature comparison, device role,
+ synthesis feasibility and validation steps; property provenance (run, stage, mesh) is in the material folder
+ (property_provenance.csv, runs.csv). Summary of the remaining uncertainties:
+   184 / 293: Zn solubility and volatility; order-disorder temperature; interface asymmetry.
+   185 / 291: Cu site stability after annealing; narrow composition window.
+   133 / 010: known compounds; thermal surface depolarisation; thin margin for 010.
+   281: P incorporation and phase competition; interface half-metallicity.
+ Campaign status: complete (300 / 300 materials, final audit passed, this report written).

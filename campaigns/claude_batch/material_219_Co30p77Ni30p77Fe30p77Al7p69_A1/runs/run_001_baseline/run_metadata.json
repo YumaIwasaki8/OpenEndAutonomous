@@ -1,0 +1,20 @@
+{
+ "material_id": "material_219",
+ "run_id": "run_001",
+ "run_label": "baseline",
+ "purpose": "SCF go",
+ "pre_calculation_hypothesis": "Moment per atom tracks the average VEC (Slater-Pauling), non-magnetic/antiparallel solutes reduce it super-linearly, and CPA residual resistivity rises with solute contrast; FeCoNi-based members keep mu_atom >= 1.2 muB unless Cr/Mn are present.",
+ "planned_comparators": "material_218;material_220;material_009; literature: S011/S020 (Fe-Ni KKR, Al-driven fcc-bcc)",
+ "settings": {
+  "ewidth": 1.0,
+  "pmix": "0.005ch",
+  "maxitr": 500,
+  "bzqlty": 10,
+  "record": "init",
+  "outtyp": "update"
+ },
+ "trigger": "initial",
+ "tolerance": "parser convergence_status=converged and validation_status=valid",
+ "stop_condition": "max 5 retries",
+ "created_utc": "2026-10-08T14:48:55Z"
+}

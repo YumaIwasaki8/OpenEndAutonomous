@@ -1,0 +1,2 @@
+list(material_id = "material_103", run_id = "run_002", frozen_at_utc = "2026-09-28T05:27:01Z", 
+    dependency = "exact copied run_001 potential", acceptance = "valid zero-field SCF;net moment branch")

@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "3295E9B91011CDC4DE60E83ADC9669C929E45343973B1DD75D9E998216CC39CB",
+    "output_sha256":  "212DCD203F5D2EB3935A47FB48677A241585F460FFAFC9CCF017C8578C7F9D9E",
+    "potential_file":  "dat/CFCAS_Y.info",
+    "potential_sha256_after":  "610A40062020E01F26C1D8AA188E7190585C612B188F800ED1E01A044D527491",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-03T13:11:30Z",
+    "end_utc":  "2026-10-03T13:12:54Z",
+    "elapsed_sec":  84.2,
+    "exit_code":  0
+}

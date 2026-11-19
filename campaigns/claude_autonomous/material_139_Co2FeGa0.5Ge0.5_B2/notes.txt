@@ -1,0 +1,6 @@
+MATERIAL 139 - Co2Fe(Ga0.5Ge0.5) in B2 (sc 2-site)
+Spec reload 2026-10-04T15:20:35Z; trend_review_045 (T39).
+1. Why: test whether 138's B2 conclusion generalises to the Fe-based CFGG host, whose L21 P_sigma (0.968) is limited by weakly scattered minority carriers. Rejected: Co0.50Fe0.25Al0.125Si0.125 B2 (lower current device relevance), Co0.50Fe0.25Al0.25 B2 (no L21 comparator), Co0.50Mn0.15Fe0.10Si0.25 partial order (138 internal run).
+2. Scan 5.385/5.425/5.465 + extension 5.505; fit 5.455. B2-L21 +3.0 mRy/f.u. at equal volume. P_sigma 0.995 (sigma_dn 0.0027 vs 0.072), rho 38.3, Tc_tc 1091 K, M 5.28/f.u., P_DOS 0.15, Co-Fe 21.8 meV.
+3. Partially supported: B2 raises bulk P_sigma; Tc penalty 120 K; rho x4. T39 closed over two hosts. Ten-material refresh next.
+

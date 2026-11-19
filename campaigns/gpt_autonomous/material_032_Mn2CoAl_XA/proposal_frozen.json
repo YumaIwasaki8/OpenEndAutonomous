@@ -1,0 +1,4 @@
+list(material_id = "material_032", iteration_id = "iteration_032", 
+    frozen_at_utc = "2026-09-27T00:08:46Z", formula = "Mn2CoAl", 
+    prototype = "XA", a_bohr = 10.9566320705802, hypothesis = "Ordered XA Mn2CoAl is ferrimagnetic with 2 muB/f.u.,strong exchange and a spin-gapless electronic structure; it should show large DOS/current asymmetry,though its low-carrier channel may carry a resistivity penalty.", 
+    criteria = "Supported if M=1.8-2.2,P_DOS>.7,Tc_tc>600 and P_sigma>.8; partially supported if M/Tc pass and either polarization exceeds .5; refuted if M outside 1.5-2.5,Tc<300 or both polarizations<.3. High rho alone is a trade-off,not refutation. Validate transport if P_sigma>=.95 or new Pareto point.")

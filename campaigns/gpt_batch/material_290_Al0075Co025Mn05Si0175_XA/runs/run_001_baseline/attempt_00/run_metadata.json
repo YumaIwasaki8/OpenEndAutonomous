@@ -1,0 +1,13 @@
+{
+  "campaign_id": "akaikkr_web300_20261008",
+  "candidate_set_id": "web300_fixed_v1",
+  "material_id": "material_290",
+  "run_id": "run_001_baseline",
+  "attempt": 0,
+  "frozen_proposal_sha256": "d99a3869fd1c9d5675b8282c3ad2f8eebbeb738c2b79509f29f641b4ed0cf894",
+  "hypothesis": "Inverse-XA Mn2Co(Al,Si) with q=0.70 tests whether valence tuning preserves a spin-gapless/high-polarization state and, where relevant, compensation. The hypothesis is supported only if validated AkaiKKR observables improve against within_group:XA_Mn2CoAl_Si without an offsetting collapse in magnetic order or transport.",
+  "comparator": "material_286;SRC011",
+  "settings": "edelt=0.001 Ry; ewidth=1.0 Ry; sra; pbe; mag; bzqlty from prototype template; maxitr=500; pmix=0.005ch",
+  "prepared_utc": "2026-10-08T08:00:11Z",
+  "status": "prepared"
+}

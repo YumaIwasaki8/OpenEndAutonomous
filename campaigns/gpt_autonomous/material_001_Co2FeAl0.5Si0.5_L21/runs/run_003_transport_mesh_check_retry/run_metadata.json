@@ -1,0 +1,8 @@
+list(material_id = "material_001", run_id = "run_003", label = "transport_mesh_check_retry", 
+    frozen_at_utc = "2026-09-26 03:42:34 UTC", uncertainty = "Technical retry of run_002 because parser rejected a relative cross-folder potential path despite matching physics.", 
+    comparator = "run_001 cnd bzqlty=35 and immutable invalid-provenance run_002", 
+    settings = list(stage = "cnd", bzqlty = 45, edelt = 0.001, 
+        ewidth = 1, scf_dependency = "../run_001_baseline/output_go.out", 
+        potential_copy_source = "../run_001_baseline/dat", potential_copy_hash_policy = "preserve exact files locally"), 
+    acceptance_tolerance = "abs(delta P_sigma)<=0.03 and relative delta rho<=20%", 
+    stopping_condition = "One technical retry with local exact potential copy; close with limitations if parser still rejects it.")

@@ -1,0 +1,5 @@
+"run_id","run_label","status","retry_count","started_utc","completed_utc","run_dir","notes"
+"run_001","diagnostic_seed","complete_diagnostic_excluded",0,"2026-09-27T09:41:21Z","2026-09-27T10:11:58Z","material_064_Mn2VAl0.55Si0.45_L21/runs/run_001_seed","Mn +.02,V -.02 diagnostic"
+"run_002","zero_field","complete_valid_dos_limited",0,"2026-09-27T09:44:11Z","2026-09-27T10:11:58Z","material_064_Mn2VAl0.55Si0.45_L21/runs/run_002_zero_field","all zero production"
+"run_003","dos_retry","complete_invalid_dos_retry",1,"2026-09-27T09:56:20Z","2026-09-27T10:11:58Z","material_064_Mn2VAl0.55Si0.45_L21/runs/run_003_dos_retry","bounded DOS retry"
+"run_004","cnd_bz45","complete_valid_surprise_validation",0,"2026-09-27T09:56:20Z","2026-09-27T10:11:58Z","material_064_Mn2VAl0.55Si0.45_L21/runs/run_004_cnd_dense_validation","near-threshold decision validation"

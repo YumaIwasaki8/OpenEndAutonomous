@@ -1,0 +1,7 @@
+MATERIAL 037 - Fe0.40Co0.50Si0.05Cr0.05 B2 (A: Fe0.80Si0.10Cr0.10 | B: Co1.00)
+Spec reload 2026-09-29T00:39:29Z; trend_review_010.
+1. Why: test Co-sublattice purity as the minority leak of 036. Rejected: Mn on A (Tc cost), less Cr (known axis), antisite internal run.
+2. Results: M 2.052 (Fe_A 2.90, Cr 2.03, Si -0.08, Co 1.65). DOS up 7.43 / dn 8.24 -> P_DOS -0.05. sigma up 0.5576 / dn 0.0314 -> P_sigma 0.893; rho 73.81. Tc_tc 1561 K.
+3. Not supported: VEC increase dominates over purity.
+4. Next: lower VEC in B2 (more Fe or Al for Si).
+

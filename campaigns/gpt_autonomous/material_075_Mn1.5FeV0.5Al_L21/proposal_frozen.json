@@ -1,0 +1,5 @@
+list(material_id = "material_075", iteration_id = "iteration_075", 
+    frozen_at_utc = "2026-09-27T14:18:28Z", formula = "Mn1.5FeV0.5Al", 
+    prototype = "L21", site_occupancy = "{\"4a\":{\"Al\":1},\"4b\":{\"Mn\":0.5,\"V\":0.5},\"8c\":{\"Mn\":0.5,\"Fe\":0.5}}", 
+    a_bohr = 11.0171033065682, hypothesis = "The published L21 two-sublattice disorder will align Mn/Fe on8c positive and Mn/V on4b negative,nearly canceling the cell moment while retaining strong negative-spin DOS and current polarization. The prediction is based on placement-specific moments in S0190,not nominal 24-electron counting alone.", 
+    criteria = "Supported if released |M_cell|<.20 with nonzero opposed 8c/4b moments,|P_DOS|>.80,|P_sigma|>.80 and rho<200;partial if |M_cell|<.40 and either |P|>.60;refuted if |M_cell|>.40 or sublattice opposition is lost. Skip j/tc when |M|<.05 muB/atom;validate transport only if |P_sigma|>=.95.")

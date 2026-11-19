@@ -1,0 +1,5 @@
+Material238 final
+Stoichiometric cubic SrCoO3 gives M2.0613muB/f.u. (Co1.6601 plus O polarization),Tc725.3K,P_DOS-0.8404,P_sigma0.3006 and rho23.28.The moment and metallic transport are qualitatively credible,but mean-field exchange overestimates Tc by about420K and cannot validate the correlated spin-state physics.
+Unlike M237 EuO's collapsed 4f moment,SrCoO3 sustains M2.0613.Matched perovskite comparators M233 BaFeO3(Tc891.4K) and M228 SrRuO3(Tc265.9K) also showed inflated exchange scales,identifying a recurring cubic-oxide mean-field limitation rather than a favorable chemistry trend.
+S0412 reports M2.5muB,Tc305K and metallicity;calculation gives M2.0613,Tc725.3K and rho23.28.S0413 finds experimental M1.5-3/Tc260-305 and requires GGA+U/hybrid for quantitative exchange.S0414's Tc222K endpoint and vacancy sensitivity widen experimental context but do not support725K.
+Retain cubic SrCoO3 only as a partial metallic-moment parent.Do not rank its Tc or exploit oxygen-vacancy variants under this setup;three perovskite oxide cases now show exchange-scale failures,so switch structural family.

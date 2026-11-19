@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "go",
+    "tag":  "",
+    "input":  "input_go.in",
+    "output":  "output_go.out",
+    "input_sha256":  "65601DF73B185898D86CFC9D0A99BFEEDF342A3195ADF104929A04FEBFE42150",
+    "output_sha256":  "6A98423A851254CAAAD81E611A4143F1C727D145BEE228B750296A453D742E1C",
+    "potential_file":  "dat/Co2FeSi_DO3swap.info",
+    "potential_sha256_after":  "92FCA1B586AE44E33DB93AC89C87F70A07C09080B2C25FACEC65F6F4DF2D2A88",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-05T15:14:54Z",
+    "end_utc":  "2026-10-05T15:22:32Z",
+    "elapsed_sec":  457.9,
+    "exit_code":  0
+}

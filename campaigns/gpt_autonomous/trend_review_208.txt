@@ -1,0 +1,5 @@
+2026-10-03T07:19:57Z
+trend_review_208
+M300 closes BAs high-mobility scalar-cnd limitation audit.
+Decision:CdSe II-VI phonon,optical and thermal benchmark.
+Sources:S0587;S0588;S0589

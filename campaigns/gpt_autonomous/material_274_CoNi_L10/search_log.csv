@@ -1,0 +1,7 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q274_01","2026-10-02T23:27:53Z","exact","primary_web_and_registry","CoNi exact","all","three exact primaries","S0512;S0513;S0514","Ideal ordered L10 PBE/SRA omits SOC MAE,finite-temperature order,domains,interfaces and disorder"
+"Q274_02","2026-10-02T23:27:53Z","structure","primary_web_and_registry","CoNi L10","all","two-site L10","S0512;S0513","Ideal ordered L10 PBE/SRA omits SOC MAE,finite-temperature order,domains,interfaces and disorder"
+"Q274_03","2026-10-02T23:27:53Z","lattice","primary_web_and_registry","CoNi a3.49 c3.60","all","freeze S0512 lattice","S0512","Ideal ordered L10 PBE/SRA omits SOC MAE,finite-temperature order,domains,interfaces and disorder"
+"Q274_04","2026-10-02T23:27:53Z","magnetism","primary_web_and_registry","CoNi moment Tc MAE","all","high moment and Tc prediction","S0512","Ideal ordered L10 PBE/SRA omits SOC MAE,finite-temperature order,domains,interfaces and disorder"
+"Q274_05","2026-10-02T23:27:53Z","experiment","primary_web_and_registry","CoNi autonomous synthesis epitaxial damping","all","order/disorder caveat retained","S0513;S0514","Ideal ordered L10 PBE/SRA omits SOC MAE,finite-temperature order,domains,interfaces and disorder"
+"Q274_06","2026-10-02T23:27:53Z","alternatives","primary_web_and_registry","MnB NbC CrN Co3Fe","all","five alternatives compared","S0512;S0513","Ideal ordered L10 PBE/SRA omits SOC MAE,finite-temperature order,domains,interfaces and disorder"

@@ -1,0 +1,6 @@
+"search_id","searched_at_utc","search_group","service","query","date_filter","screening_outcome","opened_source_ids","coverage_limitations"
+"Q165_01","2026-09-29T14:47:14Z","exact","web_primary_publishers","Mn2CoGa exact Curie moment","all","two primary papers","S0306;S0307","finite-temperature experiment"
+"Q165_02","2026-09-29T14:47:14Z","site_order","web_primary_publishers","Mn2CoGa L21b neutron Mn Co disorder","all","50:50 tetrahedral CPA model","S0306;S0307","CPA idealizes correlations"
+"Q165_03","2026-09-29T14:47:14Z","magnetism","web_primary_publishers","Mn2CoGa Tc741 lattice","all","quantitative M and Tc","S0306;S0307","sample dependent"
+"Q165_04","2026-09-29T14:47:14Z","transport","web_primary_publishers","Mn2CoGa resistivity transport","all","a=5.871A and rho~250","S0306;S0307","room-temperature rho not residual"
+"Q165_05","2026-09-29T14:47:14Z","alternatives","web_primary_publishers","Mn2CoIn Mn2CoGe exchange","all","four alternatives compared","S0306;S0307","theory-heavy alternatives"

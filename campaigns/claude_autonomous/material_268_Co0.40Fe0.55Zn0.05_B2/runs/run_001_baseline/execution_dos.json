@@ -1,0 +1,15 @@
+﻿{
+    "stage":  "dos",
+    "tag":  "",
+    "input":  "input_dos.in",
+    "output":  "output_dos.out",
+    "input_sha256":  "A7A2D279873F2B244A1D2BF290CD0D2835B1BC0E5B2F10AEC9256EE923A60B67",
+    "output_sha256":  "45758A44EA48BC1EA16D5EFD08C90FBB92B41309D6F0ADED345769E0A90A5457",
+    "potential_file":  "dat/CoFeZn40.info",
+    "potential_sha256_after":  "6B1EE6D0D85F9A5832C31543B369D82E5979AAAA60458A99194DFFF3FA4059FD",
+    "binary":  "specx_dosmse601_cndmse1_brilF_FullPalla.exe",
+    "start_utc":  "2026-10-09T02:37:44Z",
+    "end_utc":  "2026-10-09T02:38:18Z",
+    "elapsed_sec":  34.2,
+    "exit_code":  0
+}

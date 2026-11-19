@@ -1,0 +1,2 @@
+"comparison_id","source_id","source_locator","reference_material","reference_structure_or_disorder","property","candidate_value","reference_value","unit","normalization","reference_conditions","candidate_conditions","comparability","difference","interpretation_or_limitation"
+"C243-1","S0007","APL 88, 032503 abstract (arXiv cond-mat/0511462)","Co2FeSi","L21 (bulk)","Curie temperature","1052 (Tc_tc, B2)","1100","K","none","measured","mean-field tc mode, PBE KKR-CPA, B2 Fe/Si disorder, a = 5.36 bohr","approximate","-48 K (-4.4% of 1100 K)","different order state; mean field"

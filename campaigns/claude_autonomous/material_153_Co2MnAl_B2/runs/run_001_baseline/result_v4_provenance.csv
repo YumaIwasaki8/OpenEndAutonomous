@@ -1,0 +1,6 @@
+"property","stage","source_file","source_line","block","units","normalization","bzqlty","edelt_Ry"
+"SCF_energy_moment_and_sites","go","LOCAL_HOME/.claude/claudeWork/20260928OpenEndAutonomousCloude5.5middle/material_153_Co2MnAl_B2/runs/run_001_baseline/output_go.out",9,1,"Ry;muB;per_real_atom","actual_cell_or_intensive",10,0.001
+"dos","dos","LOCAL_HOME/.claude/claudeWork/20260928OpenEndAutonomousCloude5.5middle/material_153_Co2MnAl_B2/runs/run_001_baseline/output_dos.out",9,1,"states/Ry/cell;fraction","actual_cell_or_intensive",13,0.001
+"j","j","LOCAL_HOME/.claude/claudeWork/20260928OpenEndAutonomousCloude5.5middle/material_153_Co2MnAl_B2/runs/run_001_baseline/output_j.out",9,1,"meV;bohr;K","actual_cell_or_intensive",10,0.001
+"tc","tc","LOCAL_HOME/.claude/claudeWork/20260928OpenEndAutonomousCloude5.5middle/material_153_Co2MnAl_B2/runs/run_001_baseline/output_tc.out",9,1,"K","actual_cell_or_intensive",10,0.001
+"cnd","cnd","LOCAL_HOME/.claude/claudeWork/20260928OpenEndAutonomousCloude5.5middle/material_153_Co2MnAl_B2/runs/run_001_baseline/output_cnd.out",9,1,"a.u.;micro-ohm cm;fraction","actual_cell_or_intensive",44,0.001

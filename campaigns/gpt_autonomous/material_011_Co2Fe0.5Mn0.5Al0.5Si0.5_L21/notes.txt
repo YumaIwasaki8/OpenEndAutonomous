@@ -1,0 +1,5 @@
+Material 011 final interpretation
+P_DOS=0.571841 P_sigma_bz45=0.986642 rho_bz45=18.66350 Tc_tc=1067.858 Tc_j=844.243 M_cell=4.9477
+Mesh sensitivity: delta P_sigma=+0.000110 relative rho=-0.88%
+Hypothesis supported: Mn=0.5 continues the polarization trend while staying within the frozen rho and Tc bounds.
+The large tc-versus-j difference and absence of explicit interface/order modeling limit the claim; this is a strong bulk screen, not a demonstrated half-metal or device.
